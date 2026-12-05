@@ -1,0 +1,74 @@
+/* ===== per-reel art styles ===== */
+.mrail{display:flex;gap:6px}.mrail button{min-width:44px!important;padding:0!important;font-size:17px!important}.mrail button.on{background:var(--acc)!important;color:#16130a!important;border-color:var(--acc)!important}.mtime{font-size:12px!important}
+.motion[data-theme] .bgx{transition:none}
+.motion[data-theme=book]{--ink:#3b2a1a;--glass:rgba(59,42,26,.08);--line:rgba(59,42,26,.28);--mut:#6b5640;--acc:#8b2d1a;color:#3b2a1a}
+.motion[data-theme=book] .bgx{background:radial-gradient(ellipse at 50% 40%,#f3e7cc 0%,#e8d7b0 60%,#c9b184 100%)!important}
+.motion[data-theme=book] .bgx::after{content:"";position:absolute;inset:14px;border:2px double rgba(59,42,26,.45);border-radius:4px}
+.motion[data-theme=book] canvas{filter:invert(1) hue-rotate(180deg) sepia(.75) saturate(1.3) contrast(1.05)}
+.motion[data-theme=book] h2{font-family:"IM Fell English",Georgia,serif;font-weight:400;font-style:italic;color:#3b2a1a}
+.motion[data-theme=ink]{--ink:#111;--glass:rgba(0,0,0,.06);--line:rgba(0,0,0,.25);--mut:#555;--acc:#111;color:#111}
+.motion[data-theme=ink] .bgx{background:#f6f4ef!important}
+.motion[data-theme=ink] .bgx::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 27px,rgba(0,0,0,.05) 27px 28px)}
+.motion[data-theme=ink] canvas{filter:invert(1) grayscale(1) contrast(1.6)}
+.motion[data-theme=ink] h2{font-family:"Libre Baskerville",Georgia,serif;color:#111}
+.motion[data-theme=blue]{--ink:#e8f1ff;--glass:rgba(255,255,255,.1);--line:rgba(255,255,255,.35);--mut:#b8cdf2;--acc:#ffffff}
+.motion[data-theme=blue] .bgx{background:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(rgba(255,255,255,.12) 1px,transparent 1px) 0 0/120px 120px,linear-gradient(90deg,rgba(255,255,255,.12) 1px,transparent 1px) 0 0/120px 120px,#0d3b8c!important}
+.motion[data-theme=blue] canvas{filter:grayscale(1) brightness(1.5) contrast(1.15);mix-blend-mode:screen}
+.motion[data-theme=blue] h2{font-family:"Space Mono",monospace;font-weight:700;letter-spacing:-.02em}
+.motion[data-theme=neon]{--glass:rgba(255,255,255,.12);--line:rgba(255,255,255,.3);--acc:#fff04d}
+.motion[data-theme=neon] .bgx{background:radial-gradient(80% 50% at 20% 10%,#ff2d95 0%,transparent 60%),radial-gradient(70% 50% at 90% 90%,#00e5ff 0%,transparent 60%),radial-gradient(60% 40% at 80% 30%,#ffb800 0%,transparent 60%),#2a0845!important}
+.motion[data-theme=neon] canvas{filter:saturate(2.4) contrast(1.15) drop-shadow(0 0 6px rgba(255,255,255,.35))}
+.motion[data-theme=neon] h2{font-family:Righteous,sans-serif;font-weight:400;text-shadow:0 0 14px rgba(255,45,149,.9),0 0 28px rgba(0,229,255,.6)}
+.motion[data-theme=chalk]{--glass:rgba(255,255,255,.08);--line:rgba(255,255,255,.3);--acc:#f6e27f}
+.motion[data-theme=chalk] .bgx{background:radial-gradient(ellipse at 30% 30%,rgba(255,255,255,.06),transparent 60%),radial-gradient(ellipse at 70% 80%,rgba(255,255,255,.05),transparent 50%),#22392c!important;box-shadow:inset 0 0 0 12px #5b3a1e,inset 0 0 0 14px #3d2714}
+.motion[data-theme=chalk] canvas{filter:saturate(.45) brightness(1.12) contrast(1.05) blur(.25px)}
+.motion[data-theme=chalk] h2{font-family:Caveat,cursive;font-size:clamp(34px,9vw,46px);font-weight:700;color:#f3f0e6}
+.motion[data-theme=book] .chip,.motion[data-theme=ink] .chip{background:transparent}
+.motion[data-theme=book] .hint,.motion[data-theme=ink] .hint{color:var(--mut)}
+.motion[data-theme=book] .mrow button,.motion[data-theme=ink] .mrow button{color:var(--ink)}
+.motion[data-theme=book] .mrow button[data-m=pp],.motion[data-theme=ink] .mrow button[data-m=pp]{background:var(--ink);color:#f6f4ef}
+.motion[data-theme=ink] .segs i,.motion[data-theme=book] .segs i{background:rgba(0,0,0,.15)}
+.motion[data-theme=ink] .segs i.done,.motion[data-theme=book] .segs i.done{background:var(--ink)}
+.motion[data-theme=book] .rail i,.motion[data-theme=ink] .rail i{color:var(--mut)}
+.motion[data-theme=book] .play,.motion[data-theme=ink] .play{background:rgba(255,255,255,.25)}
+
+/* photo scenes + photo themes */
+.mpic{position:absolute;margin:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+.mpic[hidden]{display:none}
+.mpic img{max-width:100%;max-height:100%;object-fit:contain;display:block;box-shadow:0 10px 30px rgba(0,0,0,.45);transform-origin:50% 50%}
+.mpic figcaption{position:absolute;bottom:0;left:50%;transform:translateX(-50%);font-size:10px;line-height:1.3;padding:2px 8px;border-radius:6px;background:rgba(0,0,0,.6);color:#e5e7eb;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12)}}
+.motion.pscene canvas{filter:none!important;mix-blend-mode:normal!important}
+.motion[data-theme=book] .mpic img{filter:sepia(.55) contrast(1.05);border:6px solid #f7efdc;outline:1px solid rgba(59,42,26,.4)}
+.motion[data-theme=ink] .mpic img{filter:grayscale(1) contrast(1.15);border:5px solid #fff;outline:1px solid #111}
+.motion[data-theme=blue] .mpic img{filter:grayscale(1) contrast(1.1) brightness(1.05);border:2px solid #e8f1ff}
+.motion[data-theme=neon] .mpic img{filter:saturate(1.5) contrast(1.08);border-radius:14px;box-shadow:0 0 0 3px #ff2d95,0 0 24px #00e5ff}
+.motion[data-theme=chalk] .mpic img{filter:saturate(.8);transform:rotate(-1deg);border:6px solid #f3f0e6}
+.motion[data-theme=news]{--glass:rgba(255,255,255,.08);--line:rgba(255,255,255,.25);--acc:#f5f5f5}
+.motion[data-theme=news] .bgx{background:radial-gradient(ellipse at 50% 45%,#2a2a2a 0%,#0a0a0a 75%)!important}
+.motion[data-theme=news] .bgx::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:3px 3px;animation:flick .18s steps(2) infinite;pointer-events:none}
+@keyframes flick{0%{opacity:.7}100%{opacity:1}}
+.motion[data-theme=news] .mpic img{filter:grayscale(1) contrast(1.25) brightness(.95);border:3px solid #ddd}
+.motion[data-theme=news] canvas{filter:grayscale(1)}
+.motion[data-theme=news] h2{font-family:"Special Elite","Courier New",monospace;font-weight:400;letter-spacing:.01em}
+.motion[data-theme=gold]{--glass:rgba(212,175,55,.1);--line:rgba(212,175,55,.45);--acc:#d4af37;--mut:#cbb98a}
+.motion[data-theme=gold] .bgx{background:radial-gradient(ellipse at 50% 35%,#2a2110 0%,#050403 70%)!important}
+.motion[data-theme=gold] .bgx::after{content:"";position:absolute;inset:16px;border:1px solid rgba(212,175,55,.5);border-radius:6px}
+.motion[data-theme=gold] .mpic img{border:3px solid #d4af37;filter:contrast(1.08) saturate(.9)}
+.motion[data-theme=gold] h2{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;color:#e9cf7a}
+.motion[data-theme=parch]{--ink:#3b2a1a;--glass:rgba(59,42,26,.08);--line:rgba(59,42,26,.3);--mut:#6b5640;--acc:#8b2d1a;color:#3b2a1a}
+.motion[data-theme=parch] .bgx{background:radial-gradient(ellipse at 40% 30%,#f2e2bd 0%,#e2c993 55%,#b8955a 100%)!important}
+.motion[data-theme=parch] .bgx::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 85%,rgba(120,80,30,.18),transparent 30%),radial-gradient(circle at 85% 15%,rgba(120,80,30,.15),transparent 25%)}
+.motion[data-theme=parch] .mpic img{filter:sepia(.35) contrast(1.05);border:5px solid #f6ead0;outline:1px solid rgba(59,42,26,.4)}
+.motion[data-theme=parch] canvas{filter:none}
+.motion[data-theme=parch] h2{font-family:"IM Fell English",Georgia,serif;font-weight:400;color:#3b2a1a}
+.motion[data-theme=parch] .chip{background:transparent}
+.motion[data-theme=parch] .hint{color:var(--mut)}
+.motion[data-theme=parch] .mrow button{color:var(--ink)}
+.motion[data-theme=parch] .mrow button[data-m=pp]{background:var(--ink);color:#f6ead0}
+.motion[data-theme=parch] .segs i{background:rgba(0,0,0,.15)}.motion[data-theme=parch] .segs i.done{background:var(--ink)}
+.motion[data-theme=parch] .play{background:rgba(255,255,255,.25)}
+.motion[data-theme=light]{--glass:rgba(34,211,238,.1);--line:rgba(34,211,238,.4);--acc:#4ade80}
+.motion[data-theme=light] .bgx{background:radial-gradient(60% 40% at 15% 20%,rgba(34,211,238,.25),transparent 60%),radial-gradient(50% 35% at 90% 80%,rgba(74,222,128,.2),transparent 60%),#02060c!important}
+.motion[data-theme=light] .mpic img{border-radius:12px;box-shadow:0 0 30px rgba(74,222,128,.35)}
+.motion[data-theme=light] h2{text-shadow:0 0 18px rgba(34,211,238,.8)}

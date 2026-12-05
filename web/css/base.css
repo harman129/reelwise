@@ -1,0 +1,12 @@
+/* VOICE: a phone-native learning feed — quick, bold, a little playful
+   IDEA: a TikTok-style vertical reel stack, but every reel is a concept card
+   PICTURE: each reel is a full-bleed colour field per subject family, big hook type
+   COLOUR and TYPE: deep night ground, subject colours as light, Space Grotesk hooks + Inter body
+   LAYOUT: full-screen snap reels, right action rail, top bar, sheets for Saved/Brain */
+:root{color-scheme:dark;--bg:#07080c;--ink:#f4f5f9;--mut:#aab0c2;--glass:rgba(255,255,255,.09);--line:rgba(255,255,255,.16);--acc:#ffd24a;--ok:#34d399;--bad:#f87171}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:10px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
