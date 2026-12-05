@@ -184,8 +184,13 @@ Queue line N is reel r(N-1).
 - r203 done: A|ocirc|Broken wire diagnosis: 6 scenes, bf_emma, graph theme, 1 picture (CC0), added quiz ocirc-6; check_reel + overlap check passed; audio not listened to.
 - r204 done: A|hyd|Control valves: 6 scenes, af_heart, blue theme, no pictures, valve shown as labelled block diagram, not a cross-section, added quiz hyd-6; check_reel + overlap check passed after one fix (card repeated title); audio not listened to.
 - r205 done: A|dc|Diesel generators: 6 scenes, bm_george, wood theme, 1 picture (CC BY-SA 3.0), added quiz dc-6; check_reel + overlap check passed; audio not listened to.
+- r206 done: A|ww2|Spitfire wing: 6 scenes, af_bella, chart theme, 2 pictures (CC BY 2.0, public domain), wing diagram labelled sketch, added quiz ww2-5; check_reel + overlap check passed; audio not listened to.
+- r207 done: A|mech|Screws: 6 scenes, am_michael, tin theme, 1 picture (CC BY-SA 3.0), thread diagram labelled sketch, numbers labelled example, added quiz mech-5; check_reel + overlap check passed; audio not listened to.
+- r208 done: A|drone|ESCs: 6 scenes, bf_emma, neon theme, 1 picture (CC BY-SA 3.0), added quiz drone-5; check_reel + overlap check passed; audio not listened to.
+- r209 done: B|mgmt|Feedback: 6 scenes, bm_george, news theme, no pictures, examples labelled made-up, added quiz mgmt-3; check_reel + overlap check passed; audio not listened to.
+- r210 done: R|pattern|Pattern breather 6: 6 scenes, af_heart, nature theme, 2 pictures (CC BY-SA 4.0), added quiz natp-6; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 207 (r206).
+Next: queue line 212 (r211).
 
 ## Skipped
 (none yet)

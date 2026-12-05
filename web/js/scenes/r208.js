@@ -1,0 +1,9 @@
+/* ===== r208 · drone ESCs — templates only (neon) ===== */
+MOTIONS.r208={topic:'drone',quiz:'drone-5',voice:'bf_emma',theme:'neon',audio:'r208',dur:[7.66, 7.03, 8.4, 9.31, 8.45, 5.62],scenes:[
+{"title": "Meet the E S C", "say": "E S C means electronic speed controller. On a typical multirotor drone, each brushless motor has its own speed control channel.", "tpl": "photo", "img": "r208-esc", "caption": "An electronic speed controller", "sub": "Power in one side, three motor wires out"},
+{"title": "From signal to spin", "say": "The flight controller asks for a motor output. The E S C draws power from the battery and delivers it to the motor to match.", "tpl": "steps", "steps": [["Command", "Flight controller asks"], ["Power", "Battery supplies DC"], ["Switch", "ESC pulses the coils"], ["Spin", "Motor turns the propeller"]], "caption": "The chain"},
+{"title": "Switching, in order", "say": "The battery gives direct current. Fast transistor switches feed the motor's three wires in a timed sequence, making a rotating magnetic field.", "tpl": "card", "big": "Three phases", "body": "Switched in sequence from one DC supply"},
+{"title": "Knowing where the rotor is", "say": "Timing depends on the rotor's position. Many drone E S Cs have no position sensor. They read the voltage the spinning motor generates in an idle winding.", "tpl": "card", "big": "Back EMF", "body": "Used to time the next switch"},
+{"title": "Ratings", "say": "An E S C has a current limit and a battery voltage range. Exceed them and it can overheat or fail. Check the motor and propeller against both.", "tpl": "card", "big": "Current and voltage", "body": "Stay inside the maker's ratings"},
+{"title": "Safety first", "say": "Take the propellers off before testing or configuring on the bench. A motor can start unexpectedly.", "tpl": "card", "big": "Props off", "body": "Before any bench test"}
+]};

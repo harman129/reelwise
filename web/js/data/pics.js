@@ -503,3 +503,15 @@ Object.assign(PICS,{"r203-test": {"ar": 1.5006, "credit": "MinhVN123 · CC0 · W
 
 /* photos for r205 */
 Object.assign(PICS,{"r205-genset": {"ar": 1.3333, "credit": "Gregsedits · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Caterpillar_(Olympian)_Generator_Set.jpg"}});
+
+/* photos for r206 */
+Object.assign(PICS,{"r206-spit": {"ar": 1.9512, "credit": "Tony Hisgett from Birmingham, UK · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Spitfire_MKLFIXe_MK356_2_(4706022709).jpg"}, "r206-pair": {"ar": 1.3333, "credit": "Pseudopanax at English Wikipedia · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Two_Supermarine_Spitfire_Mk_IXs_flying_side-by-side.jpg"}});
+
+/* photos for r207 */
+Object.assign(PICS,{"r207-screws": {"ar": 2.6695, "credit": "Tung1213 · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Screws.png"}});
+
+/* photos for r208 */
+Object.assign(PICS,{"r208-esc": {"ar": 1.3333, "credit": "1sfoerster · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Esc2.jpg"}});
+
+/* photos for r210 */
+Object.assign(PICS,{"r210-ripples": {"ar": 1.5006, "credit": "Txllxt TxllxT · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Texel_-_Nature_reserve_De_Hors_-_Sand_ripples_-_Patterns_in_Nature_01.jpg"}, "r210-romanesco": {"ar": 1.5006, "credit": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Romanesco_--_2021_--_5768.jpg"}});

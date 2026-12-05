@@ -1,0 +1,9 @@
+/* ===== r209 · mgmt Feedback — templates only (news) ===== */
+MOTIONS.r209={topic:'mgmt',quiz:'mgmt-3',voice:'bm_george',theme:'news',audio:'r209',dur:[6.89, 8.21, 8.64, 8.81, 5.21, 5.52],scenes:[
+{"title": "Why feedback", "say": "Good feedback helps someone know what to keep doing and what to change. Vague praise or blame does neither.", "tpl": "card", "big": "Keep or change", "body": "Make it clear which"},
+{"title": "Situation, behaviour, impact", "say": "One widely used pattern has three parts. Name the situation, describe the behaviour you saw, then explain its impact.", "tpl": "steps", "steps": [["Situation", "When and where"], ["Behaviour", "What you observed"], ["Impact", "What it led to"]], "caption": "The SBI pattern"},
+{"title": "Observe, don't label", "say": "Describe actions, not character. Saying you're careless invites an argument. Saying the report went out with two old figures can be checked.", "tpl": "table", "cols": ["Label", "Observation"], "rows": [["You're careless", "Two figures were out of date"], ["You're rude", "You spoke over Sam twice"]], "caption": "Made-up examples", "note": "Facts are easier to act on"},
+{"title": "Soon and suitable", "say": "Give it while the event is still fresh. Praise can often be public if the person likes that. Criticism is usually better in private.", "tpl": "card", "big": "Timely", "body": "Criticism usually in private"},
+{"title": "Make it two-way", "say": "Then stop and listen. Ask how they saw it. There may be something you did not know.", "tpl": "card", "big": "Ask, then listen", "body": "How did you see it?"},
+{"title": "Close the loop", "say": "Finish by agreeing a next step, and check back later. Notice improvement when it happens.", "tpl": "steps", "steps": [["Agree", "One clear next step"], ["Check back", "At a set time"], ["Notice", "Say what improved"]], "caption": "After the talk"}
+]};
