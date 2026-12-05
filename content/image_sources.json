@@ -2016,5 +2016,65 @@
   "key": "r080",
   "name": "r080-map",
   "file": "img/r080-map.jpg"
+ },
+ {
+  "title": "File:Car showroom, Lee Way, Newport - geograph.org.uk - 6206559.jpg",
+  "w": 1280,
+  "h": 854,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "M J Roscoe",
+  "page": "https://commons.wikimedia.org/wiki/File:Car_showroom,_Lee_Way,_Newport_-_geograph.org.uk_-_6206559.jpg",
+  "key": "r081",
+  "name": "r081-showroom",
+  "file": "img/r081-showroom.jpg"
+ },
+ {
+  "title": "File:Chain Home Radar Tower - geograph.org.uk - 1921072.jpg",
+  "w": 1200,
+  "h": 1600,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Jonathan Thacker",
+  "page": "https://commons.wikimedia.org/wiki/File:Chain_Home_Radar_Tower_-_geograph.org.uk_-_1921072.jpg",
+  "key": "r082",
+  "name": "r082-tower",
+  "file": "img/r082-tower.jpg"
+ },
+ {
+  "title": "File:Wiko Rainbow 4G - main printed circuit board-5569.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Raimond Spekking",
+  "page": "https://commons.wikimedia.org/wiki/File:Wiko_Rainbow_4G_-_main_printed_circuit_board-5569.jpg",
+  "key": "r083",
+  "name": "r083-board",
+  "file": "img/r083-board.jpg"
+ },
+ {
+  "title": "File:400 points breadboard.jpg",
+  "w": 1280,
+  "h": 854,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "oomlout",
+  "page": "https://commons.wikimedia.org/wiki/File:400_points_breadboard.jpg",
+  "key": "r084",
+  "name": "r084-bread",
+  "file": "img/r084-bread.jpg"
+ },
+ {
+  "title": "File:Plates tect2 en.svg",
+  "w": 1280,
+  "h": 874,
+  "mime": "image/svg+xml",
+  "lic": "Public domain",
+  "artist": "Map:USGS\nDescription:Scott Nash",
+  "page": "https://commons.wikimedia.org/wiki/File:Plates_tect2_en.svg",
+  "key": "r085",
+  "name": "r085-plates",
+  "file": "img/r085-plates.jpg"
  }
 ]

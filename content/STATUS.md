@@ -59,7 +59,12 @@ Queue line N is reel r(N-1).
 - r078 done: A|ocirc|Finding a break with a meter: 6 scenes, am_michael, chalk theme, 1 picture (CC0), power-off safety scene, added quiz ocirc-2.
 - r079 done: A|ai|Neurons and weights: 6 scenes, bf_emma, night theme, 1 picture (public domain), arithmetic example labelled made-up, added quiz ai-2.
 - r080 done: A|punjab|The five rivers: 6 scenes, af_bella, mosaic theme, 1 picture (public domain), 1859 map, river junctions as a labelled schematic, added quiz punjab-2.
-Next: queue line 82 (r081).
+- r081 done: B|car|Dealerships: 6 scenes, af_heart, gold theme, 1 picture (CC BY-SA 2.0), payment example labelled made-up, added quiz car-3.
+- r082 done: A|ww2|How radar works: 6 scenes, bm_george, radar theme, 1 picture (CC BY-SA 2.0), pulse diagram labelled schematic, added quiz ww2-2.
+- r083 done: B|phone|Supply chain: 6 scenes, af_bella, transit theme, 1 picture (CC BY-SA 4.0), added quiz phone-2.
+- r084 done: A|pelec|Breadboard basics: 6 scenes, am_michael, tile theme, 1 picture (CC BY-SA 2.0), added quiz pelec-2.
+- r085 done: B|space|Plate tectonics: 6 scenes, bf_emma, nature theme, 1 picture (public domain, USGS map), added quiz space-3.
+Next: queue line 87 (r086).
 
 ## Skipped
 (none yet)

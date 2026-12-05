@@ -191,3 +191,18 @@ Object.assign(PICS,{"r079-neuron": {"ar": 1.3734, "credit": "LadyofHats · Publi
 
 /* photos for r080 */
 Object.assign(PICS,{"r080-map": {"ar": 1.5, "credit": "G.H. Swanston (A. Fullarton, Edinburgh, 1859) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:The_Punjab_(%22Five_Rivers%22);_a_physical_map_from_%22Companion_Atlas_to_the_Gazetteer_of_The_World%22_(1859).jpg"}});
+
+/* photos for r081 */
+Object.assign(PICS,{"r081-showroom": {"ar": 1.4988, "credit": "M J Roscoe · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Car_showroom,_Lee_Way,_Newport_-_geograph.org.uk_-_6206559.jpg"}});
+
+/* photos for r082 */
+Object.assign(PICS,{"r082-tower": {"ar": 0.75, "credit": "Jonathan Thacker · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Chain_Home_Radar_Tower_-_geograph.org.uk_-_1921072.jpg"}});
+
+/* photos for r083 */
+Object.assign(PICS,{"r083-board": {"ar": 1.3333, "credit": "Raimond Spekking · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Wiko_Rainbow_4G_-_main_printed_circuit_board-5569.jpg"}});
+
+/* photos for r084 */
+Object.assign(PICS,{"r084-bread": {"ar": 1.4988, "credit": "oomlout · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:400_points_breadboard.jpg"}});
+
+/* photos for r085 */
+Object.assign(PICS,{"r085-plates": {"ar": 1.4645, "credit": "Map:USGS\nDescription:Scott Nash · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Plates_tect2_en.svg"}});
