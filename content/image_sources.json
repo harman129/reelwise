@@ -3816,5 +3816,53 @@
   "key": "r245",
   "name": "r245-haveli",
   "file": "img/r245-haveli.jpg"
+ },
+ {
+  "title": "File:Mill style cylinder,hydraulic cylinders.JPG",
+  "w": 1280,
+  "h": 851,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Rstom03",
+  "page": "https://commons.wikimedia.org/wiki/File:Mill_style_cylinder,hydraulic_cylinders.JPG",
+  "key": "r246",
+  "name": "r246-cyl",
+  "file": "img/r246-cyl.jpg"
+ },
+ {
+  "title": "File:Battery Terminal Corrision.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "MarkBuckawicki",
+  "page": "https://commons.wikimedia.org/wiki/File:Battery_Terminal_Corrision.jpg",
+  "key": "r247",
+  "name": "r247-term",
+  "file": "img/r247-term.jpg"
+ },
+ {
+  "title": "File:Bose 901 on stand.jpg",
+  "w": 1280,
+  "h": 1325,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Lambtron",
+  "page": "https://commons.wikimedia.org/wiki/File:Bose_901_on_stand.jpg",
+  "key": "r249",
+  "name": "r249-901",
+  "file": "img/r249-901.jpg"
+ },
+ {
+  "title": "File:Transistor - 1.jpg",
+  "w": 1280,
+  "h": 956,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Pxchanh",
+  "page": "https://commons.wikimedia.org/wiki/File:Transistor_-_1.jpg",
+  "key": "r250",
+  "name": "r250-trans",
+  "file": "img/r250-trans.jpg"
  }
 ]

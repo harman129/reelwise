@@ -584,3 +584,15 @@ Object.assign(PICS,{"r243-rod": {"ar": 0.9136, "credit": "CC BY-SA 3.0 · Wikime
 
 /* photos for r245 */
 Object.assign(PICS,{"r245-haveli": {"ar": 1.5202, "credit": "Muh.Ashar · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Nau_Nihal_Singh_Haveli_2.JPG"}});
+
+/* photos for r246 */
+Object.assign(PICS,{"r246-cyl": {"ar": 1.5041, "credit": "Rstom03 · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mill_style_cylinder,hydraulic_cylinders.JPG"}});
+
+/* photos for r247 */
+Object.assign(PICS,{"r247-term": {"ar": 1.3333, "credit": "MarkBuckawicki · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Battery_Terminal_Corrision.jpg"}});
+
+/* photos for r249 */
+Object.assign(PICS,{"r249-901": {"ar": 0.966, "credit": "Lambtron · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Bose_901_on_stand.jpg"}});
+
+/* photos for r250 */
+Object.assign(PICS,{"r250-trans": {"ar": 1.3389, "credit": "Pxchanh · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Transistor_-_1.jpg"}});

@@ -224,8 +224,13 @@ Queue line N is reel r(N-1).
 - r243 done: A|electr|Grounding and bonding: 6 scenes, af_bella, chalk theme, 1 picture (CC BY-SA 3.0, no author listed), quiz electr-6; check_reel + overlap check passed; audio not listened to.
 - r244 done: A|ww1|Sound ranging to find guns: 6 scenes, af_heart, ink theme, no pictures, quiz ww1-6; check_reel + overlap check passed; audio not listened to.
 - r245 done: A|sikh|Havelis and Sikh architecture: 6 scenes, bf_emma, wood theme, 1 picture (CC BY-SA 4.0), quiz sikh-6; check_reel + overlap check passed; audio not listened to.
+- r246 done: A|hyd|Cylinders and rods: 6 scenes, am_michael, blue theme, 1 picture (CC BY-SA 3.0), quiz hyd-7; check_reel + overlap check passed; audio not listened to.
+- r247 done: A|ocirc|Loose connections: 6 scenes, bm_george, tin theme, 1 picture (CC0), quiz ocirc-7; check_reel + overlap check passed; audio not listened to.
+- r248 done: A|chem|Balancing equations: 6 scenes, af_bella, chart theme, no pictures, quiz chem-7; check_reel + overlap check passed; audio not listened to.
+- r249 done: A|pinv|Amar Bose and sound: 7 scenes, af_heart, gold theme, 1 picture (CC BY-SA 4.0), quiz pinv-7; check_reel + overlap check passed; audio not listened to.
+- r250 done: A|pelec|Transistor as switch: 6 scenes, bf_emma, graph theme, 1 picture (CC0), quiz pelec-7; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 242 (r241).
+Next: queue line 252 (r251).
 
 ## Skipped
 (none yet)

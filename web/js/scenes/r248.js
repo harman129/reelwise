@@ -1,0 +1,9 @@
+/* ===== r248 · chem Balancing equations — templates only (chart) ===== */
+MOTIONS.r248={topic:'chem',quiz:'chem-7',voice:'af_bella',theme:'chart',audio:'r248',dur:[7.06, 8.23, 6.7, 7.61, 5.47, 6.75],scenes:[
+{"title": "Atoms are not lost", "say": "In a chemical reaction, atoms are rearranged. They are not created or destroyed, so both sides must match.", "tpl": "card", "big": "Same atoms in, same atoms out", "body": "A balanced equation keeps count of every element."},
+{"title": "Start unbalanced", "say": "Hydrogen and oxygen make water. Written as H two plus O two gives H two O, one oxygen atom goes missing.", "tpl": "table", "cols": ["Atom", "Left", "Right"], "rows": [["H", "2", "2"], ["O", "2", "1"]], "hi": [[1, 2]], "caption": "H₂ + O₂ → H₂O"},
+{"title": "Change the front numbers", "say": "Only change coefficients, the numbers in front. Changing a small subscript would change the substance itself.", "tpl": "beforeafter", "before": {"label": "H₂O", "lines": ["Water"]}, "after": {"label": "H₂O₂", "lines": ["Hydrogen peroxide"]}, "caption": "A subscript changes what it is"},
+{"title": "Fix it", "say": "Put a two before water to get two oxygen atoms. Then put a two before hydrogen to get four hydrogen atoms on each side.", "tpl": "table", "cols": ["Atom", "Left", "Right"], "rows": [["H", "4", "4"], ["O", "2", "2"]], "caption": "2H₂ + O₂ → 2H₂O"},
+{"title": "Try methane", "say": "Burning methane: balance carbon first, then hydrogen, and leave oxygen for last.", "tpl": "steps", "steps": [["Start", "CH₄ + O₂ → CO₂ + H₂O"], ["Carbon", "Already 1 and 1"], ["Hydrogen", "CH₄ + O₂ → CO₂ + 2H₂O"], ["Oxygen", "CH₄ + 2O₂ → CO₂ + 2H₂O"]]},
+{"title": "Check your count", "say": "Finish by counting each element on both sides. Here there is one carbon, four hydrogen and four oxygen.", "tpl": "table", "cols": ["Atom", "Left", "Right"], "rows": [["C", "1", "1"], ["H", "4", "4"], ["O", "4", "4"]], "caption": "CH₄ + 2O₂ → CO₂ + 2H₂O"}
+]};
