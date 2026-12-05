@@ -208,3 +208,17 @@
 .motion[data-theme=pianoroll] .segs i{background:rgba(0,0,0,.15)}.motion[data-theme=pianoroll] .segs i.done{background:var(--ink)}
 .motion[data-theme=pianoroll] .play{background:rgba(255,255,255,.25)}
 .motion[data-theme=pianoroll] .hint,.motion[data-theme=pianoroll] .play p{color:#2a211a}
+
+/* mosaic — Roman floor tiles, pale grout, stone title plaque (r032); no glow or gradients on content */
+.motion[data-theme=mosaic]{--ink:#2f2a26;--glass:rgba(47,42,38,.08);--line:rgba(47,42,38,.45);--mut:#5d5348;--acc:#b4573a;color:#2f2a26}
+.motion[data-theme=mosaic] .bgx{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Cpath fill='%23e6dcc3' d='M1 1h14v14H1zM17 17h14v14H17zM33 33h14v14H33zM33 1h14v14H33zM1 33h14v14H1z'/%3E%3Cpath fill='%23e0d3b4' d='M17 1h14v14H17zM1 17h14v14H1zM33 17h14v14H33zM17 33h14v14H17z'/%3E%3C/svg%3E") #cdbf9f!important}
+.motion[data-theme=mosaic] .mpic{justify-content:flex-start}
+.motion[data-theme=mosaic] .mpic img{border:8px dashed #b4573a;background:#4f6577;border-radius:0;max-width:calc(100% - 4px);max-height:calc(100% - 46px)}
+.motion[data-theme=mosaic] .mpic figcaption{position:static;transform:none;margin-top:3px;flex:none;background:#f3ecda;color:#2f2a26;border-radius:0;white-space:normal;max-width:100%;box-sizing:border-box;text-align:center}
+.motion[data-theme=mosaic] .mhead h2{align-self:flex-start;font-size:24px;color:#f3ecda;background:#2f2a26;border:4px solid #c8912f;border-radius:0;padding:5px 12px;margin:0;text-shadow:none}
+.motion[data-theme=mosaic] .chip{background:transparent;color:#2f2a26}
+.motion[data-theme=mosaic] .mrow button{color:var(--ink)}
+.motion[data-theme=mosaic] .mrow button[data-m=pp]{background:var(--ink);color:#f3ecda}
+.motion[data-theme=mosaic] .segs i{background:rgba(0,0,0,.15)}.motion[data-theme=mosaic] .segs i.done{background:var(--ink)}
+.motion[data-theme=mosaic] .play{background:rgba(255,255,255,.25)}
+.motion[data-theme=mosaic] .hint,.motion[data-theme=mosaic] .play p{color:#2f2a26}

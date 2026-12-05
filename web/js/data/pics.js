@@ -80,3 +80,6 @@ Object.assign(PICS,{"r030-offline": {"ar": 1.2561, "credit": "Library of Congres
 
 /* photos for r031 — piano tuners */
 Object.assign(PICS,{"r031-fermi": {"ar": 1.5311, "credit": "Emilio Segrè, courtesy AIP Emilio Segrè Visual Archives, Segrè Collection · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Informal_Portrait_of_Enrico_Fermi.jpg"}, "r031-upright": {"ar": 0.9756, "credit": "Steinway & Sons · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Steinway_%26_Sons_upright_piano,_model_K-52_(mahogany_finish),_manufactured_at_Steinway%27s_factory_in_New_York_City.jpg"}, "r031-tuner": {"ar": 1.3333, "credit": "Henry Heatly · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Piano_tuner_3.jpg"}});
+
+/* photos for r032 — Caesar cipher */
+Object.assign(PICS,{"r032-caesar": {"ar": 0.7365, "credit": "Ángel M. Felicísimo from Mérida, España · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg"}});

@@ -1368,5 +1368,17 @@
   "key": "r031",
   "name": "r031-tuner",
   "file": "img/r031-tuner.jpg"
+ },
+ {
+  "title": "File:Retrato de Julio César (26724093101) (cropped).jpg",
+  "w": 1280,
+  "h": 1738,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Ángel M. Felicísimo from Mérida, España",
+  "page": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg",
+  "key": "r032",
+  "name": "r032-caesar",
+  "file": "img/r032-caesar.jpg"
  }
 ]
