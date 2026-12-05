@@ -1,0 +1,9 @@
+/* ===== r122 · A|punjab|Harappa's cities — templates only (parch) ===== */
+MOTIONS.r122={topic:'punjab',quiz:'punjab-4',voice:'bf_emma',theme:'parch',audio:'r122',dur:[7.37, 7.35, 6.22, 4.18, 4.44, 7.01],scenes:[
+{"title": "More than one city", "say": "The Harappan, or Indus, civilisation had many towns and cities, spread across what is now Pakistan and northwest India.", "tpl": "card", "big": "Many cities, one culture", "body": "Its urban peak: roughly 2600 to 1900 BCE."},
+{"title": "Where they were", "say": "Harappa is in Punjab and Mohenjo-daro in Sindh. Dholavira and Lothal are in Gujarat, and Rakhigarhi is in Haryana.", "tpl": "table", "cols": ["Site", "Today"], "rows": [["Harappa", "Punjab, Pakistan"], ["Mohenjo-daro", "Sindh, Pakistan"], ["Dholavira", "Gujarat, India"], ["Lothal", "Gujarat, India"], ["Rakhigarhi", "Haryana, India"]]},
+{"title": "Standard bricks", "say": "Builders often used bricks with matching proportions, with thickness, width and length in the ratio one to two to four.", "tpl": "card", "big": "1 : 2 : 4", "body": "Thickness : width : length, a common Harappan brick"},
+{"title": "Drains", "say": "Many houses sent waste water into street drains, which were often covered.", "tpl": "steps", "steps": [["Bathing area", "Inside the house"], ["Outlet", "Through the wall"], ["Street drain", "Often covered"]]},
+{"title": "Saving water", "say": "Dholavira, in a dry region, had large reservoirs to collect and store water.", "tpl": "photo", "img": "r122-reservoir", "caption": "A reservoir at Dholavira, Gujarat"},
+{"title": "Open questions", "say": "Lothal has a large brick basin often called a dockyard, though scholars debate its use. And the Indus script is still unread.", "tpl": "card", "big": "Much still unknown", "body": "What the cities called themselves is not known."}
+]};

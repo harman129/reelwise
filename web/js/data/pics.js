@@ -293,3 +293,15 @@ Object.assign(PICS,{"r119-crank": {"ar": 1.3502, "credit": "Seedlesslime · CC B
 
 /* photos for r120 */
 Object.assign(PICS,{"r120-wire": {"ar": 1.4849, "credit": "Unknown authorUnknown author or not provided · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Drills_-_Trench_Warfare_-_Barbed_wire_entanglement_woven_by_U.S._Marines_in_most_modern_fashion_-_NARA_-_31476865.jpg"}});
+
+/* photos for r121 */
+Object.assign(PICS,{"r121-gfci": {"ar": 0.706, "credit": "Ben Kurtovic · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Residential_GFCI_receptacle.jpg"}});
+
+/* photos for r122 */
+Object.assign(PICS,{"r122-reservoir": {"ar": 1.5041, "credit": "Bhajish Bharathan · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Water_reservoir_at_Dholavira_site.jpg"}});
+
+/* photos for r124 */
+Object.assign(PICS,{"r124-test": {"ar": 1.5006, "credit": "MinhVN123 · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Continuity_Test.jpg"}});
+
+/* photos for r125 */
+Object.assign(PICS,{"r125-award": {"ar": 1.2586, "credit": "National Institute of Health\n\nThe National Library of Medicine believes this item to be in the public domain. · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Har_Gobind_Khorana_receives_NIH_lecture_award.jpg"}});

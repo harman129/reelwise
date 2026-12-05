@@ -2508,5 +2508,53 @@
   "key": "r120",
   "name": "r120-wire",
   "file": "img/r120-wire.jpg"
+ },
+ {
+  "title": "File:Residential GFCI receptacle.jpg",
+  "w": 1280,
+  "h": 1813,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Ben Kurtovic",
+  "page": "https://commons.wikimedia.org/wiki/File:Residential_GFCI_receptacle.jpg",
+  "key": "r121",
+  "name": "r121-gfci",
+  "file": "img/r121-gfci.jpg"
+ },
+ {
+  "title": "File:Water reservoir at Dholavira site.jpg",
+  "w": 1280,
+  "h": 851,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Bhajish Bharathan",
+  "page": "https://commons.wikimedia.org/wiki/File:Water_reservoir_at_Dholavira_site.jpg",
+  "key": "r122",
+  "name": "r122-reservoir",
+  "file": "img/r122-reservoir.jpg"
+ },
+ {
+  "title": "File:Continuity Test.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "MinhVN123",
+  "page": "https://commons.wikimedia.org/wiki/File:Continuity_Test.jpg",
+  "key": "r124",
+  "name": "r124-test",
+  "file": "img/r124-test.jpg"
+ },
+ {
+  "title": "File:Har Gobind Khorana receives NIH lecture award.jpg",
+  "w": 1280,
+  "h": 1017,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "National Institute of Health\n\nThe National Library of Medicine believes this item to be in the public domain.",
+  "page": "https://commons.wikimedia.org/wiki/File:Har_Gobind_Khorana_receives_NIH_lecture_award.jpg",
+  "key": "r125",
+  "name": "r125-award",
+  "file": "img/r125-award.jpg"
  }
 ]

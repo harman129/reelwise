@@ -99,7 +99,12 @@ Queue line N is reel r(N-1).
 - r118 done: A|ai|Training and loss: 6 scenes, bf_emma, night theme, no pictures; loss curves labelled as typical shapes, not data, added quiz ai-3.
 - r119 done: A|eng|Crankshaft and pistons: 6 scenes, af_heart, blue theme, 1 picture (CC BY-SA 4.0), schematic slider-crank diagrams, added quiz eng-5.
 - r120 done: A|ww1|Barbed wire and wire cutters: 6 scenes, bm_george, news theme, 1 picture (public domain, cropped from archive card), added quiz ww1-3.
-Next: queue line 122 (r121).
+- r121 done: A|electr|Breakers and GFCI: 7 scenes, af_bella, tin theme, 1 picture (CC BY-SA 4.0), schematic GFCI diagrams, added quiz electr-3.
+- r122 done: A|punjab|Harappa's cities: 6 scenes, bf_emma, parch theme, 1 picture (CC BY-SA 4.0, Dholavira), dockyard noted as debated, added quiz punjab-4.
+- r123 done: A|elecf|Parallel circuits: 6 scenes, am_michael, neon theme, no pictures, schematic diagrams with example values, added quiz elecf-4.
+- r124 done: A|ocirc|Continuity testing: 6 scenes, af_heart, graph theme, 1 picture (CC0), added quiz ocirc-3.
+- r125 done: A|pinv|Har Gobind Khorana and the genetic code: 7 scenes, bm_george, mosaic theme, 1 picture (public domain), added quiz pinv-4.
+Next: queue line 127 (r126).
 
 ## Skipped
 (none yet)

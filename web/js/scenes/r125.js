@@ -1,0 +1,10 @@
+/* ===== r125 · A|pinv|Har Gobind Khorana and the genetic code — templates only (mosaic) ===== */
+MOTIONS.r125={topic:'pinv',quiz:'pinv-4',voice:'bm_george',theme:'mosaic',audio:'r125',dur:[9.22, 8.14, 7.87, 7.27, 8.67, 6.15, 7.23],scenes:[
+{"title": "From a Punjab village", "say": "Har Gobind Khorana was born around 1922 in Raipur, a village in Punjab that is now in Pakistan.", "tpl": "card", "big": "Har Gobind Khorana", "body": "Studied in Lahore, then earned a doctorate in Liverpool."},
+{"title": "The puzzle", "say": "Genes are written in four chemical letters. Proteins are built from twenty common amino acids. How does one spell the other?", "tpl": "card", "big": "4 letters → 20 amino acids", "body": "The letters are read in groups of three."},
+{"title": "Known messages", "say": "Khorana made RNA with known repeating patterns, then checked which amino acids the cell machinery strung together.", "tpl": "steps", "steps": [["Make RNA", "A chosen repeat"], ["Add to cell extract", "Protein building parts"], ["Read the chain", "Which amino acids?"]]},
+{"title": "One example", "say": "Repeating U and C gave a chain that alternated serine and leucine, matching the two alternating triplets.", "tpl": "table", "cols": ["Triplet", "Amino acid"], "rows": [["UCU", "Serine"], ["CUC", "Leucine"]], "note": "Message: UCUCUC…"},
+{"title": "Nobel Prize", "say": "In 1968 he shared the Nobel Prize in Physiology or Medicine with Robert Holley and Marshall Nirenberg.", "tpl": "card", "big": "1968", "body": "For interpreting the genetic code and its role in protein synthesis."},
+{"title": "Building a gene", "say": "He went on to lead the team that first built a gene entirely by chemical and enzyme steps.", "tpl": "card", "big": "A gene made in the lab", "body": "A major step for biotechnology."},
+{"title": "Later work", "say": "Khorana worked in Canada and then the United States, including long periods at Wisconsin and at MIT.", "tpl": "photo", "img": "r125-award", "caption": "Khorana (left) receiving an NIH lecture award"}
+]};
