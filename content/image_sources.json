@@ -1512,5 +1512,65 @@
   "key": "r035",
   "name": "r035-delta",
   "file": "img/r035-delta.jpg"
+ },
+ {
+  "title": "File:David - The Death of Socrates.jpg",
+  "w": 1280,
+  "h": 841,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Jacques-Louis David",
+  "page": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg",
+  "key": "r036",
+  "name": "r036-death",
+  "file": "img/r036-death.jpg"
+ },
+ {
+  "title": "File:Socrates Louvre.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Copy of Lysippos (?)",
+  "page": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg",
+  "key": "r036",
+  "name": "r036-bust",
+  "file": "img/r036-bust.jpg"
+ },
+ {
+  "title": "File:Zeitschrift fur Psychologie, 1909; Herman Ebbinghaus. Wellcome L0003734.jpg",
+  "w": 1146,
+  "h": 1760,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "https://wellcomeimages.org/indexplus/obf_images/29/6e/a9a0660082ac4f2405c6fa375008.jpg\n\nGallery: https://wellcomeimages.org/indexplus/image/L0003734.html\nWellcome Collection gallery (2018-04-06): https://wellcomecollection.org/works/cecht9ds CC-BY-4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zeitschrift_fur_Psychologie,_1909;_Herman_Ebbinghaus._Wellcome_L0003734.jpg",
+  "key": "r038",
+  "name": "r038-ebbinghaus",
+  "file": "img/r038-ebbinghaus.jpg"
+ },
+ {
+  "title": "File:Metal lathe. School workshop.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Oleg Bor",
+  "page": "https://commons.wikimedia.org/wiki/File:Metal_lathe._School_workshop.jpg",
+  "key": "r040",
+  "name": "r040-lathe",
+  "file": "img/r040-lathe.jpg"
+ },
+ {
+  "title": "File:Lathe Center Drilling.jpg",
+  "w": 1280,
+  "h": 720,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "David English",
+  "page": "https://commons.wikimedia.org/wiki/File:Lathe_Center_Drilling.jpg",
+  "key": "r040",
+  "name": "r040-drill",
+  "file": "img/r040-drill.jpg"
  }
 ]

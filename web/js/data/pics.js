@@ -92,3 +92,12 @@ Object.assign(PICS,{"r034-m-head": {"ar": 1.0, "credit": "ISO · Public domain �
 
 /* photos for r035 */
 Object.assign(PICS,{"r035-newton": {"ar": 0.7119, "credit": "Godfrey Kneller · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg"}, "r035-delta": {"ar": 0.6471, "credit": "NASA/Regina Mitchell-Ryall, Tom Farrar · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Kepler_mission_Delta_II_liftoff.jpg"}});
+
+/* photos for r036 */
+Object.assign(PICS,{"r036-death": {"ar": 1.522, "credit": "Jacques-Louis David · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg"}, "r036-bust": {"ar": 0.7499, "credit": "Copy of Lysippos (?) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg"}});
+
+/* photos for r038 */
+Object.assign(PICS,{"r038-ebbinghaus": {"ar": 0.6511, "credit": "Wellcome Collection · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Zeitschrift_fur_Psychologie,_1909;_Herman_Ebbinghaus._Wellcome_L0003734.jpg"}});
+
+/* photos for r040 */
+Object.assign(PICS,{"r040-lathe": {"ar": 1.3333, "credit": "Oleg Bor · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Metal_lathe._School_workshop.jpg"}, "r040-drill": {"ar": 1.7778, "credit": "David English · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Lathe_Center_Drilling.jpg"}});
