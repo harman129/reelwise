@@ -20,3 +20,7 @@
 02:00:03 r005: C|sport|Why baseballs curve
 02:00:58   ok via api
 02:14:45   ok via ds
+02:15:05 r006: A|ww1|Why a tank is called a tank
+02:15:50   ok via api
+03:00:51   ds failed: 'timeout'
+03:01:26   ok via api
