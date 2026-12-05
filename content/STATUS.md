@@ -109,7 +109,12 @@ Queue line N is reel r(N-1).
 - r128 done: B|groc|Why milk is at the back: 6 scenes, bf_emma, news theme, 1 picture (CC BY 4.0), added quiz groc-2.
 - r129 done: A|drone|Flight controllers: 6 scenes, bm_george, night theme, 1 picture (CC BY-SA 4.0), added quiz drone-4.
 - r130 done: B|whist|Ancient Egypt: 6 scenes, af_heart, parch theme, 1 picture (CC BY-SA 2.0), added quiz whist-3.
-Next: queue line 132 (r131).
+- r131 done: C|sport|Marathon physiology: 6 scenes, am_michael, neon theme, 2 pictures (CC BY-SA 2.0, CC BY 2.0), added quiz sport-2, one fix to a card that repeated its title.
+- r132 done: R|pattern|Pattern breather 4: 6 scenes, bf_emma, collage theme, 2 pictures (CC BY-SA), Fibonacci drawn as data, added quiz natp-4.
+- r133 done: A|dc|PUE efficiency: 6 scenes, af_bella, blue theme, 1 picture (CC0), example figures labelled as made up, added quiz dc-4.
+- r134 done: A|electr|Wire colours and sizes: 6 scenes, bm_george, graph theme, 1 picture (CC0), added quiz electr-4.
+- r135 done: A|mech|Gears and gear ratios: 6 scenes, af_heart, wood theme, 1 picture (CC BY-SA 4.0, not viewed; title states tooth counts), added quiz mech-5.
+Next: queue line 137 (r136).
 
 ## Skipped
 (none yet)

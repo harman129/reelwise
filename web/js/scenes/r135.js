@@ -1,0 +1,9 @@
+/* ===== r135 · A|mech|Gears and gear ratios — templates only (wood) ===== */
+MOTIONS.r135={topic:'mech',quiz:'mech-5',voice:'af_heart',theme:'wood',audio:'r135',dur:[5.35, 5.14, 6.53, 6.15, 8.28, 8.09],scenes:[
+{"title": "Teeth that mesh", "say": "When two gears mesh, their teeth pass one for one. The two gears turn in opposite directions.", "tpl": "diagram", "shapes": [{"circle": [28, 45, 15], "label": "10 teeth", "fill": true}, {"circle": [69, 45, 26], "label": "30 teeth", "col": "acc", "fill": true}, {"text": [28, 82, "Driver"]}, {"text": [69, 82, "Driven"]}], "note": "Simplified: circles stand for gears"},
+{"title": "The ratio", "say": "Divide the driven gear’s teeth by the driver’s teeth. Thirty over ten gives three to one.", "tpl": "card", "big": "30 ÷ 10 = 3", "body": "Driver turns three times per output turn"},
+{"title": "The trade", "say": "The output turns at one third of the speed, with about three times the turning force, minus losses to friction.", "tpl": "table", "cols": ["", "Input", "Output"], "rows": [["Speed", "3 turns", "1 turn"], ["Torque", "1×", "About 3×"]], "note": "Ideal figures; friction takes a share"},
+{"title": "Idler gears", "say": "A gear placed between them reverses the output direction, but leaves the overall ratio unchanged.", "tpl": "card", "big": "Idler", "body": "Changes direction, not ratio"},
+{"title": "Chains too", "say": "A bicycle uses toothed wheels joined by a chain, so both turn the same way. This crankset has rings of fifty and thirty four teeth.", "tpl": "photo", "img": "r135-crank", "caption": "Crankset with 50 and 34 teeth"},
+{"title": "Wheel turns", "say": "With a seventeen tooth rear sprocket, one pedal turn spins the wheel about two point nine times on the big ring, and twice on the small.", "tpl": "bars", "items": [["50-tooth ring", 2.94, "about 2.9"], ["34-tooth ring", 2, "2"]], "caption": "Wheel turns per pedal turn", "note": "Rear sprocket: 17 teeth"}
+]};

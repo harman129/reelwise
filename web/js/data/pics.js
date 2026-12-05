@@ -317,3 +317,18 @@ Object.assign(PICS,{"r129-board": {"ar": 1.0147, "credit": "Unknownlfcg · CC BY
 
 /* photos for r130 */
 Object.assign(PICS,{"r130-giza": {"ar": 1.5041, "credit": "Ricardo Liberato · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"}});
+
+/* photos for r131 */
+Object.assign(PICS,{"r131-water": {"ar": 1.3868, "credit": "Riga Marathon · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Water_station_Rimi_Riga_Marathon_2021_Van%C5%A1u_bridge.jpg"}, "r131-crowd": {"ar": 1.3115, "credit": "John Marino from Pittsburgh, The fine US of A · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mass_of_runners_(3502535684).jpg"}});
+
+/* photos for r132 */
+Object.assign(PICS,{"r132-romanesco": {"ar": 1.5006, "credit": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Romanesco_--_2021_--_5771.jpg"}, "r132-web": {"ar": 1.0, "credit": "Luc Viatour · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Dew_on_spider_web_Luc_Viatour.jpg"}});
+
+/* photos for r133 */
+Object.assign(PICS,{"r133-roof": {"ar": 1.3333, "credit": "Rsparks3 · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Data_center_roof.jpg"}});
+
+/* photos for r134 */
+Object.assign(PICS,{"r134-wire": {"ar": 1.3333, "credit": "Erik Wannee · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Installatiedraad.jpg"}});
+
+/* photos for r135 */
+Object.assign(PICS,{"r135-crank": {"ar": 1.3319, "credit": "Petar Milošević · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Bicycle_crankset_Shimano_105_R7000_(chainring_50-34,_length_172.5mm,_11_speed).jpg"}});
