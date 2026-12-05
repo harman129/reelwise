@@ -1043,5 +1043,17 @@
   "key": "r022",
   "name": "r022-tablet",
   "file": "img/r022-tablet.jpg"
+ },
+ {
+  "title": "File:Electronic-Axial-Lead-Resistors-Array.jpg",
+  "w": 1280,
+  "h": 896,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Evan-Amos",
+  "page": "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg",
+  "key": "r023",
+  "name": "r023-resistors",
+  "file": "img/r023-resistors.jpg"
  }
 ]
