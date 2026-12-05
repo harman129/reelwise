@@ -1,0 +1,9 @@
+/* ===== r068 · A|emath|Power formula — templates only (chalk) ===== */
+MOTIONS.r068={topic:'emath',quiz:'emath-1',voice:'af_heart',theme:'chalk',audio:'r068',dur:[6.55, 4.03, 7.44, 7.66, 7.61, 7.95],scenes:[
+{"title": "Rate of energy", "say": "Power is how fast energy is transferred or used. Its unit is the watt, which is one joule per second.", "tpl": "card", "big": "1 watt = 1 joule per second", "body": "Power is a rate"},
+{"title": "The formula", "say": "For a simple electric load, power equals voltage times current.", "tpl": "card", "big": "P = V × I", "body": "Watts = volts × amps", "note": "Direct current, or resistive AC loads using RMS values"},
+{"title": "Find the current", "say": "Turn it around to find current. A fifteen hundred watt heater on one hundred and twenty volts draws twelve and a half amps.", "tpl": "steps", "steps": [["Start", "I = P ÷ V"], ["Put in the values", "I = 1,500 W ÷ 120 V"], ["Answer", "I = 12.5 A"]], "caption": "Resistive heater example"},
+{"title": "With resistance", "say": "Combine it with Ohm's law and you get two more forms: current squared times resistance, or voltage squared over resistance.", "tpl": "table", "cols": ["If you know", "Use"], "rows": [["V and I", "P = V × I"], ["I and R", "P = I² × R"], ["V and R", "P = V² ÷ R"]], "note": "For resistive loads"},
+{"title": "Power is not energy", "say": "Energy is power multiplied by time. A one and a half kilowatt heater running for two hours uses three kilowatt hours.", "tpl": "number", "value": 3, "suffix": " kWh", "label": "1.5 kW × 2 hours", "sub": "Energy = power × time"},
+{"title": "A caution", "say": "Motors and many electronics on AC need one more term, the power factor, so volts times amps can overstate real power.", "tpl": "card", "big": "AC: P = V × I × PF", "body": "PF is the power factor, from 0 to 1", "note": "Single-phase, RMS values"}
+]};

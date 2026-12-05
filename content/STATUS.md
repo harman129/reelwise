@@ -44,7 +44,12 @@ Queue line N is reel r(N-1).
 - r063 done: D|metal|Steel vs iron: 6 scenes, bf_emma, tin theme, 2 pictures (public domain, CC BY-SA 4.0), carbon ranges labelled approximate, added quiz metal-2.
 - r064 done: D|comm|Clear sentences: 6 scenes, am_michael, book theme, no pictures, quiz comm-1.
 - r065 done: D|fin|Compound interest: 6 scenes, af_bella, gold theme, no pictures, example values, added quiz fin-2.
-Next: queue line 67 (r066).
+- r066 done: A|dc|Racks and servers: 6 scenes, bm_george, blue theme, 2 pictures (CC BY 2.0, CC0), airflow diagram labelled simplified, added quiz dc-2.
+- r067 done: R|pattern|Pattern breather 2: 6 scenes, bf_emma, nature theme, 3 pictures (CC BY-SA 2.0, CC BY 2.0, public domain false colour), Sierpinski drawn as data, added quiz natp-2.
+- r068 done: A|emath|Power formula: 6 scenes, af_heart, chalk theme, no pictures, example values, quiz emath-1.
+- r069 done: A|pinv|Why light stays in glass: 6 scenes, am_michael, radar theme, 1 picture (CC BY 4.0), ray diagrams labelled sketches, index values labelled examples, added quiz pinv-2.
+- r070 done: A|chem|Periodic table logic: 6 scenes, af_bella, tile theme, 1 picture (sodium in oil, CC BY-SA 2.5, Commons gave no author), added quiz chem-2.
+Next: queue line 72 (r071).
 
 ## Skipped
 (none yet)

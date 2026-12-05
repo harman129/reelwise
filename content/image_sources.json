@@ -1788,5 +1788,89 @@
   "key": "r063",
   "name": "r063-pan",
   "file": "img/r063-pan.jpg"
+ },
+ {
+  "title": "File:Server Rack (54126210834).jpg",
+  "w": 1280,
+  "h": 1940,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "Tony Webster",
+  "page": "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg",
+  "key": "r066",
+  "name": "r066-rack",
+  "file": "img/r066-rack.jpg"
+ },
+ {
+  "title": "File:Rear of rack at NERSC data center - closeup.jpg",
+  "w": 1280,
+  "h": 1926,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Derrick Coetzee from Berkeley, CA, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+  "key": "r066",
+  "name": "r066-rear",
+  "file": "img/r066-rear.jpg"
+ },
+ {
+  "title": "File:Comma butterfly (Polygonia c-album) - geograph.org.uk - 1410247.jpg",
+  "w": 640,
+  "h": 570,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Evelyn Simak",
+  "page": "https://commons.wikimedia.org/wiki/File:Comma_butterfly_(Polygonia_c-album)_-_geograph.org.uk_-_1410247.jpg",
+  "key": "r067",
+  "name": "r067-butterfly",
+  "file": "img/r067-butterfly.jpg"
+ },
+ {
+  "title": "File:Oreaster reticulatus (reticulated starfish) (San Salvador Island, Bahamas) 1.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "James St. John",
+  "page": "https://commons.wikimedia.org/wiki/File:Oreaster_reticulatus_(reticulated_starfish)_(San_Salvador_Island,_Bahamas)_1.jpg",
+  "key": "r067",
+  "name": "r067-star",
+  "file": "img/r067-star.jpg"
+ },
+ {
+  "title": "File:Lena River Delta - Landsat 2000.jpg",
+  "w": 1280,
+  "h": 1280,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "none (Landsat)",
+  "page": "https://commons.wikimedia.org/wiki/File:Lena_River_Delta_-_Landsat_2000.jpg",
+  "key": "r067",
+  "name": "r067-delta",
+  "file": "img/r067-delta.jpg"
+ },
+ {
+  "title": "File:Total internal reflection on a water filled test tube.jpg",
+  "w": 960,
+  "h": 1280,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "Tanver Hossain Refat",
+  "page": "https://commons.wikimedia.org/wiki/File:Total_internal_reflection_on_a_water_filled_test_tube.jpg",
+  "key": "r069",
+  "name": "r069-tube",
+  "file": "img/r069-tube.jpg"
+ },
+ {
+  "title": "File:Chunks of sodium metal in mineral oil.jpg",
+  "w": 1160,
+  "h": 1160,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.5",
+  "artist": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Chunks_of_sodium_metal_in_mineral_oil.jpg",
+  "key": "r070",
+  "name": "r070-sodium",
+  "file": "img/r070-sodium.jpg"
  }
 ]

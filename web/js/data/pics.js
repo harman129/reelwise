@@ -149,3 +149,15 @@ Object.assign(PICS,{"r063-bridge": {"ar": 1.3333, "credit": "The Singing Badger 
 
 /* photos for r061 */
 Object.assign(PICS,{"r061-map": {"ar": 2.1695, "credit": "Unknown author · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Continents_by_colour.png"}});
+
+/* photos for r066 */
+Object.assign(PICS,{"r066-rack": {"ar": 0.6598, "credit": "Tony Webster · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}, "r066-rear": {"ar": 0.6646, "credit": "Derrick Coetzee from Berkeley, CA, USA · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"}});
+
+/* photos for r067 */
+Object.assign(PICS,{"r067-butterfly": {"ar": 1.1228, "credit": "Evelyn Simak · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Comma_butterfly_(Polygonia_c-album)_-_geograph.org.uk_-_1410247.jpg"}, "r067-star": {"ar": 1.3333, "credit": "James St. John · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Oreaster_reticulatus_(reticulated_starfish)_(San_Salvador_Island,_Bahamas)_1.jpg"}, "r067-delta": {"ar": 1.0, "credit": "none (Landsat) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Lena_River_Delta_-_Landsat_2000.jpg"}});
+
+/* photos for r069 */
+Object.assign(PICS,{"r069-tube": {"ar": 0.75, "credit": "Tanver Hossain Refat · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Total_internal_reflection_on_a_water_filled_test_tube.jpg"}});
+
+/* photos for r070 */
+Object.assign(PICS,{"r070-sodium": {"ar": 1.0, "credit": "CC BY-SA 2.5 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Chunks_of_sodium_metal_in_mineral_oil.jpg"}});
