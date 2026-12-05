@@ -134,7 +134,13 @@ Queue line N is reel r(N-1).
 - r153 done: A|sikh|Khalsa army drill: 6 scenes, bm_george, book theme, 1 picture(s) (public domain), added quiz sikh-4; check_reel + overlap check passed; audio not listened to.
 - r154 done: B|whist|Bronze Age collapse: 6 scenes, af_bella, gold theme, 1 picture(s) (public domain), added quiz whist-4; check_reel + overlap check passed; audio not listened to.
 - r155 done: B|comp|Binary: 6 scenes, bf_emma, tile theme, 0 picture(s), added quiz comp-3; check_reel + overlap check passed; audio not listened to. One fix round (table header matched title).
-Next: queue line 157 (r156).
+- r156 done: B|hvac|Evaporator and condenser: 6 scenes, am_michael, blue theme, 1 picture (CC BY 4.0), added quiz hvac-3; check_reel + overlap check passed; audio not listened to. One fix round (card text repeated title).
+- r157 done: B|plumb|Water pressure: 6 scenes, af_bella, light theme, 1 picture (CC BY-SA 4.0), added quiz plumb-3; check_reel + overlap check passed; audio not listened to.
+- r158 done: B|watch|Escapement: 6 scenes, bm_george, wood theme, 1 picture (CC BY-SA 3.0, demonstration model), added quiz watch-3; check_reel + overlap check passed; audio not listened to. One fix round (table cell matched title).
+- r159 done: B|econ|Inflation: 6 scenes, af_heart, news theme, 1 picture (public domain), added quiz econ-3; check_reel + overlap check passed; audio not listened to. One fix round (scene text matched title).
+- r160 done: B|deep|Rituals: 6 scenes, bf_emma, ink theme, 0 pictures, added quiz deep-3; check_reel + overlap check passed; audio not listened to.
+
+Next: queue line 162 (r161).
 
 ## Skipped
 (none yet)

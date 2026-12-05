@@ -2892,5 +2892,53 @@
   "key": "r154",
   "name": "r154-habu",
   "file": "img/r154-habu.jpg"
+ },
+ {
+  "title": "File:Carrier Outdoor Split Air Conditioner Heat Pump System (55005181522).jpg",
+  "w": 1280,
+  "h": 891,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "Tony Webster",
+  "page": "https://commons.wikimedia.org/wiki/File:Carrier_Outdoor_Split_Air_Conditioner_Heat_Pump_System_(55005181522).jpg",
+  "key": "r156",
+  "name": "r156-unit",
+  "file": "img/r156-unit.jpg"
+ },
+ {
+  "title": "File:Water tower Mittweida.jpg",
+  "w": 1280,
+  "h": 848,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Kyriondaniel",
+  "page": "https://commons.wikimedia.org/wiki/File:Water_tower_Mittweida.jpg",
+  "key": "r157",
+  "name": "r157-tower",
+  "file": "img/r157-tower.jpg"
+ },
+ {
+  "title": "File:Palettenankerhemmung Funktionsmodell.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "HNH",
+  "page": "https://commons.wikimedia.org/wiki/File:Palettenankerhemmung_Funktionsmodell.jpg",
+  "key": "r158",
+  "name": "r158-model",
+  "file": "img/r158-model.jpg"
+ },
+ {
+  "title": "File:GER-110-Reichsbanknote-500 Million Mark (1923).jpg",
+  "w": 1280,
+  "h": 738,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Reichsbankdirektorium Berlin",
+  "page": "https://commons.wikimedia.org/wiki/File:GER-110-Reichsbanknote-500_Million_Mark_(1923).jpg",
+  "key": "r159",
+  "name": "r159-note",
+  "file": "img/r159-note.jpg"
  }
 ]

@@ -380,3 +380,15 @@ Object.assign(PICS,{"r153-allard": {"ar": 1.5077, "credit": "Unknown artist · P
 
 /* photos for r154 */
 Object.assign(PICS,{"r154-habu": {"ar": 2.0157, "credit": "Unknown artist · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Nordostwand_Abzeichnung_01.jpg"}});
+
+/* photos for r156 */
+Object.assign(PICS,{"r156-unit": {"ar": 1.4366, "credit": "Tony Webster · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Carrier_Outdoor_Split_Air_Conditioner_Heat_Pump_System_(55005181522).jpg"}});
+
+/* photos for r157 */
+Object.assign(PICS,{"r157-tower": {"ar": 1.5094, "credit": "Kyriondaniel · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Water_tower_Mittweida.jpg"}});
+
+/* photos for r158 */
+Object.assign(PICS,{"r158-model": {"ar": 1.3333, "credit": "HNH · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Palettenankerhemmung_Funktionsmodell.jpg"}});
+
+/* photos for r159 */
+Object.assign(PICS,{"r159-note": {"ar": 1.7344, "credit": "Reichsbankdirektorium Berlin · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:GER-110-Reichsbanknote-500_Million_Mark_(1923).jpg"}});

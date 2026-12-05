@@ -1,0 +1,9 @@
+/* ===== r160 · deep Rituals — templates only (ink) ===== */
+MOTIONS.r160={topic:'deep',quiz:'deep-3',voice:'bf_emma',theme:'ink',audio:'r160',dur:[5.55, 4.83, 4.51, 5.21, 5.98, 4.39],scenes:[
+{"title": "Don't wait for the mood", "say": "In Deep Work, Cal Newport suggests rituals, so that starting focused work takes less willpower.", "tpl": "card", "big": "Decide once", "body": "An idea from Cal Newport's Deep Work"},
+{"title": "Where and how long", "say": "First, choose where you will work and for how long. A clear finish makes it easier to begin.", "tpl": "table", "cols": ["Decide", "Example"], "rows": [["Place", "A quiet desk"], ["Length", "90 minutes"], ["Signal", "Door closed"]], "caption": "Examples, not rules"},
+{"title": "How you will work", "say": "Next, set rules for the session, such as no internet, and a way to measure progress.", "tpl": "steps", "steps": [["Set a rule", "Phone in another room"], ["Pick a measure", "Pages drafted"], ["Start", "No renegotiating"]]},
+{"title": "Support the work", "say": "Then arrange support: perhaps a drink before you start, some food, or a short walk to stay fresh.", "tpl": "card", "big": "Fuel the session", "body": "Coffee, food, light movement: whatever helps you think"},
+{"title": "Close the day", "say": "Newport also describes a shutdown ritual. Review open tasks, make a plan, then stop work for the day.", "tpl": "steps", "steps": [["Review", "Check open tasks and inbox"], ["Plan", "Note when each gets handled"], ["Close", "Say a set closing phrase"]], "caption": "So work stops following you"},
+{"title": "Make it yours", "say": "There is no single correct ritual. Test one for a week, then keep what helps.", "tpl": "beforeafter", "before": {"label": "Without a ritual", "lines": ["Decide every time", "Easy to drift"]}, "after": {"label": "With a ritual", "lines": ["Same cues", "Begin sooner"]}}
+]};
