@@ -872,5 +872,31 @@
   "key": "r014",
   "name": "r014-welder",
   "file": "img/r014-welder.jpg"
+ },
+ {
+  "title": "File:S5L8960-SoC-Apple-A6.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/S5L8960-SoC-Apple-A6.JPG/1280px-S5L8960-SoC-Apple-A6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Jojhnjoy",
+  "page": "https://commons.wikimedia.org/wiki/File:S5L8960-SoC-Apple-A6.JPG",
+  "key": "r015",
+  "name": "r015-chip",
+  "file": "img/r015-chip.jpg"
+ },
+ {
+  "title": "File:ICC 2008 Poland Silicon Wafer 1 edit.png",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/ff/ICC_2008_Poland_Silicon_Wafer_1_edit.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 703,
+  "h": 626,
+  "mime": "image/png",
+  "lic": "Public domain",
+  "artist": "FxJ",
+  "page": "https://commons.wikimedia.org/wiki/File:ICC_2008_Poland_Silicon_Wafer_1_edit.png",
+  "key": "r015",
+  "name": "r015-wafer",
+  "file": "img/r015-wafer.jpg"
  }
 ]
