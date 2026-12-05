@@ -83,3 +83,12 @@ Object.assign(PICS,{"r031-fermi": {"ar": 1.5311, "credit": "Emilio Segrè, court
 
 /* photos for r032 — Caesar cipher */
 Object.assign(PICS,{"r032-caesar": {"ar": 0.7365, "credit": "Ángel M. Felicísimo from Mérida, España · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg"}});
+
+/* photos for r033 */
+Object.assign(PICS,{"r033-ranjit": {"ar": 0.8274, "credit": "Kehar Singh, c.1849 · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Maharaja_Ranjit_Singh_(nimbate),_by_Kehar_Singh,_ca.1849.jpg"}, "r033-map2": {"ar": 0.9467, "credit": "Nikel3012 · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sikh_Empire.svg"}, "r033-darbar": {"ar": 0.5852, "credit": "Unknown artist · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Detail_of_a_painting_of_Maharaja_Ranjit_Singh_seated_in_darbar,_including_with_his_European_generals_Jean-Baptiste_Ventura_and_Jean-Fran%C3%A7ois_Allard,_from_his_military_manual,_ca.1822%E2%80%9330.jpg"}});
+
+/* photos for r034 */
+Object.assign(PICS,{"r034-m-head": {"ar": 1.0, "credit": "ISO · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:ISO_7010_M014.svg"}, "r034-m-eye": {"ar": 1.0, "credit": "ISO · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:ISO_7010_M004.svg"}, "r034-m-ear": {"ar": 1.0, "credit": "ISO · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:ISO_7010_M003.svg"}, "r034-m-foot": {"ar": 1.0, "credit": "ISO · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:ISO_7010_M008.svg"}, "r034-m-hand": {"ar": 1.0, "credit": "ISO · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:ISO_7010_M009.svg"}, "r034-m-resp": {"ar": 1.0, "credit": "ISO · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:ISO_7010_M017.svg"}});
+
+/* photos for r035 */
+Object.assign(PICS,{"r035-newton": {"ar": 0.7119, "credit": "Godfrey Kneller · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:GodfreyKneller-IsaacNewton-1689.jpg"}, "r035-delta": {"ar": 0.6471, "credit": "NASA/Regina Mitchell-Ryall, Tom Farrar · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Kepler_mission_Delta_II_liftoff.jpg"}});

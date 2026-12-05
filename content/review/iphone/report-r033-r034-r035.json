@@ -1,0 +1,114 @@
+{
+ "r033": [
+  {
+   "scene": 1,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r034": [
+  {
+   "scene": 1,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.96,
+   "issues": [],
+   "accepted": [
+    "canvas draws the title \"PPE\""
+   ]
+  },
+  {
+   "scene": 3,
+   "k": 0.96,
+   "issues": [],
+   "accepted": [
+    "canvas draws the title \"PPE\""
+   ]
+  },
+  {
+   "scene": 4,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r035": [
+  {
+   "scene": 1,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  }
+ ]
+}

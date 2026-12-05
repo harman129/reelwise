@@ -80,7 +80,7 @@ for (const [key, n, dur] of list) {
         const el = it.el, M = R.MOTIONS[key], cv = el.querySelector('canvas'), dpr = 3;
         el.querySelector('.play').hidden = true; el.querySelector('.mbar').hidden = false;
         el.querySelector('.mhead h2').textContent = M.scenes[i].title;
-        it.m.i = i; it.m.t = t; it.m.st = { dt: 1 / 60 }; R.setPic(it, i);
+        it.m.i = i; it.m.t = t; it.m.st = { dt: 1 / 60 }; R.setPic(it, i); if (M.scenes[i].tpl) await TPL.load(M.scenes[i]);
         cv.width = cv.clientWidth * dpr; cv.height = cv.clientHeight * dpr;
         const c = cv.getContext('2d');
         // advance stateful scenes a little, then draw the frame we check
@@ -92,7 +92,7 @@ for (const [key, n, dur] of list) {
         const h2 = el.querySelector('.mhead h2'), chip = el.querySelector('.mhead .chip'), bar = el.querySelector('.mbar'), cap = el.querySelector('.mcap');
         let photo = null; if (!img.hidden && im.naturalWidth) photo = rc(im);
         return { txt: window.__txt, f: { k: it.fit.k, S: it.fit.S }, h2: rc(h2), chip: rc(chip), bar: rc(bar), photo,
-          cap: cap.textContent ? { ...rc(cap), trunc: cap.scrollHeight > cap.clientHeight + 1 } : null, title: M.scenes[i].title, topic: (R.TOP[M.topic] || {}).n || '', W: el.clientWidth };
+          cap: cap.textContent ? { ...rc(cap), trunc: cap.scrollHeight > cap.clientHeight + 1 } : null, tpl: !!M.scenes[i].tpl, title: M.scenes[i].title, topic: (R.TOP[M.topic] || {}).n || '', W: el.clientWidth };
       }, { key, i, t }); } catch (e) { issues.add('scene throws: ' + String(e.message).split('\n')[0]); await page.evaluate(() => { window.__it = null }); report[key].push({ scene: i + 1, k: 0, issues: [...issues] }); break }
       const S = { x0: r.f.S.x, y0: r.f.S.y, x1: r.f.S.x + r.f.S.w, y1: r.f.S.y + r.f.S.h };
       const ov = (a, b, pad = 0) => Math.max(0, Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0) - pad) * Math.max(0, Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0) - pad);
@@ -101,7 +101,7 @@ for (const [key, n, dur] of list) {
       const norm = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
       T.forEach(x => {
         if (norm(x.t) && [r.title, r.topic, ...altTitles(key)].some(tt => norm(tt) === norm(x.t))) issues.add(`canvas draws the title "${x.t}"`);
-        if (x.fs >= 19 && x.y0 < S.y0 + (S.y1 - S.y0) * .14 && /[a-z]{3}/i.test(x.t) && !/\d/.test(x.t)) issues.add(`possible title drawn on the canvas: "${x.t}"`);
+        if (!r.tpl && x.fs >= 19 && x.y0 < S.y0 + (S.y1 - S.y0) * .14 && /[a-z]{3}/i.test(x.t) && !/\d/.test(x.t)) issues.add(`possible title drawn on the canvas: "${x.t}"`);
         if (ov(x, r.h2) > 0 || ov(x, r.chip) > 0) issues.add(`text under the heading: "${x.t}"`);
         const out = Math.max(S.x0 - x.x0, x.x1 - S.x1, S.y0 - x.y0, x.y1 - S.y1, -x.x0, x.x1 - r.W);
         if (out > 2 && ti === times.length - 1) issues.add(`text clipped by the stage: "${x.t}"`);

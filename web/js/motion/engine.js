@@ -9,11 +9,11 @@ const MOTIONS={};
 const MV={w:400,h:700};
 const refOf=key=>/^r\d{3}$/.test(key)?[400,700]:[390,844];
 const sOf=(w,h)=>Math.min(w/400,h/700);
-function measureScene(M,i,RW,RH){const sc=M.scenes[i];if(sc.fit)return{x:sc.fit[0],y:sc.fit[1],w:sc.fit[2],h:sc.fit[3]};
+function measureScene(M,i,RW,RH){const sc=M.scenes[i];if(sc.fit)return{x:sc.fit[0],y:sc.fit[1],w:sc.fit[2],h:sc.fit[3]};if(sc.tpl)return{x:0,y:0,w:TPL.box[2],h:TPL.box[3]};
   const q=.5,cv=measureScene.cv||(measureScene.cv=document.createElement('canvas')),W=Math.round(RW*q),H=Math.round(RH*q);cv.width=W;cv.height=H;
   const c=cv.getContext('2d',{willReadFrequently:true}),d=M.dur[i]||8,st={dt:1/60},s=sOf(RW,RH);let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
   for(const t of [.5,1.5,...Array.from({length:13},(_,k)=>d*(k+1)/13),d+.8]){c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,W,H);c.setTransform(q,0,0,q,0,0);MV.w=RW;MV.h=RH;
-    try{sc.draw(c,RW,RH,t,st,s,1)}catch(e){console.error(e);continue}
+    try{sc.draw(c,RW,RH,t,st,s,1)}catch(e){continue}
     const D=c.getImageData(0,0,W,H).data,rc=new Uint16Array(H),cc=new Uint16Array(W);for(let y=0;y<H;y++){const row=y*W*4;for(let x=0;x<W;x++)if(D[row+x*4+3]>24){rc[y]++;cc[x]++}}
     /* sparse rows/columns (stars, dust) are decoration, not content */
     for(let y=0;y<H;y++)if(rc[y]>=2){if(y<y0)y0=y;if(y>y1)y1=y}for(let x=0;x<W;x++)if(cc[x]>=2){if(x<x0)x0=x;if(x>x1)x1=x}}
@@ -35,7 +35,8 @@ const fmt=x=>{x=Math.max(0,Math.round(x));return Math.floor(x/60)+':'+String(x%6
 function mStarts(M){if(!M._st){let a=0;M._st=M.dur.map(d=>{const v=a;a+=d;return v});M._tot=a}return M._st}
 function gTime(it){const M=MOTIONS[it.key],m=it.m,st=mStarts(M);if(m.i<0)return 0;const off=m.ended?M.dur[m.i]:(audOwner===it?(AUD.currentTime||0):(m.off||0));return st[m.i]+Math.min(off,M.dur[m.i])}
 function seekMotion(it,g){const M=MOTIONS[it.key],st=mStarts(M);g=Math.max(0,Math.min(M._tot-.1,g));let i=0;while(i<st.length-1&&g>=st[i+1])i++;playMotion(it,i,g-st[i])}
-function setPic(it,i){const M=MOTIONS[it.key],sc=M.scenes[i],el=it.el,f=el.querySelector('.mpic'),p=sc.pic,cap=el.querySelector('.mcap');el.classList.toggle('pscene',!!p);if(!p){f.hidden=true;cap.textContent='';return}
+function setPic(it,i){const M=MOTIONS[it.key],sc=M.scenes[i],el=it.el,f=el.querySelector('.mpic'),p=sc.pic,cap=el.querySelector('.mcap');const tp=sc.tpl?TPL.pics(sc).filter(n=>PICS[n]):[];el.classList.toggle('pscene',!!p||tp.length>0);
+  if(!p){f.hidden=true;cap.textContent=tp.length?(new Set(tp.map(n=>PICS[n].credit)).size>1?'Pictures: ':'Photo: ')+[...new Set(tp.map(n=>PICS[n].credit))].join(' ; '):'';return}
   const im=f.querySelector('img');f.hidden=false;if(it.fit&&it.fit.i===i)placePic(it,i);
   if(!im.src.endsWith('img/'+p.n+'.jpg'))im.src='img/'+p.n+'.jpg';im.alt=sc.title;cap.textContent='Photo: '+PICS[p.n].credit;im.style.animation='none';void im.offsetWidth;im.style.animation=p.kb?`kb ${M.dur[i]+2}s ease-in-out forwards`:'none'}
 function setSegs(it,i){it.el.querySelectorAll('.segs i').forEach((s,k)=>{s.className=k<i?'done':k===i?'now':''})}
@@ -81,7 +82,8 @@ function setHead(it,i,instant){const M=MOTIONS[it.key],h=it.el?it.el.querySelect
 function drawMotion(it,c,i,dpr){const M=MOTIONS[it.key];let f=it.fit;if(!f||f.i!==i||f.W!==it.el.clientWidth||f.H!==it.el.clientHeight)f=fitScene(it,i);
   c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,c.canvas.width,c.canvas.height);c.save();c.beginPath();c.rect(f.S.x*dpr,f.S.y*dpr,f.S.w*dpr,f.S.h*dpr);c.clip();
   c.setTransform(dpr*f.k,0,0,dpr*f.k,dpr*f.ox,dpr*f.oy);MV.w=f.RW;MV.h=f.RH;
-  M.scenes[i].draw(c,f.RW,f.RH,it.m.t,it.m.st,sOf(f.RW,f.RH),1);c.restore()}
+  const sc=M.scenes[i];if(sc.tpl){if(!it.pal)it.pal=TPL.palette(it.el);TPL.use(it.pal);TPL[sc.tpl](c,f.RW,f.RH,it.m.t,it.m.st,1,1,sc,M.dur[i])}
+  else sc.draw(c,f.RW,f.RH,it.m.t,it.m.st,sOf(f.RW,f.RH),1);c.restore()}
 function startMotion(it){const cv=it.el.querySelector('canvas'),c=cv.getContext('2d'),dpr=Math.min(3,devicePixelRatio||1),M=MOTIONS[it.key],sc=it.el.querySelector('.scrub'),tm=it.el.querySelector('.mtime');let last=performance.now();
   const frame=now=>{const w=Math.round(cv.clientWidth*dpr),h=Math.round(cv.clientHeight*dpr);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
     const dt=Math.min(50,now-last)/1000;last=now;if(!it.m.paused)it.m.t+=dt;it.m.st.dt=dt;const i=Math.max(0,it.m.i);

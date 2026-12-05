@@ -26,6 +26,11 @@ Every video screen has fixed zones, top to bottom: header (progress + topic chip
 - `engine.js` measures each scene's content box once (offscreen, sampled over its duration), then applies one uniform transform that fits it into the stage, centred, and clips to the stage. The canvas renders at the device pixel ratio (3× on iPhone 13). A scene can set `fit:[x,y,w,h]` (design px) when decoration (e.g. a starfield) would inflate the box.
 - Photos (`pic`) are placed with the same transform; their credit goes in the caption line.
 
+## Template reels (data only)
+Most new reels need no drawing code: each scene sets `tpl:'<type>'` plus its content, and `js/motion/tpl.js` draws it inside a 400×470 box that the engine fits into the stage (so it can't collide with the title or controls). Text is wrapped and shrunk to fit; colours and heading font come from the theme; items appear one by one (or at `at:[seconds…]`).
+Types: `photo` (img, crop, callouts, caption, sub) · `diagram` (shapes on a 0–100 grid, labels) · `steps` · `timeline` · `map` (real map + pins) · `number` (count-up) · `bars` · `beforeafter` (pictures or text panels) · `table` · `card`. Full field list at the top of `tpl.js`; examples: `js/scenes/r033.js`–`r035.js`.
+New reel: plan in `content/plans/rNNN.md` → pictures with `python3 tools/addpics.py rNNN "File:…|rNNN-name" …` (public domain/CC only; registers credits) → data file `js/scenes/rNNN.js` + `<script>` tag → `venv/bin/python tools/narrate.py --models ~/.kokoro-models rNNN` → `venv/bin/python tools/check_reel.py rNNN` → `node tools/review.mjs rNNN`. Custom canvas code only when a plan says a mechanism can't be shown otherwise.
+
 ## Layout review
 `node tools/review.mjs [keys…]` renders every scene in Playwright WebKit at iPhone 13 size (390×844, 3×, safe areas 47/34 px), saves screenshots to `content/review/iphone/<key>/` and checks: text vs text, text vs photo, text under the heading, text clipped by the stage, photo/credit in the control zone, credit truncated, titles drawn on the canvas. Scenes checked by eye where a flag is a false positive are listed in `tools/review-allow.json` (shown as `accepted` in the report). `node tools/sheet.mjs out.jpg imgs…` makes a contact sheet.
 
