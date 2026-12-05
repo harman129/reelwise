@@ -43,3 +43,7 @@ Object.assign(PICS,{"r018-dice": {"ar": 1.4529, "credit": "Diacritica · CC BY-S
 
 /* photos for r019 — patterns that keep showing up */
 Object.assign(PICS,{"r019-honey": {"ar": 1.3142, "credit": "Matthew T Rader · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Western_honey_bee_on_a_honeycomb.jpg"}, "r019-sunflower": {"ar": 1.3516, "credit": "Chiswick Chap · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Pflanze-Sonnenblume1-Asio_(cropped).JPG"}, "r019-snow": {"ar": 1.0, "credit": "Wilson Bentley · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Wilson_A._Bentley_snowflake,_1890.jpg"}});
+
+
+/* photos for r020 — mean, median, mode */
+Object.assign(PICS,{"r020-seesaw": {"ar": 1.3389, "credit": "Killarnee · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Playground_seesaw.jpg"}});

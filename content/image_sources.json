@@ -983,5 +983,17 @@
   "key": "r019",
   "name": "r019-snow",
   "file": "img/r019-snow.jpg"
+ },
+ {
+  "title": "File:Playground seesaw.jpg",
+  "w": 1280,
+  "h": 956,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Killarnee",
+  "page": "https://commons.wikimedia.org/wiki/File:Playground_seesaw.jpg",
+  "key": "r020",
+  "name": "r020-seesaw",
+  "file": "img/r020-seesaw.jpg"
  }
 ]

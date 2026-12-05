@@ -106,3 +106,18 @@
 .motion[data-theme=nature] .segs i.done{background:var(--ink)}
 .motion[data-theme=nature] .play{background:rgba(255,255,255,.35)}
 .motion[data-theme=nature] .play p{color:#3a4a2c}
+
+/* graph — cream graph-paper notebook (r020) */
+.motion[data-theme=graph]{--ink:#243049;--glass:rgba(36,48,73,.07);--line:rgba(36,48,73,.28);--mut:#55627d;--acc:#2a6fdb;color:#243049}
+.motion[data-theme=graph] .bgx{background:linear-gradient(rgba(70,110,190,.16) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,rgba(70,110,190,.16) 1px,transparent 1px) 0 0/24px 24px,#f7f1dc!important}
+.motion[data-theme=graph] .mpic img{border-radius:4px;border:5px solid #fff;box-shadow:0 4px 14px rgba(36,48,73,.3);filter:none}
+.motion[data-theme=graph] .mpic figcaption{background:rgba(255,255,255,.85);color:#243049}
+.motion[data-theme=graph] h2{font-family:"Caveat",cursive;font-weight:700;color:#243049;text-shadow:none}
+.motion[data-theme=graph] .chip{background:transparent;color:#243049}
+.motion[data-theme=graph] .hint{color:var(--mut)}
+.motion[data-theme=graph] .mrow button{color:var(--ink)}
+.motion[data-theme=graph] .mrow button[data-m=pp]{background:var(--ink);color:#f7f1dc}
+.motion[data-theme=graph] .segs i{background:rgba(36,48,73,.18)}
+.motion[data-theme=graph] .segs i.done{background:var(--ink)}
+.motion[data-theme=graph] .play{background:rgba(255,255,255,.35)}
+.motion[data-theme=graph] .play p{color:#243049}
