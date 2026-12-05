@@ -128,3 +128,16 @@
 .motion[data-theme=chart] .bgx::after{content:"";position:absolute;inset:10px;border:3px double rgba(238,245,255,.45);pointer-events:none}
 .motion[data-theme=chart] .mpic img{border:3px solid #eef5ff}
 .motion[data-theme=chart] h2{font-family:"IM Fell English",Georgia,serif;font-weight:400;color:#eef5ff}
+
+/* transit — pale route-map ground (r026); the existing "light" theme is dark (fibre optics), so this one is separate */
+.motion[data-theme=transit]{--ink:#1d2430;--glass:rgba(29,36,48,.07);--line:rgba(29,36,48,.28);--mut:#4f596b;--acc:#d6452b;color:#1d2430}
+.motion[data-theme=transit] .bgx{background:#f3f0e8!important}
+.motion[data-theme=transit] .mpic img{border-radius:10px;box-shadow:0 6px 18px rgba(29,36,48,.25)}
+.motion[data-theme=transit] .mpic figcaption{background:rgba(255,255,255,.9);color:#1d2430}
+.motion[data-theme=transit] h2{color:#1d2430;text-shadow:none}
+.motion[data-theme=transit] .chip{background:transparent;color:#1d2430}
+.motion[data-theme=transit] .hint,.motion[data-theme=transit] .play p{color:#1d2430}
+.motion[data-theme=transit] .mrow button{color:var(--ink)}
+.motion[data-theme=transit] .mrow button[data-m=pp]{background:var(--ink);color:#f3f0e8}
+.motion[data-theme=transit] .segs i{background:rgba(0,0,0,.15)}.motion[data-theme=transit] .segs i.done{background:var(--ink)}
+.motion[data-theme=transit] .play{background:rgba(255,255,255,.25)}

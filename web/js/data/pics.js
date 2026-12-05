@@ -62,3 +62,6 @@ Object.assign(PICS,{"r024-kola": {"ar": 1.5006, "credit": "Alexander Novikov · 
 
 /* photos for r025 — trilateration */
 Object.assign(PICS,{"r025-gps": {"ar": 1.2481, "credit": "NASA · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg"}});
+
+/* photos for r026 — apprenticeship path */
+Object.assign(PICS,{"r026-apprentice": {"ar": 1.5023, "credit": "Oregon Department of Transportation · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Tanner_Greeson,_O'Neill_Electric_Inside_Electrician_Apprentice_(31661038144).jpg"}, "r026-install": {"ar": 1.5059, "credit": "PEO ACWA · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Control_and_Support_Building_(9356970485).jpg"}, "r026-class": {"ar": 1.5006, "credit": "Charanjitmannu · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:ELEC_Theory_Classroom_Level_2_Learners_Listening_Wolverhampton.jpg"}});

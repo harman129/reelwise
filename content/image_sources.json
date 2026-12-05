@@ -1079,5 +1079,41 @@
   "key": "r025",
   "name": "r025-gps",
   "file": "img/r025-gps.jpg"
+ },
+ {
+  "title": "File:Tanner Greeson, O'Neill Electric Inside Electrician Apprentice (31661038144).jpg",
+  "w": 1280,
+  "h": 852,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "Oregon Department of Transportation",
+  "page": "https://commons.wikimedia.org/wiki/File:Tanner_Greeson,_O'Neill_Electric_Inside_Electrician_Apprentice_(31661038144).jpg",
+  "key": "r026",
+  "name": "r026-apprentice",
+  "file": "img/r026-apprentice.jpg"
+ },
+ {
+  "title": "File:Blue Grass Chemical Agent-Destruction Pilot Plant Control and Support Building (9356970485).jpg",
+  "w": 1280,
+  "h": 850,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "PEO ACWA",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Control_and_Support_Building_(9356970485).jpg",
+  "key": "r026",
+  "name": "r026-install",
+  "file": "img/r026-install.jpg"
+ },
+ {
+  "title": "File:ELEC Theory Classroom Level 2 Learners Listening Wolverhampton.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Charanjitmannu",
+  "page": "https://commons.wikimedia.org/wiki/File:ELEC_Theory_Classroom_Level_2_Learners_Listening_Wolverhampton.jpg",
+  "key": "r026",
+  "name": "r026-class",
+  "file": "img/r026-class.jpg"
  }
 ]
