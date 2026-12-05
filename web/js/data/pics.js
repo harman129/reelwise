@@ -479,3 +479,18 @@ Object.assign(PICS,{"r194-sobraon": {"ar": 1.7558, "credit": "Robert Burford · 
 
 /* photos for r195 */
 Object.assign(PICS,{"r195-bee": {"ar": 1.3142, "credit": "Matthew T Rader · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Western_honey_bee_on_a_honeycomb.jpg"}});
+
+/* photos for r196 */
+Object.assign(PICS,{"r196-mauretania": {"ar": 1.4595, "credit": "New-York Tribune · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mauretania_with_dazzle_camouflage_bringing_troops_home_from_Europe.jpg"}, "r196-liberator": {"ar": 2.0513, "credit": "US Navy · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:SS_Liberator_(ID-3134)_in_dazzle_camouflage,_1918.jpg"}});
+
+/* photos for r197 */
+Object.assign(PICS,{"r197-tower": {"ar": 1.3061, "credit": "Ron Clausen · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:High_voltage_transmission_tower_and_lines._Auburn_WA.jpg"}});
+
+/* photos for r198 */
+Object.assign(PICS,{"r198-kindi": {"ar": 0.997, "credit": "unknown, uploader  en:User:Jidan · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Al-kindi_cryptographic.png"}});
+
+/* photos for r199 */
+Object.assign(PICS,{"r199-stacks": {"ar": 1.3333, "credit": "AgainErick · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_1.jpg"}});
+
+/* photos for r200 */
+Object.assign(PICS,{"r200-saund": {"ar": 0.7048, "credit": "Oil on canvas, Jon R. Friedman, 2007 Collection of the U.S. House of Representatives[1] · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Dalip_Singh_Saund.jpg"}});

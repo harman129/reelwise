@@ -3300,5 +3300,77 @@
   "key": "r195",
   "name": "r195-bee",
   "file": "img/r195-bee.jpg"
+ },
+ {
+  "title": "File:Mauretania with dazzle camouflage bringing troops home from Europe.jpg",
+  "w": 1280,
+  "h": 877,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "New-York Tribune",
+  "page": "https://commons.wikimedia.org/wiki/File:Mauretania_with_dazzle_camouflage_bringing_troops_home_from_Europe.jpg",
+  "key": "r196",
+  "name": "r196-mauretania",
+  "file": "img/r196-mauretania.jpg"
+ },
+ {
+  "title": "File:SS Liberator (ID-3134) in dazzle camouflage, 1918.jpg",
+  "w": 1280,
+  "h": 624,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "US Navy",
+  "page": "https://commons.wikimedia.org/wiki/File:SS_Liberator_(ID-3134)_in_dazzle_camouflage,_1918.jpg",
+  "key": "r196",
+  "name": "r196-liberator",
+  "file": "img/r196-liberator.jpg"
+ },
+ {
+  "title": "File:High voltage transmission tower and lines. Auburn WA.jpg",
+  "w": 1280,
+  "h": 980,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Ron Clausen",
+  "page": "https://commons.wikimedia.org/wiki/File:High_voltage_transmission_tower_and_lines._Auburn_WA.jpg",
+  "key": "r197",
+  "name": "r197-tower",
+  "file": "img/r197-tower.jpg"
+ },
+ {
+  "title": "File:Al-kindi cryptographic.png",
+  "w": 327,
+  "h": 328,
+  "mime": "image/png",
+  "lic": "Public domain",
+  "artist": "unknown, uploader  en:User:Jidan",
+  "page": "https://commons.wikimedia.org/wiki/File:Al-kindi_cryptographic.png",
+  "key": "r198",
+  "name": "r198-kindi",
+  "file": "img/r198-kindi.jpg"
+ },
+ {
+  "title": "File:Shipping container stacks - Port of Rotterdam - 2017 - 1.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "AgainErick",
+  "page": "https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2017_-_1.jpg",
+  "key": "r199",
+  "name": "r199-stacks",
+  "file": "img/r199-stacks.jpg"
+ },
+ {
+  "title": "File:Dalip Singh Saund.jpg",
+  "w": 1280,
+  "h": 1816,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Oil on canvas, Jon R. Friedman, 2007 Collection of the U.S. House of Representatives[1]",
+  "page": "https://commons.wikimedia.org/wiki/File:Dalip_Singh_Saund.jpg",
+  "key": "r200",
+  "name": "r200-saund",
+  "file": "img/r200-saund.jpg"
  }
 ]
