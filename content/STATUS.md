@@ -79,7 +79,12 @@ Queue line N is reel r(N-1).
 - r098 done: A|mech|Pulleys and mechanical advantage: 6 scenes, af_heart, transit theme, 1 picture (CC BY-SA 4.0), schematic and example values, added quiz mech-4.
 - r099 done: B|comp|Memory and storage: 6 scenes, bm_george, graph theme, 2 pictures (CC BY-SA 4.0, public domain), added quiz comp-2.
 - r100 done: A|chem|Electrons and shells: 7 scenes, af_bella, neon theme, 2 pictures (CC BY 4.0), shells labelled simplified model, added quiz chem-3.
-Next: queue line 102 (r101).
+- r101 done: A|ww2|Enigma and the bombes: 7 scenes, am_michael, cipher theme, 2 pictures (CC BY 4.0, CC BY-SA 4.0), added quiz ww2-3.
+- r102 done: B|house|Site drainage: 7 scenes, bf_emma, nature theme, 1 picture (CC BY-SA 2.0), schematic diagrams, local-code caveat, added quiz house-3.
+- r103 done: B|nego|ZOPA: 7 scenes, af_heart, chart theme, no pictures, example values, added quiz nego-2.
+- r104 done: A|punjab|Indus Valley roots: 7 scenes, bm_george, parch theme, 2 pictures (CC BY-SA 3.0, CC BY-SA 4.0), uncertainties stated, added quiz punjab-3.
+- r105 done: B|watch|The mainspring: 6 scenes, af_bella, gold theme, 2 pictures (CC BY-SA 3.0), added quiz watch-2.
+Next: queue line 107 (r106).
 
 ## Skipped
 (none yet)

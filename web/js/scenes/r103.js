@@ -1,0 +1,10 @@
+/* ===== r103 · B|nego|ZOPA — templates only (chart) ===== */
+MOTIONS.r103={topic:'nego',quiz:'nego-2',voice:'af_heart',theme:'chart',audio:'r103',dur:[5.76, 4.25, 4.42, 5.16, 5.64, 5.91, 6.36],scenes:[
+{"title": "The overlap", "say": "ZOPA means zone of possible agreement. It is the range of deals that both sides would accept.", "tpl": "card", "big": "Where both can say yes", "body": "Zone of possible agreement"},
+{"title": "The seller's floor", "say": "Say a seller will not accept less than eighty. That is their walk-away point.", "tpl": "number", "value": 80, "label": "Seller's lowest acceptable price", "sub": "Example value"},
+{"title": "The buyer's ceiling", "say": "A buyer will not pay more than one hundred. That is the buyer's walk-away point.", "tpl": "number", "value": 100, "label": "Buyer's highest acceptable price", "sub": "Example value"},
+{"title": "Where they overlap", "say": "Any price from eighty to one hundred beats walking away for both. That stretch is the zone.", "tpl": "diagram", "shapes": [{"line": [5, 50, 95, 50]}, {"box": [35, 40, 30, 20], "col": "acc", "fill": true, "label": "Deal zone"}], "labels": [[35, 50, "Seller floor 80", 24, 22], [65, 50, "Buyer ceiling 100", 74, 78]], "note": "Example prices"},
+{"title": "No overlap", "say": "If the seller needs at least one hundred and ten, and the buyer stops at one hundred, no price works.", "tpl": "table", "cols": ["Seller minimum", "Buyer maximum", "Zone?"], "rows": [["80", "100", "80 to 100"], ["110", "100", "None"]], "note": "Example prices"},
+{"title": "Where the edges come from", "say": "Your edge of the zone depends on your best alternative. A better alternative lets you ask for more.", "tpl": "steps", "steps": [["Find your alternative", "What if there is no deal?"], ["Set your limit", "Before you talk"], ["Estimate theirs", "Ask and listen"]]},
+{"title": "Inside the zone", "say": "A deal being possible does not make it equal. Where the price lands inside the zone decides who gains more.", "tpl": "bars", "items": [["Seller's gain at 95", 15, "15"], ["Buyer's gain at 95", 5, "5"]], "note": "Compared with each walk-away point, example values"}
+]};

@@ -2268,5 +2268,89 @@
   "key": "r100",
   "name": "r100-potassium",
   "file": "img/r100-potassium.jpg"
+ },
+ {
+  "title": "File:German Army and Luftwaffe Enigma Machine - A16991 in Bletchley Park.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "Vintage Fan 5678",
+  "page": "https://commons.wikimedia.org/wiki/File:German_Army_and_Luftwaffe_Enigma_Machine_-_A16991_in_Bletchley_Park.jpg",
+  "key": "r101",
+  "name": "r101-enigma",
+  "file": "img/r101-enigma.jpg"
+ },
+ {
+  "title": "File:Bletchley Park Bombe.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+  "page": "https://commons.wikimedia.org/wiki/File:Bletchley_Park_Bombe.jpg",
+  "key": "r101",
+  "name": "r101-bombe",
+  "file": "img/r101-bombe.jpg"
+ },
+ {
+  "title": "File:French drains - geograph.org.uk - 4729973.jpg",
+  "w": 640,
+  "h": 425,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Ian Taylor",
+  "page": "https://commons.wikimedia.org/wiki/File:French_drains_-_geograph.org.uk_-_4729973.jpg",
+  "key": "r102",
+  "name": "r102-french",
+  "file": "img/r102-french.jpg"
+ },
+ {
+  "title": "File:Great bath view Mohenjodaro.JPG",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Saqib Qayyum",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_bath_view_Mohenjodaro.JPG",
+  "key": "r104",
+  "name": "r104-bath",
+  "file": "img/r104-bath.jpg"
+ },
+ {
+  "title": "File:The Unicorn and Pipal Tree Seal found from Mohenjo-Daro in 1920 by Sir Mortimer Wheeler, Indus Valley Civilisation, National Museum, New Delhi.jpg",
+  "w": 985,
+  "h": 985,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "SpeakingArch",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Unicorn_and_Pipal_Tree_Seal_found_from_Mohenjo-Daro_in_1920_by_Sir_Mortimer_Wheeler,_Indus_Valley_Civilisation,_National_Museum,_New_Delhi.jpg",
+  "key": "r104",
+  "name": "r104-seal",
+  "file": "img/r104-seal.jpg"
+ },
+ {
+  "title": "File:Mainspring Chinese uncoiled.jpg",
+  "w": 1280,
+  "h": 616,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Hustvedt",
+  "page": "https://commons.wikimedia.org/wiki/File:Mainspring_Chinese_uncoiled.jpg",
+  "key": "r105",
+  "name": "r105-spring",
+  "file": "img/r105-spring.jpg"
+ },
+ {
+  "title": "File:Watch automatic mainspring.jpg",
+  "w": 1280,
+  "h": 935,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Hustvedt",
+  "page": "https://commons.wikimedia.org/wiki/File:Watch_automatic_mainspring.jpg",
+  "key": "r105",
+  "name": "r105-barrel",
+  "file": "img/r105-barrel.jpg"
  }
 ]

@@ -245,3 +245,15 @@ Object.assign(PICS,{"r099-ram": {"ar": 2.6122, "credit": "ElooKoN · CC BY-SA 4.
 
 /* photos for r100 */
 Object.assign(PICS,{"r100-lithium": {"ar": 0.6251, "credit": "S k y r · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Flammenf%C3%A4rbung_Lithium_(Li).jpg"}, "r100-potassium": {"ar": 0.6252, "credit": "S k y r · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Flammenf%C3%A4rbung_Kalium_(K).jpg"}});
+
+/* photos for r101 */
+Object.assign(PICS,{"r101-enigma": {"ar": 0.7499, "credit": "Vintage Fan 5678 · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:German_Army_and_Luftwaffe_Enigma_Machine_-_A16991_in_Bletchley_Park.jpg"}, "r101-bombe": {"ar": 1.3333, "credit": "Photograph by Mike Peel (www.mikepeel.net). · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Bletchley_Park_Bombe.jpg"}});
+
+/* photos for r102 */
+Object.assign(PICS,{"r102-french": {"ar": 1.5059, "credit": "Ian Taylor · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:French_drains_-_geograph.org.uk_-_4729973.jpg"}});
+
+/* photos for r104 */
+Object.assign(PICS,{"r104-bath": {"ar": 1.3333, "credit": "Saqib Qayyum · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Great_bath_view_Mohenjodaro.JPG"}, "r104-seal": {"ar": 1.0, "credit": "SpeakingArch · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:The_Unicorn_and_Pipal_Tree_Seal_found_from_Mohenjo-Daro_in_1920_by_Sir_Mortimer_Wheeler,_Indus_Valley_Civilisation,_National_Museum,_New_Delhi.jpg"}});
+
+/* photos for r105 */
+Object.assign(PICS,{"r105-spring": {"ar": 2.0779, "credit": "Hustvedt · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mainspring_Chinese_uncoiled.jpg"}, "r105-barrel": {"ar": 1.369, "credit": "Hustvedt · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Watch_automatic_mainspring.jpg"}});

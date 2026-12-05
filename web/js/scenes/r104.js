@@ -1,0 +1,10 @@
+/* ===== r104 · A|punjab|Indus Valley roots — templates only (parch) ===== */
+MOTIONS.r104={topic:'punjab',quiz:'punjab-3',voice:'bm_george',theme:'parch',audio:'r104',dur:[8.47, 8.21, 5.88, 7.11, 7.87, 6.46, 6.36],scenes:[
+{"title": "An old civilisation", "say": "The Indus, or Harappan, civilisation had its great urban age from about twenty six hundred to nineteen hundred B C E.", "tpl": "timeline", "events": [["c. 2600 BCE", "Large planned cities flourish"], ["c. 1900 BCE", "City life begins to decline"], ["1920s", "Excavations bring it to wide notice"]]},
+{"title": "Harappa, in Punjab", "say": "Harappa, which gave the culture its other name, is in Punjab, in today's Pakistan, near an old course of the Ravi river.", "tpl": "card", "big": "Harappa", "body": "A key Indus city in Punjab, Pakistan"},
+{"title": "Two famous cities", "say": "Mohenjo-daro, another great city, lies farther south in Sindh, beside the Indus.", "tpl": "table", "cols": ["City", "Region", "River"], "rows": [["Harappa", "Punjab", "Ravi"], ["Mohenjo-daro", "Sindh", "Indus"]]},
+{"title": "The Great Bath", "say": "Mohenjo-daro has the Great Bath, a brick tank built to hold water. Its exact use is still debated.", "tpl": "photo", "img": "r104-bath", "caption": "The Great Bath, Mohenjo-daro, Sindh"},
+{"title": "Planned living", "say": "Many streets were laid out with care. Houses often connected to drains, and builders used bricks of standard proportions.", "tpl": "steps", "steps": [["Streets", "Often a planned layout"], ["Drains", "Many were covered"], ["Bricks", "Standard proportions"]]},
+{"title": "Seals", "say": "Small carved seals show animals, plants and signs. They were probably linked to trade and identity.", "tpl": "photo", "img": "r104-seal", "caption": "An Indus seal: animal heads and pipal leaves"},
+{"title": "Still unread", "say": "The signs have not been deciphered. So we do not know what these people called their cities, or themselves.", "tpl": "card", "big": "Script: undeciphered", "body": "Much of what we know comes from archaeology"}
+]};
