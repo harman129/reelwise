@@ -84,7 +84,12 @@ Queue line N is reel r(N-1).
 - r103 done: B|nego|ZOPA: 7 scenes, af_heart, chart theme, no pictures, example values, added quiz nego-2.
 - r104 done: A|punjab|Indus Valley roots: 7 scenes, bm_george, parch theme, 2 pictures (CC BY-SA 3.0, CC BY-SA 4.0), uncertainties stated, added quiz punjab-3.
 - r105 done: B|watch|The mainspring: 6 scenes, af_bella, gold theme, 2 pictures (CC BY-SA 3.0), added quiz watch-2.
-Next: queue line 107 (r106).
+- r106 done: B|food|Canning: 7 scenes, am_michael, tin theme, 1 picture (government poster, public domain, credit shortened to Unknown author), added quiz food-2.
+- r107 done: A|sikh|Lahore fort engineering: 6 scenes, bm_george, mosaic theme, 2 pictures (CC BY 2.0, CC BY-SA 4.0), stair diagram labelled sketch, added quiz sikh-3.
+- r108 done: B|philo|Plato's cave: 7 scenes, bf_emma, ink theme, 1 picture (1604 engraving, public domain), cave diagram labelled sketch, added quiz philo-3.
+- r109 done: A|drone|Propeller pitch: 6 scenes, af_heart, blue theme, 1 picture (FAA twist drawing, public domain), added quiz drone-3.
+- r110 done: A|pelec|Using a multimeter: 7 scenes, af_bella, graph theme, 1 picture (CC0), schematic diagram, safety caveats, added quiz pelec-3.
+Next: queue line 112 (r111).
 
 ## Skipped
 (none yet)

@@ -257,3 +257,18 @@ Object.assign(PICS,{"r104-bath": {"ar": 1.3333, "credit": "Saqib Qayyum · CC BY
 
 /* photos for r105 */
 Object.assign(PICS,{"r105-spring": {"ar": 2.0779, "credit": "Hustvedt · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mainspring_Chinese_uncoiled.jpg"}, "r105-barrel": {"ar": 1.369, "credit": "Hustvedt · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Watch_automatic_mainspring.jpg"}});
+
+/* photos for r106 */
+Object.assign(PICS,{"r106-canner": {"ar": 0.6991, "credit": "Unknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:%22Home_Canning_Vegetables_Into_The_Pressure_Canner%22_-_NARA_-_514520.jpg"}});
+
+/* photos for r107 */
+Object.assign(PICS,{"r107-sheesh": {"ar": 1.3333, "credit": "Guilhem Vellut · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sheesh_Mahal_at_Lahore_Fort.jpg"}, "r107-stairs": {"ar": 0.75, "credit": "Muhammad Haider Sajjad · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Elephant-Path1.jpg"}});
+
+/* photos for r108 */
+Object.assign(PICS,{"r108-cave": {"ar": 1.3719, "credit": "Jan Saenredam / After Cornelis van Haarlem · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Platon_Cave_Sanraedam_1604.jpg"}});
+
+/* photos for r109 */
+Object.assign(PICS,{"r109-twist": {"ar": 2.0447, "credit": "Federal Aviation Administration · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Aircraft_propeller_twist.png"}});
+
+/* photos for r110 */
+Object.assign(PICS,{"r110-meter": {"ar": 0.7499, "credit": "K.Venkataramana · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Digital_Multimeter_(To_measure_Voltage,_Current_and_Resistance).jpg"}});

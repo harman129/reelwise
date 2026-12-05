@@ -2352,5 +2352,77 @@
   "key": "r105",
   "name": "r105-barrel",
   "file": "img/r105-barrel.jpg"
+ },
+ {
+  "title": "File:\"Home Canning Vegetables Into The Pressure Canner\" - NARA - 514520.jpg",
+  "w": 1280,
+  "h": 1831,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:%22Home_Canning_Vegetables_Into_The_Pressure_Canner%22_-_NARA_-_514520.jpg",
+  "key": "r106",
+  "name": "r106-canner",
+  "file": "img/r106-canner.jpg"
+ },
+ {
+  "title": "File:Sheesh Mahal at Lahore Fort.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "Guilhem Vellut",
+  "page": "https://commons.wikimedia.org/wiki/File:Sheesh_Mahal_at_Lahore_Fort.jpg",
+  "key": "r107",
+  "name": "r107-sheesh",
+  "file": "img/r107-sheesh.jpg"
+ },
+ {
+  "title": "File:Elephant-Path1.jpg",
+  "w": 1152,
+  "h": 1536,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Muhammad Haider Sajjad",
+  "page": "https://commons.wikimedia.org/wiki/File:Elephant-Path1.jpg",
+  "key": "r107",
+  "name": "r107-stairs",
+  "file": "img/r107-stairs.jpg"
+ },
+ {
+  "title": "File:Platon Cave Sanraedam 1604.jpg",
+  "w": 1280,
+  "h": 933,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Jan Saenredam / After Cornelis van Haarlem",
+  "page": "https://commons.wikimedia.org/wiki/File:Platon_Cave_Sanraedam_1604.jpg",
+  "key": "r108",
+  "name": "r108-cave",
+  "file": "img/r108-cave.jpg"
+ },
+ {
+  "title": "File:Aircraft propeller twist.png",
+  "w": 1280,
+  "h": 626,
+  "mime": "image/png",
+  "lic": "Public domain",
+  "artist": "Federal Aviation Administration",
+  "page": "https://commons.wikimedia.org/wiki/File:Aircraft_propeller_twist.png",
+  "key": "r109",
+  "name": "r109-twist",
+  "file": "img/r109-twist.jpg"
+ },
+ {
+  "title": "File:Digital Multimeter (To measure Voltage, Current and Resistance).jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "K.Venkataramana",
+  "page": "https://commons.wikimedia.org/wiki/File:Digital_Multimeter_(To_measure_Voltage,_Current_and_Resistance).jpg",
+  "key": "r110",
+  "name": "r110-meter",
+  "file": "img/r110-meter.jpg"
  }
 ]
