@@ -664,5 +664,44 @@
   "key": "r003",
   "name": "r003-fiber",
   "file": "img/r003-fiber.jpg"
+ },
+ {
+  "title": "File:Refrigeration.png",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Refrigeration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 299,
+  "h": 281,
+  "mime": "image/png",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Original uploader was Keenan Pepper at en.wikipedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Refrigeration.png",
+  "key": "r004",
+  "name": "r004-cycle",
+  "file": "img/r004-cycle.jpg"
+ },
+ {
+  "title": "File:Embraco Compressor.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Embraco_Compressor.JPG/1280px-Embraco_Compressor.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Ente75",
+  "page": "https://commons.wikimedia.org/wiki/File:Embraco_Compressor.JPG",
+  "key": "r004",
+  "name": "r004-comp",
+  "file": "img/r004-comp.jpg"
+ },
+ {
+  "title": "File:Aging Condenser Unit of a Split Air Conditioning System (7547606426).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Aging_Condenser_Unit_of_a_Split_Air_Conditioning_System_%287547606426%29.jpg/1280px-Aging_Condenser_Unit_of_a_Split_Air_Conditioning_System_%287547606426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Chris Hunkeler from Carlsbad, California, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Aging_Condenser_Unit_of_a_Split_Air_Conditioning_System_(7547606426).jpg",
+  "key": "r004",
+  "name": "r004-cond",
+  "file": "img/r004-cond.jpg"
  }
 ]
