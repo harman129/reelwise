@@ -19,7 +19,12 @@ Queue line N is reel r(N-1).
 - r038 done: B|psych|Memory: 6 scenes, bf_emma, chalk theme, 1 picture (Ebbinghaus, CC BY 4.0, credit shortened to Wellcome Collection), curve labelled as sketch, added quiz psych-2.
 - r039 done: B|nego|BATNA: 5 scenes, am_michael, news theme, no pictures, bike prices labelled made-up, quiz nego-1.
 - r040 done: D|mfg|Lathe: 6 scenes, af_heart, blue theme, 2 pictures (CC BY-SA 4.0), added quiz mfg-2.
-Next: queue line 42 (r041).
+- r041 done: C|bio|Cells: 6 scenes, bf_emma, nature theme, 1 picture (onion skin, CC BY 2.0), quiz bio-1.
+- r042 done: A|hyd|Pascal's law: 6 scenes, am_michael, tile theme, 1 picture (Pascal portrait, public domain, credit shortened), press labelled sketch, example numbers labelled, quiz hyd-1.
+- r043 done: A|emath|Ohm's law calculations: 7 scenes, af_bella, neon theme, 1 picture (resistors, public domain), worked examples, quiz emath-1.
+- r044 done: A|ai|What machine learning is: 6 scenes, bm_george, transit theme, no pictures, scores labelled made-up, quiz ai-1.
+- r045 done: B|agri|Soil: 6 scenes, af_heart, wood theme, 1 picture (soil profile, CC0), added quiz agri-2.
+Next: queue line 47 (r046).
 
 ## Skipped
 (none yet)

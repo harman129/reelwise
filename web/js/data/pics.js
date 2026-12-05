@@ -101,3 +101,15 @@ Object.assign(PICS,{"r038-ebbinghaus": {"ar": 0.6511, "credit": "Wellcome Collec
 
 /* photos for r040 */
 Object.assign(PICS,{"r040-lathe": {"ar": 1.3333, "credit": "Oleg Bor · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Metal_lathe._School_workshop.jpg"}, "r040-drill": {"ar": 1.7778, "credit": "David English · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Lathe_Center_Drilling.jpg"}});
+
+/* photos for r041 */
+Object.assign(PICS,{"r041-onion": {"ar": 1.3333, "credit": "loganrickert · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_132.jpg"}});
+
+/* photos for r042 */
+Object.assign(PICS,{"r042-pascal": {"ar": 0.8393, "credit": "Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles.JPG"}});
+
+/* photos for r043 */
+Object.assign(PICS,{"r043-resistors": {"ar": 1.4286, "credit": "Evan-Amos · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg"}});
+
+/* photos for r045 */
+Object.assign(PICS,{"r045-profile": {"ar": 0.7499, "credit": "Cjrufe · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Soil_Profile_Containing_an_Argillic_Horizon.jpg"}});

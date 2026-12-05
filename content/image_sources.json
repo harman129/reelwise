@@ -1572,5 +1572,53 @@
   "key": "r040",
   "name": "r040-drill",
   "file": "img/r040-drill.jpg"
+ },
+ {
+  "title": "File:Onion Epidermis Cells W.M. 40x - 132.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "loganrickert",
+  "page": "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_132.jpg",
+  "key": "r041",
+  "name": "r041-onion",
+  "file": "img/r041-onion.jpg"
+ },
+ {
+  "title": "File:Blaise Pascal Versailles.JPG",
+  "w": 1280,
+  "h": 1525,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "unknown; a copy of the painting of François II Quesnel, which was made for Gérard Edelinck en 1691[réf. nécessaire].",
+  "page": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles.JPG",
+  "key": "r042",
+  "name": "r042-pascal",
+  "file": "img/r042-pascal.jpg"
+ },
+ {
+  "title": "File:Electronic-Axial-Lead-Resistors-Array.jpg",
+  "w": 1280,
+  "h": 896,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Evan-Amos",
+  "page": "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg",
+  "key": "r043",
+  "name": "r043-resistors",
+  "file": "img/r043-resistors.jpg"
+ },
+ {
+  "title": "File:Soil Profile Containing an Argillic Horizon.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Cjrufe",
+  "page": "https://commons.wikimedia.org/wiki/File:Soil_Profile_Containing_an_Argillic_Horizon.jpg",
+  "key": "r045",
+  "name": "r045-profile",
+  "file": "img/r045-profile.jpg"
  }
 ]
