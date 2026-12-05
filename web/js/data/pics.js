@@ -635,3 +635,15 @@ Object.assign(PICS,{"r263-helix": {"ar": 1.3289, "credit": "National Human Genom
 
 /* photos for r261 */
 Object.assign(PICS,{"r261-house": {"ar": 1.7778, "credit": "D. Gordon E. Robertson · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:L%27Anse_aux_Meadows,_entrance_to_long_house.jpg"}, "r261-sculpture": {"ar": 1.5023, "credit": "Gordon Leggett · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:2022-08-27_04_Silhouette_sculpture_of_Norsemen_above_L%27Anse_aux_Meadows,_NFL_CAN.jpg"}});
+
+/* photos for r267 */
+Object.assign(PICS,{"r267-dumbbells": {"ar": 1.3333, "credit": "Ser Amantio di Nicolao · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Colorful_dumbbells_of_various_sizes.jpg"}});
+
+/* photos for r268 */
+Object.assign(PICS,{"r268-caliper": {"ar": 3.0476, "credit": "Lucasbosch · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:TESA_CCMA-P_150_mm_0.02_mm_dial_caliper.jpg"}});
+
+/* photos for r269 */
+Object.assign(PICS,{"r269-legumes": {"ar": 0.7499, "credit": "HaJunkiyada · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Assorted_Legumes.jpg"}});
+
+/* photos for r270 */
+Object.assign(PICS,{"r270-rods": {"ar": 1.7778, "credit": "Novoklimov · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Driving_wheels_and_coupling_rods_of_kkStB_310.23_at_Eisenbahnmuseum_Strasshof_file_1.jpg"}});

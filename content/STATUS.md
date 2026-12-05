@@ -244,8 +244,13 @@ Queue line N is reel r(N-1).
 - r263 done: C|bio|Genes: 7 scenes, bf_emma, nature theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
 - r264 done: A|mech|Cams and followers: 7 scenes, am_michael, graph theme, 1 picture(s); check_reel + overlap check passed (cam diagram geometry adjusted); audio not listened to.
 - r265 done: C|sport|Olympic origin: 7 scenes, af_heart, mosaic theme, 2 picture(s); check_reel + overlap check passed after one fix; audio not listened to.
+- r266 done: D|stats|Standard deviation: 7 scenes, bm_george, chalk theme, 0 picture(s); check_reel + overlap check passed; audio not listened to.
+- r267 done: C|lift|Protein: 7 scenes, af_bella, neon theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
+- r268 done: D|tools|Calipers: 7 scenes, am_michael, blue theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
+- r269 done: C|nutr|Fibre: 7 scenes, bf_emma, wood theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
+- r270 done: A|mech|Linkages and four-bar: 7 scenes, bm_george, tin theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 267 (r266).
+Next: queue line 272 (r271).
 
 ## Skipped
 (none yet)

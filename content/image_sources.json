@@ -4092,5 +4092,53 @@
   "key": "r261",
   "name": "r261-sculpture",
   "file": "img/r261-sculpture.jpg"
+ },
+ {
+  "title": "File:Colorful dumbbells of various sizes.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Ser Amantio di Nicolao",
+  "page": "https://commons.wikimedia.org/wiki/File:Colorful_dumbbells_of_various_sizes.jpg",
+  "key": "r267",
+  "name": "r267-dumbbells",
+  "file": "img/r267-dumbbells.jpg"
+ },
+ {
+  "title": "File:TESA CCMA-P 150 mm 0.02 mm dial caliper.jpg",
+  "w": 1280,
+  "h": 420,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Lucasbosch",
+  "page": "https://commons.wikimedia.org/wiki/File:TESA_CCMA-P_150_mm_0.02_mm_dial_caliper.jpg",
+  "key": "r268",
+  "name": "r268-caliper",
+  "file": "img/r268-caliper.jpg"
+ },
+ {
+  "title": "File:Liat Portal for Foodie Disorder - Assorted Legumes.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "HaJunkiyada",
+  "page": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Assorted_Legumes.jpg",
+  "key": "r269",
+  "name": "r269-legumes",
+  "file": "img/r269-legumes.jpg"
+ },
+ {
+  "title": "File:Driving wheels and coupling rods of kkStB 310.23 at Eisenbahnmuseum Strasshof file 1.jpg",
+  "w": 1280,
+  "h": 720,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "Novoklimov",
+  "page": "https://commons.wikimedia.org/wiki/File:Driving_wheels_and_coupling_rods_of_kkStB_310.23_at_Eisenbahnmuseum_Strasshof_file_1.jpg",
+  "key": "r270",
+  "name": "r270-rods",
+  "file": "img/r270-rods.jpg"
  }
 ]

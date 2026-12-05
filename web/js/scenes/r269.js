@@ -1,0 +1,10 @@
+/* ===== r269 · nutr Fibre — templates only (wood) ===== */
+MOTIONS.r269={topic:'nutr',quiz:'nutr-1',voice:'bf_emma',theme:'wood',audio:'r269',dur:[6.36, 6.84, 6.41, 5.88, 6.53, 4.75, 5.04],scenes:[
+{"title": "The part you do not digest", "say": "Fibre is the part of plant foods that your small intestine cannot digest. It passes on to the large intestine.", "tpl": "card", "big": "Dietary fibre", "body": "Mostly plant carbohydrates that reach the large intestine."},
+{"title": "Its path", "say": "Most starch and sugar is absorbed in the small intestine. Fibre carries on, where gut bacteria break some of it down.", "tpl": "steps", "steps": [["Stomach", "Food is mixed"], ["Small intestine", "Most nutrients absorbed"], ["Large intestine", "Bacteria ferment some fibre"]]},
+{"title": "Two broad kinds", "say": "Soluble fibre mixes with water, and some forms a gel. Insoluble fibre does not dissolve, and adds bulk.", "tpl": "table", "cols": ["Kind", "Behaviour", "Examples"], "rows": [["Soluble", "Some forms a gel", "Oats, beans"], ["Insoluble", "Adds bulk", "Wheat bran"]]},
+{"title": "What the gel does", "say": "Gel forming fibre can slow the rise of blood sugar after a meal, and can help lower LDL cholesterol.", "tpl": "card", "big": "Slower, steadier", "body": "Gel-forming fibre can also help lower LDL cholesterol."},
+{"title": "Pulses are rich in it", "say": "Beans, lentils, chickpeas and split peas are good sources. So are whole grains, vegetables, fruit, nuts and seeds.", "tpl": "photo", "img": "r269-legumes", "caption": "Dried pulses", "sub": "Beans, split peas, chickpeas and lentils"},
+{"title": "A daily target", "say": "In the United Kingdom, the advice for adults is about thirty grams of fibre a day.", "tpl": "number", "value": 30, "label": "grams a day for adults", "sub": "UK public health advice", "suffix": " g"},
+{"title": "Build up slowly", "say": "Add fibre gradually and drink enough fluid. A sudden jump can cause gas and bloating.", "tpl": "card", "big": "Go gradually", "body": "More fibre, enough fluid. Ask a clinician about gut conditions."}
+]};
