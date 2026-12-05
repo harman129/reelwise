@@ -407,3 +407,15 @@ Object.assign(PICS,{"r164-pump": {"ar": 1.3155, "credit": "S.J. de Waard · CC B
 
 /* photos for r165 */
 Object.assign(PICS,{"r165-strips": {"ar": 1.4004, "credit": "Photo by Tim McCabe, USDA Natural Resources Conservation Service. · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:NRCSIA99084_-_Iowa_(2869)(NRCS_Photo_Gallery).jpg"}});
+
+/* photos for r166 */
+Object.assign(PICS,{"r166-coaster": {"ar": 1.3333, "credit": "Jeremy Thompson · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mamba_cresting_lift_hill_(2015).jpg"}});
+
+/* photos for r167 */
+Object.assign(PICS,{"r167-platform": {"ar": 1.5054, "credit": "© Ra Boe / Wikipedia · CC BY-SA 3.0 de · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Hannover-Messe_2012_by-RaBoe_233.jpg"}});
+
+/* photos for r168 */
+Object.assign(PICS,{"r168-pot": {"ar": 0.8538, "credit": "Iainf · CC BY 2.5 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Potentiometer.jpg"}});
+
+/* photos for r169 */
+Object.assign(PICS,{"r169-head": {"ar": 1.3333, "credit": "Stahlkocher · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:DOHC-Zylinderkopf-Schnitt.jpg"}});

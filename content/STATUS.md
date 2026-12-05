@@ -144,8 +144,13 @@ Queue line N is reel r(N-1).
 - r163 done: A|elecf|Power in watts: 6 scenes, bm_george, graph theme, 1 picture (CC0), added quiz elecf-5; check_reel + overlap check passed; audio not listened to.
 - r164 done: A|hyd|Hydraulic pumps: 6 scenes, af_heart, tin theme, 1 picture (CC BY 2.5), added quiz hyd-5; check_reel + overlap check passed; audio not listened to.
 - r165 done: B|agri|Crop rotation: 6 scenes, bf_emma, nature theme, 1 picture (public domain), added quiz agri-4; check_reel + overlap check passed; audio not listened to.
+- r166 done: B|phys|Energy conservation: 6 scenes, am_michael, chalk theme, 1 picture (CC BY 2.0), added quiz phys-3; check_reel + overlap check passed; audio not listened to.
+- r167 done: B|car|Platform sharing: 6 scenes, af_bella, transit theme, 1 picture (CC BY-SA 3.0 DE), added quiz car-4; check_reel + overlap check passed; audio not listened to.
+- r168 done: A|emath|Voltage divider math: 6 scenes, bm_george, neon theme, 1 picture (CC BY 2.5), added quiz emath-4; check_reel + overlap check passed; audio not listened to.
+- r169 done: A|eng|Camshaft and valves: 6 scenes, af_heart, blue theme, 1 picture (CC BY-SA 3.0), added quiz eng-6; check_reel + overlap check passed; audio not listened to.
+- r170 done: B|psych|Motivation: 6 scenes, am_michael, collage theme, 0 pictures, added quiz psych-4; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 167 (r166).
+Next: queue line 172 (r171).
 
 ## Skipped
 (none yet)

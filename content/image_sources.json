@@ -3000,5 +3000,53 @@
   "key": "r165",
   "name": "r165-strips",
   "file": "img/r165-strips.jpg"
+ },
+ {
+  "title": "File:Mamba cresting lift hill (2015).jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "Jeremy Thompson",
+  "page": "https://commons.wikimedia.org/wiki/File:Mamba_cresting_lift_hill_(2015).jpg",
+  "key": "r166",
+  "name": "r166-coaster",
+  "file": "img/r166-coaster.jpg"
+ },
+ {
+  "title": "File:Hannover-Messe 2012 by-RaBoe 233.jpg",
+  "w": 1111,
+  "h": 738,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0 de",
+  "artist": "Ra Boe / Wikipedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Hannover-Messe_2012_by-RaBoe_233.jpg",
+  "key": "r167",
+  "name": "r167-platform",
+  "file": "img/r167-platform.jpg"
+ },
+ {
+  "title": "File:Potentiometer.jpg",
+  "w": 888,
+  "h": 1040,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.5",
+  "artist": "Iainf",
+  "page": "https://commons.wikimedia.org/wiki/File:Potentiometer.jpg",
+  "key": "r168",
+  "name": "r168-pot",
+  "file": "img/r168-pot.jpg"
+ },
+ {
+  "title": "File:DOHC-Zylinderkopf-Schnitt.jpg",
+  "w": 596,
+  "h": 447,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Stahlkocher",
+  "page": "https://commons.wikimedia.org/wiki/File:DOHC-Zylinderkopf-Schnitt.jpg",
+  "key": "r169",
+  "name": "r169-head",
+  "file": "img/r169-head.jpg"
  }
 ]
