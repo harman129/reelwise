@@ -94,7 +94,12 @@ Queue line N is reel r(N-1).
 - r113 done: B|chain|Hashes explained: 6 scenes, bf_emma, cipher theme, no pictures, SHA-256 examples computed locally, added quiz chain-2.
 - r114 done: B|mgmt|Delegation: 6 scenes, af_heart, chart theme, no pictures, added quiz mgmt-2.
 - r115 done: A|eng|Diesel vs petrol: 6 scenes, bm_george, neon theme, 1 picture (CC BY-SA 2.0), compression ratios given as rough ranges, added quiz eng-3.
-Next: queue line 117 (r116).
+- r116 done: B|agri|Fertiliser: 6 scenes, af_bella, nature theme, 1 picture (CC BY-SA 4.0), no drawing code, added quiz agri-3.
+- r117 done: A|pinv|Punjabi inventors overview: 6 scenes, am_michael, collage theme, 1 picture (public domain); four people only, no portraits for the others, added quiz pinv-3.
+- r118 done: A|ai|Training and loss: 6 scenes, bf_emma, night theme, no pictures; loss curves labelled as typical shapes, not data, added quiz ai-3.
+- r119 done: A|eng|Crankshaft and pistons: 6 scenes, af_heart, blue theme, 1 picture (CC BY-SA 4.0), schematic slider-crank diagrams, added quiz eng-5.
+- r120 done: A|ww1|Barbed wire and wire cutters: 6 scenes, bm_george, news theme, 1 picture (public domain, cropped from archive card), added quiz ww1-3.
+Next: queue line 122 (r121).
 
 ## Skipped
 (none yet)

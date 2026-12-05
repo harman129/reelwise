@@ -2460,5 +2460,53 @@
   "key": "r115",
   "name": "r115-cutaway",
   "file": "img/r115-cutaway.jpg"
+ },
+ {
+  "title": "File:Clover root nodules.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Bwiltz",
+  "page": "https://commons.wikimedia.org/wiki/File:Clover_root_nodules.jpg",
+  "key": "r116",
+  "name": "r116-nodules",
+  "file": "img/r116-nodules.jpg"
+ },
+ {
+  "title": "File:Har Gobind Khorana.jpg",
+  "w": 400,
+  "h": 563,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Har_Gobind_Khorana.jpg",
+  "key": "r117",
+  "name": "r117-khorana",
+  "file": "img/r117-khorana.jpg"
+ },
+ {
+  "title": "File:Crankshaft of an engine.jpg",
+  "w": 1280,
+  "h": 948,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Seedlesslime",
+  "page": "https://commons.wikimedia.org/wiki/File:Crankshaft_of_an_engine.jpg",
+  "key": "r119",
+  "name": "r119-crank",
+  "file": "img/r119-crank.jpg"
+ },
+ {
+  "title": "File:Drills - Trench Warfare - Barbed wire entanglement woven by U.S. Marines in most modern fashion - NARA - 31476865.jpg",
+  "w": 1280,
+  "h": 862,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown authorUnknown author or not provided",
+  "page": "https://commons.wikimedia.org/wiki/File:Drills_-_Trench_Warfare_-_Barbed_wire_entanglement_woven_by_U.S._Marines_in_most_modern_fashion_-_NARA_-_31476865.jpg",
+  "key": "r120",
+  "name": "r120-wire",
+  "file": "img/r120-wire.jpg"
  }
 ]

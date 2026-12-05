@@ -281,3 +281,15 @@ Object.assign(PICS,{"r112-jacks": {"ar": 0.6406, "credit": "SwarmCheng · CC BY-
 
 /* photos for r115 */
 Object.assign(PICS,{"r115-cutaway": {"ar": 0.7499, "credit": "Powhusku · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Cummins_Turbo_Diesel_cutaway.jpg"}});
+
+/* photos for r116 */
+Object.assign(PICS,{"r116-nodules": {"ar": 0.7499, "credit": "Bwiltz · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Clover_root_nodules.jpg"}});
+
+/* photos for r117 */
+Object.assign(PICS,{"r117-khorana": {"ar": 0.7105, "credit": "Unknown authorUnknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Har_Gobind_Khorana.jpg"}});
+
+/* photos for r119 */
+Object.assign(PICS,{"r119-crank": {"ar": 1.3502, "credit": "Seedlesslime · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Crankshaft_of_an_engine.jpg"}});
+
+/* photos for r120 */
+Object.assign(PICS,{"r120-wire": {"ar": 1.4849, "credit": "Unknown authorUnknown author or not provided · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Drills_-_Trench_Warfare_-_Barbed_wire_entanglement_woven_by_U.S._Marines_in_most_modern_fashion_-_NARA_-_31476865.jpg"}});
