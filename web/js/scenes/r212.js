@@ -1,0 +1,9 @@
+/* ===== r212 · whist Classical Greece — templates only (parch) ===== */
+MOTIONS.r212={topic:'whist',quiz:'whist-5',voice:'bf_emma',theme:'parch',audio:'r212',dur:[7.18, 7.75, 7.75, 7.11, 7.92, 8.47],scenes:[
+{"title": "Many city states", "say": "Classical Greece was not one country. It was many city states, such as Athens and Sparta, which sometimes allied and often fought.", "tpl": "card", "big": "The polis", "body": "Each city ran its own affairs"},
+{"title": "Citizens meet", "say": "In Athens, citizens could speak and vote in an assembly. It often met on a hill called the Pnyx. This stone platform is where speakers stood.", "tpl": "photo", "img": "r212-pnyx", "caption": "Speakers' platform, Pnyx", "sub": "Athens"},
+{"title": "Who had a say", "say": "This democracy was direct, but narrow. Only adult male citizens could vote. Women, enslaved people and resident foreigners could not.", "tpl": "table", "cols": ["Group", "Vote?"], "rows": [["Adult male citizens", "Yes"], ["Women", "No"], ["Enslaved people", "No"], ["Resident foreigners", "No"]], "caption": "Classical Athens"},
+{"title": "War with Persia", "say": "Early in the fifth century B C E, Greek states resisted Persian invasions, with famous victories at Marathon and Salamis.", "tpl": "timeline", "events": [["490 BCE", "Marathon"], ["480 BCE", "Salamis"], ["431 BCE", "Peloponnesian War begins"], ["404 BCE", "Athens surrenders"]], "caption": "A turbulent century"},
+{"title": "Building high", "say": "Athens then built the Parthenon, a temple to the goddess Athena, on the Acropolis. Work began in four hundred and forty-seven B C E.", "tpl": "photo", "img": "r212-parthenon", "caption": "The Parthenon", "sub": "Temple of Athena"},
+{"title": "Rivals collide", "say": "Later, Athens and Sparta fought the long Peloponnesian War. Athens lost. Yet its drama, philosophy and history writing are still read today.", "tpl": "card", "big": "Power faded", "body": "Many ideas lasted"}
+]};

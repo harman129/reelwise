@@ -1,0 +1,9 @@
+/* ===== r215 · agri Irrigation — templates only (collage) ===== */
+MOTIONS.r215={topic:'agri',quiz:'agri-5',voice:'af_heart',theme:'collage',audio:'r215',dur:[5.38, 10.32, 8.21, 8.09, 7.83, 8.43],scenes:[
+{"title": "Adding water", "say": "Irrigation means supplying water to crops when rain is too little or comes at the wrong time.", "tpl": "card", "big": "Water on purpose", "body": "To fill the gap rain leaves"},
+{"title": "Let it flow", "say": "The oldest approach is surface irrigation. Water runs by gravity across a field or along furrows. It is simple, but some can drain away or soak too deep.", "tpl": "card", "big": "Surface irrigation", "body": "Gravity does the moving"},
+{"title": "Circles from above", "say": "Sprinklers throw water like rain. In a centre pivot system, a long pipe on wheels swings around one point, so it waters a circle.", "tpl": "photo", "img": "r215-pivot", "caption": "Centre pivot fields", "sub": "Seen from the air"},
+{"title": "Drop by drop", "say": "Drip irrigation uses tubes to release water slowly near the roots. This can cut losses, though the emitters can clog and need care.", "tpl": "photo", "img": "r215-drip", "caption": "Drip lines being laid out", "sub": "Water goes close to plants"},
+{"title": "Choose for the farm", "say": "No method is best everywhere. Soil, crop, slope, water supply and budget all matter, and so does how well the system is run.", "tpl": "table", "cols": ["Method", "Watch for"], "rows": [["Surface", "Runoff, uneven soaking"], ["Sprinkler", "Wind and evaporation"], ["Drip", "Clogged emitters"]], "caption": "Common concerns"},
+{"title": "Too much hurts", "say": "Extra water can leave roots short of air. Poor drainage can also let salts build up in the soil. So check soil moisture before adding more.", "tpl": "card", "big": "Check, then water", "body": "Drainage matters too"}
+]};

@@ -515,3 +515,12 @@ Object.assign(PICS,{"r208-esc": {"ar": 1.3333, "credit": "1sfoerster · CC BY-SA
 
 /* photos for r210 */
 Object.assign(PICS,{"r210-ripples": {"ar": 1.5006, "credit": "Txllxt TxllxT · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Texel_-_Nature_reserve_De_Hors_-_Sand_ripples_-_Patterns_in_Nature_01.jpg"}, "r210-romanesco": {"ar": 1.5006, "credit": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Romanesco_--_2021_--_5768.jpg"}});
+
+/* photos for r212 */
+Object.assign(PICS,{"r212-parthenon": {"ar": 1.3333, "credit": "User:Mountain · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Parthenon_from_west.jpg"}, "r212-pnyx": {"ar": 1.3333, "credit": "Tomisti · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Pnyx_Bema_1.jpg"}});
+
+/* photos for r213 */
+Object.assign(PICS,{"r213-lions": {"ar": 0.7499, "credit": "lisa bat · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Lion_capital_of_Ashoka,_Sarnath.jpg"}, "r213-sanchi": {"ar": 1.5006, "credit": "Bernard Gagnon · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Stupa_1,_Sanchi_02.jpg"}, "r213-pillar": {"ar": 0.7424, "credit": "Photograph taken by Mark A. Wilson (Department of Geology, The College of Wooster). · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Iron_Pillar,_Delhi,_May_2008.jpg"}});
+
+/* photos for r215 */
+Object.assign(PICS,{"r215-drip": {"ar": 1.3333, "credit": "abhiriksh · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Drip_irrigation_work_in_a_farm_1.jpg"}, "r215-pivot": {"ar": 1.3333, "credit": "Workman · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_center_pivot_irrigation.jpg"}});

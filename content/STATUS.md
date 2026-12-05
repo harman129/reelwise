@@ -189,8 +189,13 @@ Queue line N is reel r(N-1).
 - r208 done: A|drone|ESCs: 6 scenes, bf_emma, neon theme, 1 picture (CC BY-SA 3.0), added quiz drone-5; check_reel + overlap check passed; audio not listened to.
 - r209 done: B|mgmt|Feedback: 6 scenes, bm_george, news theme, no pictures, examples labelled made-up, added quiz mgmt-3; check_reel + overlap check passed; audio not listened to.
 - r210 done: R|pattern|Pattern breather 6: 6 scenes, af_heart, nature theme, 2 pictures (CC BY-SA 4.0), added quiz natp-6; check_reel + overlap check passed; audio not listened to.
+- r211 done: B|math|Percentages: 6 scenes, am_michael, chalk theme, no pictures, examples are worked arithmetic, added quiz math-5; check_reel + overlap check passed; audio not listened to.
+- r212 done: B|whist|Classical Greece: 6 scenes, bf_emma, parch theme, 2 pictures (public domain, CC BY-SA 4.0), added quiz whist-5; check_reel + overlap check passed; audio not listened to.
+- r213 done: A|punjab|Mauryan and Gupta influence: 6 scenes, bm_george, mosaic theme, 3 pictures (CC BY 2.0, CC BY-SA 3.0, public domain), dates labelled approximate, added quiz punjab-6; check_reel + overlap check passed; audio not listened to.
+- r214 done: B|car|Suppliers tiers: 6 scenes, af_bella, transit theme, no pictures, seat example labelled illustrative, added quiz car-5; check_reel + overlap check passed; audio not listened to.
+- r215 done: B|agri|Irrigation: 6 scenes, af_heart, collage theme, 2 pictures (CC BY-SA 3.0), added quiz agri-5; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 212 (r211).
+Next: queue line 217 (r216).
 
 ## Skipped
 (none yet)

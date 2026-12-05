@@ -281,7 +281,12 @@ const RAW=[
 ["mech", "How far does a single-start screw advance in one turn?", "One pitch.", "The pitch is the thread spacing.", "Friction can stop it unwinding.", "What simple machine is a screw thread wrapped from?", ["A ramp", "A pulley", "A lever"]],
 ["drone", "What does an ESC do for a brushless motor?", "Switches battery power to its three wires in sequence.", "It follows the flight controller.", "Remove propellers for bench tests.", "What should you remove before bench testing?", ["The propellers", "The motor wires' insulation", "The ESC's ratings label"]],
 ["mgmt", "What are the three parts of SBI feedback?", "Situation, behaviour, impact.", "Describe actions, not character.", "Then listen.", "Which is an observation rather than a label?", ["The report had two old figures", "You are careless", "You never try"]],
-["natp", "What is self-similarity?", "Parts that resemble the whole.", "Romanesco shows it.", "Wind ripples are another natural pattern.", "How do wind ripple crests usually lie?", ["Across the wind", "Along the wind", "In perfect circles"]]
+["natp", "What is self-similarity?", "Parts that resemble the whole.", "Romanesco shows it.", "Wind ripples are another natural pattern.", "How do wind ripple crests usually lie?", ["Across the wind", "Along the wind", "In perfect circles"]],
+["math", "What is 15% of 80?", "12.", "10% is 8, and 5% is 4.", "8% of 50 equals 50% of 8.", "100 rises 20%, then falls 20%. What is left?", ["96", "100", "104"]],
+["whist", "Who could vote in classical Athens?", "Adult male citizens.", "Democracy, but narrow.", "The assembly often met on the Pnyx.", "Which city state defeated Athens in the Peloponnesian War?", ["Sparta", "Rome", "Persepolis"]],
+["punjab", "How did the Guptas' hold on Punjab compare with the Mauryas'?", "It was looser.", "Frontier peoples paid tribute.", "Taxila was a Mauryan provincial centre.", "Which ruler had edicts carved on rocks and pillars?", ["Ashoka", "Porus", "Babur"]],
+["car", "What makes a firm a Tier 1 supplier?", "It sells directly to the carmaker.", "Tiers describe position.", "A deep shortage can stop the line.", "Who does a Tier 2 supplier usually sell to?", ["A Tier 1 supplier", "The car buyer", "A dealership"]],
+["agri", "Where does drip irrigation put water?", "Slowly, near the roots.", "Emitters can clog.", "Too much water can starve roots of air.", "What shape does a centre pivot water?", ["A circle", "A triangle", "A zigzag"]]
 ];
 const cnt={};
 const REELS=RAW.map(x=>{cnt[x[0]]=(cnt[x[0]]||0)+1;const r={id:x[0]+'-'+cnt[x[0]],t:x[0],h:x[1],b:x[2],k:x[3],d:x[4],q:x[5],o:x[6]};r.exp=Math.max(6,(r.h+' '+r.b+' '+r.k).split(/\s+/).length/3.3);return r});
