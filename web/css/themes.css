@@ -141,3 +141,16 @@
 .motion[data-theme=transit] .mrow button[data-m=pp]{background:var(--ink);color:#f3f0e8}
 .motion[data-theme=transit] .segs i{background:rgba(0,0,0,.15)}.motion[data-theme=transit] .segs i.done{background:var(--ink)}
 .motion[data-theme=transit] .play{background:rgba(255,255,255,.25)}
+
+/* woodblock — off-white paper, black key lines, vertical red title cartouche (r027); canvas keeps its own colours */
+.motion[data-theme=woodblock]{--ink:#17130f;--glass:rgba(23,19,15,.07);--line:rgba(23,19,15,.5);--mut:#5d5348;--acc:#cc4129;color:#17130f}
+.motion[data-theme=woodblock] .bgx{background:#f6f0e1!important}
+.motion[data-theme=woodblock] .mpic img{border:3px solid #17130f;box-shadow:5px 5px 0 #2b4a7e}
+.motion[data-theme=woodblock] .mpic figcaption{background:rgba(255,250,240,.92);color:#17130f}
+.motion[data-theme=woodblock] .mhead h2{writing-mode:vertical-rl;align-self:flex-start;font-family:"Libre Baskerville",Georgia,serif;font-size:15px;line-height:1.2;color:#fff8ea;background:#cc4129;border:2px solid #17130f;box-shadow:3px 3px 0 #17130f;padding:10px 5px;margin:0;text-shadow:none}
+.motion[data-theme=woodblock] .chip{background:transparent;color:#17130f}
+.motion[data-theme=woodblock] .hint,.motion[data-theme=woodblock] .play p{color:#17130f}
+.motion[data-theme=woodblock] .mrow button{color:var(--ink)}
+.motion[data-theme=woodblock] .mrow button[data-m=pp]{background:var(--ink);color:#f6f0e1}
+.motion[data-theme=woodblock] .segs i{background:rgba(0,0,0,.15)}.motion[data-theme=woodblock] .segs i.done{background:var(--ink)}
+.motion[data-theme=woodblock] .play{background:rgba(255,255,255,.25)}

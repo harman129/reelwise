@@ -1115,5 +1115,65 @@
   "key": "r026",
   "name": "r026-class",
   "file": "img/r026-class.jpg"
+ },
+ {
+  "title": "File:Jap saw Katabi P2100028.JPG",
+  "w": 1280,
+  "h": 958,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.5",
+  "artist": "Joachim Müllerchen",
+  "page": "https://commons.wikimedia.org/wiki/File:Jap_saw_Katabi_P2100028.JPG",
+  "key": "r027",
+  "name": "r027-saw",
+  "file": "img/r027-saw.jpg"
+ },
+ {
+  "title": "File:Jap saw Zahnung P2100042b.jpg",
+  "w": 861,
+  "h": 412,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.5",
+  "artist": "Joachim Müllerchen",
+  "page": "https://commons.wikimedia.org/wiki/File:Jap_saw_Zahnung_P2100042b.jpg",
+  "key": "r027",
+  "name": "r027-teeth",
+  "file": "img/r027-teeth.jpg"
+ },
+ {
+  "title": "File:Japanese Saw Ryoba.jpeg",
+  "w": 1280,
+  "h": 286,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Simon A. Eugster",
+  "page": "https://commons.wikimedia.org/wiki/File:Japanese_Saw_Ryoba.jpeg",
+  "key": "r027",
+  "name": "r027-ryoba",
+  "file": "img/r027-ryoba.jpg"
+ },
+ {
+  "title": "File:Jap saw Dozuki P2100025a.jpg",
+  "w": 1280,
+  "h": 480,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.5",
+  "artist": "Joachim Müllerchen",
+  "page": "https://commons.wikimedia.org/wiki/File:Jap_saw_Dozuki_P2100025a.jpg",
+  "key": "r027",
+  "name": "r027-dozuki",
+  "file": "img/r027-dozuki.jpg"
+ },
+ {
+  "title": "File:Sawyers by Hokusai.jpg",
+  "w": 720,
+  "h": 472,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "after Hokusai, Katsushika (Japanese, 1760-1849)",
+  "page": "https://commons.wikimedia.org/wiki/File:Sawyers_by_Hokusai.jpg",
+  "key": "r027",
+  "name": "r027-hokusai",
+  "file": "img/r027-hokusai.jpg"
  }
 ]
