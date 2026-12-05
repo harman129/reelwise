@@ -347,3 +347,15 @@ Object.assign(PICS,{"r139-fuse": {"ar": 1.3333, "credit": "TheresNothingOutThere
 
 /* photos for r140 */
 Object.assign(PICS,{"r140-kit": {"ar": 1.5006, "credit": "oomlout · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Soldering_iron_and_accessories.jpg"}});
+
+/* photos for r141 */
+Object.assign(PICS,{"r141-comb": {"ar": 1.3142, "credit": "Matthew T Rader · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Western_honey_bee_on_a_honeycomb.jpg"}});
+
+/* photos for r142 */
+Object.assign(PICS,{"r142-thali": {"ar": 0.8822, "credit": "Sannidhishetty · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Indian_Vegetarian_Thali.jpg"}});
+
+/* photos for r143 */
+Object.assign(PICS,{"r143-squat": {"ar": 0.7499, "credit": "RickyBennison · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Barbell_pad_back_squat.jpg"}});
+
+/* photos for r145 */
+Object.assign(PICS,{"r145-halite": {"ar": 1.5006, "credit": "Virtual Museums of Małopolska - Wirtualne Muzea Małopolski · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Halite_crystals.jpeg"}, "r145-lattice": {"ar": 1.0064, "credit": "Benjah-bmm27 · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sodium-chloride-unit-cell-3D-ionic.png"}});

@@ -1,0 +1,9 @@
+/* ===== r145 · A|chem|Ionic bonds — templates only (graph) ===== */
+MOTIONS.r145={topic:'chem',quiz:'chem-4',voice:'am_michael',theme:'graph',audio:'r145',dur:[6.15, 6.48, 7.9, 5.4, 6.77, 7.49],scenes:[
+{"title": "Salt on a large scale", "say": "These cubes are halite, which is natural rock salt. They are held together by ionic bonds.", "tpl": "photo", "img": "r145-halite", "caption": "Halite crystals"},
+{"title": "Two eager atoms", "say": "Sodium has one electron in its outer shell. Chlorine has seven, one short of a full set of eight.", "tpl": "table", "cols": ["Atom", "Shells", "Outer"], "rows": [["Sodium", "2, 8, 1", "1"], ["Chlorine", "2, 8, 7", "7"]], "caption": "Electrons by shell"},
+{"title": "An electron moves", "say": "Sodium gives its outer electron to chlorine. Sodium becomes positive, and chlorine becomes negative chloride.", "tpl": "diagram", "shapes": [{"circle": [22, 40, 16], "label": "Na becomes Na+", "fill": true}, {"circle": [78, 40, 19], "label": "Cl becomes Cl−", "fill": true, "col": "acc"}, {"arrow": [40, 40, 56, 40], "col": "acc"}, {"text": [48, 26, "1 electron"], "size": 14, "maxW": 22}], "caption": "Electron transfer", "note": "Schematic, not to scale"},
+{"title": "Opposites attract", "say": "An ionic bond is the electric attraction between oppositely charged ions.", "tpl": "card", "big": "+ and −", "body": "The pull acts in every direction"},
+{"title": "A repeating lattice", "say": "In table salt the ions stack in a repeating pattern. Each one has six neighbours of the opposite charge.", "tpl": "photo", "img": "r145-lattice", "caption": "Model: Na+ purple, Cl− green"},
+{"title": "What it explains", "say": "The strong pull gives a high melting point. Solid salt does not conduct, but melted or dissolved salt does.", "tpl": "table", "cols": ["Salt", "Conducts?"], "rows": [["Solid", "No: ions held"], ["Melted", "Yes: ions move"], ["In water", "Yes: ions move"]], "caption": "Melts at about 801 °C"}
+]};

@@ -2748,5 +2748,65 @@
   "key": "r140",
   "name": "r140-kit",
   "file": "img/r140-kit.jpg"
+ },
+ {
+  "title": "File:Western honey bee on a honeycomb.jpg",
+  "w": 1280,
+  "h": 974,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Matthew T Rader",
+  "page": "https://commons.wikimedia.org/wiki/File:Western_honey_bee_on_a_honeycomb.jpg",
+  "key": "r141",
+  "name": "r141-comb",
+  "file": "img/r141-comb.jpg"
+ },
+ {
+  "title": "File:Indian Vegetarian Thali.jpg",
+  "w": 1280,
+  "h": 1451,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Sannidhishetty",
+  "page": "https://commons.wikimedia.org/wiki/File:Indian_Vegetarian_Thali.jpg",
+  "key": "r142",
+  "name": "r142-thali",
+  "file": "img/r142-thali.jpg"
+ },
+ {
+  "title": "File:Barbell pad back squat.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "RickyBennison",
+  "page": "https://commons.wikimedia.org/wiki/File:Barbell_pad_back_squat.jpg",
+  "key": "r143",
+  "name": "r143-squat",
+  "file": "img/r143-squat.jpg"
+ },
+ {
+  "title": "File:Halite crystals.jpeg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Virtual Museums of Małopolska - Wirtualne Muzea Małopolski",
+  "page": "https://commons.wikimedia.org/wiki/File:Halite_crystals.jpeg",
+  "key": "r145",
+  "name": "r145-halite",
+  "file": "img/r145-halite.jpg"
+ },
+ {
+  "title": "File:Sodium-chloride-unit-cell-3D-ionic.png",
+  "w": 1100,
+  "h": 1093,
+  "mime": "image/png",
+  "lic": "Public domain",
+  "artist": "Benjah-bmm27",
+  "page": "https://commons.wikimedia.org/wiki/File:Sodium-chloride-unit-cell-3D-ionic.png",
+  "key": "r145",
+  "name": "r145-lattice",
+  "file": "img/r145-lattice.jpg"
  }
 ]

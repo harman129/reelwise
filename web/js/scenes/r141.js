@@ -1,0 +1,9 @@
+/* ===== r141 · C|wild|Honey never spoils — templates only (wood) ===== */
+MOTIONS.r141={topic:'wild',quiz:'wild-3',voice:'af_heart',theme:'wood',audio:'r141',dur:[5.98, 6.91, 6.27, 6.87, 5.57, 6.0],scenes:[
+{"title": "Food that keeps", "say": "Sealed and stored well, honey can stay safe to eat for years on end. Why do microbes struggle in it?", "tpl": "photo", "img": "r141-comb", "caption": "A honey bee on honeycomb"},
+{"title": "Drying the nectar", "say": "Nectar is mostly water. Bees pass it around, add enzymes, and fan it until much of the water is gone.", "tpl": "steps", "steps": [["Collect", "Watery nectar"], ["Add enzymes", "Sugars are changed"], ["Fan", "Water evaporates"], ["Cap", "Sealed with wax"]], "caption": "From nectar to honey"},
+{"title": "Too little free water", "say": "Honey is very rich in sugar and low in water. It pulls water out of microbes, so they cannot grow.", "tpl": "card", "big": "Sugar traps water", "body": "Microbes dry out instead of multiplying"},
+{"title": "Acid and more", "say": "Honey is also acidic. One bee enzyme can make hydrogen peroxide, especially when honey is diluted.", "tpl": "card", "big": "Acidic", "body": "A second barrier to many microbes", "note": "Low water does most of the work"},
+{"title": "What can go wrong", "say": "Crystals are normal, not spoilage. But if honey takes in water, yeasts can start to ferment it.", "tpl": "table", "cols": ["You see", "Meaning"], "rows": [["Crystals", "Normal"], ["Cloudy and solid", "Often crystals"], ["Froth, sour smell", "Fermenting"]], "caption": "Keep the lid tight"},
+{"title": "One real warning", "say": "Never give honey to a baby under one year old. It can carry spores that cause infant botulism.", "tpl": "card", "big": "Under 1: no honey", "body": "Spores can survive in honey"}
+]};

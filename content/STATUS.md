@@ -119,7 +119,12 @@ Queue line N is reel r(N-1).
 - r138 done: A|ww1|Haber-Bosch at war: 6 scenes, bf_emma, news theme, 1 picture (CC BY-SA 4.0, not viewed), added quiz ww1-3.
 - r139 done: A|ocirc|Blown fuse as open circuit: 6 scenes, af_bella, chalk theme, 1 picture (CC BY 4.0), added quiz ocirc-3.
 - r140 done: A|pelec|Soldering well: 6 scenes, am_michael, nature theme, 1 picture (CC BY-SA 2.0), added quiz pelec-3.
-Next: queue line 142 (r141).
+- r141 done: C|wild|Honey never spoils: 6 scenes, af_heart, wood theme, 1 picture(s) (CC BY-SA 4.0), added quiz wild-3; check_reel + overlap check passed; audio not listened to.
+- r142 done: C|nutr|Macros: 6 scenes, bm_george, light theme, 1 picture(s) (CC BY-SA 4.0), added quiz nutr-2; check_reel + overlap check passed; audio not listened to.
+- r143 done: C|lift|Muscle growth: 6 scenes, af_bella, transit theme, 1 picture(s) (CC0), added quiz lift-2; check_reel + overlap check passed; audio not listened to.
+- r144 done: B|mgmt|One-on-ones: 6 scenes, bf_emma, blue theme, 0 picture(s), added quiz mgmt-3; check_reel + overlap check passed; audio not listened to.
+- r145 done: A|chem|Ionic bonds: 6 scenes, am_michael, graph theme, 2 picture(s) (public domain), added quiz chem-4; check_reel + overlap check passed; audio not listened to.
+Next: queue line 147 (r146).
 
 ## Skipped
 (none yet)

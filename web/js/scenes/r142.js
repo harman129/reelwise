@@ -1,0 +1,9 @@
+/* ===== r142 · C|nutr|Macros — templates only (light) ===== */
+MOTIONS.r142={topic:'nutr',quiz:'nutr-2',voice:'bm_george',theme:'light',audio:'r142',dur:[6.36, 8.4, 6.55, 8.28, 6.15, 6.43],scenes:[
+{"title": "The big three", "say": "Macronutrients are the nutrients you need in large amounts: protein, carbohydrate and fat.", "tpl": "photo", "img": "r142-thali", "caption": "One meal usually mixes all three"},
+{"title": "What each does", "say": "Protein builds and repairs tissue. Carbohydrate is a main fuel. Fat stores energy and helps absorb some vitamins.", "tpl": "table", "cols": ["Macro", "Main job", "Found in"], "rows": [["Protein", "Build, repair", "Lentils, eggs"], ["Carbs", "Fuel", "Rice, bread"], ["Fat", "Store, absorb", "Oils, nuts"]], "caption": "Most foods contain a mix"},
+{"title": "Energy per gram", "say": "A gram of protein or carbohydrate gives about four calories. A gram of fat gives about nine.", "tpl": "bars", "items": [["Protein", 4, "4 kcal"], ["Carbohydrate", 4, "4 kcal"], ["Fat", 9, "9 kcal"]], "caption": "Approximate energy per gram"},
+{"title": "Work one out", "say": "Take ten grams of protein, twenty of carbohydrate and five of fat. That adds up to one hundred and sixty five calories.", "tpl": "steps", "steps": [["Protein", "10 g × 4 = 40 kcal"], ["Carbs", "20 g × 4 = 80 kcal"], ["Fat", "5 g × 9 = 45 kcal"], ["Total", "165 kcal"]], "caption": "An example, not a target"},
+{"title": "Quality counts too", "say": "The numbers are not the whole story. Fibre, vitamins and minerals depend on which foods you choose.", "tpl": "card", "big": "Not just totals", "body": "Whole foods bring fibre and micronutrients"},
+{"title": "No single split", "say": "The right mix varies with age, activity and health. A dietitian can help with medical needs.", "tpl": "card", "big": "It depends", "body": "Needs differ from person to person"}
+]};
