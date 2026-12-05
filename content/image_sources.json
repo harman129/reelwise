@@ -3780,5 +3780,41 @@
   "key": "r239",
   "name": "r239-pylon",
   "file": "img/r239-pylon.jpg"
+ },
+ {
+  "title": "File:Badshahi mosque of Lahore, Pakistan.jpg",
+  "w": 1280,
+  "h": 847,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Zapata1000",
+  "page": "https://commons.wikimedia.org/wiki/File:Badshahi_mosque_of_Lahore,_Pakistan.jpg",
+  "key": "r242",
+  "name": "r242-mosque",
+  "file": "img/r242-mosque.jpg"
+ },
+ {
+  "title": "File:HomeEarthRodAustralia1.jpg",
+  "w": 1280,
+  "h": 1401,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "",
+  "page": "https://commons.wikimedia.org/wiki/File:HomeEarthRodAustralia1.jpg",
+  "key": "r243",
+  "name": "r243-rod",
+  "file": "img/r243-rod.jpg"
+ },
+ {
+  "title": "File:Nau Nihal Singh Haveli 2.JPG",
+  "w": 1280,
+  "h": 842,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Muh.Ashar",
+  "page": "https://commons.wikimedia.org/wiki/File:Nau_Nihal_Singh_Haveli_2.JPG",
+  "key": "r245",
+  "name": "r245-haveli",
+  "file": "img/r245-haveli.jpg"
  }
 ]

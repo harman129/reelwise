@@ -219,6 +219,11 @@ Queue line N is reel r(N-1).
 - r238 done: B|chain|Proof of work: 6 scenes, af_heart, cipher theme, no pictures, quiz chain-4; check_reel + overlap check passed (1 fix: card repeated the title); audio not listened to.
 - r239 done: A|elecf|Why 3 phase: 6 scenes, af_bella, radar theme, 1 picture (CC BY 2.0), quiz elecf-7; check_reel + overlap check passed; audio not listened to.
 - r240 done: B|pol|Separation of powers: 6 scenes, bf_emma, parch theme, no pictures, quiz pol-5; check_reel + overlap check passed; audio not listened to.
+- r241 done: B|space|Seasons: 6 scenes, am_michael, night theme, no pictures, quiz space-3; overlaps topic of an earlier hand-drawn seasons video; check_reel + overlap check passed; audio not listened to.
+- r242 done: A|punjab|Mughal Punjab: 6 scenes, bm_george, tile theme, 1 picture (CC BY-SA 4.0), quiz punjab-6; check_reel + overlap check passed; audio not listened to.
+- r243 done: A|electr|Grounding and bonding: 6 scenes, af_bella, chalk theme, 1 picture (CC BY-SA 3.0, no author listed), quiz electr-6; check_reel + overlap check passed; audio not listened to.
+- r244 done: A|ww1|Sound ranging to find guns: 6 scenes, af_heart, ink theme, no pictures, quiz ww1-6; check_reel + overlap check passed; audio not listened to.
+- r245 done: A|sikh|Havelis and Sikh architecture: 6 scenes, bf_emma, wood theme, 1 picture (CC BY-SA 4.0), quiz sikh-6; check_reel + overlap check passed; audio not listened to.
 
 Next: queue line 242 (r241).
 

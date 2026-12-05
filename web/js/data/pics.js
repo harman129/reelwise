@@ -575,3 +575,12 @@ Object.assign(PICS,{"r237-merlin": {"ar": 1.6688, "credit": "Nimbus227 · CC0 ·
 
 /* photos for r239 */
 Object.assign(PICS,{"r239-pylon": {"ar": 0.7499, "credit": "Luc.T · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Single-circuit_pylon_70_kV_Opwijk_BE_2016.jpg"}});
+
+/* photos for r242 */
+Object.assign(PICS,{"r242-mosque": {"ar": 1.5112, "credit": "Zapata1000 · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Badshahi_mosque_of_Lahore,_Pakistan.jpg"}});
+
+/* photos for r243 */
+Object.assign(PICS,{"r243-rod": {"ar": 0.9136, "credit": "CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:HomeEarthRodAustralia1.jpg"}});
+
+/* photos for r245 */
+Object.assign(PICS,{"r245-haveli": {"ar": 1.5202, "credit": "Muh.Ashar · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Nau_Nihal_Singh_Haveli_2.JPG"}});

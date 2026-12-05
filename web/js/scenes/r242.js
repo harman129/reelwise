@@ -1,0 +1,9 @@
+/* ===== r242 · punjab Mughal Punjab — templates only (tile) ===== */
+MOTIONS.r242={topic:'punjab',quiz:'punjab-6',voice:'bm_george',theme:'tile',audio:'r242',dur:[6.63, 8.09, 6.91, 8.52, 6.53, 10.78],scenes:[
+{"title": "A key province", "say": "Under the Mughals, Punjab was a rich farming region and the gateway between Delhi and Central Asia.", "tpl": "photo", "img": "r242-mosque", "caption": "Badshahi Mosque, Lahore"},
+{"title": "The Mughals arrive", "say": "Babur won the first battle of Panipat in 1526, beginning Mughal rule in north India.", "tpl": "number", "value": 1526, "from": 1480, "label": "First battle of Panipat", "sub": "Babur defeats Ibrahim Lodi"},
+{"title": "Lahore rises", "say": "Akbar made Lahore his base for more than a decade, from the mid fifteen eighties. The city grew in importance.", "tpl": "card", "big": "Lahore, a royal capital", "body": "Akbar's court was based there from the mid 1580s."},
+{"title": "Measuring the land", "say": "Akbar's revenue system, linked with the minister Todar Mal, measured fields and set demands using past harvests and prices.", "tpl": "steps", "steps": [["Measure", "Record the cultivated land"], ["Average", "Use past yields and prices"], ["Assess", "Set the revenue due"]]},
+{"title": "Building in brick and stone", "say": "Later emperors left famous works in Lahore, including the Shalimar Gardens and the Badshahi Mosque.", "tpl": "timeline", "events": [["1640s", "Shalimar Gardens, under Shah Jahan"], ["1670s", "Badshahi Mosque, under Aurangzeb"]]},
+{"title": "Conflict and change", "say": "Relations with the Sikh community grew violent at times. After 1707 Mughal control weakened, and new powers competed for Punjab.", "tpl": "steps", "steps": [["1606", "Guru Arjan dies in Mughal custody"], ["1707", "Aurangzeb dies"], ["After", "Sikh power grows; Afghan invasions"]]}
+]};
