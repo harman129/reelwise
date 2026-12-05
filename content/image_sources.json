@@ -898,5 +898,18 @@
   "key": "r015",
   "name": "r015-wafer",
   "file": "img/r015-wafer.jpg"
+ },
+ {
+  "title": "File:Octopus vulgaris 03.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Octopus_vulgaris_03.jpg/1280px-Octopus_vulgaris_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "H. Zell",
+  "page": "https://commons.wikimedia.org/wiki/File:Octopus_vulgaris_03.jpg",
+  "key": "r016",
+  "name": "r016-octopus",
+  "file": "img/r016-octopus.jpg"
  }
 ]
