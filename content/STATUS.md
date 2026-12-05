@@ -139,8 +139,13 @@ Queue line N is reel r(N-1).
 - r158 done: B|watch|Escapement: 6 scenes, bm_george, wood theme, 1 picture (CC BY-SA 3.0, demonstration model), added quiz watch-3; check_reel + overlap check passed; audio not listened to. One fix round (table cell matched title).
 - r159 done: B|econ|Inflation: 6 scenes, af_heart, news theme, 1 picture (public domain), added quiz econ-3; check_reel + overlap check passed; audio not listened to. One fix round (scene text matched title).
 - r160 done: B|deep|Rituals: 6 scenes, bf_emma, ink theme, 0 pictures, added quiz deep-3; check_reel + overlap check passed; audio not listened to.
+- r161 done: B|jwood|Nomi chisels: 6 scenes, am_michael, parch theme, 1 picture (CC BY 2.0), added quiz jwood-3; check_reel + overlap check passed; audio not listened to.
+- r162 done: B|groc|Margins: 6 scenes, af_bella, chart theme, 1 picture (CC BY-SA 4.0), added quiz groc-3; check_reel + overlap check passed; audio not listened to.
+- r163 done: A|elecf|Power in watts: 6 scenes, bm_george, graph theme, 1 picture (CC0), added quiz elecf-5; check_reel + overlap check passed; audio not listened to.
+- r164 done: A|hyd|Hydraulic pumps: 6 scenes, af_heart, tin theme, 1 picture (CC BY 2.5), added quiz hyd-5; check_reel + overlap check passed; audio not listened to.
+- r165 done: B|agri|Crop rotation: 6 scenes, bf_emma, nature theme, 1 picture (public domain), added quiz agri-4; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 162 (r161).
+Next: queue line 167 (r166).
 
 ## Skipped
 (none yet)

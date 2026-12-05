@@ -1,0 +1,9 @@
+/* ===== r162 · groc Margins — templates only (chart) ===== */
+MOTIONS.r162={topic:'groc',quiz:'groc-3',voice:'af_bella',theme:'chart',audio:'r162',dur:[7.2, 7.68, 5.88, 7.63, 4.56, 8.43],scenes:[
+{"title": "Thin slices", "say": "A margin is the share of a sale that is left after certain costs. In grocery, what is finally left is small.", "tpl": "photo", "img": "r162-aisle", "caption": "Thousands of items, small profit on each"},
+{"title": "Follow ten dollars", "say": "Take an example. A shop sells an item for ten dollars and paid seven fifty for it. Running costs take another two thirty.", "tpl": "bars", "items": [["Sale price", 10, "$10.00"], ["Cost of the item", 7.5, "$7.50"], ["Running costs", 2.3, "$2.30"], ["Profit", 0.2, "$0.20"]], "caption": "Illustrative numbers"},
+{"title": "Gross and net", "say": "Gross margin subtracts only the cost of the goods. Net margin subtracts everything else too.", "tpl": "table", "cols": ["Margin", "In the example"], "rows": [["Gross", "$2.50, or 25%"], ["Net", "$0.20, or 2%"]]},
+{"title": "Not the same as markup", "say": "Margin is measured against the selling price. Markup is measured against the cost. Here the markup is about thirty three percent.", "tpl": "beforeafter", "before": {"label": "Margin", "lines": ["$2.50 of $10.00", "25%"]}, "after": {"label": "Markup", "lines": ["$2.50 on $7.50", "About 33%"]}, "caption": "Same item, two measures"},
+{"title": "Speed helps", "say": "A small profit can add up when stock sells and is replaced many times a year.", "tpl": "steps", "steps": [["Buy stock", "Money goes into goods"], ["Sell quickly", "Money comes back"], ["Buy again", "The same money works again"]], "caption": "Turnover"},
+{"title": "The mix matters", "say": "Margins differ between products. Stores balance low margin staples against items that earn more, such as many prepared foods.", "tpl": "card", "big": "Blend of margins", "body": "The whole basket has to cover the costs"}
+]};

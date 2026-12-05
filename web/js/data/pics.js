@@ -392,3 +392,18 @@ Object.assign(PICS,{"r158-model": {"ar": 1.3333, "credit": "HNH · CC BY-SA 3.0 
 
 /* photos for r159 */
 Object.assign(PICS,{"r159-note": {"ar": 1.7344, "credit": "Reichsbankdirektorium Berlin · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:GER-110-Reichsbanknote-500_Million_Mark_(1923).jpg"}});
+
+/* photos for r161 */
+Object.assign(PICS,{"r161-chisels": {"ar": 1.2913, "credit": "Rosewoman · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Japanese_chisels.jpg"}});
+
+/* photos for r162 */
+Object.assign(PICS,{"r162-aisle": {"ar": 1.6121, "credit": "Wilfredo Rodríguez (Wilfredor) · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Aisle_in_L_Intermarche_supermarket_in_Quebec_City.jpg"}});
+
+/* photos for r163 */
+Object.assign(PICS,{"r163-iron": {"ar": 1.3333, "credit": "HelgeRieder · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:433GrossesElektrobuegeleisenGrossagH3a.jpg"}});
+
+/* photos for r164 */
+Object.assign(PICS,{"r164-pump": {"ar": 1.3155, "credit": "S.J. de Waard · CC BY 2.5 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Internal_gear_pump_(cut-away)_(01).JPG"}});
+
+/* photos for r165 */
+Object.assign(PICS,{"r165-strips": {"ar": 1.4004, "credit": "Photo by Tim McCabe, USDA Natural Resources Conservation Service. · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:NRCSIA99084_-_Iowa_(2869)(NRCS_Photo_Gallery).jpg"}});
