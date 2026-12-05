@@ -154,8 +154,13 @@ Queue line N is reel r(N-1).
 - r173 done: A|ww2|Mulberry floating harbours: 6 scenes, am_michael, radar theme, 2 pictures (public domain), added quiz ww2-5; check_reel + overlap check passed; audio not listened to.
 - r174 done: B|chem|Covalent bonds: 6 scenes, bf_emma, light theme, 0 pictures, added quiz chem-5; check_reel + overlap check passed; audio not listened to.
 - r175 done: B|math|Fractions: 6 scenes, af_heart, chalk theme, 0 pictures, added quiz math-4; check_reel + overlap check passed; audio not listened to.
+- r176 done: B|pol|Parliament vs presidential: 6 scenes, bm_george, book theme, 1 picture (CC BY 3.0), added quiz pol-2; check_reel + overlap check passed; audio not listened to.
+- r177 done: A|drone|LiPo batteries: 6 scenes, af_bella, graph theme, 1 picture (public domain), added quiz drone-4; check_reel + overlap check passed; audio not listened to.
+- r178 done: B|house|Foundations types: 6 scenes, am_michael, wood theme, 1 picture (CC BY-SA 3.0), added quiz house-2; check_reel + overlap check passed; audio not listened to.
+- r179 done: A|ocirc|Switches are controlled opens: 6 scenes, bf_emma, night theme, 1 picture (CC BY-SA 3.0), added quiz ocirc-4; check_reel + overlap check passed; audio not listened to.
+- r180 done: A|sikh|Foundry of Lahore guns: 6 scenes, af_heart, gold theme, 1 picture (public domain), added quiz sikh-4; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 177 (r176).
+Next: queue line 182 (r181).
 
 ## Skipped
 (none yet)

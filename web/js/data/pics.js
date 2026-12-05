@@ -428,3 +428,18 @@ Object.assign(PICS,{"r172-pixels": {"ar": 1.0019, "credit": "No machine-readable
 
 /* photos for r173 */
 Object.assign(PICS,{"r173-harbour": {"ar": 1.4832, "credit": "Allen, E E (Lt), Royal Navy official photographer · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:The_Mulberry_artificial_harbour_at_Arromanches_in_Normandy,_June_1944._A24675.jpg"}, "r173-phoenix": {"ar": 1.0095, "credit": "No 5 Army Film & Photographic Unit, Harrison (Sgt) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:A_line_of_Phoenix_caisson_units,_part_of_the_%27Mulberry%27_artificial_harbour_at_Arromanches,_12_June_1944._B5726.jpg"}});
+
+/* photos for r176 */
+Object.assign(PICS,{"r176-commons": {"ar": 1.7778, "credit": "UK Parliament · CC BY 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:House_of_Commons_Chamber_1.png"}});
+
+/* photos for r178 */
+Object.assign(PICS,{"r178-slab": {"ar": 1.3333, "credit": "Khaosaming · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Thai_House_Floor_Slab_Pour.JPG"}});
+
+/* photos for r179 */
+Object.assign(PICS,{"r179-knife": {"ar": 1.0997, "credit": "AYL · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Open_knife_switch.jpg"}});
+
+/* photos for r180 */
+Object.assign(PICS,{"r180-zamzama": {"ar": 1.0684, "credit": "See description · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Photograph_of_the_Zamzama_Gun,_Lahore,_Punjab,_India,_circa_late_19th_century.jpg"}});
+
+/* photos for r177 */
+Object.assign(PICS,{"r177-lipo": {"ar": 1.9466, "credit": "Achimd · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Lithium_polymer_battery_(11.1_volts).jpg"}});
