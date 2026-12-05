@@ -3,22 +3,16 @@ C|long|Exercise
 D|tools|Tape measure
 A|dc|What a data center is
 B|hvac|Refrigeration cycle
-M|colormem|Color memory: 4 steps
 C|sport|Why baseballs curve
-M|maze|Maze: warm-up
 A|ww1|Why a tank is called a tank
-M|chess|Mate in one: back-rank
 D|bias|Confirmation bias
 A|chem|Atoms and elements
-M|sudoku|Mini sudoku 6x6: easy
-M|hanoi|Tower of Hanoi: 3 discs
 P|ship|Malcolm McLean
 B|math|Zero
 D|canh|First Nations
 C|lift|Progressive overload
 A|punjab|Punjab means five waters
 D|weld|MIG basics
-M|sliding|Sliding puzzle 5x5: first
 B|phone|Chips and SoCs
 C|wild|Octopus hearts
 B|watch|What ticks in a watch
@@ -39,9 +33,7 @@ P|fermi|Piano tuners
 P|codes|Caesar cipher
 A|sikh|Ranjit Singh's modernised army
 D|safe|PPE
-M|riddle|Riddle: the river crossing
 B|phys|Newton's laws
-M|picture|Picture puzzle 6x6: harbour
 B|philo|Socrates
 B|chain|What a blockchain is
 B|psych|Memory
@@ -59,7 +51,6 @@ A|pinv|Kapany and fibre optics
 B|mgmt|What managers do
 A|drone|How a quadcopter flies
 A|elecf|Voltage current resistance
-M|schulte|Schulte table 3x3
 D|fail|Tacoma Narrows
 B|comp|What a CPU does
 A|ocirc|What an open circuit is
@@ -131,7 +122,6 @@ A|ww1|Barbed wire and wire cutters
 A|electr|Breakers and GFCI
 A|punjab|Harappa's cities
 A|elecf|Parallel circuits
-M|chess|Mate in two: smothered hint
 A|ocirc|Continuity testing
 A|pinv|Har Gobind Khorana and the genetic code
 A|ww2|Colossus the codebreaker
@@ -172,7 +162,6 @@ B|deep|Rituals
 B|jwood|Nomi chisels
 B|groc|Margins
 A|elecf|Power in watts
-M|picture|Picture puzzle 6x6: mountain
 A|hyd|Hydraulic pumps
 B|agri|Crop rotation
 B|phys|Energy conservation
@@ -182,7 +171,6 @@ A|eng|Camshaft and valves
 B|psych|Motivation
 A|pinv|Sikh engineers in history
 B|phone|Screens
-M|maze|Maze: the long way
 A|ww2|Mulberry floating harbours
 A|chem|Covalent bonds
 B|math|Fractions
@@ -195,9 +183,6 @@ A|pelec|LEDs and resistors
 A|electr|Conduit bending
 A|ww1|Zeppelins and early bombing
 A|punjab|Alexander in Punjab
-M|sudoku|Mini sudoku 6x6: steady
-M|hanoi|Tower of Hanoi: 4 discs
-M|chess|Fork the king and queen
 A|ai|Overfitting
 A|pelec|Capacitors in practice
 A|mech|Inclined plane
@@ -230,10 +215,8 @@ A|punjab|Mauryan and Gupta influence
 B|car|Suppliers tiers
 B|agri|Irrigation
 A|dc|Network fabric
-M|colormem|Color memory: 6 steps
 A|eng|Turbocharger
 B|phys|Momentum
-M|schulte|Schulte table 4x4
 B|deep|Time blocking
 B|watch|Balance wheel
 B|psych|Attention
@@ -261,7 +244,6 @@ A|punjab|Mughal Punjab
 A|electr|Grounding and bonding
 A|ww1|Sound ranging to find guns
 A|sikh|Havelis and Sikh architecture
-M|chess|Pin and win the piece
 A|hyd|Cylinders and rods
 A|ocirc|Loose connections
 A|chem|Balancing equations
@@ -273,7 +255,6 @@ A|emath|RMS of AC
 D|geo|Time zones
 D|fin|Budgeting
 C|wild|Wombat cubes
-M|riddle|Riddle: the two doors
 A|pelec|Diodes
 D|fail|Challenger
 A|sikh|Golden Temple construction
@@ -330,20 +311,16 @@ A|ocirc|Series circuit failures
 B|whist|Rise of Rome
 B|philo|Epicurus
 B|psych|Sleep
-M|maze|Maze: dead-end trap
-M|sudoku|Mini sudoku 6x6: tricky
 A|eng|Engine cooling
 A|hyd|Hydraulic fluid
 B|groc|Supply chain
 A|ww1|Mustard gas and gas masks
-M|picture|Picture puzzle 6x6: bridge
 A|pelec|Voltage dividers
 A|emath|Power factor
 A|electr|Load calculations
 A|drone|FPV video
 A|punjab|The ten Gurus
 A|ai|Embeddings
-M|chess|Skewer the rook
 A|elecf|Generators
 A|chem|pH
 A|mech|Friction and bearings
@@ -398,9 +375,7 @@ P|gps|Atomic clocks
 A|ocirc|Voltage across an open
 A|mech|Torque
 B|psych|Stress
-M|chess|Discovered attack
 A|pelec|Arduino basics
-M|sliding|Sliding puzzle 5x5: second
 A|drone|Thrust-to-weight
 A|punjab|Misls and confederacies
 C|wild|Bananas radioactive
@@ -408,10 +383,8 @@ A|dc|Storage arrays
 R|pattern|Pattern breather 10
 C|bio|Proteins
 A|ww1|U-boats and convoy defence
-M|hanoi|Tower of Hanoi: 5 discs
 C|sport|Offside
 P|ship|Stacking
-M|colormem|Color memory: 8 steps
 D|weld|Stick welding
 R|pattern|Pattern breather 11
 A|emath|Decibels
@@ -424,7 +397,6 @@ A|elecf|Capacitance
 A|eng|Compression ratio
 A|hyd|Hydraulic hose rules
 A|pinv|The Jugaad mindset
-M|schulte|Schulte table 5x5
 P|fermi|Atoms in a grain
 B|space|The Sun
 B|hvac|Ductwork
@@ -482,16 +454,12 @@ A|emath|Reactance
 A|elecf|Grounding
 A|ww1|The Big Bertha howitzer
 A|ai|Hallucinations
-M|maze|Maze: spiral
 A|chem|Reaction rates
 B|psych|Conditioning
 B|space|Planets
 B|plumb|Toilets work
-M|chess|Deflect the defender
 A|drone|Battery safety
 A|ww2|V-2 rocket engineering
-M|picture|Picture puzzle 7x7: city
-M|sudoku|Mini sudoku 6x6: harder
 A|pinv|Tractor trolley engineering
 B|chain|Double spend
 B|agri|Harvest
@@ -536,13 +504,11 @@ C|lift|Squat form
 D|safe|Fall protection
 D|fin|Emergency fund
 D|tools|Micrometer
-M|riddle|Riddle: the missing dollar
 B|hvac|Airflow and CFM
 C|sport|Basketball physics
 A|ocirc|Car circuit faults
 D|geo|Maps projections
 D|cyber|Two-factor
-M|chess|Mate in two: queen sacrifice
 D|canh|Cartier
 C|long|Smoking
 C|wild|Sharks older than trees
@@ -603,7 +569,6 @@ B|jwood|Shou sugi ban
 A|ocirc|Neutral open dangers
 B|comp|Wi-Fi
 B|space|Stars life
-M|hanoi|Tower of Hanoi: 6 discs
 P|ship|Cranes
 A|ai|GPUs and AI
 P|gps|Relativity in GPS
@@ -611,8 +576,6 @@ A|electr|Smoke detector wiring
 A|pinv|Fibre in endoscopes
 D|weld|Weld joints
 P|fermi|Heartbeats in life
-M|schulte|Schulte table 5x5 timed
-M|colormem|Color memory: 10 steps
 A|pelec|Reading schematics
 A|emath|Kilowatt-hours
 A|chem|Organic carbon
@@ -624,10 +587,8 @@ A|elecf|Wire gauge
 A|punjab|Punjabi language and Gurmukhi
 A|ai|Training data scale
 A|ww1|Tunnelling and mine warfare
-M|sudoku|Mini sudoku 6x6: tough
 A|ww2|Radio jamming
 A|sikh|Gunpowder supply
-M|picture|Picture puzzle 7x7: engine
 B|hvac|Humidity
 A|hyd|Contamination and filters
 A|mech|Differential gear
@@ -636,9 +597,7 @@ A|ocirc|Open ground
 A|ww1|Steel helmets
 A|eng|Electric motor vs engine
 A|electr|Motor starters
-M|chess|Remove the guard
 B|pol|Lobbying
-M|maze|Maze: big grid
 B|whist|Mongol Empire
 B|psych|Conformity
 B|jwood|Kumiko lattice
@@ -692,7 +651,6 @@ A|ocirc|Breaker trips
 A|dc|Redundancy N+1
 A|sikh|The Battle of Chillianwala
 A|emath|Resonance frequency
-M|chess|Endgame: opposition
 A|electr|EV charger install
 A|mech|Worm gears
 A|ww1|Hydrophones against submarines

@@ -482,5 +482,44 @@
   "key": "space",
   "name": "space-earth",
   "file": "img/space-earth.jpg"
+ },
+ {
+  "title": "File:Topographic map of Kaweah River.JPG",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Topographic_map_of_Kaweah_River.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1118,
+  "h": 779,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "United States Geological Survey",
+  "page": "https://commons.wikimedia.org/wiki/File:Topographic_map_of_Kaweah_River.JPG",
+  "key": "r000",
+  "name": "r000-topo",
+  "file": "img/r000-topo.jpg"
+ },
+ {
+  "title": "File:FIRM, flood insurance rate map, borough of Harveys Lake, Pennsylvania, Luzerne County. LOC 95683580.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/FIRM%2C_flood_insurance_rate_map%2C_borough_of_Harveys_Lake%2C_Pennsylvania%2C_Luzerne_County._LOC_95683580.jpg/1280px-FIRM%2C_flood_insurance_rate_map%2C_borough_of_Harveys_Lake%2C_Pennsylvania%2C_Luzerne_County._LOC_95683580.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 6720,
+  "h": 5170,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "United States. Federal Emergency Management Agency; National Flood Insurance Program (U.S.)",
+  "page": "https://commons.wikimedia.org/wiki/File:FIRM,_flood_insurance_rate_map,_borough_of_Harveys_Lake,_Pennsylvania,_Luzerne_County._LOC_95683580.jpg",
+  "key": "r000",
+  "name": "r000-flood",
+  "file": "img/r000-flood.jpg"
+ },
+ {
+  "title": "File:Curled mudcracks (Goblin Valley, Utah, USA) 4.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Curled_mudcracks_%28Goblin_Valley%2C_Utah%2C_USA%29_4.jpg/1280px-Curled_mudcracks_%28Goblin_Valley%2C_Utah%2C_USA%29_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 3008,
+  "h": 2000,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "James St. John",
+  "page": "https://commons.wikimedia.org/wiki/File:Curled_mudcracks_(Goblin_Valley,_Utah,_USA)_4.jpg",
+  "key": "r000",
+  "name": "r000-clay",
+  "file": "img/r000-clay.jpg"
  }
 ]
