@@ -2556,5 +2556,53 @@
   "key": "r125",
   "name": "r125-award",
   "file": "img/r125-award.jpg"
+ },
+ {
+  "title": "File:Colossus.jpg",
+  "w": 1280,
+  "h": 854,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Colossus.jpg",
+  "key": "r126",
+  "name": "r126-colossus",
+  "file": "img/r126-colossus.jpg"
+ },
+ {
+  "title": "File:Publix dairy section.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "Nielsoncaetanosalmeron",
+  "page": "https://commons.wikimedia.org/wiki/File:Publix_dairy_section.jpg",
+  "key": "r128",
+  "name": "r128-dairy",
+  "file": "img/r128-dairy.jpg"
+ },
+ {
+  "title": "File:Afro-Naze32-6DOF-Flight-Controller-Board-For-QAV250-ZMR250-Quadcopter(1).jpg",
+  "w": 344,
+  "h": 339,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Unknownlfcg",
+  "page": "https://commons.wikimedia.org/wiki/File:Afro-Naze32-6DOF-Flight-Controller-Board-For-QAV250-ZMR250-Quadcopter(1).jpg",
+  "key": "r129",
+  "name": "r129-board",
+  "file": "img/r129-board.jpg"
+ },
+ {
+  "title": "File:All Gizah Pyramids.jpg",
+  "w": 1280,
+  "h": 851,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Ricardo Liberato",
+  "page": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
+  "key": "r130",
+  "name": "r130-giza",
+  "file": "img/r130-giza.jpg"
  }
 ]

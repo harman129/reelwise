@@ -305,3 +305,15 @@ Object.assign(PICS,{"r124-test": {"ar": 1.5006, "credit": "MinhVN123 · CC0 · W
 
 /* photos for r125 */
 Object.assign(PICS,{"r125-award": {"ar": 1.2586, "credit": "National Institute of Health\n\nThe National Library of Medicine believes this item to be in the public domain. · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Har_Gobind_Khorana_receives_NIH_lecture_award.jpg"}});
+
+/* photos for r126 */
+Object.assign(PICS,{"r126-colossus": {"ar": 1.4988, "credit": "Unknown authorUnknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Colossus.jpg"}});
+
+/* photos for r128 */
+Object.assign(PICS,{"r128-dairy": {"ar": 1.5006, "credit": "Nielsoncaetanosalmeron · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Publix_dairy_section.jpg"}});
+
+/* photos for r129 */
+Object.assign(PICS,{"r129-board": {"ar": 1.0147, "credit": "Unknownlfcg · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Afro-Naze32-6DOF-Flight-Controller-Board-For-QAV250-ZMR250-Quadcopter(1).jpg"}});
+
+/* photos for r130 */
+Object.assign(PICS,{"r130-giza": {"ar": 1.5041, "credit": "Ricardo Liberato · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"}});

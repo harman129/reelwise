@@ -1,0 +1,9 @@
+/* ===== r126 · A|ww2|Colossus the codebreaker — templates only (cipher) ===== */
+MOTIONS.r126={topic:'ww2',quiz:'ww2-4',voice:'af_bella',theme:'cipher',audio:'r126',dur:[7.71, 8.83, 7.37, 6.77, 5.76, 6.53],scenes:[
+{"title": "A different cipher", "say": "Colossus was not built to break Enigma. Its target was the Lorenz cipher, used for high-level German army messages.", "tpl": "card", "big": "Colossus vs Lorenz", "body": "British codebreakers nicknamed this teleprinter traffic Tunny."},
+{"title": "Built by an engineer", "say": "Tommy Flowers, a Post Office engineer, designed it using electronic valves, which many doubted could run reliably in such numbers.", "tpl": "card", "big": "Tommy Flowers", "body": "Post Office Research Station, London."},
+{"title": "The machine", "say": "The first Colossus was working at Bletchley Park in early 1944. An improved version followed that June.", "tpl": "photo", "img": "r126-colossus", "caption": "A Colossus at Bletchley Park, with operators"},
+{"title": "What it did", "say": "It read the message from a loop of paper tape and counted patterns, testing possible wheel settings at high speed.", "tpl": "steps", "steps": [["Read tape", "Light through the holes"], ["Test a setting", "Imitate cipher wheels"], ["Count", "Score each position"], ["Report", "Likely settings"]]},
+{"title": "Not the whole job", "say": "Colossus narrowed down the settings. People still did the rest of the work to recover the German text.", "tpl": "table", "cols": ["Task", "Done by"], "rows": [["Fast counting", "Colossus"], ["Judging results", "Codebreakers"], ["Finishing the decrypt", "Codebreakers and other machines"]], "note": "A team effort"},
+{"title": "Long secret", "say": "Its existence stayed secret for about thirty years. A working rebuild was later completed at Bletchley Park.", "tpl": "card", "big": "An early electronic computer", "body": "Programmed with switches and plugs, not a stored program."}
+]};

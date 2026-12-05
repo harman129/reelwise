@@ -104,7 +104,12 @@ Queue line N is reel r(N-1).
 - r123 done: A|elecf|Parallel circuits: 6 scenes, am_michael, neon theme, no pictures, schematic diagrams with example values, added quiz elecf-4.
 - r124 done: A|ocirc|Continuity testing: 6 scenes, af_heart, graph theme, 1 picture (CC0), added quiz ocirc-3.
 - r125 done: A|pinv|Har Gobind Khorana and the genetic code: 7 scenes, bm_george, mosaic theme, 1 picture (public domain), added quiz pinv-4.
-Next: queue line 127 (r126).
+- r126 done: A|ww2|Colossus the codebreaker: 6 scenes, af_bella, cipher theme, 1 picture (public domain), added quiz ww2-4.
+- r127 done: A|emath|Parallel resistance: 6 scenes, am_michael, chart theme, 0 pictures, added quiz emath-3.
+- r128 done: B|groc|Why milk is at the back: 6 scenes, bf_emma, news theme, 1 picture (CC BY 4.0), added quiz groc-2.
+- r129 done: A|drone|Flight controllers: 6 scenes, bm_george, night theme, 1 picture (CC BY-SA 4.0), added quiz drone-4.
+- r130 done: B|whist|Ancient Egypt: 6 scenes, af_heart, parch theme, 1 picture (CC BY-SA 2.0), added quiz whist-3.
+Next: queue line 132 (r131).
 
 ## Skipped
 (none yet)
