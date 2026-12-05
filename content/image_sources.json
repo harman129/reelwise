@@ -2808,5 +2808,53 @@
   "key": "r145",
   "name": "r145-lattice",
   "file": "img/r145-lattice.jpg"
+ },
+ {
+  "title": "File:Sleep Hypnogram.svg",
+  "w": 1280,
+  "h": 645,
+  "mime": "image/svg+xml",
+  "lic": "CC BY-SA 3.0",
+  "artist": "RazerM",
+  "page": "https://commons.wikimedia.org/wiki/File:Sleep_Hypnogram.svg",
+  "key": "r147",
+  "name": "r147-hypno",
+  "file": "img/r147-hypno.jpg"
+ },
+ {
+  "title": "File:Louis Pasteur by Nadar, 1886.png",
+  "w": 628,
+  "h": 944,
+  "mime": "image/png",
+  "lic": "Public domain",
+  "artist": "Paul Nadar",
+  "page": "https://commons.wikimedia.org/wiki/File:Louis_Pasteur_by_Nadar,_1886.png",
+  "key": "r148",
+  "name": "r148-pasteur",
+  "file": "img/r148-pasteur.jpg"
+ },
+ {
+  "title": "File:DNA Double Helix by NHGRI.jpg",
+  "w": 1192,
+  "h": 897,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "National Human Genome Research Institute",
+  "page": "https://commons.wikimedia.org/wiki/File:DNA_Double_Helix_by_NHGRI.jpg",
+  "key": "r149",
+  "name": "r149-helix",
+  "file": "img/r149-helix.jpg"
+ },
+ {
+  "title": "File:Cumulonimbus cloud over Africa.jpg",
+  "w": 1280,
+  "h": 848,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "NASA",
+  "page": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_cloud_over_Africa.jpg",
+  "key": "r150",
+  "name": "r150-cloud",
+  "file": "img/r150-cloud.jpg"
  }
 ]

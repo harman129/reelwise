@@ -359,3 +359,15 @@ Object.assign(PICS,{"r143-squat": {"ar": 0.7499, "credit": "RickyBennison · CC0
 
 /* photos for r145 */
 Object.assign(PICS,{"r145-halite": {"ar": 1.5006, "credit": "Virtual Museums of Małopolska - Wirtualne Muzea Małopolski · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Halite_crystals.jpeg"}, "r145-lattice": {"ar": 1.0064, "credit": "Benjah-bmm27 · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sodium-chloride-unit-cell-3D-ionic.png"}});
+
+/* photos for r147 */
+Object.assign(PICS,{"r147-hypno": {"ar": 1.9845, "credit": "RazerM · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sleep_Hypnogram.svg"}});
+
+/* photos for r148 */
+Object.assign(PICS,{"r148-pasteur": {"ar": 0.6653, "credit": "Paul Nadar · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Louis_Pasteur_by_Nadar,_1886.png"}});
+
+/* photos for r149 */
+Object.assign(PICS,{"r149-helix": {"ar": 1.3289, "credit": "National Human Genome Research Institute · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:DNA_Double_Helix_by_NHGRI.jpg"}});
+
+/* photos for r150 */
+Object.assign(PICS,{"r150-cloud": {"ar": 1.5094, "credit": "NASA · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_cloud_over_Africa.jpg"}});

@@ -124,7 +124,12 @@ Queue line N is reel r(N-1).
 - r143 done: C|lift|Muscle growth: 6 scenes, af_bella, transit theme, 1 picture(s) (CC0), added quiz lift-2; check_reel + overlap check passed; audio not listened to.
 - r144 done: B|mgmt|One-on-ones: 6 scenes, bf_emma, blue theme, 0 picture(s), added quiz mgmt-3; check_reel + overlap check passed; audio not listened to.
 - r145 done: A|chem|Ionic bonds: 6 scenes, am_michael, graph theme, 2 picture(s) (public domain), added quiz chem-4; check_reel + overlap check passed; audio not listened to.
-Next: queue line 147 (r146).
+- r146 done: B|chain|Blocks and chains: 6 scenes, af_bella, mosaic theme, 0 picture(s), added quiz chain-3; check_reel + overlap check passed; audio not listened to.
+- r147 done: C|long|Sleep: 6 scenes, bm_george, night theme, 1 picture(s) (CC BY-SA 3.0), added quiz long-2; check_reel + overlap check passed; audio not listened to. Hypnogram labels may be small on a phone.
+- r148 done: B|food|Pasteurisation: 6 scenes, af_heart, tin theme, 1 picture(s) (public domain), added quiz food-3; check_reel + overlap check passed; audio not listened to.
+- r149 done: C|bio|DNA: 6 scenes, am_michael, nature theme, 1 picture(s) (public domain), added quiz bio-2; check_reel + overlap check passed; audio not listened to. One fix round (step label matched title).
+- r150 done: B|space|Weather: 6 scenes, bf_emma, radar theme, 1 picture(s) (public domain), added quiz space-4; check_reel + overlap check passed; audio not listened to. One fix round (table cell matched title).
+Next: queue line 152 (r151).
 
 ## Skipped
 (none yet)
