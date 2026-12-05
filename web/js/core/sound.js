@@ -11,4 +11,8 @@ function stopMusic(){if(mTimer){clearInterval(mTimer);mTimer=null}}
 function touchNote(y){if(!AC||!soundOn)return;const idx=Math.max(0,Math.min(scale.length-1,Math.floor(y*scale.length)));note(root*2*Math.pow(2,scale[idx]/12),AC.currentTime,.7,'sine',.3)}
 function applyMute(){const b=document.getElementById('sndBtn');b.textContent=soundOn?'🔊':'🔇';b.setAttribute('aria-label',soundOn?'Mute':'Unmute');try{AUD.muted=!soundOn}catch(e){}if(master&&AC)master.gain.setTargetAtTime(soundOn?.22:0,AC.currentTime,.02);if(!soundOn){stopMusic();if(voiceOK)try{speechSynthesis.cancel()}catch(e){}}else if(active&&active.type==='pat'&&AC)startMusic(active.seed)}
 document.getElementById('sndBtn').addEventListener('click',()=>{try{ensureAC();AC.resume()}catch(e){}soundOn=!soundOn;S.muted=!soundOn;save();applyMute();toast(soundOn?'Sound on':'Muted')});
-document.addEventListener('pointerdown',()=>{try{ensureAC();if(AC.state!=='running')AC.resume()}catch(e){}},{capture:true});
+/* iOS: Web Audio may only start inside a real tap, and iOS doesn't always treat pointerdown as one,
+   so also try on touchend/click. audioSession 'playback' makes music and effects follow the same rule
+   as narration with the ring/silent switch (in-app mute still controls everything). */
+function unlockAudio(){try{ensureAC();if(AC.state!=='running')AC.resume()}catch(e){}try{if(navigator.audioSession&&navigator.audioSession.type!=='playback')navigator.audioSession.type='playback'}catch(e){}}
+['pointerdown','touchend','click'].forEach(n=>document.addEventListener(n,unlockAudio,{capture:true}));

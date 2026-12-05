@@ -65,5 +65,7 @@ function leave(it){if(it.t0==null)return;const dwell=(it.acc+(performance.now()-
   save();
 }
 const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&e.intersectionRatio>=.6){const it=e.target._it;if(active===it)continue;if(active)leave(active);active=it;enter(it)}}},{root:feed,threshold:[.6]});
-document.addEventListener('visibilitychange',()=>{if(!active)return;if(document.hidden){if(active.t0!=null){active.acc+=performance.now()-active.t0;active.t0=null}stopMusic();if(voiceOK)try{speechSynthesis.cancel()}catch(e){}try{AUD.pause()}catch(e){}}else{active.t0=performance.now();if(active.type==='pat'&&soundOn)startMusic(active.seed)}});
+document.addEventListener('visibilitychange',()=>{if(!active)return;if(document.hidden){if(active.t0!=null){active.acc+=performance.now()-active.t0;active.t0=null}stopMusic();if(voiceOK)try{speechSynthesis.cancel()}catch(e){}
+    /* leaving the app mid-video: pause through the player so it shows ▶ and resumes with one tap */
+    const m=active.m;if(active.type==='motion'&&m&&m.i>=0&&!m.paused&&!(m.ended&&m.i===MOTIONS[active.key].scenes.length-1))togglePause(active);else try{AUD.pause()}catch(e){}}else{active.t0=performance.now();if(active.type==='pat'&&soundOn)startMusic(active.seed)}});
 addEventListener('keydown',e=>{if(document.querySelector('.sheet.open'))return;if(e.key==='ArrowDown'||e.key==='j'){e.preventDefault();feed.scrollBy({top:innerHeight,behavior:'smooth'})}if(e.key==='ArrowUp'||e.key==='k'){e.preventDefault();feed.scrollBy({top:-innerHeight,behavior:'smooth'})}});

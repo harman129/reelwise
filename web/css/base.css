@@ -9,4 +9,9 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 button:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:10px}
 h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;text-wrap:balance}
+/* iOS: no rubber-band bounce of the page, no font boosting, no double-tap zoom on taps */
+html,body{overscroll-behavior:none;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{touch-action:manipulation}
+/* iOS: long-press on a reel (e.g. "hold to push") must not select text or pop up the image menu */
+.reel,#top{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

@@ -4,7 +4,7 @@
 #top .logo b{color:var(--acc)}
 #top nav{display:flex;gap:6px;pointer-events:auto}
 #top nav button{min-width:44px;height:44px;border-radius:14px;background:var(--glass);backdrop-filter:blur(8px);font-size:18px}
-#feed{position:fixed;inset:0;overflow-y:scroll;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain}
+#feed{position:fixed;inset:0;overflow-y:scroll;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:none}
 #feed::-webkit-scrollbar{display:none}
 .reel{position:relative;height:100dvh;width:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;display:flex}
 .bgx{position:absolute;inset:0;z-index:0}
