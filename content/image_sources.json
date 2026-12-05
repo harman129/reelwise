@@ -586,5 +586,83 @@
   "key": "r002",
   "name": "r002-scale",
   "file": "img/r002-scale.jpg"
+ },
+ {
+  "title": "File:Cern datacenter.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cern_datacenter.jpg/1280px-Cern_datacenter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Hugovanmeijeren",
+  "page": "https://commons.wikimedia.org/wiki/File:Cern_datacenter.jpg",
+  "key": "r003",
+  "name": "r003-servers",
+  "file": "img/r003-servers.jpg"
+ },
+ {
+  "title": "File:Front of server racks at NERSC.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Front_of_server_racks_at_NERSC.jpg/1280px-Front_of_server_racks_at_NERSC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 850,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Derrick Coetzee from Berkeley, CA, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg",
+  "key": "r003",
+  "name": "r003-rack",
+  "file": "img/r003-rack.jpg"
+ },
+ {
+  "title": "File:Datacenter cold aisle.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Datacenter_cold_aisle.jpg/1280px-Datacenter_cold_aisle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "ItsNyoty",
+  "page": "https://commons.wikimedia.org/wiki/File:Datacenter_cold_aisle.jpg",
+  "key": "r003",
+  "name": "r003-aisle",
+  "file": "img/r003-aisle.jpg"
+ },
+ {
+  "title": "File:EPS 6000 Cabinet Layout 1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/EPS_6000_Cabinet_Layout_1.jpg/1280px-EPS_6000_Cabinet_Layout_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Robert.Harker",
+  "page": "https://commons.wikimedia.org/wiki/File:EPS_6000_Cabinet_Layout_1.jpg",
+  "key": "r003",
+  "name": "r003-ups",
+  "file": "img/r003-ups.jpg"
+ },
+ {
+  "title": "File:Server room backup power generator - IMG 0451.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Server_room_backup_power_generator_-_IMG_0451.jpg/1280px-Server_room_backup_power_generator_-_IMG_0451.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "Jemimus",
+  "page": "https://commons.wikimedia.org/wiki/File:Server_room_backup_power_generator_-_IMG_0451.jpg",
+  "key": "r003",
+  "name": "r003-generator",
+  "file": "img/r003-generator.jpg"
+ },
+ {
+  "title": "File:Optical fiber connectors-optical patch cable-01ASD.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Optical_fiber_connectors-optical_patch_cable-01ASD.jpg/1280px-Optical_fiber_connectors-optical_patch_cable-01ASD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1202,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Asurnipal",
+  "page": "https://commons.wikimedia.org/wiki/File:Optical_fiber_connectors-optical_patch_cable-01ASD.jpg",
+  "key": "r003",
+  "name": "r003-fiber",
+  "file": "img/r003-fiber.jpg"
  }
 ]
