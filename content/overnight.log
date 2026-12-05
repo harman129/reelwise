@@ -46,3 +46,7 @@
 05:37:06 r013: A|punjab|Punjab means five waters
 05:37:38   ok via api
 05:57:09   ok via ds
+05:57:19 r014: D|weld|MIG basics
+05:58:03   ok via api
+06:24:12   ds failed: '"query_source":"sdk"}\nBackground tasks still running 10m after the last turn (subagent "Visual review of r014 frames"); stopping them. Set CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0 to wait indefinitely.'
+06:25:51   ok via api

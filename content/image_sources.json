@@ -846,5 +846,31 @@
   "key": "r013",
   "name": "r013-wheat",
   "file": "img/r013-wheat.jpg"
+ },
+ {
+  "title": "File:Speedglas.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Speedglas.jpg/1280px-Speedglas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1705,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Ergonomidesign",
+  "page": "https://commons.wikimedia.org/wiki/File:Speedglas.jpg",
+  "key": "r014",
+  "name": "r014-helmet",
+  "file": "img/r014-helmet.jpg"
+ },
+ {
+  "title": "File:FCAW Wire Feeder.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d2/FCAW_Wire_Feeder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1000,
+  "h": 788,
+  "mime": "image/jpeg",
+  "lic": "CC BY 3.0",
+  "artist": "Mgschuler",
+  "page": "https://commons.wikimedia.org/wiki/File:FCAW_Wire_Feeder.jpg",
+  "key": "r014",
+  "name": "r014-welder",
+  "file": "img/r014-welder.jpg"
  }
 ]
