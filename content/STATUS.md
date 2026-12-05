@@ -49,7 +49,12 @@ Queue line N is reel r(N-1).
 - r068 done: A|emath|Power formula: 6 scenes, af_heart, chalk theme, no pictures, example values, quiz emath-1.
 - r069 done: A|pinv|Why light stays in glass: 6 scenes, am_michael, radar theme, 1 picture (CC BY 4.0), ray diagrams labelled sketches, index values labelled examples, added quiz pinv-2.
 - r070 done: A|chem|Periodic table logic: 6 scenes, af_bella, tile theme, 1 picture (sodium in oil, CC BY-SA 2.5, Commons gave no author), added quiz chem-2.
-Next: queue line 72 (r071).
+- r071 done: A|sikh|Cannons on camels: 6 scenes, bm_george, parch theme, 2 pictures (public domain; 1811 artwork labelled as Persian), added quiz sikh-2.
+- r072 done: A|mech|Wheel and axle: 6 scenes, bf_emma, wood theme, 1 picture (CC BY-SA 4.0), example values on an ideal wheel, added quiz mech-3.
+- r073 done: A|ww1|Trench design and drainage: 6 scenes, am_michael, ink theme, 2 pictures (public domain), trench diagrams labelled sketches, added quiz ww1-2.
+- r074 done: A|hyd|Why oil not air: 6 scenes, af_heart, blue theme, 1 picture (public domain), squeeze diagram labelled not to scale, added quiz hyd-2.
+- r075 done: A|electr|Reading a panel: 6 scenes, af_bella, graph theme, 1 picture (public domain), North American values stated as typical, added quiz electr-2.
+Next: queue line 77 (r076).
 
 ## Skipped
 (none yet)

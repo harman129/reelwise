@@ -1,0 +1,9 @@
+/* ===== r071 · A|sikh|Cannons on camels (zamburak) — templates only (parch) ===== */
+MOTIONS.r071={topic:'sikh',quiz:'sikh-2',voice:'bm_george',theme:'parch',audio:'r071',dur:[4.49, 4.71, 4.63, 7.73, 6.48, 4.73],scenes:[
+{"title": "Artillery on legs", "say": "Picture a small cannon riding on a camel. This was the zamburak.", "tpl": "card", "big": "Zamburak", "body": "A light swivel gun carried on a camel. The name comes from Persian, often read as little wasp."},
+{"title": "The mount", "say": "The gun sat on a pivot fixed to the saddle, so the gunner could swing it to aim.", "tpl": "photo", "img": "r071-saddle", "crop": [0.0, 0.1, 1.0, 0.8], "caption": "Camel saddle with mounted gun, from Lahore", "sub": "Old book engraving"},
+{"title": "Kneel and fire", "say": "Crews often had the camel kneel before firing, giving a steadier platform.", "tpl": "photo", "img": "r071-persian", "caption": "Persian camel artillery", "sub": "Artwork dated 1811, not a Sikh unit"},
+{"title": "Who used them", "say": "Camel guns served in Persia, Afghanistan and India. Ranjit Singh's Sikh army in the Punjab had them too.", "tpl": "steps", "steps": [["Persia", "Camel-borne swivel guns"], ["Afghanistan", "Used by Afghan armies"], ["India", "Including the Sikh army of the Punjab"]], "caption": "A shared regional weapon"},
+{"title": "The trade", "say": "A camel gun could go where heavy carriages struggled, but it threw a much lighter shot than a field cannon.", "tpl": "table", "cols": ["", "Camel gun", "Field cannon"], "rows": [["Weight", "Light", "Heavy"], ["Moving it", "Carried on a camel", "Pulled on a carriage"], ["Shot", "Small", "Larger"]], "note": "General comparison"},
+{"title": "The idea", "say": "Mobility was the point: bring firepower quickly to where it was needed.", "tpl": "card", "big": "Speed over size", "body": "A light gun that arrives in time can matter more than a big one that does not."}
+]};

@@ -161,3 +161,18 @@ Object.assign(PICS,{"r069-tube": {"ar": 0.75, "credit": "Tanver Hossain Refat ·
 
 /* photos for r070 */
 Object.assign(PICS,{"r070-sodium": {"ar": 1.0, "credit": "CC BY-SA 2.5 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Chunks_of_sodium_metal_in_mineral_oil.jpg"}});
+
+/* photos for r071 */
+Object.assign(PICS,{"r071-saddle": {"ar": 0.6324, "credit": "AnonymousUnknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Camel_Saddle_and_Mounted_Gun_from_Lahore.jpg"}, "r071-persian": {"ar": 1.1012, "credit": "Unknown authorUnknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:1811_Persian_Zembouraki_Camel_Artillery.jpg"}});
+
+/* photos for r072 */
+Object.assign(PICS,{"r072-well": {"ar": 0.7499, "credit": "ZemplinTemplar · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:%C5%A0ari%C5%A1_Museum_in_Bardejov_-_Ethnographic_open-air_museum_in_B._K%C3%BApele_-_Well_with_windlass_winch_reconstruction,_summer_(July_2010).jpg"}});
+
+/* photos for r073 */
+Object.assign(PICS,{"r073-duckboards": {"ar": 1.3574, "credit": "Frank Hurley · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Chateau_Wood_Ypres_1917.jpg"}, "r073-water": {"ar": 0.7475, "credit": "Unknown Australian Official Photographer (Photographer) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Waterfilled_trench_Passchendaele_1917.jpg"}});
+
+/* photos for r074 */
+Object.assign(PICS,{"r074-excavator": {"ar": 1.5006, "credit": "Bureau of Land Management · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Blmexcavsm.jpg"}});
+
+/* photos for r075 */
+Object.assign(PICS,{"r075-panel": {"ar": 0.9282, "credit": "Where at English Wikipedia · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:OpenClosedPanelboardEEUU(GE)CloseupTop.jpg"}});

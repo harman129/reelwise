@@ -1872,5 +1872,89 @@
   "key": "r070",
   "name": "r070-sodium",
   "file": "img/r070-sodium.jpg"
+ },
+ {
+  "title": "File:Camel Saddle and Mounted Gun from Lahore.jpg",
+  "w": 1280,
+  "h": 2024,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "AnonymousUnknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Camel_Saddle_and_Mounted_Gun_from_Lahore.jpg",
+  "key": "r071",
+  "name": "r071-saddle",
+  "file": "img/r071-saddle.jpg"
+ },
+ {
+  "title": "File:1811 Persian Zembouraki Camel Artillery.jpg",
+  "w": 533,
+  "h": 484,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:1811_Persian_Zembouraki_Camel_Artillery.jpg",
+  "key": "r071",
+  "name": "r071-persian",
+  "file": "img/r071-persian.jpg"
+ },
+ {
+  "title": "File:Šariš Museum in Bardejov - Ethnographic open-air museum in B. Kúpele - Well with windlass winch reconstruction, summer (July 2010).jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "ZemplinTemplar",
+  "page": "https://commons.wikimedia.org/wiki/File:%C5%A0ari%C5%A1_Museum_in_Bardejov_-_Ethnographic_open-air_museum_in_B._K%C3%BApele_-_Well_with_windlass_winch_reconstruction,_summer_(July_2010).jpg",
+  "key": "r072",
+  "name": "r072-well",
+  "file": "img/r072-well.jpg"
+ },
+ {
+  "title": "File:Chateau Wood Ypres 1917.jpg",
+  "w": 1280,
+  "h": 943,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Frank Hurley",
+  "page": "https://commons.wikimedia.org/wiki/File:Chateau_Wood_Ypres_1917.jpg",
+  "key": "r073",
+  "name": "r073-duckboards",
+  "file": "img/r073-duckboards.jpg"
+ },
+ {
+  "title": "File:Waterfilled trench Passchendaele 1917.jpg",
+  "w": 1279,
+  "h": 1711,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown Australian Official Photographer (Photographer)",
+  "page": "https://commons.wikimedia.org/wiki/File:Waterfilled_trench_Passchendaele_1917.jpg",
+  "key": "r073",
+  "name": "r073-water",
+  "file": "img/r073-water.jpg"
+ },
+ {
+  "title": "File:Blmexcavsm.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Bureau of Land Management",
+  "page": "https://commons.wikimedia.org/wiki/File:Blmexcavsm.jpg",
+  "key": "r074",
+  "name": "r074-excavator",
+  "file": "img/r074-excavator.jpg"
+ },
+ {
+  "title": "File:OpenClosedPanelboardEEUU(GE)CloseupTop.jpg",
+  "w": 1280,
+  "h": 1379,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Where at English Wikipedia",
+  "page": "https://commons.wikimedia.org/wiki/File:OpenClosedPanelboardEEUU(GE)CloseupTop.jpg",
+  "key": "r075",
+  "name": "r075-panel",
+  "file": "img/r075-panel.jpg"
  }
 ]
