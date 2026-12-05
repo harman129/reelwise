@@ -2136,5 +2136,53 @@
   "key": "r087",
   "name": "r087-office",
   "file": "img/r087-office.jpg"
+ },
+ {
+  "title": "File:Japanese handplane (kanna) with wood shavings.jpg",
+  "w": 1280,
+  "h": 1280,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Terasaface",
+  "page": "https://commons.wikimedia.org/wiki/File:Japanese_handplane_(kanna)_with_wood_shavings.jpg",
+  "key": "r092",
+  "name": "r092-kanna",
+  "file": "img/r092-kanna.jpg"
+ },
+ {
+  "title": "File:Cernan Jump Salutes Flag (9460247018).jpg",
+  "w": 1280,
+  "h": 1280,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "NASA on The Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Cernan_Jump_Salutes_Flag_(9460247018).jpg",
+  "key": "r095",
+  "name": "r095-moon",
+  "file": "img/r095-moon.jpg"
+ },
+ {
+  "title": "File:Nautilus Pompilius Section cut.jpg",
+  "w": 748,
+  "h": 965,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Florian Elias Rieser",
+  "page": "https://commons.wikimedia.org/wiki/File:Nautilus_Pompilius_Section_cut.jpg",
+  "key": "r093",
+  "name": "r093-nautilus",
+  "file": "img/r093-nautilus.jpg"
+ },
+ {
+  "title": "File:Desiccation-cracks hg.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.5",
+  "artist": "Hannes Grobe 08:01, 27 October 2007 (UTC)",
+  "page": "https://commons.wikimedia.org/wiki/File:Desiccation-cracks_hg.jpg",
+  "key": "r093",
+  "name": "r093-mud",
+  "file": "img/r093-mud.jpg"
  }
 ]

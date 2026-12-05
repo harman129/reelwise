@@ -69,7 +69,12 @@ Queue line N is reel r(N-1).
 - r088 done: B|psych|Habits: 6 scenes, bm_george, collage theme, 1 picture (CC0), habit loop labelled simplified model, added quiz psych-3.
 - r089 done: B|econ|Opportunity cost: 6 scenes, af_bella, chart theme, 1 picture (CC BY-SA 2.0), money example labelled made-up, one label fixed after overlap check, added quiz econ-2.
 - r090 done: A|dc|Cooling systems: 6 scenes, bm_george, neon theme, 1 picture (CC0), loop diagram labelled schematic, added quiz dc-3.
-Next: queue line 92 (r091).
+- r091 done: A|elecf|Series circuits: 6 scenes, af_heart, graph theme, no pictures, schematic and example values, added quiz elecf-3.
+- r092 done: B|jwood|Kanna plane: 6 scenes, am_michael, wood theme, 1 picture (CC BY-SA 4.0), added quiz jwood-2.
+- r093 done: R|pattern|Pattern breather 3: 6 scenes, bf_emma, mosaic theme, 2 pictures (CC BY-SA), unclear beach photo dropped, hexagons drawn as data, added quiz natp-3.
+- r094 done: A|emath|Series resistance sums: 6 scenes, af_bella, light theme, no pictures, example values, added quiz emath-2.
+- r095 done: B|phys|Gravity: 6 scenes, bm_george, night theme, 1 picture (public domain), diagram labelled not to scale, added quiz phys-2.
+Next: queue line 97 (r096).
 
 ## Skipped
 (none yet)

@@ -1,0 +1,9 @@
+/* ===== r092 · B|jwood|Kanna plane — templates only (wood) ===== */
+MOTIONS.r092={topic:'jwood',quiz:'jwood-2',voice:'am_michael',theme:'wood',audio:'r092',dur:[7.15, 4.83, 7.32, 6.36, 5.47, 6.82],scenes:[
+{"title": "A block and a blade", "say": "A kanna is a Japanese hand plane. In its common form it is a wooden block holding a wide iron blade.", "tpl": "photo", "img": "r092-kanna", "caption": "A kanna with its shavings"},
+{"title": "Pull, not push", "say": "Where many Western planes are pushed, a kanna is usually pulled toward the user.", "tpl": "beforeafter", "before": {"label": "Common Western plane", "lines": ["Usually pushed", "Often a metal body"]}, "after": {"label": "Kanna", "lines": ["Usually pulled", "Wooden body"]}},
+{"title": "Two steels, one blade", "say": "A traditional blade joins a thin layer of hard steel to a softer iron back. The hard layer forms the edge.", "tpl": "table", "cols": ["Layer", "What it gives"], "rows": [["Hard steel", "Holds a sharp edge"], ["Soft iron", "Support, easier sharpening"]]},
+{"title": "Set with a hammer", "say": "The blade is wedged into the block. Light hammer taps move it, to change how far the edge sticks out.", "tpl": "steps", "steps": [["Sight along the sole", "Look at the edge"], ["Tap the blade", "It sticks out more"], ["Tap the block's end", "The blade backs off"], ["Test on wood", "Check the shaving"]]},
+{"title": "Tune the block", "say": "Wood moves with the seasons, so users check the sole and scrape it to keep the right shape.", "tpl": "card", "big": "The body needs care too", "body": "A true sole helps the blade cut evenly"},
+{"title": "Thin shavings", "say": "With a sharp blade, a fine setting and suitable wood, a kanna can leave a smooth surface straight from the cut.", "tpl": "card", "big": "Sharp, shallow, steady", "body": "Fine finishing starts with small cuts"}
+]};

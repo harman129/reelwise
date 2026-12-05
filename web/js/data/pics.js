@@ -221,3 +221,12 @@ Object.assign(PICS,{"r089-fork": {"ar": 1.4988, "credit": "Bill Nicholls · CC B
 
 /* photos for r090 */
 Object.assign(PICS,{"r090-tower": {"ar": 1.3333, "credit": "Rsparks3 · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Data_center_cooling_tower.jpg"}});
+
+/* photos for r092 */
+Object.assign(PICS,{"r092-kanna": {"ar": 1.0, "credit": "Terasaface · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Japanese_handplane_(kanna)_with_wood_shavings.jpg"}});
+
+/* photos for r093 */
+Object.assign(PICS,{"r093-nautilus": {"ar": 0.7751, "credit": "Florian Elias Rieser · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Nautilus_Pompilius_Section_cut.jpg"}, "r093-mud": {"ar": 1.3333, "credit": "Hannes Grobe 08:01, 27 October 2007 (UTC) · CC BY-SA 2.5 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Desiccation-cracks_hg.jpg"}});
+
+/* photos for r095 */
+Object.assign(PICS,{"r095-moon": {"ar": 1.0, "credit": "NASA on The Commons · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Cernan_Jump_Salutes_Flag_(9460247018).jpg"}});
