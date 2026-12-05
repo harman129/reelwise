@@ -2424,5 +2424,41 @@
   "key": "r110",
   "name": "r110-meter",
   "file": "img/r110-meter.jpg"
+ },
+ {
+  "title": "File:Cicero Denounces Catiline in the Roman Senate by Cesare Maccari.png",
+  "w": 1280,
+  "h": 833,
+  "mime": "image/png",
+  "lic": "Public domain",
+  "artist": "Cesare Maccari",
+  "page": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+  "key": "r111",
+  "name": "r111-senate",
+  "file": "img/r111-senate.jpg"
+ },
+ {
+  "title": "File:Hydraulic jacks 8654.jpg",
+  "w": 1280,
+  "h": 1998,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "SwarmCheng",
+  "page": "https://commons.wikimedia.org/wiki/File:Hydraulic_jacks_8654.jpg",
+  "key": "r112",
+  "name": "r112-jacks",
+  "file": "img/r112-jacks.jpg"
+ },
+ {
+  "title": "File:Cummins Turbo Diesel cutaway.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Powhusku",
+  "page": "https://commons.wikimedia.org/wiki/File:Cummins_Turbo_Diesel_cutaway.jpg",
+  "key": "r115",
+  "name": "r115-cutaway",
+  "file": "img/r115-cutaway.jpg"
  }
 ]

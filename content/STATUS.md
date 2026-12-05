@@ -89,7 +89,12 @@ Queue line N is reel r(N-1).
 - r108 done: B|philo|Plato's cave: 7 scenes, bf_emma, ink theme, 1 picture (1604 engraving, public domain), cave diagram labelled sketch, added quiz philo-3.
 - r109 done: A|drone|Propeller pitch: 6 scenes, af_heart, blue theme, 1 picture (FAA twist drawing, public domain), added quiz drone-3.
 - r110 done: A|pelec|Using a multimeter: 7 scenes, af_bella, graph theme, 1 picture (CC0), schematic diagram, safety caveats, added quiz pelec-3.
-Next: queue line 112 (r111).
+- r111 done: B|pol|Republics: 6 scenes, bm_george, parch theme, 1 picture (Maccari painting, public domain), added quiz pol-3.
+- r112 done: A|hyd|Hydraulic jack: 6 scenes, am_michael, tin theme, 1 picture (CC BY-SA 4.0), sketch labelled simplified, added quiz hyd-2.
+- r113 done: B|chain|Hashes explained: 6 scenes, bf_emma, cipher theme, no pictures, SHA-256 examples computed locally, added quiz chain-2.
+- r114 done: B|mgmt|Delegation: 6 scenes, af_heart, chart theme, no pictures, added quiz mgmt-2.
+- r115 done: A|eng|Diesel vs petrol: 6 scenes, bm_george, neon theme, 1 picture (CC BY-SA 2.0), compression ratios given as rough ranges, added quiz eng-3.
+Next: queue line 117 (r116).
 
 ## Skipped
 (none yet)

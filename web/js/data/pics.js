@@ -272,3 +272,12 @@ Object.assign(PICS,{"r109-twist": {"ar": 2.0447, "credit": "Federal Aviation Adm
 
 /* photos for r110 */
 Object.assign(PICS,{"r110-meter": {"ar": 0.7499, "credit": "K.Venkataramana · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Digital_Multimeter_(To_measure_Voltage,_Current_and_Resistance).jpg"}});
+
+/* photos for r111 */
+Object.assign(PICS,{"r111-senate": {"ar": 1.5366, "credit": "Cesare Maccari · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png"}});
+
+/* photos for r112 */
+Object.assign(PICS,{"r112-jacks": {"ar": 0.6406, "credit": "SwarmCheng · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Hydraulic_jacks_8654.jpg"}});
+
+/* photos for r115 */
+Object.assign(PICS,{"r115-cutaway": {"ar": 0.7499, "credit": "Powhusku · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Cummins_Turbo_Diesel_cutaway.jpg"}});
