@@ -31,7 +31,7 @@ const PIC_MEC0={n:'mech-archimedes',box:[.04,.27,.92,.42],kb:1};
 const MEC_P0=function(c,w,h,t,st,s){note2(c,'engraving from Mechanics Magazine, London, 1824',w*.5,h*.73,11.5*s,'#333');if(t>3)note2(c,'“Give me a place to stand, and I will move the Earth.”',w*.5,h*.77,12.5*s,'#111')};
 
 /* ----- scene list: titles, narration, timings ----- */
-MOTIONS.mech={topic:'mech',quiz:'mech-1',theme:'ink',audio:'mech',dur:[14.35, 8.98, 13.85, 13.13, 13.32],scenes:[
+MOTIONS.mech={topic:'mech',quiz:'mech-1',voice:'bm_george',theme:'ink',audio:'mech',dur:[15.05, 9.43, 14.35, 13.51, 13.78],scenes:[
 {a:"mech0",title:"Give me a place to stand",say:"Archimedes is said to have boasted: give me a place to stand, and I will move the Earth. This engraving, printed in London in 1824, shows the idea. With a long enough lever, almost any weight can be moved.",hold:1000,draw:MEC_P0,pic:PIC_MEC0},
 {a:"mech-1",title:"Effort, pivot, load",say:"Every lever has three parts: the effort, where you push; the pivot, also called the fulcrum; and the load. Where you put the pivot changes everything.",hold:1500,draw:MEC[0]},
 {a:"mech-2",title:"Mechanical advantage",say:"Mechanical advantage is the effort arm divided by the load arm. Slide the pivot close to the load, and a small push lifts a big weight. The catch? Your end has to travel much further. Drag sideways to move the pivot.",hold:1500,draw:MEC[1]},

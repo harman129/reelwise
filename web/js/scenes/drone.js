@@ -33,7 +33,7 @@ const PIC_DRN0={n:'drone-proto',box:[.04,.26,.92,.46]};
 const DRN_P0=function(c,w,h,t,st,s){callouts(c,w,h,t,s,PIC_DRN0,[[.76,.245,'motor',.8,.29],[.40,.40,'flight controller',.3,.29],[.62,.30,'arm',.78,.765],[.59,.86,'motor',.4,.765]],'#00e5ff')};
 
 /* ----- scene list: titles, narration, timings ----- */
-MOTIONS.drone={topic:'drone',quiz:'drone-1',theme:'neon',audio:'drone',dur:[11.9, 10.63, 8.83, 11.78, 15.98],scenes:[
+MOTIONS.drone={topic:'drone',quiz:'drone-1',voice:'af_bella',theme:'neon',audio:'drone',dur:[11.88, 11.02, 9.0, 12.29, 16.25],scenes:[
 {a:"drone0",title:"A real quadcopter",say:"Here's a real quadcopter frame. A motor sits at the end of each arm, and the flight controller, the drone's brain, sits in the middle. Everything you're about to see is decided by that little board.",hold:1000,draw:DRN_P0,pic:PIC_DRN0},
 {a:"drone-1",title:"Two spin one way, two the other",say:"A quadcopter has four propellers. Diagonal pairs spin the same way: two clockwise, two counter-clockwise. Their twisting forces cancel out, so the body doesn't spin.",hold:1500,draw:DRN[0]},
 {a:"drone-2",title:"Climb, hover, descend",say:"Speed all four motors up equally, and thrust beats weight, so it climbs. Slow them all down, and it descends. Match thrust to weight, and it hovers.",hold:1500,draw:DRN[1]},

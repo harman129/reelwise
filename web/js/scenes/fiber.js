@@ -26,7 +26,7 @@ const FIB=[
 ];
 
 /* ----- scene list: titles, narration, timings ----- */
-MOTIONS.fiber={topic:'pinv',quiz:'pinv-1',theme:'light',audio:'fiber',dur:[13.03, 15.55, 19.68, 14.28],scenes:[
+MOTIONS.fiber={topic:'pinv',quiz:'pinv-1',voice:'bf_emma',theme:'light',audio:'fiber',dur:[11.43, 13.9, 17.76, 12.63],scenes:[
 {a:"fiber-1",title:"Light that follows glass",say:"Light normally travels in straight lines. But shine a laser into a clear glass or plastic rod, and the beam stays trapped inside, bouncing from wall to wall. Look closely, and you can see the zigzag.",hold:1500,draw:FIB[0],pic:PIC_F1},
 {a:"fiber-2",title:"Total internal reflection",say:"That's total internal reflection. When light inside the glass hits the edge at a shallow enough angle, it can't escape. It reflects back in, again and again, all the way down. Drag sideways to change the angle, and watch it leak out when it's too steep.",hold:1500,draw:FIB[1]},
 {a:"fiber-3",title:"From a water jet to Punjab's Kapany",say:"The idea is old. In 1841, Daniel Colladon guided light along a curved jet of water. In the 1950s, Narinder Singh Kapany, born in Moga, Punjab, showed that bundles of glass fibres could carry whole images, and he popularized the name fibre optics.",hold:1500,draw:FIB[2]},

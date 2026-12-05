@@ -53,7 +53,7 @@ const PIC_ENG0={n:'eng-man',box:[.04,.25,.92,.46]};
 const ENG_P0=function(c,w,h,t,st,s){callouts(c,w,h,t,s,PIC_ENG0,[[.505,.27,'fuel injector',.72,.285],[.345,.27,'valve springs',.24,.285],[.50,.63,'piston',.74,.765],[.37,.66,'cylinder',.26,.765]],'#8b2d1a');note2(c,'a real MAN V8 diesel, cut open',w*.5,h*.815,12*s,'#3b2a1a')};
 
 /* ----- scene list: titles, narration, timings ----- */
-MOTIONS.eng={topic:'eng',quiz:'eng-1',theme:'book',audio:'eng',dur:[13.99, 12.29, 17.23, 14.62, 14.66],scenes:[
+MOTIONS.eng={topic:'eng',quiz:'eng-1',voice:'am_michael',theme:'book',audio:'eng',dur:[15.17, 13.37, 18.87, 15.63, 15.27],scenes:[
 {a:"eng0",title:"A real diesel, cut open",say:"This is a real diesel engine, cut open for a display. You can see the pistons sitting in their cylinders, and the injectors and valve gear above them. Every one of those cylinders runs the same four-stroke cycle you're about to see.",hold:1200,draw:ENG_P0,pic:PIC_ENG0},
 {a:"eng-1",title:"Suck, squeeze, bang, blow",say:"Almost every diesel engine works on four strokes: intake, compression, power, and exhaust. It takes two full turns of the crankshaft to complete them once. Let's slow one cylinder right down.",hold:1500,draw:ENG[0]},
 {a:"eng-2",title:"Intake, then compression",say:"On the intake stroke, the piston moves down with the intake valve open, and pulls in air. Only air, no fuel. Then both valves close, and the piston squeezes that air into about one sixteenth of the space. Squeezing it that hard heats it past five hundred degrees Celsius.",hold:1500,draw:ENG[1]},

@@ -16,7 +16,7 @@
    play media that comes from a service worker. */
 
 const VERSION = '__BUILD__';
-const MEDIA_VERSION = '1';
+const MEDIA_VERSION = '2';
 const DEV = VERSION.startsWith('__');
 const SHELL = 'rw-shell-' + VERSION;
 const MEDIA = 'rw-media-' + MEDIA_VERSION;

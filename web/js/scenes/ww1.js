@@ -16,7 +16,7 @@ const WW1=[
 ];
 
 /* ----- scene list: titles, narration, timings ----- */
-MOTIONS.ww1={topic:'ww1',quiz:'ww1-1',theme:'news',audio:'ww1',dur:[14.06, 15.79, 16.22, 14.09],scenes:[
+MOTIONS.ww1={topic:'ww1',quiz:'ww1-1',voice:'bm_george',theme:'news',audio:'ww1',dur:[14.43, 16.54, 16.47, 14.62],scenes:[
 {a:"ww1-1",title:"Mother: the secret machine",say:"In 1915, Britain secretly built a new kind of armoured war machine. To hide what it was, workers were told they were building water tanks for the desert, and the name tank stuck. The first prototype was nicknamed Mother.",hold:1500,draw:WW1[0],pic:PIC_W1},
 {a:"ww1-2",title:"The Somme, 1916",say:"On the fifteenth of September, 1916, during the Battle of the Somme, tanks went into battle for the first time. This photo shows a Mark One later that same month. Notice the steering wheels at the back, and the sloped frame on the roof to deflect grenades.",hold:1500,draw:WW1[1],pic:PIC_W2},
 {a:"ww1-3",title:"Why tracks?",say:"Why tracks? A wheel presses its weight onto a small patch of ground, so in mud it sinks. A track spreads the same weight over a long strip, so the pressure drops. It's the same reason excavators and dozers run on tracks today. Drag to change the track length.",hold:1500,draw:WW1[2]},

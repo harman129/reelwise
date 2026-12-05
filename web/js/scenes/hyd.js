@@ -153,7 +153,7 @@ const HYD_BLEED=function(c,w,h,t,st,s,dpr){const P=5,cyc=Math.floor(t/P),done=cy
   if(done)drip(c,tx-tw/2-34*s,ty,.55*s,t,{wave:true,happy:true})};
 
 /* ----- scene list: titles, narration, timings ----- */
-MOTIONS.hyd={topic:'hyd',quiz:'hyd-1',theme:'cartoon',audio:'hyd',dur:[10.18, 26.21, 14.5, 18.67, 16.92, 17.86, 15.46, 30.26, 13.54],scenes:[
+MOTIONS.hyd={topic:'hyd',quiz:'hyd-1',voice:'am_michael',theme:'cartoon',audio:'hyd',dur:[10.68, 28.15, 15.43, 20.04, 18.17, 18.87, 16.51, 29.33, 14.4],scenes:[
 {a:"hyd-1",title:"Follow one drop of oil",say:"A thirty tonne excavator lifts its arm using nothing but oil under pressure. Let's follow one drop of oil through the whole system, and see exactly how it happens.",hold:600,draw:HYD[0]},
 {a:"hyd-2",title:"The pump makes flow",say:"It starts in the tank. This is the simplest pump, a gear pump. You'll find them on tractors, loaders, and as the pilot pump on excavators. Big excavators use piston pumps for the main work, but the job is the same. Oil gets trapped in the pockets between the teeth, carried around the outside of each gear, and squeezed out where the teeth mesh. And here's the key: a pump makes flow, not pressure. Spin it faster, and you get more flow. Drag sideways to change the engine speed.",hold:2500,draw:HYD[1]},
 {a:"hyd-3",title:"Pressure comes from resistance",say:"Pressure only shows up when the oil hits resistance. With a light load, the gauge barely moves. Add weight to the cylinder, and pressure climbs until it can lift it. Pressure equals force divided by area. Tap to stack on more weight.",hold:3000,draw:HYD[2]},

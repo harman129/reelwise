@@ -39,7 +39,7 @@ const EMA_P4=function(c,w,h,t,st,s){callouts(c,w,h,t,s,PIC_EMA4,[[.22,.09,'wires
   if(t>4.5){c.globalAlpha=clamp((t-4.5)/.6,0,1);pill(c,'15 on the handle = 15 A limit',w*.5,h*.8,s,'#9ec5ff');pill(c,'⚠ never open a live panel',w*.5,h*.84,s,'#ff8a80');c.globalAlpha=1}};
 
 /* ----- scene list: titles, narration, timings ----- */
-MOTIONS.emath={topic:'emath',quiz:'emath-1',theme:'blue',audio:'emath',dur:[13.39, 13.3, 15.55, 17.11, 14.11],scenes:[
+MOTIONS.emath={topic:'emath',quiz:'emath-1',voice:'af_bella',theme:'blue',audio:'emath',dur:[13.66, 13.32, 15.6, 17.26, 14.35],scenes:[
 {a:"emath-1",title:"Push, flow, and resistance",say:"Voltage is the push. Current is how much charge actually flows, measured in amps. Resistance is what fights that flow, measured in ohms. Ohm's law ties them together: volts equals amps times ohms.",hold:1500,draw:EMA[0]},
 {a:"emath-2",title:"Ohm's law in action",say:"Here's a twelve volt battery and a resistor. Twelve volts across six ohms pushes two amps. Lower the resistance, and more current flows. Raise it, and less flows. Drag sideways to change the resistance.",hold:1500,draw:EMA[1]},
 {a:"emath-3",title:"Watts: volts times amps",say:"Power, in watts, is volts times amps. A fifteen hundred watt heater on a hundred and twenty volt outlet pulls twelve and a half amps. Household power is alternating current, so the charge actually rocks back and forth, sixty times a second.",hold:1500,draw:EMA[2]},

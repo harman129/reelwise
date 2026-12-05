@@ -19,7 +19,7 @@ const WAT=[
 ];
 
 /* ----- scene list: titles, narration, timings ----- */
-MOTIONS.watch={topic:'watch',quiz:'watch-1',theme:'gold',audio:'watch',dur:[13.94, 14.76, 13.08, 14.4],scenes:[
+MOTIONS.watch={topic:'watch',quiz:'watch-1',voice:'bf_emma',theme:'gold',audio:'watch',dur:[12.27, 13.15, 11.74, 12.75],scenes:[
 {a:"watch-1",title:"The heartbeat",say:"This is the balance wheel inside a real watch. A spring as thin as a hair makes it swing back and forth at a steady rate, like a tiny pendulum that works in any position. Many modern watches tick eight times every second.",hold:1500,draw:WAT[0],pic:PIC_T1},
 {a:"watch-2",title:"The escapement",say:"This model shows the escapement. The pallet fork locks the escape wheel, then releases it for a tiny step each time the balance swings past. As it's released, the wheel gives the balance a small push to keep it going. That's the tick you hear.",hold:1500,draw:WAT[1],pic:PIC_T2},
 {a:"watch-3",title:"Gears do the counting",say:"From there, gears do the counting. The second hand turns sixty times for every turn of the minute hand, and the minute hand turns twelve times for every turn of the hour hand. Drag sideways to spin time forward.",hold:1500,draw:WAT[2]},
