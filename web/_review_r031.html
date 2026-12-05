@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="css/fonts.css"><style>
+  html,body{margin:0;padding:0;background:#fff}
+  .reel{position:relative;width:400px;height:700px;overflow:hidden;background:#000}
+  .bgx{position:absolute;inset:0}
+  .bgx::after{display:none;content:"";position:absolute;left:0;top:0;width:1.5px;height:1.5px;border-radius:50%;background:transparent;box-shadow:41vw 19vh 0 0 rgba(255,255,255,.9),9vw 68vh 0 1px rgba(255,255,255,.9),64vw 27vh 0 1px rgba(255,255,255,.25),53vw 8vh 0 0 rgba(255,255,255,.25),7vw 72vh 0 1px rgba(255,255,255,.6),80vw 80vh 0 0 rgba(255,255,255,.9),73vw 74vh 0 0 rgba(255,255,255,.6),5vw 71vh 0 0 rgba(255,255,255,.4),53vw 18vh 0 0 rgba(255,255,255,.4),71vw 87vh 0 0 rgba(255,255,255,.6),47vw 12vh 0 0 rgba(255,255,255,.9),72vw 7vh 0 0 rgba(255,255,255,.25),87vw 68vh 0 0 rgba(255,255,255,.4),59vw 74vh 0 0 rgba(255,255,255,.4),38vw 31vh 0 0 rgba(255,255,255,.6),10vw 73vh 0 0 rgba(255,255,255,.25),43vw 93vh 0 0 rgba(255,255,255,.9),15vw 65vh 0 0 rgba(255,255,255,.4),19vw 62vh 0 0 rgba(255,255,255,.9),97vw 71vh 0 0 rgba(255,255,255,.4);pointer-events:none}
+  .mpic{position:absolute;margin:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+  .mpic[hidden]{display:none}
+  .mpic img{max-width:100%;max-height:100%;object-fit:contain;display:block;border-radius:12px;box-sizing:border-box}
+  .mpic figcaption{position:absolute;bottom:0;left:50%;transform:translateX(-50%);font-size:10px;line-height:1.2;padding:2px 8px;border-radius:6px;background:rgba(255,255,255,.9);color:#17130f;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+  canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2}
+  .mhead{position:absolute;left:0;right:0;top:70px;z-index:4;display:flex;flex-direction:column;gap:10px;padding:0 20px;pointer-events:none}
+  .segs{display:flex;gap:4px}.segs i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.22)}
+  .mhead h2{font-family:Inter,system-ui,sans-serif;font-weight:700}
+  .chip{font:12px/1.2 Inter,system-ui,sans-serif;color:#1b2745}
+</style><link rel="stylesheet" href="css/themes.css"></head><body>
+<div class="reel motion" data-theme="pianoroll" id="reel">
+  <div class="bgx"></div>
+  <figure class="mpic" hidden><img alt=""><figcaption></figcaption></figure>
+  <canvas id="cv"></canvas>
+  <div class="mhead"><div class="segs"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="chip">🧮 Fermi Estimation · Video</div><h2 id="ttl"></h2></div>
+</div>
+<script src="js/data/pics.js"></script>
+<script src="js/motion/draw.js"></script>
+<script>const MOTIONS={};</script>
+<script src="js/scenes/r031.js"></script>
+<script>
+(function(){
+  const ALL=[];
+  const M=MOTIONS.r031;
+  const q=new URLSearchParams(location.search);
+  const i=+(q.get('scene')||0);
+  let t=+(q.get('t')||0);
+  if(!t){ t=Math.max(0.1, (M.dur[i]||6)-0.2); }
+  const sc=M.scenes[i];
+  const reel=document.getElementById('reel'), f=reel.querySelector('.mpic');
+  const img=f.querySelector('img');
+  let imgDone = !sc.pic;
+  function render(){
+    const W=400,H=+(q.get('h')||700);reel.style.height=H+'px';const cv=document.getElementById('cv');
+    cv.width=W;cv.height=H;
+    const c=cv.getContext('2d');
+    const s=Math.min(W/400,H/700);
+    sc.draw(c,W,H,t,{dt:1/60},s,1);
+  }
+  function show(){
+    document.getElementById('ttl').textContent=sc.title;
+    if(sc.pic){
+      reel.classList.add('pscene');
+      f.hidden=false;
+      f.style.left=(sc.pic.box[0]*100)+'%';
+      f.style.top=(sc.pic.box[1]*100)+'%';
+      f.style.width=(sc.pic.box[2]*100)+'%';
+      f.style.height=(sc.pic.box[3]*100)+'%';
+      img.src='img/'+sc.pic.n+'.jpg';
+      f.querySelector('figcaption').textContent=PICS[sc.pic.n].credit;
+      img.onload=()=>{imgDone=true;render()}; img.onerror=()=>{imgDone=true;render()};
+      if(img.complete){imgDone=true;}
+    }
+    render();
+    document.title='r031 scene'+(i+1)+' t'+t;
+    
+  }
+  function pollReady(){ if(imgDone&&ALL.every(im=>im.complete)){ render(); const cap=f.querySelector('figcaption');window.__cap=f.hidden?null:{text:cap.textContent,clipped:cap.scrollWidth>cap.clientWidth+1}; window.__ready=true; } else { setTimeout(pollReady,30); } }
+  if(document.fonts&&document.fonts.ready){document.fonts.ready.then(show).then(pollReady);}else{show();pollReady();}
+  Object.keys(PICS).filter(n=>n.indexOf('r031')===0).forEach(n=>{const im=new Image();im.src='img/'+n+'.jpg';ALL.push(im)});
+})();
+</script>
+</body></html>

@@ -1332,5 +1332,41 @@
   "key": "r030",
   "name": "r030-robots",
   "file": "img/r030-robots.jpg"
+ },
+ {
+  "title": "File:Informal Portrait of Enrico Fermi.jpg",
+  "w": 1280,
+  "h": 836,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "Emilio Segrè, courtesy AIP Emilio Segrè Visual Archives, Segrè Collection",
+  "page": "https://commons.wikimedia.org/wiki/File:Informal_Portrait_of_Enrico_Fermi.jpg",
+  "key": "r031",
+  "name": "r031-fermi",
+  "file": "img/r031-fermi.jpg"
+ },
+ {
+  "title": "File:Steinway & Sons upright piano, model K-52 (mahogany finish), manufactured at Steinway's factory in New York City.jpg",
+  "w": 1280,
+  "h": 1312,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Steinway & Sons",
+  "page": "https://commons.wikimedia.org/wiki/File:Steinway_%26_Sons_upright_piano,_model_K-52_(mahogany_finish),_manufactured_at_Steinway%27s_factory_in_New_York_City.jpg",
+  "key": "r031",
+  "name": "r031-upright",
+  "file": "img/r031-upright.jpg"
+ },
+ {
+  "title": "File:Piano tuner 3.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Henry Heatly",
+  "page": "https://commons.wikimedia.org/wiki/File:Piano_tuner_3.jpg",
+  "key": "r031",
+  "name": "r031-tuner",
+  "file": "img/r031-tuner.jpg"
  }
 ]
