@@ -1,0 +1,9 @@
+/* ===== r272 · comm Short words — templates only (book) ===== */
+MOTIONS.r272={topic:'comm',quiz:'comm-1',voice:'af_bella',theme:'book',audio:'r272',dur:[3.72, 5.28, 4.97, 7.99, 4.63, 6.51],scenes:[
+{"title": "Say it plainly", "say": "Short, familiar words help readers get your meaning on the first pass.", "tpl": "card", "big": "Plain and brief", "body": "Easier to read, harder to misread."},
+{"title": "Easy swaps", "say": "Try use instead of utilise, start instead of commence, and about instead of approximately.", "tpl": "table", "cols": ["Instead of", "Try"], "rows": [["utilise", "use"], ["commence", "start"], ["approximately", "about"], ["terminate", "end"]]},
+{"title": "Trim phrases", "say": "Long phrases shrink too. In order to becomes to. Prior to becomes before.", "tpl": "table", "cols": ["Long", "Short"], "rows": [["in order to", "to"], ["prior to", "before"], ["due to the fact that", "because"], ["at this point in time", "now"]]},
+{"title": "Orwell's advice", "say": "In a nineteen forty six essay on politics and language, George Orwell advised against using a long word where a short one will do.", "tpl": "photo", "img": "r272-orwell", "caption": "George Orwell", "sub": "His essay: Politics and the English Language"},
+{"title": "Before and after", "say": "Compare these. The second sentence says the same thing with less work for the reader.", "tpl": "beforeafter", "before": {"label": "Before", "lines": ["We will commence the utilisation of the new system subsequent to training."]}, "after": {"label": "After", "lines": ["We will start using the new system after training."]}},
+{"title": "Keep exact terms", "say": "Short is not always better. Keep a technical term when it is the precise one, and explain it the first time.", "tpl": "card", "big": "Precision first", "body": "Swap padding, not meaning."}
+]};

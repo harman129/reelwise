@@ -647,3 +647,18 @@ Object.assign(PICS,{"r269-legumes": {"ar": 0.7499, "credit": "HaJunkiyada · CC 
 
 /* photos for r270 */
 Object.assign(PICS,{"r270-rods": {"ar": 1.7778, "credit": "Novoklimov · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Driving_wheels_and_coupling_rods_of_kkStB_310.23_at_Eisenbahnmuseum_Strasshof_file_1.jpg"}});
+
+/* photos for r271 */
+Object.assign(PICS,{"r271-lockout": {"ar": 1.5041, "credit": "darkday from Brisbane, Australia · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Power_Lockout_(13421721974).jpg"}});
+
+/* photos for r272 */
+Object.assign(PICS,{"r272-orwell": {"ar": 0.7378, "credit": "Branch of the National Union of Journalists (BNUJ). · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:George_Orwell_press_photo.jpg"}});
+
+/* photos for r273 */
+Object.assign(PICS,{"r273-litmus": {"ar": 1.3389, "credit": "Meganbeckett27 · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Blue_and_red_litmus_paper.JPG"}});
+
+/* photos for r274 */
+Object.assign(PICS,{"r274-gun": {"ar": 1.2202, "credit": "Maker: Unknown · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Australian18pdrFiringBullecourtMay1917.jpeg"}});
+
+/* photos for r275 */
+Object.assign(PICS,{"r275-bronze": {"ar": 1.072, "credit": "Unknown author (Scanned and edited by 雪野滾滾, the uploader.) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Fragment_of_dotaku_(a_bronze_bell)_handle_(Toukannonji_Temple).jpg"}, "r275-gears": {"ar": 1.0, "credit": "VladimirZhV · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Gears-th.JPG"}});

@@ -4140,5 +4140,77 @@
   "key": "r270",
   "name": "r270-rods",
   "file": "img/r270-rods.jpg"
+ },
+ {
+  "title": "File:Power Lockout (13421721974).jpg",
+  "w": 1280,
+  "h": 851,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "darkday from Brisbane, Australia",
+  "page": "https://commons.wikimedia.org/wiki/File:Power_Lockout_(13421721974).jpg",
+  "key": "r271",
+  "name": "r271-lockout",
+  "file": "img/r271-lockout.jpg"
+ },
+ {
+  "title": "File:George Orwell press photo.jpg",
+  "w": 1176,
+  "h": 1594,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Branch of the National Union of Journalists (BNUJ).",
+  "page": "https://commons.wikimedia.org/wiki/File:George_Orwell_press_photo.jpg",
+  "key": "r272",
+  "name": "r272-orwell",
+  "file": "img/r272-orwell.jpg"
+ },
+ {
+  "title": "File:Blue and red litmus paper.JPG",
+  "w": 1280,
+  "h": 956,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Meganbeckett27",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_and_red_litmus_paper.JPG",
+  "key": "r273",
+  "name": "r273-litmus",
+  "file": "img/r273-litmus.jpg"
+ },
+ {
+  "title": "File:Australian18pdrFiringBullecourtMay1917.jpeg",
+  "w": 1280,
+  "h": 1049,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Maker: Unknown",
+  "page": "https://commons.wikimedia.org/wiki/File:Australian18pdrFiringBullecourtMay1917.jpeg",
+  "key": "r274",
+  "name": "r274-gun",
+  "file": "img/r274-gun.jpg"
+ },
+ {
+  "title": "File:Fragment of dotaku (a bronze bell) handle (Toukannonji Temple).jpg",
+  "w": 1280,
+  "h": 1194,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown author (Scanned and edited by 雪野滾滾, the uploader.)",
+  "page": "https://commons.wikimedia.org/wiki/File:Fragment_of_dotaku_(a_bronze_bell)_handle_(Toukannonji_Temple).jpg",
+  "key": "r275",
+  "name": "r275-bronze",
+  "file": "img/r275-bronze.jpg"
+ },
+ {
+  "title": "File:Gears-th.JPG",
+  "w": 795,
+  "h": 795,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "VladimirZhV",
+  "page": "https://commons.wikimedia.org/wiki/File:Gears-th.JPG",
+  "key": "r275",
+  "name": "r275-gears",
+  "file": "img/r275-gears.jpg"
  }
 ]

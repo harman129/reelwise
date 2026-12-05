@@ -249,8 +249,13 @@ Queue line N is reel r(N-1).
 - r268 done: D|tools|Calipers: 7 scenes, am_michael, blue theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
 - r269 done: C|nutr|Fibre: 7 scenes, bf_emma, wood theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
 - r270 done: A|mech|Linkages and four-bar: 7 scenes, bm_george, tin theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
+- r271 done: A|electr|Lockout tagout: 7 scenes, af_heart, radar theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
+- r272 done: D|comm|Short words: 6 scenes, af_bella, book theme, 1 picture(s); check_reel + overlap check passed after one fix (title repeated in scene 1); audio not listened to.
+- r273 done: A|chem|Acids and bases: 7 scenes, am_michael, light theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
+- r274 done: A|ww1|The creeping barrage: 7 scenes, bf_emma, ink theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
+- r275 done: D|metal|Alloys: 6 scenes, bm_george, gold theme, 2 picture(s); check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 272 (r271).
+Next: queue line 277 (r276).
 
 ## Skipped
 (none yet)
