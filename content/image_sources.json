@@ -1007,5 +1007,41 @@
   "key": "r021",
   "name": "r021-engine",
   "file": "img/r021-engine.jpg"
+ },
+ {
+  "title": "File:Eanna Ziggurat West Corner Far View.jpg",
+  "w": 700,
+  "h": 525,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Marjon Verburg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eanna_Ziggurat_West_Corner_Far_View.jpg",
+  "key": "r022",
+  "name": "r022-uruk",
+  "file": "img/r022-uruk.jpg"
+ },
+ {
+  "title": "File:Ziggurat of Ur Site in Nasiriyah 16.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alli Khalil",
+  "page": "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Ur_Site_in_Nasiriyah_16.jpg",
+  "key": "r022",
+  "name": "r022-ziggurat",
+  "file": "img/r022-ziggurat.jpg"
+ },
+ {
+  "title": "File:Proto cuneiform tablet OIM A02516.jpg",
+  "w": 861,
+  "h": 822,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Original: Daderot; Derivative work: Zunkir",
+  "page": "https://commons.wikimedia.org/wiki/File:Proto_cuneiform_tablet_OIM_A02516.jpg",
+  "key": "r022",
+  "name": "r022-tablet",
+  "file": "img/r022-tablet.jpg"
  }
 ]

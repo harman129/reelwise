@@ -50,3 +50,6 @@ Object.assign(PICS,{"r020-seesaw": {"ar": 1.3389, "credit": "Killarnee · CC BY-
 
 /* photos for r021 — four-stroke cycle */
 Object.assign(PICS,{"r021-engine": {"ar": 1.2832, "credit": "Unknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Adler_six_cylinder_engine_(LA2-Blitz-0426).jpg"}});
+
+/* photos for r022 — first cities of Mesopotamia */
+Object.assign(PICS,{"r022-uruk": {"ar": 1.3333, "credit": "Marjon Verburg · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Eanna_Ziggurat_West_Corner_Far_View.jpg"},"r022-ziggurat": {"ar": 1.5006, "credit": "Alli Khalil · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Ziggurat_of_Ur_Site_in_Nasiriyah_16.jpg"},"r022-tablet": {"ar": 1.0474, "credit": "Daderot (derivative: Zunkir) · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Proto_cuneiform_tablet_OIM_A02516.jpg"}});
