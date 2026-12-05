@@ -39,3 +39,7 @@
 04:30:50 r011: D|canh|First Nations
 04:31:38   ok via api
 04:51:11   ok via ds
+04:51:16 r012: C|lift|Progressive overload
+04:52:11   ok via api
+05:24:28   ds failed: '_source":"sdk"}\nBackground tasks still running 10m after the last turn (subagent "Fresh visual review of r012 frames"); stopping them. Set CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0 to wait indefinitely.'
+05:37:02   ok via api
