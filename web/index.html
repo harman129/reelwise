@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Reelwise</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:wght@400;700&family=Space+Mono:wght@400;700&family=Righteous&family=Caveat:wght@600;700&family=Special+Elite&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a phone-native learning feed — quick, bold, a little playful
+   IDEA: a TikTok-style vertical reel stack, but every reel is a concept card
+   PICTURE: each reel is a full-bleed colour field per subject family, big hook type
+   COLOUR and TYPE: deep night ground, subject colours as light, Space Grotesk hooks + Inter body
+   LAYOUT: full-screen snap reels, right action rail, top bar, sheets for Saved/Brain */
+:root{color-scheme:dark;--bg:#07080c;--ink:#f4f5f9;--mut:#aab0c2;--glass:rgba(255,255,255,.09);--line:rgba(255,255,255,.16);--acc:#ffd24a;--ok:#34d399;--bad:#f87171}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:10px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#top{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top) + 10px) 14px 18px;background:linear-gradient(#07080cdd,transparent);pointer-events:none}
+#top .logo{font:700 20px "Space Grotesk",sans-serif;letter-spacing:-.02em}
+#top .logo b{color:var(--acc)}
+#top nav{display:flex;gap:6px;pointer-events:auto}
+#top nav button{min-width:44px;height:44px;border-radius:14px;background:var(--glass);backdrop-filter:blur(8px);font-size:18px}
+#feed{position:fixed;inset:0;overflow-y:scroll;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain}
+#feed::-webkit-scrollbar{display:none}
+.reel{position:relative;height:100dvh;width:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;display:flex}
+.bgx{position:absolute;inset:0;z-index:0}
+.inner{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;width:100%;max-width:620px;margin:0 auto;padding:86px 84px calc(env(safe-area-inset-bottom) + 34px) 20px}
+.chip{align-self:flex-start;display:inline-flex;gap:8px;align-items:center;padding:6px 12px;border-radius:99px;background:var(--glass);border:1px solid var(--line);font-size:13px;font-weight:600}
+.chip .tier{color:var(--acc);font-weight:600}
+.big{font-size:clamp(54px,14vw,84px);line-height:1;filter:drop-shadow(0 8px 24px rgba(0,0,0,.4))}
+.reel h2{font-size:clamp(25px,6.6vw,36px);font-weight:700}
+.reel .body{font-size:16.5px;color:#e3e6ef;max-width:62ch}
+.take{border-left:3px solid var(--acc);background:rgba(0,0,0,.25);padding:10px 14px;border-radius:0 12px 12px 0;font-weight:600;font-size:15.5px}
+.take b{display:block;font-size:12px;color:var(--acc);font-weight:600;margin-bottom:2px}
+.back{display:none;flex-direction:column;gap:14px}
+.flipped .front{display:none}.flipped .back{display:flex}
+.dlabel{font:700 14px "Space Grotesk",sans-serif;color:var(--acc)}
+.why{align-self:flex-start;font-size:13px;color:var(--mut);text-decoration:underline;text-underline-offset:3px;min-height:32px}
+.rail{position:absolute;right:10px;bottom:calc(env(safe-area-inset-bottom) + 90px);z-index:2;display:flex;flex-direction:column;gap:14px}
+.rail button{display:flex;flex-direction:column;align-items:center;gap:2px;width:60px}
+.rail span{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:var(--glass);border:1px solid var(--line);font-size:22px;filter:grayscale(1) brightness(1.3);transition:transform .15s,filter .15s}
+.rail i{font-style:normal;font-size:11.5px;color:var(--mut)}
+.rail .on span{filter:none;background:rgba(255,210,74,.18);border-color:var(--acc);transform:scale(1.08)}
+.hint{position:absolute;bottom:calc(env(safe-area-inset-bottom) + 8px);left:0;right:0;text-align:center;font-size:12.5px;color:var(--mut);z-index:2}
+</style>
+<header id="top">
+  <div class="logo">Reel<b>wise</b></div>
+  <nav>
+    <button id="sndBtn" aria-label="Sound">🔇</button>
+    <button id="savedBtn" aria-label="Saved reels">🔖</button>
+  </nav>
+</header>
+<main id="feed" aria-label="Reel feed"></main>
+
+<style>
+.quiz .opts{display:flex;flex-direction:column;gap:10px}
+.quiz .opt{text-align:left;padding:14px 16px;border-radius:14px;background:var(--glass);border:1px solid var(--line);font-size:16px;font-weight:500;min-height:52px}
+.quiz .opt.right{background:rgba(52,211,153,.2);border-color:var(--ok)}
+.quiz .opt.wrong{background:rgba(248,113,113,.2);border-color:var(--bad)}
+.quiz .res{font-weight:600;min-height:24px}
+.pat canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+.pat .inner{pointer-events:none}
+.pat .inner .chip{pointer-events:auto}
+.recap ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.recap li{padding:6px 12px;border-radius:99px;background:var(--glass);border:1px solid var(--line);font-size:14px}
+.stat3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stat3 div{background:var(--glass);border-radius:14px;padding:12px}
+.stat3 b{display:block;font:700 26px "Space Grotesk",sans-serif}
+.stat3 small{color:var(--mut);font-size:13px}
+</style>
+
+<style>
+.sheet{position:fixed;inset:0;z-index:40;background:#0b0d14;overflow-y:auto;padding:calc(env(safe-area-inset-top) + 18px) 18px calc(env(safe-area-inset-bottom) + 40px);transform:translateY(100%);transition:transform .28s ease;visibility:hidden}
+.sheet.open{transform:none;visibility:visible}
+.sheet .wrap{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.sheet header{display:flex;justify-content:space-between;align-items:center}
+.sheet h2{font-size:28px}
+.x{width:44px;height:44px;border-radius:12px;background:var(--glass);font-size:20px}
+.sub{color:var(--mut);font-size:14.5px}
+.row{display:grid;grid-template-columns:28px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.row .bar{height:6px;border-radius:9px;background:rgba(255,255,255,.1);margin-top:5px;overflow:hidden}
+.row .bar i{display:block;height:100%;background:var(--acc)}
+.row .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.row small{color:var(--mut);font-size:12.5px}
+.btn{min-height:46px;padding:0 18px;border-radius:14px;background:var(--acc);color:#16130a;font-weight:700}
+.btn.ghost{background:var(--glass);color:var(--ink);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.toggle{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;background:var(--glass);border-radius:14px}
+.savedcard{background:var(--glass);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.savedcard h3{font-size:18px}
+.savedcard p{color:#dfe3ee;font-size:15px}
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.g{display:flex;flex-direction:column;gap:6px;align-items:flex-start;text-align:left;padding:14px;border-radius:16px;background:var(--glass);border:2px solid transparent;min-height:96px}
+.g span{font-size:26px}.g b{font-size:15px;line-height:1.25}
+.g.on{border-color:var(--acc);background:rgba(255,210,74,.12)}
+#toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 130px);transform:translateX(-50%) translateY(20px);z-index:60;max-width:min(92vw,520px);background:#1c2030;border:1px solid var(--line);padding:12px 16px;border-radius:14px;font-size:14.5px;opacity:0;transition:.25s;pointer-events:none}
+#toast.show{opacity:1;transform:translateX(-50%)}
+</style>
+
+<style>
+.motion canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;z-index:2}
+.mhead{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top) + 70px);z-index:4;display:flex;flex-direction:column;gap:10px;padding:0 20px;max-width:620px;margin:0 auto;pointer-events:none}
+.segs{display:flex;gap:4px}.segs i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.22);overflow:hidden}
+.segs i.done{background:var(--ink)}.segs i.now{background:linear-gradient(90deg,var(--acc),rgba(255,255,255,.22))}
+.mhead h2{font-size:clamp(26px,7vw,38px);transition:opacity .35s,transform .35s}
+.mhead h2.out{opacity:0;transform:translateY(-8px)}
+.play{position:absolute;inset:0;z-index:5;display:grid;place-items:center;background:rgba(7,8,12,.35)}
+.play button{width:96px;height:96px;border-radius:50%;background:var(--acc);color:#16130a;font-size:38px;box-shadow:0 10px 40px rgba(255,210,74,.35)}
+.play p{position:absolute;top:calc(50% + 64px);color:#e3e6ef;font-size:14px;text-align:center;width:100%}
+.play[hidden],.mbar[hidden]{display:none}
+.mbar{position:absolute;left:14px;right:14px;bottom:calc(env(safe-area-inset-bottom) + 30px);z-index:5;display:flex;flex-direction:column;gap:6px;max-width:620px;margin:0 auto}
+.scrub{width:100%;height:28px;accent-color:var(--acc);touch-action:none;background:transparent}
+.mrow{display:flex;gap:8px;align-items:center}
+.mrow button{height:44px;min-width:52px;padding:0 12px;border-radius:14px;background:var(--glass);border:1px solid var(--line);font-size:14px;font-weight:700}
+.mrow button[data-m=pp]{background:var(--acc);color:#16130a;font-size:17px;min-width:56px}
+.mtime{margin-left:auto;font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}
+</style>
+
+<style>
+/* ===== per-reel art styles ===== */
+.mrail{display:flex;gap:6px}.mrail button{min-width:44px!important;padding:0!important;font-size:17px!important}.mrail button.on{background:var(--acc)!important;color:#16130a!important;border-color:var(--acc)!important}.mtime{font-size:12px!important}
+.motion[data-theme] .bgx{transition:none}
+.motion[data-theme=book]{--ink:#3b2a1a;--glass:rgba(59,42,26,.08);--line:rgba(59,42,26,.28);--mut:#6b5640;--acc:#8b2d1a;color:#3b2a1a}
+.motion[data-theme=book] .bgx{background:radial-gradient(ellipse at 50% 40%,#f3e7cc 0%,#e8d7b0 60%,#c9b184 100%)!important}
+.motion[data-theme=book] .bgx::after{content:"";position:absolute;inset:14px;border:2px double rgba(59,42,26,.45);border-radius:4px}
+.motion[data-theme=book] canvas{filter:invert(1) hue-rotate(180deg) sepia(.75) saturate(1.3) contrast(1.05)}
+.motion[data-theme=book] h2{font-family:"IM Fell English",Georgia,serif;font-weight:400;font-style:italic;color:#3b2a1a}
+.motion[data-theme=ink]{--ink:#111;--glass:rgba(0,0,0,.06);--line:rgba(0,0,0,.25);--mut:#555;--acc:#111;color:#111}
+.motion[data-theme=ink] .bgx{background:#f6f4ef!important}
+.motion[data-theme=ink] .bgx::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 27px,rgba(0,0,0,.05) 27px 28px)}
+.motion[data-theme=ink] canvas{filter:invert(1) grayscale(1) contrast(1.6)}
+.motion[data-theme=ink] h2{font-family:"Libre Baskerville",Georgia,serif;color:#111}
+.motion[data-theme=blue]{--ink:#e8f1ff;--glass:rgba(255,255,255,.1);--line:rgba(255,255,255,.35);--mut:#b8cdf2;--acc:#ffffff}
+.motion[data-theme=blue] .bgx{background:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(rgba(255,255,255,.12) 1px,transparent 1px) 0 0/120px 120px,linear-gradient(90deg,rgba(255,255,255,.12) 1px,transparent 1px) 0 0/120px 120px,#0d3b8c!important}
+.motion[data-theme=blue] canvas{filter:grayscale(1) brightness(1.5) contrast(1.15);mix-blend-mode:screen}
+.motion[data-theme=blue] h2{font-family:"Space Mono",monospace;font-weight:700;letter-spacing:-.02em}
+.motion[data-theme=neon]{--glass:rgba(255,255,255,.12);--line:rgba(255,255,255,.3);--acc:#fff04d}
+.motion[data-theme=neon] .bgx{background:radial-gradient(80% 50% at 20% 10%,#ff2d95 0%,transparent 60%),radial-gradient(70% 50% at 90% 90%,#00e5ff 0%,transparent 60%),radial-gradient(60% 40% at 80% 30%,#ffb800 0%,transparent 60%),#2a0845!important}
+.motion[data-theme=neon] canvas{filter:saturate(2.4) contrast(1.15) drop-shadow(0 0 6px rgba(255,255,255,.35))}
+.motion[data-theme=neon] h2{font-family:Righteous,sans-serif;font-weight:400;text-shadow:0 0 14px rgba(255,45,149,.9),0 0 28px rgba(0,229,255,.6)}
+.motion[data-theme=chalk]{--glass:rgba(255,255,255,.08);--line:rgba(255,255,255,.3);--acc:#f6e27f}
+.motion[data-theme=chalk] .bgx{background:radial-gradient(ellipse at 30% 30%,rgba(255,255,255,.06),transparent 60%),radial-gradient(ellipse at 70% 80%,rgba(255,255,255,.05),transparent 50%),#22392c!important;box-shadow:inset 0 0 0 12px #5b3a1e,inset 0 0 0 14px #3d2714}
+.motion[data-theme=chalk] canvas{filter:saturate(.45) brightness(1.12) contrast(1.05) blur(.25px)}
+.motion[data-theme=chalk] h2{font-family:Caveat,cursive;font-size:clamp(34px,9vw,46px);font-weight:700;color:#f3f0e6}
+.motion[data-theme=book] .chip,.motion[data-theme=ink] .chip{background:transparent}
+.motion[data-theme=book] .hint,.motion[data-theme=ink] .hint{color:var(--mut)}
+.motion[data-theme=book] .mrow button,.motion[data-theme=ink] .mrow button{color:var(--ink)}
+.motion[data-theme=book] .mrow button[data-m=pp],.motion[data-theme=ink] .mrow button[data-m=pp]{background:var(--ink);color:#f6f4ef}
+.motion[data-theme=ink] .segs i,.motion[data-theme=book] .segs i{background:rgba(0,0,0,.15)}
+.motion[data-theme=ink] .segs i.done,.motion[data-theme=book] .segs i.done{background:var(--ink)}
+.motion[data-theme=book] .rail i,.motion[data-theme=ink] .rail i{color:var(--mut)}
+.motion[data-theme=book] .play,.motion[data-theme=ink] .play{background:rgba(255,255,255,.25)}
+</style>
+<style>
+.mpic{position:absolute;margin:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+.mpic[hidden]{display:none}
+.mpic img{max-width:100%;max-height:100%;object-fit:contain;display:block;box-shadow:0 10px 30px rgba(0,0,0,.45);transform-origin:50% 50%}
+.mpic figcaption{position:absolute;bottom:0;left:50%;transform:translateX(-50%);font-size:10px;line-height:1.3;padding:2px 8px;border-radius:6px;background:rgba(0,0,0,.6);color:#e5e7eb;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12)}}
+.motion.pscene canvas{filter:none!important;mix-blend-mode:normal!important}
+.motion[data-theme=book] .mpic img{filter:sepia(.55) contrast(1.05);border:6px solid #f7efdc;outline:1px solid rgba(59,42,26,.4)}
+.motion[data-theme=ink] .mpic img{filter:grayscale(1) contrast(1.15);border:5px solid #fff;outline:1px solid #111}
+.motion[data-theme=blue] .mpic img{filter:grayscale(1) contrast(1.1) brightness(1.05);border:2px solid #e8f1ff}
+.motion[data-theme=neon] .mpic img{filter:saturate(1.5) contrast(1.08);border-radius:14px;box-shadow:0 0 0 3px #ff2d95,0 0 24px #00e5ff}
+.motion[data-theme=chalk] .mpic img{filter:saturate(.8);transform:rotate(-1deg);border:6px solid #f3f0e6}
+.motion[data-theme=news]{--glass:rgba(255,255,255,.08);--line:rgba(255,255,255,.25);--acc:#f5f5f5}
+.motion[data-theme=news] .bgx{background:radial-gradient(ellipse at 50% 45%,#2a2a2a 0%,#0a0a0a 75%)!important}
+.motion[data-theme=news] .bgx::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:3px 3px;animation:flick .18s steps(2) infinite;pointer-events:none}
+@keyframes flick{0%{opacity:.7}100%{opacity:1}}
+.motion[data-theme=news] .mpic img{filter:grayscale(1) contrast(1.25) brightness(.95);border:3px solid #ddd}
+.motion[data-theme=news] canvas{filter:grayscale(1)}
+.motion[data-theme=news] h2{font-family:"Special Elite","Courier New",monospace;font-weight:400;letter-spacing:.01em}
+.motion[data-theme=gold]{--glass:rgba(212,175,55,.1);--line:rgba(212,175,55,.45);--acc:#d4af37;--mut:#cbb98a}
+.motion[data-theme=gold] .bgx{background:radial-gradient(ellipse at 50% 35%,#2a2110 0%,#050403 70%)!important}
+.motion[data-theme=gold] .bgx::after{content:"";position:absolute;inset:16px;border:1px solid rgba(212,175,55,.5);border-radius:6px}
+.motion[data-theme=gold] .mpic img{border:3px solid #d4af37;filter:contrast(1.08) saturate(.9)}
+.motion[data-theme=gold] h2{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;color:#e9cf7a}
+.motion[data-theme=parch]{--ink:#3b2a1a;--glass:rgba(59,42,26,.08);--line:rgba(59,42,26,.3);--mut:#6b5640;--acc:#8b2d1a;color:#3b2a1a}
+.motion[data-theme=parch] .bgx{background:radial-gradient(ellipse at 40% 30%,#f2e2bd 0%,#e2c993 55%,#b8955a 100%)!important}
+.motion[data-theme=parch] .bgx::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 85%,rgba(120,80,30,.18),transparent 30%),radial-gradient(circle at 85% 15%,rgba(120,80,30,.15),transparent 25%)}
+.motion[data-theme=parch] .mpic img{filter:sepia(.35) contrast(1.05);border:5px solid #f6ead0;outline:1px solid rgba(59,42,26,.4)}
+.motion[data-theme=parch] canvas{filter:none}
+.motion[data-theme=parch] h2{font-family:"IM Fell English",Georgia,serif;font-weight:400;color:#3b2a1a}
+.motion[data-theme=parch] .chip{background:transparent}
+.motion[data-theme=parch] .hint{color:var(--mut)}
+.motion[data-theme=parch] .mrow button{color:var(--ink)}
+.motion[data-theme=parch] .mrow button[data-m=pp]{background:var(--ink);color:#f6ead0}
+.motion[data-theme=parch] .segs i{background:rgba(0,0,0,.15)}.motion[data-theme=parch] .segs i.done{background:var(--ink)}
+.motion[data-theme=parch] .play{background:rgba(255,255,255,.25)}
+.motion[data-theme=light]{--glass:rgba(34,211,238,.1);--line:rgba(34,211,238,.4);--acc:#4ade80}
+.motion[data-theme=light] .bgx{background:radial-gradient(60% 40% at 15% 20%,rgba(34,211,238,.25),transparent 60%),radial-gradient(50% 35% at 90% 80%,rgba(74,222,128,.2),transparent 60%),#02060c!important}
+.motion[data-theme=light] .mpic img{border-radius:12px;box-shadow:0 0 30px rgba(74,222,128,.35)}
+.motion[data-theme=light] h2{text-shadow:0 0 18px rgba(34,211,238,.8)}
+</style>
+<section class="sheet" id="saved" aria-label="Saved reels">
+  <div class="wrap">
+    <header><h2>Saved</h2><button class="x" data-close>✕</button></header>
+    <div id="savedList" class="wrap"></div>
+  </div>
+</section>
+
+<div id="toast" role="status"></div>
+
+<script>
+{
+/* ============ DATA ============ */
+const GROUPS={
+ hist:{n:'History & War Engineering',e:'🏛️',c:['#2a1206','#b4531a']},
+ mech:{n:'Machines & Mechanics',e:'⚙️',c:['#0c1a26','#2f6f9c']},
+ elec:{n:'Electricity & Electronics',e:'⚡',c:['#160f2c','#6d4ad8']},
+ tech:{n:'Tech & AI',e:'🤖',c:['#03201e','#0f8f84']},
+ sci:{n:'Science & Math',e:'🔬',c:['#0a1638','#2563eb']},
+ trade:{n:'Trades & Building',e:'🛠️',c:['#251604','#c2780a']},
+ mind:{n:'Mind & Skills',e:'🧠',c:['#26091f','#be185d']},
+ biz:{n:'Business & Industry',e:'🏭',c:['#0c200e','#1f9a4c']},
+ body:{n:'Body & Health',e:'💪',c:['#280808','#c62828']},
+ world:{n:'World & Politics',e:'🌍',c:['#071c28','#0284c7']},
+ fun:{n:'Curiosities',e:'✨',c:['#1a0d2e','#9333ea']}
+};
+const TIERN={A:'Core',B:'Strong',C:'Light',D:'Extra',P:"Claude's pick"};
+const TOPICS=[
+['ww1','Engineering in WWI','A','🪖',['hist','mech']],['ww2','Engineering in WWII','A','✈️',['hist','tech']],
+['sikh','Sikh Empire Engineering','A','⚔️',['hist']],['pinv','Punjabi & Sikh Inventors','A','💡',['hist','tech']],
+['punjab','History of Punjab','A','🌾',['hist','world']],['mech','Mechanical Principles','A','⚙️',['mech','sci']],
+['hyd','Hydraulics & Heavy Equipment','A','🚜',['mech','trade']],['eng','Engines & Powertrains','A','🔧',['mech']],
+['pelec','Practical Electronics','A','🔌',['elec']],['ocirc','Open Circuits','A','🔍',['elec']],
+['ai','AI & Machine Learning','A','🤖',['tech']],['dc','Data Centers','A','🗄️',['tech','elec']],
+['drone','Drone Building','A','🚁',['tech','elec','mech']],['chem','Chemistry from Basics','A','⚗️',['sci']],
+['elecf','Electricity Fundamentals','A','⚡',['elec','sci']],['emath','Math in Electricity','A','➗',['elec','sci']],
+['electr','Being an Electrician','A','👷',['elec','trade']],
+['whist','History of the World','B','🗺️',['hist','world']],['watch','Watch Mechanisms','B','⌚',['mech']],
+['jwood','Japanese Woodworking','B','🪚',['trade']],['house','Build Your Own House','B','🏠',['trade']],
+['chain','Blockchain Revolution','B','⛓️',['tech','biz']],['phys','Physics Basics','B','🪐',['sci']],
+['math','Math','B','📐',['sci']],['psych','Psychology 101','B','🧠',['mind']],
+['econ','Economics 101','B','📈',['biz']],['mgmt','Management 101','B','📋',['biz','mind']],
+['nego','Negotiation 101','B','🤝',['mind','biz']],['philo','Philosophy 101','B','🏺',['mind']],
+['deep','Deep Work','B','🎯',['mind']],['pol','Politics & Government','B','🏛️',['world']],
+['comp','Computing & Networks','B','💻',['tech']],['space','Earth & Space','B','🌎',['sci']],
+['plumb','Being a Plumber','B','🚰',['trade']],['hvac','HVAC','B','❄️',['trade','mech']],
+['groc','How Grocery Stores Work','B','🛒',['biz']],['car','How the Car Industry Works','B','🚗',['biz','mech']],
+['phone','How the Smartphone Industry Works','B','📱',['biz','tech']],['food','How the Food Industry Works','B','🥫',['biz']],
+['agri','How Agriculture Works','B','🌱',['biz','sci']],
+['sport','Sports Facts','C','🏀',['body','fun']],['lift','Bodybuilding','C','🏋️',['body']],
+['nutr','Nutrition','C','🥗',['body']],['long','Health & Longevity','C','❤️',['body']],
+['bio','Biology Basics','C','🧬',['sci','body']],['wild','Wildcard Fun Facts','C','🎲',['fun']],
+['weld','Welding & Fabrication','D','🔥',['trade','mech']],['metal','Materials & Metallurgy','D','🔩',['mech','sci']],
+['fail','Failure Analysis','D','💥',['mech','hist']],['mfg','Manufacturing & Machining','D','🏭',['mech','biz']],
+['canh','Canadian History','D','🍁',['hist','world']],['fin','Personal Finance','D','💰',['biz']],
+['safe','Workplace Safety','D','🦺',['trade']],['tools','Tools & Measurement','D','📏',['trade','mech']],
+['bias','Cognitive Biases & Logic','D','🌀',['mind']],['stats','Statistics in Real Life','D','📊',['sci','mind']],
+['comm','Communication & Writing','D','✍️',['mind']],['geo','Geography & Cultures','D','🧭',['world']],
+['cyber','Cybersecurity Basics','D','🔐',['tech']],
+['gps','How GPS Works','P','🛰️',['fun','tech']],['ship','Shipping Containers','P','🚢',['fun','biz']],
+['codes','Codes & Cryptography','P','🗝️',['fun','hist']],['natp','Patterns in Nature','P','🌻',['fun','sci']],
+['fermi','Fermi Estimation','P','🧮',['fun','sci']]
+];
+const TOP={};TOPICS.forEach(([id,n,tier,e,g])=>TOP[id]={id,n,tier,e,g});
+
+/* Each reel: topic, hook, body, takeaway, deep dive, quiz question, options (first option is correct; shuffled on screen) */
+const RAW=[
+['ww1',"Why is a tank called a “tank”?","In 1915–16 Britain built armoured tracked vehicles in secret. Factory workers were told they were making mobile water tanks, and the cover name stuck. They first fought at Flers-Courcelette on 15 September 1916.","Tracks + armour + secrecy = the first tanks.","The Mark I crawled at about 6 km/h and broke down often. But its tracks spread roughly 28 tonnes over a big area, so it could cross trenches and wire that stopped wheels. Low ground pressure is the same reason dozers and excavators run on tracks today.","What was the cover story for the first tanks?",["Mobile water tanks","Farm tractors","Railway engines"]],
+['ww2',"The device inside your microwave helped win WWII.","In 1940, John Randall and Harry Boot in Birmingham built the cavity magnetron, a small tube that made powerful microwaves. It shrank radar enough to fit into aircraft and ships.","Shorter wavelength = sharper radar in a smaller box.","Britain handed it to the US in the 1940 Tizard Mission, and MIT's Rad Lab built a generation of radars around it. After the war, Raytheon engineer Percy Spencer is said to have noticed a magnetron melting a snack in his pocket — the start of the microwave oven.","What did the cavity magnetron make possible?",["Compact airborne radar","Jet engines","Code-breaking machines"]],
+['sikh',"The Sikh Empire had cannons mounted on camels.","Maharaja Ranjit Singh took Lahore in 1799 and modernised his army, hiring European officers such as Jean-François Allard and Jean-Baptiste Ventura to drill troops. Lahore ran its own foundries casting artillery.","Ranjit Singh fused local skill with European drill and artillery.","The zamburak was a light swivel gun fired from a camel's saddle. Camels carried firepower over rough ground where wheeled guns got stuck. The Khalsa army's artillery was strong enough that British officers wrote about it with respect after the Anglo-Sikh Wars of the 1840s.","What was a zamburak?",["A camel-mounted swivel gun","A fortress gate","A cavalry sword"]],
+['pinv',"The “father of fibre optics” was born in Moga, Punjab.","Narinder Singh Kapany showed in the 1950s, at Imperial College London, that images could travel through bundles of thin glass fibres. He later popularised the term “fibre optics”.","Internet traffic travels as light in glass — Kapany helped prove it works.","Light stays inside a fibre by total internal reflection: hitting the boundary with lower-index cladding at a shallow angle, it bounces back in instead of escaping. His 1954 paper in Nature with Harold Hopkins is a landmark. He later founded companies and became a major patron of Sikh art and heritage.","What keeps light trapped inside an optical fibre?",["Total internal reflection","Magnetism","Air pressure"]],
+['punjab',"“Punjab” literally means “five waters”.","The name comes from Persian: panj (five) + āb (water). The five rivers are the Jhelum, Chenab, Ravi, Beas and Sutlej — all feeding the Indus.","Rivers made Punjab some of the richest farmland on Earth.","That fertility made it a crossroads for thousands of years: Harappa of the Indus Valley Civilisation, Alexander the Great in 326 BCE, the Mughals, the Sikh Empire, then the British. In 1947 Partition split Punjab between India and Pakistan, causing one of the largest migrations in history.","Which is NOT one of Punjab's five rivers?",["Ganges","Ravi","Chenab"]],
+['mech',"A lever never gives you free energy. It trades.","A lever trades distance for force. Mechanical advantage = effort arm ÷ load arm. Push 1 m from the pivot to lift a load 0.25 m away and you get 4× the force — but your end moves 4× as far.","Force is traded for distance, never created.","Wrenches, pry bars, wheelbarrows and pliers are all levers. An excavator boom is a class-3 lever: the cylinder pushes close to the pivot, trading force for big bucket travel. That's why those cylinders need such high pressure.","Effort arm 2 m, load arm 0.5 m. Mechanical advantage?",["4","2.5","1"]],
+['hyd',"How does a small pump lift a 30-tonne excavator's arm?","Pascal's law: pressure in a trapped fluid acts equally everywhere. Force = pressure × area, so the same pressure on a bigger piston makes a bigger force.","Bigger piston area = more force at the same pressure.","1,000 psi on a 10 in² piston gives 10,000 lb. Heavy equipment commonly runs around 3,000–5,000 psi. The catch: the big piston moves less for the same fluid volume. Oil barely compresses — which is why air in the lines makes controls feel spongy.","3,000 psi on a 5 in² piston makes how much force?",["15,000 lb","600 lb","3,005 lb"]],
+['eng',"A diesel has no spark plugs. So what lights the fuel?","Heat from compression. A diesel squeezes air around 15–20 to 1, heating it past the fuel's ignition point. Fuel is sprayed in at high pressure and lights by itself.","Gas engines: spark ignition. Diesels: compression ignition.","That's why diesels use glow plugs or intake heaters on cold mornings — cold cylinder walls steal compression heat. High compression also gives diesels their efficiency and torque, so almost all heavy equipment runs on them. Common-rail systems inject at over 2,000 bar.","What ignites the fuel in a diesel?",["Hot compressed air","A spark plug","Exhaust heat"]],
+['pelec',"Why does an LED fade out slowly with a capacitor attached?","A capacitor stores charge. Through a resistor it charges and discharges on a curve set by the time constant τ = R × C. One τ gets you about 63% of the way; five τ is basically done.","τ = R × C sets the timing of countless circuits.","Example: 10 kΩ × 100 µF = 1 second. That's how simple delays, button debouncing and the classic 555 timer work. Bigger resistor or bigger capacitor = slower.","R = 10 kΩ, C = 100 µF. What is τ?",["1 second","10 seconds","0.1 seconds"]],
+['ocirc',"There's a tiny spiral cut inside many resistors.","A film resistor is a ceramic rod coated with a thin layer of carbon or metal. A helical groove is cut into the coating, making the current's path longer until it hits the target resistance.","Longer, thinner path = more resistance.","Resistance follows R = ρL/A: material, length, cross-section. The spiral is a cheap way to tune length precisely. The colour bands encode the value — brown-black-orange means 10 × 1,000 = 10 kΩ.","Why cut a spiral into the resistor film?",["To lengthen the current path","To cool it","To strengthen it"]],
+['ai',"A neural network learns by walking downhill.","It starts with random weights, makes a guess, and measures how wrong it was — the loss. Then it nudges every weight slightly in the direction that lowers the loss. Repeat millions of times.","Learning = repeatedly adjusting weights to reduce error.","Calculus (the gradient) tells each weight which way to move. The step size is the learning rate: too big overshoots, too small takes forever. Large language models are trained this way to predict the next token in huge amounts of text.","What is the “loss” in training?",["A measure of how wrong the model is","The number of layers","Deleted data"]],
+['dc',"For every watt a server uses, how much does the building use?","Data centres track PUE: total facility power ÷ IT equipment power. PUE 2.0 means one watt of overhead, mostly cooling, for every watt of computing. The best big sites get near 1.1.","Cooling is the hidden cost of computing.","Tricks include hot/cold aisle containment, outside-air cooling in cold climates, and liquid cooling piped right to the chips — increasingly needed as AI GPUs draw from hundreds of watts to over a kilowatt each. Some sites pipe waste heat into nearby buildings.","A PUE of 1.5 means…",["0.5 W overhead per 1 W of IT load","Servers are 50% efficient","1.5 servers per rack"]],
+['drone',"How does a quadcopter turn without a tail rotor?","Its props spin in pairs: two clockwise, two counter-clockwise, so their twisting forces cancel. To yaw, it speeds up one diagonal pair and slows the other — the leftover torque spins the drone.","Opposite pairs cancel torque; unbalance them to turn.","Pitch and roll work by tilting: speed up the rear motors and the nose dips, so some thrust pushes forward. A gyro and accelerometer (the IMU) feed a PID control loop that corrects hundreds of times per second.","How does a quad spin flat (yaw)?",["Speeding one diagonal pair vs the other","Moving a rudder","Shutting off one motor"]],
+['chem',"Chemistry from zero: what makes gold different from lead?","Only the number of protons in the nucleus. Gold has 79, lead has 82. That atomic number defines the element. Neutrons change the mass; electrons decide how it reacts.","Protons = identity. Electrons = behaviour.","Electrons sit in shells. The outermost ones (valence electrons) are what get shared or swapped in reactions. Atoms tend toward a full outer shell — so sodium, with 1 valence electron, hands it to chlorine, which has 7. Result: table salt.","What decides which element an atom is?",["Number of protons","Number of neutrons","Its weight"]],
+['elecf',"Electrons in a wire move slower than a snail.","In a typical copper wire, electrons drift well under a millimetre per second. The light still turns on instantly because the electric field moves through the wire at a large fraction of light speed, pushing every electron at once.","Energy moves fast; electrons crawl.","Think of a hose already full of water: open the tap and water comes out the far end immediately, though no drop travelled the whole hose. In AC, electrons mostly wiggle back and forth 60 times a second and go nowhere.","Why does a light turn on instantly?",["The field travels fast through the wire","Electrons move at light speed","The bulb stores charge"]],
+['emath',"How many amps does a 1,500 W heater pull on 120 V?","Use P = V × I, so I = P ÷ V = 1,500 ÷ 120 = 12.5 A. On a 15 A circuit that's already over 80% — plug in a kettle too and the breaker trips.","P = V × I and V = I × R solve most everyday electrical problems.","Combine them and you get P = I²R: double the current, four times the heat in the wire. That's why wire gauge must match the breaker — typically 14 AWG copper on 15 A and 12 AWG on 20 A circuits.","A 2,400 W appliance on 240 V draws…",["10 A","20 A","5 A"]],
+['electr',"Canadian electricians work from one rulebook: the CEC.","The Canadian Electrical Code (CSA C22.1) sets the rules: wire sizes, grounding, box fill, where GFCIs go. Provinces adopt it, sometimes with amendments, and inspectors enforce it.","The code is the rulebook; inspection enforces it.","Construction Electrician is a Red Seal trade, so once certified you can work across provinces. Much of the job is reading drawings, calculating loads and planning conduit runs — not just pulling wire.","What does a Red Seal endorsement allow?",["Working in the trade across provinces","Skipping inspections","Working without training"]],
+['whist',"Farming may have been humanity's biggest gamble.","Around 10,000 BCE, people in the Fertile Crescent began growing wheat and barley and herding animals. Surplus food made villages, cities, writing and states possible.","Surplus food → specialists → civilisation.","Early farmers were often less healthy than hunter-gatherers: narrower diets, more disease from crowding and animals, harder work. Farming won anyway because it fed far more people per square kilometre. It also started independently in several other regions.","Which region is one of the earliest centres of farming?",["The Fertile Crescent","Scandinavia","Australia"]],
+['watch',"A mechanical watch ticks 8 times every second.","The mainspring stores energy. The escapement lets the gears advance one tiny step at a time, and the balance wheel swinging back and forth sets the rhythm. Many modern watches beat 28,800 times an hour.","Mainspring = battery, balance wheel = clock, escapement = gatekeeper.","The balance wheel and hairspring act like a pendulum that works in any position. Each swing, the escapement gives it a tiny push while releasing the gear train one step. Temperature, magnetism and position all shift timing, which is why hairspring alloys matter so much.","What sets the rhythm in a mechanical watch?",["The balance wheel","The mainspring","The crown"]],
+['jwood',"Japanese saws cut when you pull, not push.","A push saw needs a thick blade so it won't buckle. A pull saw is under tension while cutting, so its blade can be much thinner — a narrower cut, less effort, more control.","Tension lets you go thin; compression needs thickness.","Traditional Japanese joinery often locks timbers with interlocking cuts and wooden pegs instead of metal fasteners. Splice joints like the kanawa tsugi join beams end to end. These joints also let wood swell and shrink with humidity without cracking.","Why can pull-saw blades be thinner?",["The blade is in tension while cutting","They only cut softwood","They cut more slowly"]],
+['house',"Why are wall studs usually 16 inches apart?","16 inches on centre lands a stud under every edge of a standard 4×8 ft sheet of drywall or plywood: 96 ÷ 16 = 6. It balances strength against lumber cost.","Framing layout is built around standard sheet sizes.","Most North American houses use platform framing: build a floor deck, stand walls on it, repeat. Cold-climate exterior walls often use 2×6 studs to fit thicker insulation, and 24-inch spacing saves lumber where code allows.","How many 16-inch spaces fit across an 8 ft sheet?",["6","8","4"]],
+['chain',"Why is a blockchain so hard to tamper with?","Every block stores a cryptographic hash of the block before it. Change one old transaction and that block's hash changes, breaking the link to every block after it.","Each block locks the one before it.","To cheat a proof-of-work chain like Bitcoin, you'd have to redo the work for the altered block and every later block faster than the rest of the network — a “51% attack”. Proof-of-stake chains, like Ethereum since 2022, secure blocks with staked coins instead of mining.","What does each block store about the previous one?",["Its hash","Its owner's name","Its electricity use"]],
+['phys',"Push a wall and the wall pushes back exactly as hard.","Newton's third law: forces come in equal and opposite pairs acting on different objects. A rocket pushes exhaust down; the exhaust pushes the rocket up.","Every force has an equal, opposite partner on the other object.","Because the pair acts on different objects, they don't cancel. In a truck–car crash both feel the same force, but the car has less mass, so (a = F/m) it accelerates far more. That's why the smaller vehicle fares worse.","In a truck–car collision, which feels more force?",["Both feel the same force","The truck","The car"]],
+['math',"Trades workers square corners with 3-4-5.","Pythagoras: a² + b² = c². Measure 3 ft along one line and 4 ft along the other; if the diagonal is exactly 5 ft, the corner is 90°.","3² + 4² = 5² → a perfect right angle.","Scale it up for accuracy: 6-8-10 or 9-12-15. Framers, concrete finishers and layout techs use it constantly. For any rectangle, equal diagonals also prove it's square.","Which set also makes a right angle?",["6-8-10","5-6-7","2-3-4"]],
+['psych',"Pavlov's dogs started drooling at a signal.","Ivan Pavlov repeatedly paired a neutral signal with food. Soon the signal alone made the dogs salivate. That's classical conditioning: learning to link two things.","Repeated pairing teaches the brain to react to a signal.","Your phone's notification sound works the same way: paired with rewards, the sound alone grabs your attention. The cousin, operant conditioning, says rewarded behaviour repeats — and unpredictable rewards (like this feed's random picks) are especially sticky.","What is classical conditioning?",["Learning to link a signal with an outcome","Learning by reading","Forgetting old habits"]],
+['econ',"Why do concert tickets get resold for crazy prices?","When supply is fixed and demand is high, the price that clears the market rises. If the official price is set below it, a gap opens — and resellers capture it.","Price below the market-clearing level = shortage + scalpers.","The same logic explains line-ups and empty shelves under price caps. Economists debate when caps are worth it: they protect access for some people while creating shortages or queues for others.","Fixed supply + rising demand → price…",["Rises","Falls","Stays the same"]],
+['mgmt',"When a number becomes a target, people game the number.","That's Goodhart's law. Reward a shop only for jobs per day and you get rushed work and comebacks. Reward tickets closed and people close tickets without fixing anything.","Measure what matters — and watch for gaming.","Good managers use a few balanced metrics (speed AND quality AND safety), talk to the people doing the work, and treat numbers as clues, not goals. The idea is named after British economist Charles Goodhart.","Goodhart's law warns that targets…",["Get gamed","Always improve results","Should be kept secret"]],
+['nego',"Your power in a negotiation is your walk-away option.","BATNA = Best Alternative To a Negotiated Agreement — what you'll do if this deal fails. A strong one (another offer, another seller) lets you push harder.","Improve your BATNA before you negotiate.","The term comes from Getting to Yes by Roger Fisher and William Ury (1981). Estimate the other side's BATNA too. The overlap between what each side would accept is the ZOPA — the zone of possible agreement.","What does BATNA describe?",["Your best option if there's no deal","Your opening offer","The final price"]],
+['philo',"Replace every part of a ship. Is it the same ship?","The Ship of Theseus: rotten planks are swapped one by one until no original wood is left. Is it still his ship? And if someone builds a second ship from the old planks — which one is real?","Identity might be about continuity, not material.","Your body replaces many of its cells over time, so the puzzle applies to you. Some philosophers say identity follows continuous form and function, some say the original matter, others that “same” is just a useful label.","The Ship of Theseus is a puzzle about…",["Identity over time","Ocean navigation","Shipbuilding cost"]],
+['deep',"Checking your phone for 10 seconds costs more than 10 seconds.","Researcher Sophie Leroy called it attention residue: after you switch tasks, part of your mind stays stuck on the last one. Cal Newport's Deep Work builds on this to argue constant checking wrecks focus.","Switching leaves residue — batch your distractions.","Newport's fix: schedule long, distraction-free blocks for hard work, and keep shallow work like messages to set windows. Even 60–90 focused minutes can beat a whole scattered day.","What is attention residue?",["Attention stuck on a previous task","Eye strain from screens","Notification noise"]],
+['pol',"Canadians don't vote directly for the Prime Minister.","You vote for a Member of Parliament in your riding. The leader who can hold the confidence of the House of Commons — usually the leader of the party with the most seats — becomes Prime Minister.","Canada elects MPs; the PM needs the confidence of the House.","This is the Westminster parliamentary system. If a government loses a confidence vote, such as on a budget, it usually falls, leading to an election or another party trying to govern. The monarch is head of state, represented by the Governor General.","Who becomes PM in Canada?",["The leader who holds the House's confidence","Whoever wins the most votes nationally","Any MP the Governor General likes"]],
+['comp',"Every app you use is billions of tiny on/off switches.","A transistor is a switch controlled by electricity. Wire transistors into logic gates (AND, OR, NOT), gates into adders and memory, and you get a processor.","Switches → gates → circuits → computers.","Modern chips hold tens of billions of transistors. Binary works because “on” and “off” are easy to tell apart even with electrical noise. Using only NAND gates, you can build every other gate.","What acts as the basic switch in chips?",["Transistor","Resistor","Capacitor"]],
+['space',"Summer isn't caused by being closer to the Sun.","Earth is actually closest to the Sun in early January. Seasons come from the 23.5° tilt of Earth's axis: in summer your hemisphere leans toward the Sun, so light hits more directly and days are longer.","Tilt, not distance, makes the seasons.","Direct sunlight packs energy into a smaller area; low winter sun spreads it thin. That's also why the Southern Hemisphere has summer during the northern winter.","What causes the seasons?",["Earth's axial tilt","Distance from the Sun","Solar flares"]],
+['plumb',"The U-bend under your sink is a gas shield.","The P-trap holds a small plug of water that stops sewer gas from rising back up the drain into your home.","Trap water = sewer gas barrier.","Traps need vents: vent pipes let air into the drain system so flowing water doesn't siphon the trap dry. That's why rarely used floor drains start to smell — the water evaporates. A bucket of water refills the seal.","What does a P-trap block?",["Sewer gas","Hot water","Water hammer"]],
+['hvac',"A heat pump can deliver 3 units of heat for 1 unit of electricity.","It doesn't make heat — it moves it. A compressor and refrigerant pull heat from outdoor air (even cold air) and push it indoors. Heat delivered ÷ power used is the COP.","Moving heat is cheaper than making it.","Refrigerant evaporates at low pressure (soaking up heat) and condenses at high pressure (releasing it). Your fridge does the same, dumping heat out the back. COP falls as outdoor temperature drops, so cold-climate units and backup heat matter.","A COP of 3 means…",["3 units of heat per unit of electricity","Heats 3× faster","Has 3 compressors"]],
+['groc',"Grocery stores keep only about 1–3 cents of each dollar.","Grocery net margins are thin. Stores make money on huge volume, fast-moving stock, and higher-margin items like prepared food and store brands.","Thin margins × huge volume = the grocery model.","Layouts are designed to show you more: staples like milk and eggs often sit at the back, fresh produce at the entrance sets a “fresh” mood, and eye-level shelves are prime real estate that suppliers sometimes pay slotting fees for.","A typical grocery net margin is about…",["1–3%","20–30%","50%"]],
+['car',"Toyota taught the world to stop stockpiling parts.","Just-in-time production delivers parts right when they're needed instead of storing mountains of inventory. It's part of the Toyota Production System and cuts waste while exposing problems fast.","Less inventory = less waste, but a more fragile supply chain.","Another TPS idea: any worker can stop the line with the andon cord when they spot a defect. JIT's weakness showed in 2021, when a chip shortage halted car plants worldwide — there was no buffer stock.","What is just-in-time production?",["Getting parts exactly when needed","Building cars faster","Hiring temporary workers"]],
+['phone',"Apple designs its chips — but doesn't make them.","Apple, Qualcomm and others design chips; TSMC in Taiwan manufactures most of the world's most advanced ones. Final assembly often happens elsewhere again, largely in China and increasingly India.","Design, chip-making and assembly are often different companies.","This “fabless” model exists because a leading-edge fab costs tens of billions of dollars and depends on EUV lithography machines that only ASML in the Netherlands makes. One phone pulls parts from dozens of countries.","Who manufactures most of the most advanced chips?",["TSMC","Apple","Qualcomm"]],
+['food',"Your salad probably travelled further than you did this week.","The cold chain keeps food refrigerated from farm to shelf — trucks, warehouses, ships, display cases. Break it once and food can spoil or become unsafe.","Fresh food depends on an unbroken cold chain.","Lettuce, berries and meat all need different temperatures and humidity. Reefer trucks and containers log temperatures, and many fruits are picked unripe and ripened later — bananas with ethylene gas. In winter, much of Canada's fresh produce comes from the US and Mexico.","What is the cold chain?",["A temperature-controlled supply chain","A frozen food brand","A winter delivery route"]],
+['agri',"One chemical reaction helps feed about half the people on Earth.","The Haber-Bosch process, developed in the 1910s, combines nitrogen from the air with hydrogen to make ammonia — the base of synthetic fertilizer. Estimates suggest about half the world's population relies on food grown with it.","Synthetic fertilizer unlocked modern crop yields.","It runs at roughly 150–300 bar and 400–500°C over an iron catalyst. The hydrogen usually comes from natural gas, which makes ammonia production a big source of CO₂.","What does Haber-Bosch produce?",["Ammonia","Gasoline","Steel"]],
+['sport',"Why does a curveball curve?","The Magnus effect: a spinning ball drags air around with it, making higher pressure on one side and lower on the other. The ball moves toward the low-pressure side.","Spin + airflow = sideways force.","The same physics bends soccer free kicks, makes topspin tennis shots dip, and lets ping-pong balls swerve. Backspin on a golf ball adds lift so it carries further.","What makes a curveball curve?",["The Magnus effect","Gravity alone","Wind"]],
+['lift',"Muscles grow when you keep asking for a bit more.","Progressive overload: gradually add weight, reps or sets over time. Your body adapts only to demands it hasn't already met.","No progression, no adaptation.","Growth happens during recovery, not the workout itself — sleep and enough protein matter. Working fairly close to failure with good form drives growth even with moderate weights.","Progressive overload means…",["Gradually increasing training demands","Training every muscle daily","Maxing out every session"]],
+['nutr',"Fat packs more than twice the energy of protein or carbs.","Per gram: protein ≈ 4 kcal, carbohydrate ≈ 4 kcal, fat ≈ 9 kcal. That's why oily foods are so energy-dense.","4–4–9: protein, carbs, fat.","Alcohol is about 7 kcal per gram. Fibre counts as a carb but is partly undigested, so it gives less. Food labels round all of these, so treat them as estimates.","About how many kcal per gram of fat?",["9","4","7"]],
+['long',"Cardio fitness is one of the strongest predictors of a long life.","Large studies link higher VO₂ max — how much oxygen your body can use — with lower risk of death from all causes, often more strongly than many classic risk factors.","Cardio fitness is a longevity investment.","VO₂ max improves with steady easy cardio and harder intervals, and it naturally declines with age, so building it early pays off. Strength, sleep and not smoking are the other big pillars.","VO₂ max measures…",["Max oxygen your body can use","Max heart rate","Lung size"]],
+['bio',"Your mitochondria have their own DNA.","Mitochondria, the energy factories of your cells, carry a small separate genome. The leading explanation: they were once free-living bacteria absorbed by an ancestral cell around 1.5–2 billion years ago.","Endosymbiosis: part of you used to be bacteria.","Mitochondrial DNA comes almost entirely from your mother, which makes it useful for tracing ancestry. Plant chloroplasts are thought to share a similar bacterial origin.","Mitochondrial DNA is mostly inherited from…",["The mother","The father","Both equally"]],
+['wild',"Honey can stay edible for an astonishingly long time.","Honey barely spoils because it has very little water, is acidic, and contains an enzyme that slowly makes tiny amounts of hydrogen peroxide. Microbes can't grow in it.","Low water + acid = natural preservative.","If honey absorbs moisture it can ferment, so keep it sealed. Crystallising isn't spoiling — gently warming it re-dissolves the sugar.","Why does honey last so long?",["Low water and high acidity","Bees sterilise it","It contains salt"]],
+['weld',"Why do welders blanket the weld with gas?","Molten metal reacts with oxygen and nitrogen in the air, causing porosity and weak, brittle welds. MIG and TIG welding blow shielding gas — argon, CO₂ or mixes — over the pool to protect it.","Shielding keeps air out of the molten weld.","Stick (SMAW) and flux-core welding use flux instead: it melts into slag and gas that shield the weld, which is why they handle wind outdoors better than gas-shielded processes.","What does shielding gas prevent?",["Air contaminating the weld pool","An arc that's too bright","Metal cooling too fast"]],
+['metal',"Quenching steel makes it hard — and dangerously brittle.","Heat steel until its crystal structure changes, then cool it fast in water or oil. Carbon gets trapped in a strained structure called martensite: very hard, but brittle.","Quench for hardness, temper for toughness.","Tempering — reheating to a lower temperature — relaxes some of that strain, trading a little hardness for toughness. Bucket teeth, chisels and springs all depend on getting this balance right.","What does tempering do?",["Reduces brittleness","Removes all carbon","Makes steel rust-proof"]],
+['fail',"In 1940 a bridge twisted itself apart in a moderate wind.","The Tacoma Narrows Bridge failed from aeroelastic flutter: the wind and the deck's twisting motion fed energy into each other faster than the structure could shed it.","Structures must be checked for dynamic wind effects, not just static loads.","It's often called simple resonance, but engineers describe it as self-excited flutter. The deck's solid, shallow girders caught the wind badly. Modern long bridges use open trusses or aerodynamic decks and are wind-tunnel tested.","What destroyed the Tacoma Narrows Bridge?",["Aeroelastic flutter","An earthquake","Overloaded trucks"]],
+['mfg',"Interchangeable parts changed everything.","Before standard parts, each machine was hand-fitted, and a broken piece had to be custom-made. Machining to tight tolerances means any part fits any machine of that model.","Tolerances make parts swappable.","A tolerance like ±0.001 in (about 25 µm) states how far a dimension may vary. Tighter tolerances cost more, so engineers tighten them only where function needs it — bearing fits, hydraulic valve spools.","Why do tolerances matter?",["So parts are interchangeable","To make parts heavier","For paint coverage"]],
+['canh',"Canada started in 1867 with just four provinces.","Confederation on July 1, 1867 united Ontario, Quebec, Nova Scotia and New Brunswick into the Dominion of Canada.","1867: four provinces became Canada.","Manitoba joined in 1870, British Columbia in 1871 (promised a railway), PEI in 1873, Alberta and Saskatchewan in 1905, and Newfoundland in 1949. Nunavut became a territory in 1999.","Which was NOT an original 1867 province?",["Alberta","Quebec","Nova Scotia"]],
+['fin',"TFSA vs RRSP: the difference is when you pay tax.","RRSP: contributions cut your taxable income now; withdrawals are taxed later. TFSA: you put in after-tax money; growth and withdrawals are tax-free.","RRSP = tax break now. TFSA = tax-free later.","A general rule of thumb: an RRSP tends to help more when your tax rate now is higher than it will be in retirement; a TFSA is more flexible and often suits lower current incomes. Withdrawn TFSA room comes back the next calendar year. General info, not financial advice.","Which gives tax-free withdrawals?",["TFSA","RRSP","Both"]],
+['safe',"Lockout/tagout: your lock, your key.","Before working on machinery, you isolate every energy source — electrical, hydraulic, pneumatic, stored springs — and put your personal lock on the isolation point. Only you remove it.","Isolate, lock, tag, then verify zero energy.","Verification is the step people skip: try the start, bleed hydraulic pressure, block raised attachments. Stored energy — a raised bucket, a charged accumulator — has killed workers after the engine was already off.","Who removes your personal lockout lock?",["Only you","Any supervisor","The next shift"]],
+['tools',"Torque is just force times distance.","Torque = force × lever length. 50 lb on a 1 ft wrench is 50 ft-lb; the same push on a 2 ft wrench is 100 ft-lb.","Longer handle = more torque from the same push.","Torque specs matter because a bolt works like a spring: tightening stretches it to clamp parts. Too little and it loosens; too much and it yields or strips. For critical bolts, torque-plus-angle methods control that stretch more precisely.","30 lb on a 2 ft wrench gives…",["60 ft-lb","15 ft-lb","32 ft-lb"]],
+['bias',"Your brain loves evidence that agrees with you.","Confirmation bias: we notice, seek out and remember information that supports what we already believe, and discount the rest.","Actively look for evidence that could prove you wrong.","Feeds and algorithms amplify it by showing more of what you engage with — including this one. Good troubleshooters fight it: instead of proving their first guess, they test what would rule it out.","Confirmation bias is…",["Favouring info that fits existing beliefs","Trusting experts","Changing your mind easily"]],
+['stats',"Ice cream sales and drownings rise together. Does ice cream cause drowning?","No — both rise in summer. A third factor, hot weather, drives both. Correlation alone doesn't prove causation.","Look for the hidden third factor.","Randomised experiments — randomly assigning who gets a treatment — are how scientists separate cause from coincidence. When that's impossible, they use statistical controls and still stay cautious.","What links ice cream sales and drownings?",["Hot weather","Ice cream causes cramps","Pure chance"]],
+['comm',"Put the conclusion first.","BLUF — Bottom Line Up Front — is a military writing habit: the key point or request goes in the first sentence, details after.","Lead with what the reader needs to know or do.","Example: “Excavator 3 needs a new hydraulic pump — down two days, $4k part. Details below.” Busy readers skim; BLUF makes sure the important part lands.","BLUF stands for…",["Bottom Line Up Front","Brief, Logical, Useful, Factual","Big Letters Up Front"]],
+['geo',"Canada has the longest coastline in the world.","Counting its thousands of Arctic islands, Canada's coastline runs over 240,000 km — far longer than any other country's.","Islands multiply coastline length.","Coastline length depends on how finely you measure — the coastline paradox. Use a shorter ruler and you catch more wiggles, so the total grows. Official figures pick a fixed scale.","Why does coastline length grow with a shorter ruler?",["You capture more small wiggles","Tides change","Rulers stretch"]],
+['cyber',"In passwords, length beats complexity.","A long passphrase of several random words is far harder to brute-force than a short password full of symbols — and easier to remember.","Long passphrase + two-factor beats clever short passwords.","Each extra character multiplies the possibilities. But most break-ins don't brute-force at all — they reuse leaked passwords or phish you. Unique passwords (via a password manager) and two-factor authentication matter most.","Which is strongest?",["A long random multi-word passphrase","P@ssw0rd!","Your name + birth year"]],
+['gps',"GPS needs at least four satellites, not three.","Your receiver measures how long signals take to arrive from each satellite. Three could fix your position, but your phone's clock isn't precise enough — the fourth solves for the clock error.","3 for position + 1 for time.","GPS satellite clocks need relativity corrections: overall they run fast by about 38 microseconds a day. Left uncorrected, position errors would grow by roughly 10 km per day.","Why is the fourth satellite needed?",["To solve for receiver clock error","As a spare","Only for altitude"]],
+['ship',"A metal box made global trade cheap.","Standard shipping containers, popularised by Malcom McLean from 1956, let cargo move ship → train → truck without unpacking. Loading costs collapsed.","Standardisation slashed shipping costs.","Capacity is measured in TEU — twenty-foot equivalent units. The biggest ships now carry over 24,000 TEU. Ports went from armies of dockworkers to giant cranes and automated yards.","TEU stands for…",["Twenty-foot equivalent unit","Total export unit","Transport efficiency unit"]],
+['codes',"Enigma could never encrypt a letter as itself — and that helped break it.","Germany's Enigma used rotors that changed the cipher with every keypress. But its design meant a letter could never become itself, a flaw Allied codebreakers at Bletchley Park exploited.","A tiny design flaw can break a whole system.","Polish mathematicians Rejewski, Zygalski and Różycki broke early Enigma in the 1930s and shared their work. Alan Turing and Gordon Welchman then designed the electromechanical bombe to search settings quickly.","Which Enigma flaw helped codebreakers?",["A letter never encrypted to itself","It had only one rotor","Messages weren't encrypted"]],
+['natp',"Sunflowers count in Fibonacci numbers.","Seeds spiral in two directions, and the spiral counts are often neighbouring Fibonacci numbers like 34 and 55. Each new seed grows about 137.5° — the golden angle — from the last, packing them with no gaps.","The golden angle packs seeds efficiently.","Fibonacci: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55… each the sum of the two before. The ratio between neighbours approaches the golden ratio, about 1.618. Pine cones and pineapples show similar spirals.","What comes after 21, 34 in the Fibonacci sequence?",["55","48","68"]],
+['fermi',"How many piano tuners work in Chicago? You can estimate it.","Enrico Fermi's trick: break a big unknown into guessable pieces — people, households, pianos, tunings per year, tunings per tuner — then multiply and divide.","Rough pieces multiplied give surprisingly good estimates.","≈3 million people, ~2 per household → 1.5M households. Maybe 1 in 20 has a piano → 75,000 pianos, tuned once a year. A tuner does ~4 a day × 250 days = 1,000 a year → about 75 tuners. Errors in the pieces partly cancel out.","Fermi estimation means…",["Breaking a problem into rough, estimable parts","Using only exact data","Guessing randomly"]]
+];
+const cnt={};
+const REELS=RAW.map(x=>{cnt[x[0]]=(cnt[x[0]]||0)+1;const r={id:x[0]+'-'+cnt[x[0]],t:x[0],h:x[1],b:x[2],k:x[3],d:x[4],q:x[5],o:x[6]};r.exp=Math.max(6,(r.h+' '+r.b+' '+r.k).split(/\s+/).length/3.3);return r});
+const RBYID={};REELS.forEach(r=>RBYID[r.id]=r);
+
+/* ============ STATE ============ */
+const DAY=864e5,KEY='reelwise_v1';
+const PRIOR_TIER={A:1.5,B:.8,C:0,D:.3,P:.3};
+function load(){try{const v=localStorage.getItem(KEY);return v?JSON.parse(v):null}catch(e){return null}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+let S=load()||{topics:{},reels:{},saved:[],liked:[],lastDecay:Date.now(),goal:true,stats:{seen:0,right:0,wrong:0}};
+function initTopics(){TOPICS.forEach(([id,,tier])=>{if(S.topics[id])return;const a=1+PRIOR_TIER[tier],b=1;S.topics[id]={a,b,pa:a,pb:b}});save()}
+function decay(){const days=(Date.now()-S.lastDecay)/DAY;if(days<.5)return;const f=Math.pow(.95,days);for(const t of Object.values(S.topics)){t.a=t.pa+(t.a-t.pa)*f;t.b=t.pb+(t.b-t.pb)*f}S.lastDecay=Date.now();save()}
+const rs=id=>S.reels[id]||(S.reels[id]={seen:0,skips:0,cool:0,due:0});
+const mean=id=>{const t=S.topics[id];return t.a/(t.a+t.b)};
+function sig(tid,da,db){const t=S.topics[tid];if(!t)return;t.a+=da;t.b+=db;save()}
+
+/* ============ RANDOM ============ */
+function randn(){let u=0,v=0;while(!u)u=Math.random();while(!v)v=Math.random();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)}
+function gamma(k){if(k<1)return gamma(k+1)*Math.pow(Math.random(),1/k);const d=k-1/3,c=1/Math.sqrt(9*d);for(;;){let x,v;do{x=randn();v=1+c*x}while(v<=0);v=v*v*v;const u=Math.random();if(u<1-.0331*x**4)return d*v;if(Math.log(u)<.5*x*x+d*(1-v+Math.log(v)))return d*v}}
+function betaS(a,b){const x=gamma(a),y=gamma(b);return x/(x+y)}
+function mulberry(s){return()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+/* ============ ALGORITHM ============ */
+const recent=[];let warnedExhaust=false;
+function thompson(ids){let best=null,bv=-1;for(const id of ids){const t=S.topics[id],v=betaS(t.a,t.b);if(v>bv){bv=v;best=id}}return best}
+function pickReel(){
+  const now=Date.now(),win=Math.min(20,REELS.length-5);
+  let pool=REELS.filter(r=>!recent.includes(r.id)&&rs(r.id).cool<=now);
+  if(pool.length<4){pool=REELS.filter(r=>!recent.slice(-win).includes(r.id));if(!warnedExhaust){warnedExhaust=true;toast('You’ve been through the starter batch — repeats show up until more reels are added.')}}
+  if(!pool.length)pool=REELS.slice();
+  const due=pool.filter(r=>{const s=S.reels[r.id];return s&&s.due&&s.due<=now});
+  if(due.length&&Math.random()<.3)return{r:due[0],why:'🔁 Review: you missed this one’s quiz, so it came back sooner.'};
+  const by={};pool.forEach(r=>(by[r.t]=by[r.t]||[]).push(r));
+  const tids=Object.keys(by);let tid,why;const roll=Math.random();
+  if(roll<.7){tid=thompson(tids);why=`🎯 Your interests (70%): “${TOP[tid].n}” won the weighted luck roll. Score ${Math.round(mean(tid)*100)}.`}
+  else if(roll<.9){
+    const top3=Object.keys(S.topics).sort((a,b)=>mean(b)-mean(a)).slice(0,3);
+    const adj=tids.filter(t=>!top3.includes(t)&&top3.some(x=>TOP[x].g.some(g=>TOP[t].g.includes(g))));
+    if(adj.length){tid=thompson(adj);const from=top3.find(x=>TOP[x].g.some(g=>TOP[tid].g.includes(g)));why=`🧭 Related (20%): picked because you rate “${TOP[from].n}” highly.`}
+    else{tid=thompson(tids);why='🎯 Your interests: top luck roll.'}
+  }else{tid=tids[Math.floor(Math.random()*tids.length)];why='🎲 Wildcard (10%): fully random, to discover new interests.'}
+  const list=by[tid].sort((a,b)=>rs(a.id).seen-rs(b.id).seen||Math.random()-.5);
+  return{r:list[0],why};
+}
+
+/* ============ FEED ============ */
+const feed=document.getElementById('feed');
+const items=[];let active=null,reelCount=0,sinceQuiz=0,sincePat=0,patN=0;const watched=[],quizzed=new Set();let sessRight=0,sessQ=0;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function bg(gid,alt){const c=GROUPS[gid].c;return`radial-gradient(120% 70% at ${alt?'15%':'85%'} 0%,${c[1]}d9,transparent 62%),radial-gradient(90% 60% at 50% 110%,${c[1]}55,transparent 70%),linear-gradient(165deg,${c[0]},#07080c 80%)`}
+
+const MQ=['hyd','eng','emath','mech','drone','pelec','ww1','watch','punjab','fiber'];let mqi=0,sinceM=99;
+function nextItem(){
+  if(mqi<MQ.length){reelCount++;return{type:'motion',key:MQ[mqi++]}}
+  if(sincePat>=9){sincePat=0;return{type:'pat',seed:(patN++*7919+Date.now())%100000}}
+  if(sinceQuiz>=5){const cands=watched.slice(-8).filter(id=>!quizzed.has(id));if(cands.length){sinceQuiz=0;const id=cands[Math.floor(Math.random()*cands.length)];quizzed.add(id);return{type:'quiz',data:RBYID[id]}}}
+  const p=pickReel();recent.push(p.r.id);if(recent.length>30)recent.shift();
+  reelCount++;sinceQuiz++;sincePat++;return{type:'reel',data:p.r,why:p.why};
+}
+function append(n){for(let i=0;i<n;i++){const it=nextItem();it.acc=0;it.el=render(it);it.el._it=it;items.push(it);feed.appendChild(it.el);io.observe(it.el)}}
+
+function render(it){
+  if(it.type==='motion')return motionEl(it);
+  const el=document.createElement('section');el.className='reel '+it.type;
+  if(it.type==='reel'){const r=it.data,T=TOP[r.t];
+    el.innerHTML=`<div class="bgx" style="background:${bg(T.g[0],r.id.length%2)}"></div>
+<div class="inner"><div class="chip">${T.e} ${esc(T.n)} <span class="tier">· ${TIERN[T.tier]}</span></div>
+<div class="front" style="display:flex;flex-direction:column;gap:14px"><div class="big" aria-hidden="true">${T.e}</div><h2>${esc(r.h)}</h2><p class="body">${esc(r.b)}</p><div class="take"><b>Takeaway</b>${esc(r.k)}</div></div>
+<div class="back"><div class="dlabel">📖 Deep dive</div><h2>${esc(r.h)}</h2><p class="body">${esc(r.d)}</p><div class="take"><b>Takeaway</b>${esc(r.k)}</div></div>
+<button class="why">why this reel?</button></div>
+<div class="rail"><button data-a="like" class="${S.liked.includes(r.id)?'on':''}"><span>❤️</span><i>Like</i></button><button data-a="save" class="${S.saved.includes(r.id)?'on':''}"><span>🔖</span><i>Save</i></button><button data-a="deep"><span>📖</span><i>Deep</i></button><button data-a="nope"><span>👎</span><i>Not for me</i></button></div>
+<div class="hint">swipe up ↑</div>`;
+    el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset.a;
+      if(b.classList.contains('why')){toast(it.why);return}
+      if(a==='like'){const on=toggleList(S.liked,r.id);b.classList.toggle('on',on);if(on&&!it.likedOnce){it.likedOnce=1;sig(r.t,1.5,0)}}
+      if(a==='save'){const on=toggleList(S.saved,r.id);b.classList.toggle('on',on);if(on&&!it.savedOnce){it.savedOnce=1;sig(r.t,1.5,0)}toast(on?'Saved 🔖':'Removed from saved')}
+      if(a==='deep'){el.classList.toggle('flipped');b.classList.toggle('on',el.classList.contains('flipped'));if(!it.flipOnce){it.flipOnce=1;sig(r.t,1,0)}}
+      if(a==='nope'){it.nope=1;sig(r.t,0,2);rs(r.id).cool=Date.now()+30*DAY;save();toast('Got it — less of “'+TOP[r.t].n+'”');feed.scrollBy({top:innerHeight,behavior:'smooth'})}
+      save()});
+  }else if(it.type==='quiz'){const r=it.data,T=TOP[r.t];const opts=shuffle(r.o);
+    el.innerHTML=`<div class="bgx" style="background:${bg('fun')}"></div><div class="inner"><div class="chip">🧩 Quick check · ${esc(T.n)}</div><h2>${esc(r.q)}</h2><div class="opts">${opts.map(o=>`<button class="opt">${esc(o)}</button>`).join('')}</div><p class="res"></p></div><div class="hint">answer, then swipe up ↑</div>`;
+    el.querySelector('.opts').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||it.done)return;it.done=1;const ok=b.textContent===r.o[0];
+      el.querySelectorAll('.opt').forEach(x=>{if(x.textContent===r.o[0])x.classList.add('right')});
+      const s=rs(r.id);sessQ++;
+      if(ok){sessRight++;S.stats.right++;sig(r.t,.3,0);s.due=0;el.querySelector('.res').textContent='✅ Nice! '+r.k}
+      else{b.classList.add('wrong');S.stats.wrong++;s.due=Date.now()+10*60*1000;s.cool=0;el.querySelector('.res').textContent='❌ Not quite — this one will come back soon for review.'}
+      save()});
+  }else if(it.type==='pat'){it.n=patN;
+    el.innerHTML=`<canvas aria-label="Animated pattern"></canvas><div class="inner"><div class="chip">✨ Breather · Pattern ${(it.seed%28)+1} of 28</div><p class="sub" style="color:#dfe3ee">Tap anywhere to play with it.</p></div><div class="hint">swipe up ↑</div>`;
+    const cv=el.querySelector('canvas');cv.addEventListener('pointerdown',e=>{const rc=cv.getBoundingClientRect();it.ps=it.ps||{};it.ps.touch={x:e.clientX-rc.left,y:e.clientY-rc.top,t:performance.now()};touchNote(1-(e.clientY-rc.top)/rc.height)});
+  }
+  return el;
+}
+function toggleList(arr,id){const i=arr.indexOf(id);if(i>=0){arr.splice(i,1);return false}arr.push(id);return true}
+
+/* enter / leave */
+function enter(it){it.t0=performance.now();
+  if(it.type==='reel'){if(it.visited&&!it.rewatch){it.rewatch=1;sig(it.data.t,1,0)}it.visited=1}
+  if(it.type==='pat'){startPat(it);if(soundOn)startMusic(it.seed)}
+  if(it.type==='motion')startMotion(it);
+  const idx=items.indexOf(it);if(idx>=items.length-3)append(4);
+}
+function leave(it){if(it.t0==null)return;const dwell=(it.acc+(performance.now()-it.t0))/1000;it.acc=0;it.t0=null;
+  if(it.type==='pat'){stopPat(it);stopMusic()}
+  if(it.type==='motion'){stopMotion(it);const tp=MOTIONS[it.key].topic;if(dwell>=2)sig(tp,dwell>20?1:.3,0);else sig(tp,0,1);save();return}
+  if(it.type!=='reel'||it.scored||it.nope)return;it.scored=1;
+  const r=it.data,s=rs(r.id),now=Date.now();s.seen++;S.stats.seen++;
+  if(dwell<2){s.skips++;sig(r.t,0,1);s.cool=now+(s.skips>=3?30:7)*DAY}
+  else{watched.push(r.id);if(dwell<r.exp*.5){sig(r.t,0,.3);s.cool=now+3*DAY}else{sig(r.t,.5,0);if(dwell>r.exp*1.5)sig(r.t,.5,0);s.cool=now+4*DAY}}
+  save();
+}
+const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&e.intersectionRatio>=.6){const it=e.target._it;if(active===it)continue;if(active)leave(active);active=it;enter(it)}}},{root:feed,threshold:[.6]});
+document.addEventListener('visibilitychange',()=>{if(!active)return;if(document.hidden){if(active.t0!=null){active.acc+=performance.now()-active.t0;active.t0=null}stopMusic();if(voiceOK)try{speechSynthesis.cancel()}catch(e){}try{AUD.pause()}catch(e){}}else{active.t0=performance.now();if(active.type==='pat'&&soundOn)startMusic(active.seed)}});
+addEventListener('keydown',e=>{if(document.querySelector('.sheet.open'))return;if(e.key==='ArrowDown'||e.key==='j'){e.preventDefault();feed.scrollBy({top:innerHeight,behavior:'smooth'})}if(e.key==='ArrowUp'||e.key==='k'){e.preventDefault();feed.scrollBy({top:-innerHeight,behavior:'smooth'})}});
+
+/* ============ PATTERNS ============ */
+function startPat(it){const cv=it.el.querySelector('canvas'),ctx=cv.getContext('2d'),dpr=Math.min(2,devicePixelRatio||1);
+  const rng=mulberry(it.seed),type=it.seed%5,hue=rng()*360,k1=2+Math.floor(rng()*5),k2=1+Math.floor(rng()*4);
+  const ps=it.ps=it.ps||{};ps.t=ps.t||0;
+  const fit=()=>{const w=Math.round(cv.clientWidth*dpr),h=Math.round(cv.clientHeight*dpr);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;ctx.fillStyle='#07080c';ctx.fillRect(0,0,w,h);ps.parts=null}};
+  fit();let last=performance.now();
+  const frame=now=>{fit();const dt=Math.min(50,now-last)/1000;last=now;ps.t+=dt;const t=ps.t,w=cv.width,h=cv.height,m=Math.min(w,h);
+    let tp=ps.touch;if(tp&&now-tp.t>2500)tp=ps.touch=null;const cx=tp?tp.x*dpr:w/2,cy=tp?tp.y*dpr:h/2;
+    if(type===0){if(!ps.parts){ps.parts=[];for(let i=0;i<420;i++)ps.parts.push({x:rng()*w,y:rng()*h})}
+      ctx.fillStyle='rgba(7,8,12,.09)';ctx.fillRect(0,0,w,h);
+      for(const p of ps.parts){const a=Math.sin(p.x/w*k1*3+t*.4)*2+Math.cos(p.y/h*k1*3-t*.3)*2;let vx=Math.cos(a),vy=Math.sin(a);
+        if(tp){const dx=cx-p.x,dy=cy-p.y,d=Math.hypot(dx,dy)+1;vx+=dx/d*1.6;vy+=dy/d*1.6}
+        p.x+=vx*80*dt*dpr;p.y+=vy*80*dt*dpr;if(p.x<0||p.x>w||p.y<0||p.y>h){p.x=Math.random()*w;p.y=Math.random()*h}
+        ctx.fillStyle=`hsla(${(hue+p.y/h*120+t*15)%360},90%,65%,.85)`;ctx.fillRect(p.x,p.y,2.2*dpr,2.2*dpr)}}
+    else if(type===1){ctx.fillStyle='rgba(7,8,12,.035)';ctx.fillRect(0,0,w,h);const R=m*.26;ctx.lineWidth=1.6*dpr;ctx.beginPath();
+      for(let i=0;i<30;i++){const s=(t-i*.004)*.8;const x=cx+R*Math.cos(s)+R*.55*Math.cos(s*k1)+R*.2*Math.cos(s*(k1+k2)*2),y=cy+R*Math.sin(s)+R*.55*Math.sin(s*k1)+R*.2*Math.sin(s*(k1+k2)*2);i?ctx.lineTo(x,y):ctx.moveTo(x,y)}
+      ctx.strokeStyle=`hsl(${(hue+t*25)%360},90%,65%)`;ctx.stroke()}
+    else if(type===2){ctx.fillStyle='rgba(7,8,12,.25)';ctx.fillRect(0,0,w,h);const max=Math.hypot(w,h)*.6,gap=m*.06;ctx.lineWidth=3*dpr;
+      for(let i=0;i<24;i++){const r=(t*m*.08+i*gap)%max;ctx.strokeStyle=`hsla(${(hue+i*12)%360},85%,62%,${1-r/max})`;ctx.beginPath();ctx.arc(cx,cy,r,0,7);ctx.stroke();
+        ctx.beginPath();ctx.arc(w-cx,h-cy,r*.7,0,7);ctx.stroke()}}
+    else if(type===3){ctx.fillStyle='rgba(7,8,12,.18)';ctx.fillRect(0,0,w,h);const a=k2,b=k2+1+(k1%2);ctx.lineWidth=2*dpr;ctx.beginPath();
+      for(let s=0;s<=6.3;s+=.01){const x=cx+w*.38*Math.sin(a*s+t*.6),y=cy+h*.3*Math.sin(b*s+t*.2);s?ctx.lineTo(x,y):ctx.moveTo(x,y)}
+      ctx.strokeStyle=`hsl(${(hue+t*30)%360},90%,66%)`;ctx.stroke()}
+    else{ctx.fillStyle='#07080c';ctx.fillRect(0,0,w,h);const sc=m*.018;
+      for(let i=0;i<700;i++){const ang=i*2.39996+t*.15,r=Math.sqrt(i)*sc*(1+.06*Math.sin(t*1.5-i*.03));
+        ctx.fillStyle=`hsl(${(hue+i*.4+t*20)%360},85%,${55+10*Math.sin(i*.1+t)}%)`;ctx.beginPath();ctx.arc(cx+Math.cos(ang)*r,cy+Math.sin(ang)*r,(1.5+i/260)*dpr,0,7);ctx.fill()}}
+    it.raf=requestAnimationFrame(frame)};
+  it.raf=requestAnimationFrame(frame);
+}
+function stopPat(it){cancelAnimationFrame(it.raf)}
+
+/* ============ MUSIC (generated live — no recordings) ============ */
+let AC=null,master=null,soundOn=!(S.muted),mTimer=null,scale=[0,2,4,7,9,12,14,16,19,21],root=220;
+function ensureAC(){if(AC)return;AC=new(window.AudioContext||window.webkitAudioContext)();master=AC.createGain();master.gain.value=soundOn?.22:0;master.connect(AC.destination)}
+function note(f,t,dur,type,vol){const o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+(dur>1?.6:.012));g.gain.exponentialRampToValueAtTime(.0008,t+dur);o.connect(g);g.connect(master);o.start(t);o.stop(t+dur+.05)}
+function startMusic(seed){if(!AC||!soundOn)return;stopMusic();const rng=mulberry(seed+3);root=110*Math.pow(2,Math.floor(rng()*7)/12)*2;const bpm=72+Math.floor(rng()*36),step=60/bpm/2;
+  const pat=Array.from({length:16},()=>rng()<.55?Math.floor(rng()*scale.length):-1);let i=0,nt=AC.currentTime+.08;
+  mTimer=setInterval(()=>{while(nt<AC.currentTime+.2){const s=i%16;if(pat[s]>=0)note(root*Math.pow(2,scale[pat[s]]/12),nt,.5,'triangle',.28);
+    if(s===0){const ch=[0,4,7].map(x=>root/2*Math.pow(2,(scale[(Math.floor(i/16)%3)*2]+[0,4,7][[0,4,7].indexOf(x)])/12));ch.forEach(f=>note(f,nt,step*16,'sine',.09))}
+    if(s%4===0)note(root/4,nt,.25,'sine',.25);i++;nt+=step}},40)}
+function stopMusic(){if(mTimer){clearInterval(mTimer);mTimer=null}}
+function touchNote(y){if(!AC||!soundOn)return;const idx=Math.max(0,Math.min(scale.length-1,Math.floor(y*scale.length)));note(root*2*Math.pow(2,scale[idx]/12),AC.currentTime,.7,'sine',.3)}
+function applyMute(){const b=document.getElementById('sndBtn');b.textContent=soundOn?'🔊':'🔇';b.setAttribute('aria-label',soundOn?'Mute':'Unmute');try{AUD.muted=!soundOn}catch(e){}if(master&&AC)master.gain.setTargetAtTime(soundOn?.22:0,AC.currentTime,.02);if(!soundOn){stopMusic();if(voiceOK)try{speechSynthesis.cancel()}catch(e){}}else if(active&&active.type==='pat'&&AC)startMusic(active.seed)}
+document.getElementById('sndBtn').addEventListener('click',()=>{try{ensureAC();AC.resume()}catch(e){}soundOn=!soundOn;S.muted=!soundOn;save();applyMute();toast(soundOn?'Sound on':'Muted')});
+document.addEventListener('pointerdown',()=>{try{ensureAC();if(AC.state!=='running')AC.resume()}catch(e){}},{capture:true});
+
+/* ============ MOTION REELS (code-drawn animation + voiceover) ============ */
+const C={steel:'#cbd5e1',dark:'#1f2937',oil:'#f59e0b',yel:'#facc15',ink:'#f4f5f9'};
+function rr(c,x,y,w,h,r){c.beginPath();if(c.roundRect)c.roundRect(x,y,w,h,r);else c.rect(x,y,w,h)}
+function drip(c,x,y,s,t,o={}){c.save();c.translate(x,y+Math.sin(t*3)*3*s);c.scale(s*(o.flip?-1:1),s);
+  if(o.squash){c.scale(1+o.squash*.15,1-o.squash*.15)}
+  c.fillStyle=C.oil;c.beginPath();c.moveTo(0,-38);c.bezierCurveTo(14,-18,26,-4,26,10);c.arc(0,10,26,0,Math.PI);c.bezierCurveTo(-26,-4,-14,-18,0,-38);c.fill();
+  c.fillStyle='rgba(255,255,255,.35)';c.beginPath();c.ellipse(-12,2,4,8,-.4,0,7);c.fill();
+  c.fillStyle=C.yel;c.beginPath();c.arc(0,-12,15,Math.PI,0);c.fill();rr(c,-21,-14,42,5,2);c.fill();
+  c.fillStyle='#1f1300';const blink=(t%3.3)<.13;
+  if(blink){c.fillRect(-10,6,7,2);c.fillRect(3,6,7,2)}else{c.beginPath();c.arc(-6,7,3.2,0,7);c.arc(6,7,3.2,0,7);c.fill()}
+  c.strokeStyle='#1f1300';c.lineWidth=2;c.lineCap='round';c.beginPath();c.arc(0,13,o.happy?7:5,.25,Math.PI-.25);c.stroke();
+  c.strokeStyle=C.oil;c.lineWidth=5;c.beginPath();c.moveTo(-24,16);c.lineTo(-40,o.wave?-6+Math.sin(t*9)*9:28);c.moveTo(24,16);c.lineTo(o.push?44:40,o.push?14:28);c.stroke();
+  c.restore()}
+function exc(c,x,y,s,boom,stick,roll){c.save();c.translate(x,y);c.scale(s,s);
+  c.fillStyle='#2b2f36';rr(c,-100,-28,170,28,14);c.fill();
+  for(let i=0;i<5;i++){const wx=-85+i*35;c.fillStyle='#4b5563';c.beginPath();c.arc(wx,-14,9,0,7);c.fill();c.strokeStyle='#9ca3af';c.lineWidth=2;c.beginPath();c.moveTo(wx+Math.cos(roll)*7,-14+Math.sin(roll)*7);c.lineTo(wx-Math.cos(roll)*7,-14-Math.sin(roll)*7);c.stroke()}
+  c.fillStyle=C.yel;rr(c,-95,-62,120,34,6);c.fill();c.fillStyle='#eab308';rr(c,-20,-112,45,52,6);c.fill();c.fillStyle='rgba(125,211,252,.55)';rr(c,-12,-104,30,26,4);c.fill();
+  const p0={x:22,y:-72},a1=-boom,L1=150,p1={x:p0.x+L1*Math.cos(a1),y:p0.y+L1*Math.sin(a1)},a2=a1+1.9-stick,p2={x:p1.x+100*Math.cos(a2),y:p1.y+100*Math.sin(a2)};
+  const c0={x:0,y:-58},tb={x:p0.x+L1*.5*Math.cos(a1),y:p0.y+L1*.5*Math.sin(a1)},dx=tb.x-c0.x,dy=tb.y-c0.y,d=Math.hypot(dx,dy),ux=dx/d,uy=dy/d;
+  c.lineCap='round';c.strokeStyle=C.yel;c.lineWidth=16;c.beginPath();c.moveTo(p0.x,p0.y);c.lineTo(p1.x,p1.y);c.stroke();
+  c.lineWidth=12;c.beginPath();c.moveTo(p1.x,p1.y);c.lineTo(p2.x,p2.y);c.stroke();
+  c.strokeStyle=C.steel;c.lineWidth=5;c.beginPath();c.moveTo(c0.x+ux*50,c0.y+uy*50);c.lineTo(tb.x,tb.y);c.stroke();
+  c.strokeStyle='#374151';c.lineWidth=11;c.beginPath();c.moveTo(c0.x,c0.y);c.lineTo(c0.x+ux*55,c0.y+uy*55);c.stroke();
+  c.save();c.translate(p2.x,p2.y);c.rotate(a2);c.fillStyle='#6b7280';c.beginPath();c.moveTo(0,-4);c.lineTo(28,4);c.quadraticCurveTo(32,30,4,30);c.closePath();c.fill();c.restore();
+  c.fillStyle='#111';[p0,p1,tb,c0].forEach(p=>{c.beginPath();c.arc(p.x,p.y,4,0,7);c.fill()});
+  c.restore()}
+function label(c,txt,x,y,size,col,align){c.font=`600 ${size}px Inter,system-ui,sans-serif`;c.fillStyle=col||C.ink;c.textAlign=align||'center';c.textBaseline='middle';c.fillText(txt,x,y)}
+function twoPistons(c,cx,cy,s,t,A2,dpr,showDist){
+  const travel=100*s,ph=.5-.5*Math.cos(t*1.6),top=cy-90*s,bot=cy+90*s,wS=30*s,wB=30*s*Math.sqrt(A2),xS=cx-120*s,xB=cx+40*s;
+  const yS=top+20*s+travel*ph,yB=top+20*s+travel-travel*ph/A2-0*s;
+  c.fillStyle='rgba(255,255,255,.06)';c.strokeStyle='rgba(255,255,255,.5)';c.lineWidth=2*dpr;
+  [[xS,wS],[xB,wB]].forEach(([x,w])=>{c.fillRect(x-w/2,top,w,bot-top);c.strokeRect(x-w/2,top,w,bot-top)});
+  c.fillRect(xS,bot-14*s,xB-xS,22*s);c.strokeRect(xS,bot-14*s,xB-xS,22*s);
+  c.fillStyle=C.oil;c.fillRect(xS-wS/2+2,yS,wS-4,bot-yS);c.fillRect(xB-wB/2+2,yB,wB-4,bot-yB);c.fillRect(xS,bot-12*s,xB-xS,18*s);
+  c.fillStyle=C.steel;c.fillRect(xS-wS/2,yS-8*s,wS,8*s);c.fillRect(xB-wB/2,yB-8*s,wB,8*s);
+  c.fillStyle='#64748b';rr(c,xB-wB/2-10*s,yB-48*s,wB+20*s,40*s,6*s);c.fill();
+  label(c,(1000*A2).toLocaleString()+' lb',xB,yB-28*s,Math.max(12,15*s),'#fff');
+  drip(c,xS,yS-38*s,.55*s,t,{squash:ph*.8,happy:true});
+  label(c,'1 in²',xS,bot+30*s,13*s,'#cbd5e1');label(c,A2.toFixed(A2<10?1:0)+' in²',xB,bot+30*s,13*s,'#cbd5e1');
+  label(c,'1,000 psi everywhere',cx-30*s,bot+60*s,14*s,C.oil);
+  if(showDist){c.strokeStyle='#fff';c.lineWidth=2*dpr;const bx=xS-wS/2-18*s,b2=xB+wB/2+18*s,y0=top+20*s-8*s;
+    c.beginPath();c.moveTo(bx,y0);c.lineTo(bx,yS-8*s);c.moveTo(b2,top+20*s+travel-8*s);c.lineTo(b2,yB-8*s);c.stroke();
+    label(c,(10*ph).toFixed(1)+' in',bx-6*s,top-4*s,13*s,'#fff','right');label(c,(ph).toFixed(1)+' in',b2+6*s,top-4*s,13*s,'#fff','left')}
+}
+function plen(p){let L=0;for(let i=1;i<p.length;i++)L+=Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);return L}
+function along(p,d){for(let i=1;i<p.length;i++){const l=Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);if(d<=l){const f=l?d/l:0;return[p[i-1][0]+(p[i][0]-p[i-1][0])*f,p[i-1][1]+(p[i][1]-p[i-1][1])*f]}d-=l}return p[p.length-1]}
+function pipe(c,p,w,col){c.lineJoin='round';c.lineCap='round';c.beginPath();p.forEach((q,i)=>i?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1]));c.strokeStyle='rgba(255,255,255,.3)';c.lineWidth=w+4;c.stroke();c.strokeStyle=col;c.lineWidth=w;c.stroke()}
+function flow(c,p,t,speed,gap,r,col){const L=plen(p);if(!speed){return}for(let d=((t*speed)%gap+gap)%gap;d<L;d+=gap){const q=along(p,d);c.fillStyle=col||'rgba(255,255,255,.85)';c.beginPath();c.arc(q[0],q[1],r,0,7);c.fill()}}
+function gauge(c,x,y,R,psi,max,s){c.fillStyle='#0f1420';c.beginPath();c.arc(x,y,R,0,7);c.fill();c.strokeStyle='rgba(255,255,255,.6)';c.lineWidth=2.5*s;c.stroke();
+  for(let i=0;i<=10;i++){const a=Math.PI*.75+Math.PI*1.5*i/10;c.strokeStyle=i>=8?'#ef4444':'rgba(255,255,255,.6)';c.lineWidth=1.5*s;c.beginPath();c.moveTo(x+Math.cos(a)*R*.78,y+Math.sin(a)*R*.78);c.lineTo(x+Math.cos(a)*R*.92,y+Math.sin(a)*R*.92);c.stroke()}
+  const a=Math.PI*.75+Math.PI*1.5*Math.min(1,psi/max);c.strokeStyle='#ef4444';c.lineWidth=3*s;c.beginPath();c.moveTo(x,y);c.lineTo(x+Math.cos(a)*R*.72,y+Math.sin(a)*R*.72);c.stroke();
+  label(c,Math.round(psi/10)*10+' psi',x,y+R*.45,Math.max(10,R*.26),'#fff')}
+function gear(c,x,y,R,N,ang,col,s){const Ro=R+7*s,Rr=R-7*s;c.beginPath();for(let i=0;i<N*4;i++){const a=ang+i*Math.PI*2/(N*4)-Math.PI/(N*4);const r=(i%4<2)?Ro:Rr;i?c.lineTo(x+Math.cos(a)*r,y+Math.sin(a)*r):c.moveTo(x+Math.cos(a)*r,y+Math.sin(a)*r)}c.closePath();c.fillStyle=col;c.fill();c.strokeStyle='rgba(0,0,0,.4)';c.lineWidth=1.5*s;c.stroke();c.fillStyle='#1f2937';c.beginPath();c.arc(x,y,R*.25,0,7);c.fill()}
+function boxL(c,x,y,w,h,txt,col,s){c.fillStyle=col||'#1e293b';rr(c,x-w/2,y-h/2,w,h,8*s);c.fill();c.strokeStyle='rgba(255,255,255,.45)';c.lineWidth=1.5*s;c.stroke();if(txt)label(c,txt,x,y,12*s,'#fff')}
+const RED='#ef4444',BLUE='#3b82f6',AMB='#f59e0b';
+const HYD=[
+ function(c,w,h,t,st,s,dpr){const gy=h*.76;c.strokeStyle='rgba(255,255,255,.2)';c.lineWidth=2*dpr;c.beginPath();c.moveTo(0,gy);c.lineTo(w,gy);c.stroke();
+   const S=s*.85,X=w*.48,boom=.25+.3*(.5-.5*Math.cos(t*1.2));exc(c,X,gy,S,boom,.3+.4*Math.sin(t*1.2),t*2);
+   const r=(26+6*Math.sin(t*4))*S;c.strokeStyle=`rgba(255,210,74,${.5+.4*Math.sin(t*4)})`;c.lineWidth=3*dpr;c.setLineDash([6*dpr,6*dpr]);c.beginPath();c.arc(X+10*S,gy-62*S,r+12*S,0,7);c.stroke();c.setLineDash([]);
+   drip(c,w*.1,gy-26*s,.75*s,t,{wave:true,happy:true});label(c,'the hydraulic cylinder',X+10*S,gy-62*S-r-26*S,13*s,'#ffd24a')},
+ function(c,w,h,t,st,s,dpr){if(st.px!=null)st.rpm=800+1400*Math.max(0,Math.min(1,st.px*dpr/w));const rpm=st.rpm||1200;st.th=(st.th||0)+st.dt*rpm/60*Math.PI*2*.06;
+   const cx=w*.5,cy=h*.47,N=12,R=46*s,hh=6*s,Ro=R+hh,Rr=R-hh,Rh=Ro+2.5*s,p=Math.PI*2/N,th=st.th,cL=cx-R,cR=cx+R,offR=p/2+Math.PI;
+   const tooth=(x,y,a0,col)=>{c.beginPath();for(let k=0;k<N;k++){const a=a0+k*p;[[-.5,Rr],[-.26,Rr],[-.14,Ro],[.14,Ro],[.26,Rr]].forEach(([f,r],j)=>{const A=a+f*p;(k||j)?c.lineTo(x+Math.cos(A)*r,y+Math.sin(A)*r):c.moveTo(x+Math.cos(A)*r,y+Math.sin(A)*r)})}c.closePath();c.fillStyle=col;c.fill();c.strokeStyle='rgba(0,0,0,.45)';c.lineWidth=1.2*s;c.stroke();c.fillStyle='#1f2937';c.beginPath();c.arc(x,y,R*.28,0,7);c.fill();c.fillStyle='#9ca3af';c.beginPath();c.arc(x,y,R*.1,0,7);c.fill()};
+   const tankY=cy+165*s;boxL(c,cx,tankY+22*s,220*s,56*s,'',null,s);c.fillStyle=AMB+'aa';c.beginPath();c.moveTo(cx-108*s,tankY+10*s);for(let x=0;x<=216;x+=8)c.lineTo(cx-108*s+x*s,tankY+8*s+Math.sin(x*.08+t*3)*2*s);c.lineTo(cx+108*s,tankY+48*s);c.lineTo(cx-108*s,tankY+48*s);c.fill();label(c,'TANK',cx+70*s,tankY+30*s,12*s,'#fff');
+   const sp=rpm/1200*45*s,inl=[[cx,tankY+14*s],[cx,cy+Rh+18*s]],out=[[cx,cy-Rh-18*s],[cx,cy-150*s],[w*.93,cy-150*s]];pipe(c,inl,18*s,AMB);flow(c,inl,t,sp,16*s,3*s);pipe(c,out,18*s,RED);flow(c,out,t,sp,16*s,3*s);label(c,'to the valve →',w*.72,cy-170*s,12*s,'#fca5a5');
+   c.fillStyle='#64748b';rr(c,cx-2*R-Rh+R-14*s,cy-Rh-20*s,4*R+2*(Rh-R)+28*s,2*Rh+40*s,22*s);c.fill();
+   c.fillStyle='#0b1220';c.beginPath();c.arc(cL,cy,Rh,0,7);c.arc(cR,cy,Rh,0,7);c.fill();
+   c.fillStyle=AMB;c.fillRect(cx-R*.75,cy+3*s,R*1.5,Rh+20*s);c.fillStyle=RED;c.fillRect(cx-R*.75,cy-Rh-20*s,R*1.5,Rh+17*s);
+   const pocket=(x,y,a)=>{c.beginPath();c.arc(x,y,Rh-1*s,a-.36*p,a+.36*p);c.arc(x,y,Rr+1*s,a+.36*p,a-.36*p,true);c.closePath();c.fill()};
+   for(let k=0;k<N;k++){const a=th+(k+.5)*p;const ca=Math.cos(a),sa=Math.sin(a);if(ca<.35){c.fillStyle=sa>0?AMB:(ca<-.2?AMB:RED);pocket(cL,cy,a)}
+     const b=-th+offR+(k+.5)*p,cb=Math.cos(b),sb=Math.sin(b);if(cb>-.35){c.fillStyle=sb>0?AMB:(cb>.2?AMB:RED);pocket(cR,cy,b)}}
+   tooth(cL,cy,th,'#a8b3c2');tooth(cR,cy,-th+offR,'#cbd5e1');
+   const arcArrow=(x,y,r,a0,a1,col)=>{c.strokeStyle=col;c.lineWidth=3*s;c.beginPath();c.arc(x,y,r,a0,a1,a1<a0);c.stroke();const d=a1>a0?1:-1,ex=x+Math.cos(a1)*r,ey=y+Math.sin(a1)*r,tx=-Math.sin(a1)*d,ty=Math.cos(a1)*d;c.fillStyle=col;c.beginPath();c.moveTo(ex+tx*9*s,ey+ty*9*s);c.lineTo(ex-ty*6*s,ey+tx*6*s);c.lineTo(ex+ty*6*s,ey-tx*6*s);c.fill()};
+   arcArrow(cL,cy,Rh+30*s,Math.PI*.62,Math.PI*1.38,'#fde68a');arcArrow(cR,cy,Rh+30*s,Math.PI*.38,-Math.PI*.38,'#fde68a');
+   const a0=th+.5*p;if(Math.cos(a0)<.3)drip(c,cL+Math.cos(a0)*(R+1*s),cy+Math.sin(a0)*(R+1*s)-4*s,.2*s,t,{happy:true});
+   label(c,'oil rides around the outside,',14*s,cy+Rh+40*s,11*s,'#fde68a','left');label(c,'sealed by the housing',14*s,cy+Rh+55*s,11*s,'#fde68a','left');
+   label(c,'teeth part → suction',w-12*s,cy+Rh+48*s,11*s,'#fde68a','right');label(c,'teeth mesh → squeezed out',w-12*s,cy-Rh-48*s,11*s,'#fca5a5','right');
+   const gpm=rpm*2.5/231;label(c,`${Math.round(rpm).toLocaleString()} rpm  →  ${gpm.toFixed(1)} gpm of flow`,cx,tankY+80*s,15*s,'#fff');label(c,'↔ drag to change engine speed',cx,tankY+104*s,12*s,'rgba(255,255,255,.6)')},
+ function(c,w,h,t,st,s,dpr){st.n=st.n||1;if(st.down&&!st.wd)st.n=st.n%6+1;st.wd=st.down;const n=st.n,psiT=n*500;st.p=(st.p||0)+(psiT-(st.p||0))*.06;
+   const cx=w*.5,cy=h*.55,px=w*.14,py=cy+70*s,cyX=w*.66,top=cy-40*s,bot=cy+70*s;
+   gear(c,px,py,20*s,8,t*3,'#94a3b8',s);label(c,'pump',px,py+38*s,12*s,'#cbd5e1');
+   const p=[[px+28*s,py],[cyX,py],[cyX,bot]];pipe(c,p,14*s,RED);flow(c,p,t,60*s,18*s,2.5*s);
+   const lift=((t*.1)%1),py2=bot-10*s-lift*60*s;
+   c.fillStyle='rgba(255,255,255,.06)';c.fillRect(cyX-30*s,top,60*s,bot-top);c.strokeStyle='rgba(255,255,255,.5)';c.lineWidth=2*s;c.strokeRect(cyX-30*s,top,60*s,bot-top);
+   c.fillStyle=RED;c.fillRect(cyX-28*s,py2,56*s,bot-py2);c.fillStyle=C.steel;c.fillRect(cyX-30*s,py2-8*s,60*s,8*s);c.fillRect(cyX-8*s,py2-60*s,16*s,52*s);
+   for(let i=0;i<n;i++){const y=py2-60*s-(i+1)*20*s;c.fillStyle=i%2?'#475569':'#64748b';rr(c,cyX-40*s,y,80*s,18*s,4*s);c.fill();label(c,'5,000 lb',cyX,y+9*s,10*s,'#fff')}
+   c.strokeStyle='rgba(255,255,255,.4)';c.lineWidth=3*s;c.beginPath();c.moveTo(w*.38,py);c.lineTo(w*.38,cy-10*s);c.stroke();gauge(c,w*.38,cy-40*s,34*s,st.p,4000,s);
+   label(c,`${(n*5000).toLocaleString()} lb ÷ 10 in² = ${n*500} psi`,cx,bot+60*s,15*s,'#fff');label(c,'tap to add weight',cx,bot+86*s,12*s,'rgba(255,255,255,.6)')},
+ function(c,w,h,t,st,s,dpr){
+   if(st.down){st.touched=1;st.u=Math.max(-1,Math.min(1,(st.px*dpr-w*.5)/(70*s)))}else if(st.touched)st.u=(st.u||0)*.88;else{const k=(t%8)/8;st.u=k<.1?0:k<.4?Math.min(1,(k-.1)*6):k<.5?0:k<.8?-Math.min(1,(k-.5)*6):0}
+   const u=st.u||0,cx=w*.5,cy=h*.56,U=s*.85,X=v=>cx+v*U,Y=v=>cy+v*U,off=u*30;
+   /* body grooves (x centre, label) and spool lands (x centre) in valve units */
+   const G={T1:-120,A:-60,P:0,B:60,T2:120},GW=30,LW=36,lands=[-178+off,-60+off,60+off,178+off];
+   const gap=(g)=>[G[g]-GW/2,G[g]+GW/2];
+   const ch=[];for(let i=0;i<3;i++)ch.push([lands[i]+LW/2,lands[i+1]-LW/2]);
+   const ov=(a,b)=>Math.max(0,Math.min(a[1],b[1])-Math.max(a[0],b[0]));
+   const conn={};const chamCol=[];
+   ch.forEach((cc,i)=>{const open={};Object.keys(G).forEach(g=>{const o=ov(cc,gap(g));if(o>.5)open[g]=o});chamCol[i]=open.P?'P':(open.T1||open.T2)?'T':'X';
+     ['A','B'].forEach(g=>{if(open[g]){if(open.P)conn[g]={to:'P',o:open[g]};else if(open.T1||open.T2)conn[g]={to:'T',o:open[g],via:open.T1?'T1':'T2'}}})});
+   const portCol=g=>g==='P'?RED:g[0]==='T'?BLUE:conn[g]?(conn[g].to==='P'?RED:BLUE):'#92400e';
+   /* cylinder: B -> cap end (right), A -> rod end (left); P->B extends rod to the left */
+   const vB=conn.B&&conn.B.to==='P'?conn.B.o:0,vA=conn.A&&conn.A.to==='P'?conn.A.o:0,spd=(vB-vA)/GW;
+   st.x=Math.max(0,Math.min(1,(st.x==null?.5:st.x)+spd*st.dt*.35));
+   const cyY=Y(-170),b0=X(-110),b1=X(110),r=24*U,xp=b1-16*U-st.x*(b1-b0-40*U);
+   const capC=portCol('B'),rodC=portCol('A');
+   c.fillStyle=rodC;c.fillRect(b0+2*U,cyY-r+2*U,xp-b0-2*U,2*r-4*U);c.fillStyle=capC;c.fillRect(xp+10*U,cyY-r+2*U,b1-xp-12*U,2*r-4*U);
+   c.strokeStyle='rgba(255,255,255,.6)';c.lineWidth=2.5*U;c.strokeRect(b0,cyY-r,b1-b0,2*r);c.fillStyle=C.steel;c.fillRect(xp,cyY-r+2*U,10*U,2*r-4*U);c.fillRect(X(-170)+0,cyY-7*U,xp-X(-170),14*U);
+   label(c,spd>.05?'rod extending ←':spd<-.05?'rod retracting →':'cylinder locked',cx,cyY-r-14*U,12*U,'#fff');
+   const lA=[[X(-60),Y(-50)],[X(-60),Y(-110)],[X(-95),Y(-110)],[X(-95),cyY+r]],lB=[[X(60),Y(-50)],[X(60),Y(-110)],[X(95),Y(-110)],[X(95),cyY+r]];
+   pipe(c,lA,10*U,rodC);pipe(c,lB,10*U,capC);
+   const lP=[[X(-150),Y(95)],[X(0),Y(95)],[X(0),Y(50)]],lT=[[X(-120),Y(50)],[X(-120),Y(75)],[X(150),Y(75)],[X(150),Y(95)]],lT2=[[X(120),Y(50)],[X(120),Y(75)],[X(150),Y(75)],[X(150),Y(95)]];
+   pipe(c,lP,10*U,RED);pipe(c,lT,10*U,BLUE);pipe(c,lT2,10*U,BLUE);
+   c.fillStyle='#111827';c.beginPath();c.arc(X(-150),Y(95),16*U,0,7);c.fill();gear(c,X(-150),Y(95),9*U,8,t*4,'#94a3b8',U);label(c,'pump',X(-150),Y(122),11*U,'#cbd5e1');
+   boxL(c,X(150),Y(110),60*U,28*U,'TANK',null,U);
+   /* valve body */
+   c.fillStyle='#64748b';rr(c,X(-195),Y(-50),390*U,100*U,10*U);c.fill();c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=1.5*U;c.stroke();
+   Object.keys(G).forEach(g=>{const x=G[g],up=g==='A'||g==='B';c.fillStyle=portCol(g);c.fillRect(X(x-GW/2),Y(-25),GW*U,50*U);c.fillRect(X(x-7),up?Y(-50):Y(25),14*U,25*U)});
+   ch.forEach((cc,i)=>{c.fillStyle=chamCol[i]==='P'?RED:chamCol[i]==='T'?BLUE:'#92400e';c.fillRect(X(cc[0]),Y(-15),(cc[1]-cc[0])*U,30*U)});
+   c.fillStyle='#0b1220';c.fillRect(X(-195),Y(-15),Math.max(0,X(lands[0]-LW/2)-X(-195)),30*U);c.fillRect(X(lands[3]+LW/2),Y(-15),Math.max(0,X(195)-X(lands[3]+LW/2)),30*U);
+   /* flow particles through the valve */
+   Object.entries(conn).forEach(([g,cn])=>{const sp=cn.o/GW*70*U,src=cn.to==='P'?'P':cn.via,xs=G[src],xg=G[g];
+     let path=cn.to==='P'?[[X(xs),Y(45)],[X(xs),Y(0)],[X(xg),Y(0)],[X(xg),Y(-48)]]:[[X(xg),Y(-48)],[X(xg),Y(0)],[X(xs),Y(0)],[X(xs),Y(45)]];
+     flow(c,path,t,sp,13*U,2.4*U);
+     const line=g==='A'?lA:lB;flow(c,cn.to==='P'?line:line.slice().reverse(),t,sp,13*U,2.4*U);
+     flow(c,cn.to==='P'?lP:(src==='T1'?lT:lT2),t,sp,13*U,2.4*U);
+     const edge=cn.to==='P'?(xg>xs?xg-GW/2:xg+GW/2):(xg>xs?xg-GW/2:xg+GW/2);c.strokeStyle='#fff';c.lineWidth=2*U;c.beginPath();c.moveTo(X(edge),Y(-15));c.lineTo(X(edge),Y(15));c.stroke()});
+   /* spool */
+   c.fillStyle='#9ca3af';c.fillRect(X(-212+off),Y(-5),424*U,10*U);
+   lands.forEach(x=>{c.fillStyle='#e5e7eb';c.fillRect(X(x-LW/2),Y(-15),LW*U,30*U);c.strokeStyle='rgba(0,0,0,.35)';c.lineWidth=1*U;c.strokeRect(X(x-LW/2),Y(-15),LW*U,30*U)});
+   [[-1],[1]].forEach(([d])=>{const a=X(d*196),b=X(d*(218)+off);c.strokeStyle='#facc15';c.lineWidth=2*U;c.beginPath();for(let i=0;i<=9;i++){c.lineTo(a+(b-a)*i/9,Y(i%2?-9:9))}c.stroke()});
+   ['T','A','P','B','T'].forEach((n,i)=>{const x=[-120,-60,0,60,120][i];label(c,n,X(x),(n==='A'||n==='B')?Y(-60):Y(60)+(n==='P'?0:0),12*U,'#fff')});
+   label(c,'land',X(lands[1]),Y(-28),10*U,'#0b1220');
+   const msg=Math.abs(u)<.05?'Centred: lands cover A and B. Oil is trapped, cylinder held.':u>0?`Spool right: P → B, A → T (open ${Math.round(Math.min(1,(conn.B?conn.B.o:0)/GW)*100)}%)`:`Spool left: P → A, B → T (open ${Math.round(Math.min(1,(conn.A?conn.A.o:0)/GW)*100)}%)`;
+   label(c,msg,cx,Y(142),12*U,'#fff');
+   const jx=cx,jy=Y(228);c.fillStyle='#111827';c.beginPath();c.ellipse(jx,jy,36*U,10*U,0,0,7);c.fill();c.strokeStyle='#9ca3af';c.lineWidth=6*U;c.beginPath();c.moveTo(jx,jy);c.lineTo(jx+Math.sin(u*.6)*50*U,jy-Math.cos(u*.6)*50*U);c.stroke();
+   c.fillStyle='#ef4444';c.beginPath();c.arc(jx+Math.sin(u*.6)*50*U,jy-Math.cos(u*.6)*50*U,11*U,0,7);c.fill();label(c,'↔ drag: a little = slow, all the way = fast',jx,jy+22*U,11*U,'rgba(255,255,255,.6)')},
+ function(c,w,h,t,st,s,dpr){const T=6,ph=t%T,ext=ph<3.6,pos=ext?ph/3.6:1-(ph-3.6)/2.4;const cx=w*.5,cy=h*.5,b0=cx-150*s,b1=cx+90*s,r=40*s,xp=b0+10*s+pos*(b1-b0-40*s),rod=12*s;
+   c.fillStyle=ext?RED:BLUE;c.fillRect(b0+3*s,cy-r+3*s,xp-b0-3*s,2*r-6*s);c.fillStyle=ext?BLUE:RED;c.fillRect(xp+14*s,cy-r+3*s,b1-xp-17*s,2*r-6*s);
+   c.strokeStyle='rgba(255,255,255,.7)';c.lineWidth=4*s;c.strokeRect(b0,cy-r,b1-b0,2*r);
+   c.fillStyle=C.steel;c.fillRect(xp,cy-r+3*s,14*s,2*r-6*s);c.fillStyle='#111';c.fillRect(xp+2*s,cy-r+3*s,3*s,2*r-6*s);c.fillRect(xp+9*s,cy-r+3*s,3*s,2*r-6*s);
+   c.fillStyle='#d1d5db';c.fillRect(xp+14*s,cy-rod,(b1-xp)+80*s,2*rod);
+   const pl=[[b0+12*s,cy-r-50*s],[b0+12*s,cy-r]],pr=[[b1-12*s,cy-r-50*s],[b1-12*s,cy-r]];pipe(c,pl,10*s,ext?RED:BLUE);pipe(c,pr,10*s,ext?BLUE:RED);
+   flow(c,ext?pl:pl.slice().reverse(),t,50*s,12*s,2*s);flow(c,ext?pr.slice().reverse():pr,t,ext?40*s:70*s,12*s,2*s);
+   c.fillStyle='#fff';const ys=ext?[-30,-18,-6,6,18,30]:[-30,-22,22,30];ys.forEach(y=>{const x=ext?xp-4*s:xp+18*s,d=ext?1:-1;c.beginPath();c.moveTo(x-d*12*s,cy+y*s);c.lineTo(x,cy+y*s);c.lineTo(x-d*5*s,cy+y*s-4*s);c.moveTo(x,cy+y*s);c.lineTo(x-d*5*s,cy+y*s+4*s);c.strokeStyle='#fff';c.lineWidth=1.8*s;c.stroke()});
+   label(c,ext?'EXTEND: oil pushes the full piston face':'RETRACT: only the ring around the rod',cx,cy+r+28*s,13.5*s,'#fff');label(c,ext?'more force, slower':'less force, faster',cx,cy+r+48*s,12.5*s,'#ffd24a');
+   const by=cy+r+95*s;c.fillStyle=AMB;c.fillRect(cx-100*s,by,200*s,16*s);c.fillRect(cx-100*s,by+36*s,198*s,16*s);label(c,'0 psi',cx-110*s,by+8*s,11*s,'#fff','right');label(c,'3,000 psi',cx-110*s,by+44*s,11*s,'#fff','right');label(c,'≈1% smaller',cx+108*s,by+44*s,11*s,'#ffd24a','left')},
+ function(c,w,h,t,st,s,dpr){if(st.down)st.touched=1;const push=st.touched?st.down:(t%7)<4;const set=3500;st.p=st.p||300;st.p+=push?Math.min(60,(set+80-st.p)*.06):(300-st.p)*.05;st.p=Math.min(set+40,st.p);const open=st.p>set-30;
+   const cx=w*.5,cy=h*.5,ry=cy-110*s,b0=w*.08,b1=b0+140*s;
+   c.fillStyle=RED;c.fillRect(b0+3*s,ry-20*s,110*s,40*s);c.strokeStyle='rgba(255,255,255,.6)';c.lineWidth=2.5*s;c.strokeRect(b0,ry-22*s,b1-b0,44*s);
+   const shake=push&&open?Math.sin(t*60)*1.5*s:0;c.fillStyle=C.steel;c.fillRect(b0+110*s,ry-20*s,10*s,40*s);c.fillRect(b0+120*s,ry-7*s,w*.6-b0-120*s+shake,14*s);
+   c.fillStyle='#57534e';c.beginPath();const rx=w*.6+shake;c.moveTo(rx,ry-60*s);c.lineTo(rx+60*s,ry-75*s);c.lineTo(rx+95*s,ry-20*s);c.lineTo(rx+80*s,ry+40*s);c.lineTo(rx+10*s,ry+50*s);c.lineTo(rx-4*s,ry);c.closePath();c.fill();label(c,'rock',rx+45*s,ry-10*s,12*s,'#e7e5e4');
+   const vx=cx-10*s,vy=cy+50*s;const inP=[[b0+20*s,ry+22*s],[b0+20*s,vy+40*s],[vx-30*s,vy+40*s]];pipe(c,inP,12*s,RED);
+   c.fillStyle='#1e293b';rr(c,vx-30*s,vy-70*s,60*s,140*s,8*s);c.fill();c.strokeStyle='rgba(255,255,255,.5)';c.lineWidth=2*s;c.stroke();
+   const lift=open?Math.min(14,(st.p-(set-30))*.4)*s:0,pyy=vy+30*s-lift;c.fillStyle=RED+'cc';c.fillRect(vx-26*s,vy+30*s,52*s,36*s);
+   c.fillStyle='#e5e7eb';c.beginPath();c.moveTo(vx-14*s,pyy-10*s);c.lineTo(vx+14*s,pyy-10*s);c.lineTo(vx,pyy+12*s);c.closePath();c.fill();
+   c.strokeStyle='#facc15';c.lineWidth=2.5*s;c.beginPath();const sy0=pyy-10*s,sy1=vy-60*s;for(let i=0;i<=10;i++){const y=sy0+(sy1-sy0)*i/10;c.lineTo(vx+(i%2?-12:12)*s,y)}c.stroke();label(c,'spring',vx-50*s,vy-30*s,11*s,'#fde68a','right');label(c,'poppet',vx-50*s,pyy,11*s,'#fff','right');
+   const outP=[[vx+30*s,pyy-4*s],[w*.82,pyy-4*s],[w*.82,vy+90*s]];pipe(c,outP,12*s,open?BLUE:'#334155');if(open)flow(c,outP,t,90*s,14*s,2.5*s);boxL(c,w*.82,vy+110*s,90*s,36*s,'TANK',null,s);
+   gauge(c,w*.78,cy-30*s,32*s,st.p,4000,s);label(c,'relief set: 3,500 psi',cx,vy+150*s,13*s,'#fff');label(c,open?'CRACKED OPEN → dumping oil to tank':st.touched?'hold anywhere to push':'pushing… pressure rising',cx,vy+172*s,12.5*s,open?'#93c5fd':'rgba(255,255,255,.65)')},
+ function(c,w,h,t,st,s,dpr){if(st.down&&!st.wd&&!st.bled){st.bled=t}st.wd=st.down;if(!st.bled&&t>9)st.bled=t;const bl=st.bled?Math.min(1,(t-st.bled)/2.5):0;
+   const cx=w*.5,cy=h*.52,top=cy-60*s,bot=cy+110*s,amp=(1-bl)*16*s,bounce=Math.sin(t*8)*Math.exp(-(t%2.4)*1.4)*amp,py=cy+(1-bl)*10*s+bounce;
+   c.fillStyle=AMB;c.fillRect(cx-38*s,py,76*s,bot-py);c.strokeStyle='rgba(255,255,255,.6)';c.lineWidth=2.5*s;c.strokeRect(cx-40*s,top,80*s,bot-top);
+   const rng=mulberry(3);for(let i=0;i<12;i++){let bx=cx-28*s+rng()*56*s,by=py+14*s+rng()*(bot-py-24*s);const rr0=(4+rng()*6)*s;if(bl>0){const k=Math.min(1,bl*1.4-i*.03);if(k>0){bx+=(cx+34*s-bx)*k;by+=(top+10*s-by)*k}if(k>=1)continue}
+     const sq=1+bounce/(30*s);c.strokeStyle='rgba(255,255,255,.9)';c.lineWidth=1.5*s;c.beginPath();c.ellipse(bx,by,rr0*sq,rr0/sq,0,0,7);c.stroke()}
+   c.fillStyle=C.steel;c.fillRect(cx-40*s,py-8*s,80*s,8*s);c.fillRect(cx-8*s,py-80*s,16*s,72*s);c.fillStyle='#64748b';rr(c,cx-55*s,py-112*s,110*s,32*s,5*s);c.fill();label(c,'boom load',cx,py-96*s,11*s,'#fff');
+   c.fillStyle='#ffd24a';c.beginPath();c.arc(cx+34*s,top+10*s,5*s,0,7);c.fill();label(c,'bleed screw',cx+50*s,top+10*s,11*s,'#fde68a','left');
+   drip(c,w*.14,bot-20*s,.6*s,t,{wave:bl>=1,happy:bl>=1});
+   label(c,bl>=1?'Solid. No more bounce.':st.bled?'bleeding…':'tap to bleed the air',cx,bot+40*s,14*s,bl>=1?'#86efac':'rgba(255,255,255,.75)')},
+ function(c,w,h,t,st,s,dpr){const cx=w*.5,cy=h*.54,L=cx-120*s,Rr=cx+120*s,T=cy-130*s,Bt=cy+130*s;
+   const loop=[[cx,Bt],[L,Bt],[L,cy+10*s],[L,cy-20*s],[cx-40*s,cy-20*s],[cx-40*s,T],[cx+40*s,T],[cx+40*s,cy-20*s],[Rr,cy-20*s],[Rr,cy+40*s],[Rr,Bt],[cx,Bt]];
+   pipe(c,loop.slice(0,3),12*s,AMB);pipe(c,loop.slice(2,6),12*s,RED);pipe(c,loop.slice(6,11),12*s,BLUE);pipe(c,loop.slice(10),12*s,BLUE);flow(c,loop,t,70*s,20*s,2.5*s);
+   boxL(c,cx,Bt,110*s,40*s,'TANK',null,s);c.fillStyle='#111827';c.beginPath();c.arc(L,cy+30*s,24*s,0,7);c.fill();gear(c,L,cy+30*s,13*s,8,t*4,'#94a3b8',s);label(c,'PUMP',L-40*s,cy+30*s,11*s,'#fff','right');
+   boxL(c,cx-40*s,cy-70*s,60*s,26*s,'VALVE','#334155',s);c.fillStyle='rgba(255,255,255,.08)';c.fillRect(cx-70*s,T-24*s,140*s,48*s);c.strokeStyle='rgba(255,255,255,.6)';c.strokeRect(cx-70*s,T-24*s,140*s,48*s);
+   const pp=cx-60*s+(.5+.5*Math.sin(t))*80*s;c.fillStyle=C.steel;c.fillRect(pp,T-22*s,10*s,44*s);c.fillRect(pp+10*s,T-6*s,cx+110*s-pp,12*s);label(c,'CYLINDER',cx,T-40*s,11*s,'#fff');
+   boxL(c,Rr,cy+40*s,44*s,56*s,'',null,s);for(let i=0;i<5;i++){c.strokeStyle='rgba(255,255,255,.6)';c.beginPath();c.moveTo(Rr-16*s,cy+20*s+i*10*s);c.lineTo(Rr+16*s,cy+24*s+i*10*s);c.stroke()}label(c,'FILTER',Rr+30*s,cy+40*s,11*s,'#fff','left');
+   const q=along(loop,(t*70*s)%plen(loop));drip(c,q[0],q[1]-10*s,.38*s,t,{happy:true});
+   label(c,'Flow → speed',cx,Bt+46*s,15*s,'#ffd24a');label(c,'Load → pressure',cx,Bt+68*s,15*s,'#fca5a5')}
+];
+/* ===== shared helpers for new reels ===== */
+const lerp=(a,b,f)=>a+(b-a)*f,clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function dragV(st,w,dpr,def){if(st.px!=null&&st.touched)st.v=clamp(st.px*dpr/w,0,1);return st.v==null?def:st.v}
+function tapEdge(st){const e=st.down&&!st.wd;st.wd=st.down;return e}
+function arrow(c,x0,y0,x1,y1,col,lw){const a=Math.atan2(y1-y0,x1-x0),hl=lw*3.2;c.strokeStyle=col;c.fillStyle=col;c.lineWidth=lw;c.lineCap='round';c.beginPath();c.moveTo(x0,y0);c.lineTo(x1-Math.cos(a)*hl*.6,y1-Math.sin(a)*hl*.6);c.stroke();c.beginPath();c.moveTo(x1,y1);c.lineTo(x1-Math.cos(a-.45)*hl,y1-Math.sin(a-.45)*hl);c.lineTo(x1-Math.cos(a+.45)*hl,y1-Math.sin(a+.45)*hl);c.closePath();c.fill()}
+function bubble(c,x,y,r,sq,s){c.strokeStyle='rgba(255,255,255,.95)';c.lineWidth=1.6*s;c.beginPath();c.ellipse(x,y,r*sq,r/sq,0,0,7);c.stroke();c.fillStyle='rgba(255,255,255,.18)';c.fill()}
+
+/* ===== HYDRAULICS: air + bleeding ===== */
+const HYD_AIR=function(c,w,h,t,st,s,dpr){if(tapEdge(st))st.k=t;const ph=st.k!=null?t-st.k:(t%3.2);
+  const cy=h*.55,top=cy-40*s,bot=cy+120*s,cw=74*s;
+  [[w*.28,false],[w*.72,true]].forEach(([x,air])=>{const sag=air?10*s*(1-Math.exp(-ph*2)):0,b=air?20*s*Math.exp(-ph*1.1)*Math.sin(ph*8):1.5*s*Math.exp(-ph*4)*Math.sin(ph*22),py=cy+sag+b;
+    c.fillStyle=AMB;c.fillRect(x-cw/2+2*s,py,cw-4*s,bot-py);c.strokeStyle='rgba(255,255,255,.6)';c.lineWidth=2.5*s;c.strokeRect(x-cw/2,top,cw,bot-top);
+    if(air){const rng=mulberry(5),sq=clamp(1+b/(24*s)-sag/(60*s),.55,1.5);for(let i=0;i<11;i++){const bx=x-cw/2+12*s+rng()*(cw-24*s),by=py+14*s+rng()*(bot-py-26*s);bubble(c,bx,by,(4+rng()*5)*s,sq,s)}}
+    c.fillStyle=C.steel;c.fillRect(x-cw/2,py-8*s,cw,8*s);c.fillRect(x-8*s,py-70*s,16*s,62*s);c.fillStyle='#64748b';rr(c,x-50*s,py-102*s,100*s,32*s,5*s);c.fill();label(c,'load',x,py-86*s,11*s,'#fff');
+    label(c,air?'with air: spongy':'no air: solid',x,bot+26*s,14*s,air?'#fca5a5':'#86efac');label(c,air?'bounces and sinks':'barely moves',x,bot+46*s,12*s,'rgba(255,255,255,.7)')});
+  label(c,'tap to drop the load again',w*.5,bot+80*s,12*s,'rgba(255,255,255,.6)')};
+
+const HYD_BLEED=function(c,w,h,t,st,s,dpr){const P=5,cyc=Math.floor(t/P),done=cyc>=5,ph=(t%P)/P,pos=done?0:(ph<.5?ph*2:2-ph*2);
+  const cy=h*.5,by0=cy-120*s,b0=w*.1,b1=w*.62,r=22*s,xp=b0+12*s+pos*(b1-b0-50*s);
+  const left=Math.max(0,12-cyc*3);
+  c.fillStyle=AMB;c.fillRect(b0+2*s,by0-r+2*s,b1-b0-4*s,2*r-4*s);
+  const rng=mulberry(9);for(let i=0;i<left;i++){const fx=rng(),bx=b0+14*s+fx*(b1-b0-34*s);if(Math.abs(bx-xp-5*s)<12*s)continue;bubble(c,bx,by0-r+7*s+rng()*4*s,(3+rng()*3)*s,1,s)}
+  c.strokeStyle='rgba(255,255,255,.65)';c.lineWidth=2.5*s;c.strokeRect(b0,by0-r,b1-b0,2*r);c.fillStyle=C.steel;c.fillRect(xp,by0-r+2*s,10*s,2*r-4*s);c.fillRect(xp+10*s,by0-6*s,b1-xp+30*s,12*s);
+  c.fillStyle='#facc15';c.fillRect(b0+30*s,by0-r-8*s,10*s,8*s);label(c,'bleed point (if fitted)',b0+44*s,by0-r-16*s,10.5*s,'#fde68a','left');
+  label(c,'↑ air collects at the highest point',(b0+b1)/2,by0+r+16*s,11*s,'#fff');
+  const vx=w*.3,vy=cy+10*s;boxL(c,vx,vy,70*s,34*s,'VALVE','#334155',s);
+  const hA=[[b0+14*s,by0+r],[b0+14*s,vy],[vx-35*s,vy]],hB=[[b1-14*s,by0+r],[b1-14*s,vy-8*s],[vx+35*s,vy-8*s]];pipe(c,hA,9*s,AMB);pipe(c,hB,9*s,AMB);
+  const tx=w*.74,ty=cy+120*s,tw=120*s,th=80*s;const lvl=ty-th/2+14*s+(done?6*s:Math.min(cyc,5)*1.2*s);
+  const ret=[[vx,vy+17*s],[vx,cy+70*s],[tx-30*s,cy+70*s],[tx-30*s,ty+th/2-12*s]];pipe(c,ret,9*s,AMB);
+  c.fillStyle='#1e293b';rr(c,tx-tw/2,ty-th/2,tw,th,8*s);c.fill();c.strokeStyle='rgba(255,255,255,.5)';c.lineWidth=2*s;c.stroke();c.fillStyle=AMB+'cc';c.fillRect(tx-tw/2+3*s,lvl,tw-6*s,ty+th/2-3*s-lvl);label(c,'TANK',tx+30*s,ty+20*s,11*s,'#fff');
+  c.fillStyle='#94a3b8';rr(c,tx+10*s,ty-th/2-14*s,22*s,14*s,4*s);c.fill();label(c,'breather',tx+38*s,ty-th/2-8*s,10.5*s,'#cbd5e1','left');
+  if(!done&&cyc<4){const path=[[b1-14*s,by0+r],[b1-14*s,vy-8*s],[vx+35*s,vy-8*s],[vx,vy+17*s],[vx,cy+70*s],[tx-30*s,cy+70*s],[tx-30*s,ty+th/2-12*s],[tx+21*s,lvl],[tx+21*s,ty-th/2-14*s]];const L=plen(path);
+    for(let k=0;k<3;k++){const f=((ph+k*.18)%1);const q=along(path,f*L);bubble(c,q[0],q[1],4*s,1,s)}
+    const puff=(ph*3)%1;if(puff<.35){c.strokeStyle=`rgba(255,255,255,${.7-puff*2})`;c.lineWidth=1.5*s;c.beginPath();c.arc(tx+21*s,ty-th/2-22*s-puff*30*s,4*s+puff*14*s,0,7);c.stroke()}}
+  label(c,done?'Clear oil. Now top up the tank.':`cycle ${cyc+1} of 5 · low idle · slow, full strokes`,w*.5,ty+th/2+30*s,13.5*s,done?'#86efac':'#fff');
+  label(c,done?'(the air was taking up space)':`${left} bubbles left in the cylinder`,w*.5,ty+th/2+50*s,12*s,'rgba(255,255,255,.7)');
+  if(done)drip(c,tx-tw/2-34*s,ty,.55*s,t,{wave:true,happy:true})};
+
+/* ===== DIESEL FOUR-STROKE ===== */
+const STROKES=['INTAKE','COMPRESSION','POWER','EXHAUST'];
+function diesel(c,w,h,th,s,opt){opt=opt||{};const cx=w*.37,crankY=h*.68,r=40*s,l=115*s,bore=110*s,pistH=44*s;
+  const cyc=((th%(4*Math.PI))+4*Math.PI)%(4*Math.PI),stroke=Math.floor(cyc/Math.PI),sin=Math.sin(th),cos=Math.cos(th);
+  const pinY=crankY-(r*cos+Math.sqrt(l*l-r*r*sin*sin)),topY=pinY-pistH/2,topTDC=crankY-(r+l)-pistH/2,clear=2*r/15,y0=topTDC-clear,botBDC=crankY-(l-r)+pistH/2;
+  const V=(topY-y0),Vmax=(topTDC+2*r-y0);/* chamber height ~ volume */
+  const lift=(a,b)=>cyc>a&&cyc<b?Math.sin((cyc-a)/(b-a)*Math.PI)*12*s:0;const li=lift(0,Math.PI),le=lift(3*Math.PI,4*Math.PI);
+  /* gas */
+  let gas,temp=20;const ratio=Vmax/Math.max(V,1);
+  if(stroke===0){gas='rgba(147,197,253,.45)'}else if(stroke===1){temp=Math.round((293*Math.pow(ratio,.4))-273);const f=clamp((temp-20)/600,0,1);gas=`rgba(${Math.round(lerp(96,249,f))},${Math.round(lerp(165,115,f))},${Math.round(lerp(250,22,f))},.62)`}
+  else if(stroke===2){const f=clamp((cyc-2*Math.PI)/Math.PI,0,1);gas=`rgba(255,${Math.round(lerp(200,120,f))},${Math.round(lerp(60,40,f))},${lerp(.95,.55,f)})`;temp=Math.round(lerp(1800,600,f))}
+  else{gas='rgba(120,113,108,.55)';temp=450}
+  if(cyc>2*Math.PI-.3&&cyc<2*Math.PI)temp=Math.round((293*Math.pow(ratio,.4))-273);
+  c.fillStyle=gas;c.fillRect(cx-bore/2,y0,bore,topY-y0);
+  /* block + head */
+  c.fillStyle='#475569';c.fillRect(cx-bore/2-18*s,y0,18*s,botBDC-y0);c.fillRect(cx+bore/2,y0,18*s,botBDC-y0);
+  c.fillStyle='#64748b';rr(c,cx-bore/2-40*s,y0-46*s,bore+80*s,46*s,6*s);c.fill();
+  /* ports */
+  c.fillStyle=stroke===0?'rgba(147,197,253,.8)':'#1e293b';c.fillRect(cx-bore/2-40*s,y0-34*s,42*s,18*s);c.fillStyle=stroke===3?'rgba(120,113,108,.9)':'#1e293b';c.fillRect(cx+bore/2-2*s,y0-34*s,42*s,18*s);
+  label(c,'air in',cx-bore/2-46*s,y0-25*s,11*s,'#93c5fd','right');
+  /* valves */
+  [[cx-28*s,li,'#93c5fd'],[cx+28*s,le,'#d6d3d1']].forEach(([x,L,col])=>{c.strokeStyle='#e5e7eb';c.lineWidth=5*s;c.beginPath();c.moveTo(x,y0-60*s+L);c.lineTo(x,y0+L);c.stroke();c.fillStyle='#e5e7eb';c.beginPath();c.moveTo(x-15*s,y0+L);c.lineTo(x+15*s,y0+L);c.lineTo(x+5*s,y0-6*s+L);c.lineTo(x-5*s,y0-6*s+L);c.closePath();c.fill();
+    c.strokeStyle='#facc15';c.lineWidth=2*s;c.beginPath();for(let i=0;i<=6;i++){c.lineTo(x+(i%2?-7:7)*s,y0-60*s+L-i*3*s)}c.stroke()});
+  
+  /* injector + spray */
+  c.fillStyle='#cbd5e1';c.fillRect(cx-5*s,y0-58*s,10*s,58*s);
+  const inj=cyc>2*Math.PI-.28&&cyc<2*Math.PI+.12;if(inj){for(let i=0;i<26;i++){const a=Math.PI/2+(i%2?1:-1)*(.35+(i%5)*.12),d=(4+((i*37+Math.floor(th*60))%14))*s;c.fillStyle='#fde047';c.beginPath();c.arc(cx+Math.cos(a)*d*1.6,y0+2*s+Math.sin(a)*d,1.6*s,0,7);c.fill()}}
+  if(stroke===2&&cyc<2*Math.PI+.9){const f=1-(cyc-2*Math.PI)/.9;c.fillStyle=`rgba(255,240,150,${.55*f})`;c.beginPath();c.arc(cx,y0+8*s,30*s*(1.4-f*.4),0,7);c.fill()}
+  if(stroke===0)for(let i=0;i<6;i++){const f=((th*1.5+i/6)%1);c.fillStyle='rgba(219,234,254,.9)';c.beginPath();c.arc(cx-bore/2-30*s+f*50*s,y0-25*s+f*(30*s),2.2*s,0,7);c.fill()}
+  if(stroke===3)for(let i=0;i<6;i++){const f=((th*1.5+i/6)%1);c.fillStyle='rgba(231,229,228,.9)';c.beginPath();c.arc(cx+20*s+f*50*s,y0+10*s-f*35*s,2.2*s,0,7);c.fill()}
+  /* piston + rod + crank */
+  c.fillStyle='#cbd5e1';c.fillRect(cx-bore/2+1*s,topY,bore-2*s,pistH);c.fillStyle='#475569';[6,13,20].forEach(d=>c.fillRect(cx-bore/2+1*s,topY+d*s,bore-2*s,2.5*s));
+  const pin=[cx+r*sin,crankY-r*cos];c.strokeStyle='#94a3b8';c.lineWidth=12*s;c.lineCap='round';c.beginPath();c.moveTo(cx,pinY);c.lineTo(pin[0],pin[1]);c.stroke();
+  c.fillStyle='#334155';c.beginPath();c.arc(cx,crankY,r+18*s,0,7);c.fill();c.fillStyle='#64748b';c.beginPath();c.arc(cx-r*sin*.9,crankY+r*cos*.9,26*s,0,7);c.fill();
+  c.fillStyle='#e5e7eb';c.beginPath();c.arc(pin[0],pin[1],8*s,0,7);c.fill();c.fillStyle='#111';c.beginPath();c.arc(cx,crankY,6*s,0,7);c.fill();c.beginPath();c.arc(cx,pinY,4*s,0,7);c.fill();
+  label(c,'crankshaft',cx+r+28*s,crankY+20*s,10.5*s,'#cbd5e1','left');
+  /* side panel */
+  const px=w*.84;STROKES.forEach((n,i)=>{const on=i===stroke,y=h*.34+i*34*s;c.fillStyle=on?(i===2?'#f97316':'#ffd24a'):'rgba(255,255,255,.08)';rr(c,px-50*s,y,100*s,26*s,8*s);c.fill();label(c,n,px,y+13*s,10.5*s,on?'#16130a':'rgba(255,255,255,.55)')});
+  if(opt.temp){const y=h*.34+4*34*s+10*s;label(c,'air temperature',px,y,11*s,'#cbd5e1');label(c,temp+' °C',px,y+22*s,18*s,temp>400?'#fb923c':'#fff')}
+  if(opt.deg){const y=h*.34+4*34*s+(opt.temp?60:10)*s;label(c,'crank: '+Math.round(cyc*180/Math.PI)+'°',px,y,12*s,'rgba(255,255,255,.75)')}
+  [['left valve = intake','#93c5fd'],['right valve = exhaust','#d6d3d1'],['middle = fuel injector','#e5e7eb']].forEach(([tx,col],i)=>label(c,tx,px,h*.66+i*16*s,10*s,col));
+  return stroke}
+const ENG=[
+ function(c,w,h,t,st,s,dpr){diesel(c,w,h,t*1.6,s,{deg:true});label(c,'two crank turns = one full cycle',w*.5,h*.8,12.5*s,'rgba(255,255,255,.7)')},
+ function(c,w,h,t,st,s,dpr){const th=(t*.75)%(2*Math.PI);diesel(c,w,h,th,s,{temp:true,deg:true});label(c,'~16 : 1 compression',w*.5,h*.8,12.5*s,'rgba(255,255,255,.75)')},
+ function(c,w,h,t,st,s,dpr){const th=2*Math.PI-.5+((t*.55)%(Math.PI+.6));diesel(c,w,h,th,s,{temp:true,deg:true});label(c,'fuel injected near the top → self-ignites',w*.5,h*.8,12.5*s,'#fdba74')},
+ function(c,w,h,t,st,s,dpr){const rpm=Math.round(lerp(300,2200,dragV(st,w,dpr,.15)));const vis=rpm/60*Math.PI*2*(rpm>600?.25:.5);st.th=(st.th||Math.PI*2.6)+st.dt*vis;
+   const prev=st.prevC==null?0:st.prevC,cur=((st.th%(4*Math.PI))+4*Math.PI)%(4*Math.PI);if(prev<2*Math.PI&&cur>=2*Math.PI&&AC&&soundOn&&AC.state==='running'){note(48,AC.currentTime,.25,'sine',.5);note(90,AC.currentTime,.12,'triangle',.25)}st.prevC=cur;
+   diesel(c,w,h,st.th,s,{deg:false});label(c,`${rpm.toLocaleString()} rpm${rpm>600?' (shown slowed down)':''}`,w*.5,h*.785,14*s,'#fff');label(c,'↔ drag to change engine speed',w*.5,h*.81,12*s,'rgba(255,255,255,.6)')}
+];
+
+/* ===== OHM'S LAW + BREAKER ===== */
+function loopPath(x0,y0,x1,y1){return[[x0,y0],[x1,y0],[x1,y1],[x0,y1],[x0,y0]]}
+function battery(c,x,y,s,v){c.fillStyle='#1e293b';rr(c,x-26*s,y-44*s,52*s,88*s,8*s);c.fill();c.strokeStyle='rgba(255,255,255,.5)';c.lineWidth=2*s;c.stroke();c.fillStyle='#ef4444';c.fillRect(x-8*s,y-52*s,16*s,8*s);label(c,'+',x,y-30*s,18*s,'#fca5a5');label(c,'−',x,y+30*s,18*s,'#93c5fd');label(c,v,x,y,12*s,'#fff')}
+function resistor(c,x,y,s,len,glow){c.strokeStyle=glow?`rgb(255,${Math.round(lerp(220,90,glow))},${Math.round(lerp(220,40,glow))})`:'#e5e7eb';c.lineWidth=3.5*s;c.beginPath();c.moveTo(x-len/2,y);for(let i=1;i<10;i++)c.lineTo(x-len/2+i*len/10,y+(i%2?-12:12)*s);c.lineTo(x+len/2,y);c.stroke()}
+function meter(c,x,y,s,txt,col){c.fillStyle='#0f1420';rr(c,x-52*s,y-20*s,104*s,40*s,10*s);c.fill();c.strokeStyle=col||'#ffd24a';c.lineWidth=2*s;c.stroke();label(c,txt,x,y,15*s,col||'#ffd24a')}
+const EMA=[
+ function(c,w,h,t,st,s,dpr){const x0=w*.2,x1=w*.8,y0=h*.38,y1=h*.68,P=loopPath(x0,y0,x1,y1);c.strokeStyle='#94a3b8';c.lineWidth=6*s;c.lineJoin='round';c.beginPath();P.forEach((q,i)=>i?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1]));c.stroke();
+   c.fillStyle='#0b1220';c.fillRect(w*.5-50*s,y0-16*s,100*s,32*s);resistor(c,w*.5,y0,s,90*s);battery(c,x0,(y0+y1)/2,s,'12 V');flow(c,[[x0,(y0+y1)/2-44*s],[x0,y0],[w*.5-46*s,y0]],t,50*s,22*s,3.5*s,'#ffd24a');flow(c,[[w*.5+46*s,y0],[x1,y0],[x1,y1],[x0,y1],[x0,(y0+y1)/2+44*s]],t,50*s,22*s,3.5*s,'#ffd24a');
+   label(c,'VOLTAGE = the push (volts)',x0+4*s,y0-60*s,12.5*s,'#fca5a5','left');label(c,'RESISTANCE fights flow (ohms)',w*.5,y0+36*s,12.5*s,'#e5e7eb');label(c,'CURRENT = the flow (amps)',w*.5,y1+26*s,12.5*s,'#ffd24a');
+   c.fillStyle='rgba(255,255,255,.08)';rr(c,w*.5-110*s,y1+56*s,220*s,48*s,12*s);c.fill();label(c,'V = I × R',w*.5,y1+80*s,24*s,'#fff');
+   label(c,'dots show conventional current: + to −',w*.5,y1+124*s,11*s,'rgba(255,255,255,.55)')},
+ function(c,w,h,t,st,s,dpr){const R=Math.round(lerp(1,24,dragV(st,w,dpr,(6-1)/23))),I=12/R;const x0=w*.2,x1=w*.8,y0=h*.38,y1=h*.66,P=loopPath(x0,y0,x1,y1);
+   c.strokeStyle='#94a3b8';c.lineWidth=6*s;c.beginPath();P.forEach((q,i)=>i?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1]));c.stroke();c.fillStyle='#0b1220';c.fillRect(w*.5-50*s,y0-16*s,100*s,32*s);
+   const pw=12*I;resistor(c,w*.5,y0,s,90*s,clamp(pw/144,0,1));if(pw>40){c.fillStyle=`rgba(255,120,40,${clamp(pw/144,0,1)*.35})`;c.beginPath();c.arc(w*.5,y0,50*s,0,7);c.fill()}
+   battery(c,x0,(y0+y1)/2,s,'12 V');const sp=I*22*s;flow(c,[[x0,(y0+y1)/2-44*s],[x0,y0],[w*.5-46*s,y0]],t,sp,22*s,3.5*s,'#ffd24a');flow(c,[[w*.5+46*s,y0],[x1,y0],[x1,y1],[x0,y1],[x0,(y0+y1)/2+44*s]],t,sp,22*s,3.5*s,'#ffd24a');
+   label(c,R+' Ω',w*.5,y0-30*s,15*s,'#fff');meter(c,x1,(y0+y1)/2,s,I.toFixed(I<1?2:1)+' A');
+   label(c,`12 V ÷ ${R} Ω = ${I.toFixed(I<1?2:1)} A`,w*.5,y1+40*s,17*s,'#fff');label(c,`heat in resistor: ${Math.round(pw)} W`,w*.5,y1+64*s,12.5*s,'#fdba74');label(c,'↔ drag to change the resistance',w*.5,y1+88*s,12*s,'rgba(255,255,255,.6)')},
+ function(c,w,h,t,st,s,dpr){const ox=w*.2,hx=w*.7,y0=h*.42,y1=h*.6;c.fillStyle='#e5e7eb';rr(c,ox-34*s,y0-20*s,68*s,110*s,10*s);c.fill();c.fillStyle='#111';[[-10,15],[10,15],[-10,60],[10,60]].forEach(([dx,dy])=>c.fillRect(ox+dx*s-3*s,y0+dy*s,6*s,14*s));label(c,'120 V outlet',ox,y0+108*s,11*s,'#cbd5e1');
+   const wire1=[[ox+34*s,y0+22*s],[hx-60*s,y0+22*s]],wire2=[[hx-60*s,y0+62*s],[ox+34*s,y0+62*s]];pipe(c,wire1,6*s,'#94a3b8');pipe(c,wire2,6*s,'#94a3b8');
+   const off=Math.sin(t*Math.PI*2*.8)*14*s;[wire1,wire2].forEach((wp,j)=>{for(let i=0;i<8;i++){const x=lerp(wp[0][0],wp[1][0],(i+.5)/8)+(j?-off:off);c.fillStyle='#ffd24a';c.beginPath();c.arc(x,wp[0][1],3.2*s,0,7);c.fill()}});
+   c.fillStyle='#1f2937';rr(c,hx-60*s,y0-10*s,120*s,100*s,12*s);c.fill();c.strokeStyle='rgba(255,255,255,.4)';c.lineWidth=2*s;c.stroke();for(let i=0;i<4;i++){c.strokeStyle=`rgb(255,${100+Math.round(40*Math.sin(t*3+i))},40)`;c.lineWidth=4*s;c.beginPath();c.moveTo(hx-44*s,y0+12*s+i*20*s);for(let k=0;k<=8;k++)c.lineTo(hx-44*s+k*11*s,y0+12*s+i*20*s+(k%2?-5:5)*s);c.stroke()}
+   label(c,'1,500 W heater',hx,y0+104*s,11*s,'#cbd5e1');meter(c,w*.45,y0-50*s,s,'12.5 A');label(c,'charge rocks back and forth (shown slowed: really 60×/s)',w*.5,y1+70*s,11*s,'rgba(255,255,255,.6)');
+   c.fillStyle='rgba(255,255,255,.08)';rr(c,w*.5-140*s,y1+86*s,280*s,48*s,12*s);c.fill();label(c,'1,500 W ÷ 120 V = 12.5 A',w*.5,y1+110*s,19*s,'#fff');label(c,'P = V × I',w*.5,y1+150*s,15*s,'#ffd24a')},
+ function(c,w,h,t,st,s,dpr){const AP=[['Heater',1500],['Kettle',1200],['Lamp',60],['Laptop',90]];st.on=st.on||[0,0,0,0];if(st.trip==null)st.trip=false;st.heat=st.heat||0;
+   const bx=w*.16,by=h*.42,gx=w*.62,gy0=h*.36,gh=46*s;
+   if(tapEdge(st)){st.user=1;const X=st.px*dpr,Y=st.py*dpr;if(Math.abs(X-bx)<40*s&&Math.abs(Y-by)<56*s){st.trip=false;st.heat=0}else AP.forEach((a,i)=>{const y=gy0+i*(gh+10*s);if(X>gx-80*s&&X<gx+80*s&&Y>y&&Y<y+gh)st.on[i]^=1})}
+   if(!st.user){const k=t%20;st.on=[k>1.5?1:0,k>5?1:0,0,0];if(k<.1){st.trip=false;st.heat=0}}
+   const watts=st.trip?0:AP.reduce((a,p,i)=>a+(st.on[i]?p[1]:0),0),I=watts/120;st.heat=clamp(st.heat+st.dt*((I>15?(I-15)/22:0)-(I<=15?.3:0)),0,1.2);if(st.heat>=1&&!st.trip){st.trip=true}
+   c.fillStyle='#1e293b';rr(c,bx-40*s,by-56*s,80*s,112*s,10*s);c.fill();c.strokeStyle='rgba(255,255,255,.5)';c.lineWidth=2*s;c.stroke();c.fillStyle=st.trip?'#ef4444':'#22c55e';rr(c,bx-12*s,by+(st.trip?4:-34)*s,24*s,30*s,4*s);c.fill();
+   label(c,'15 A',bx,by+40*s,13*s,'#fff');label(c,st.trip?'TRIPPED':'ON',bx,by-70*s,13*s,st.trip?'#fca5a5':'#86efac');label(c,'tap to reset',bx,by+72*s,10.5*s,'rgba(255,255,255,.55)');
+   const hc=clamp(st.heat,0,1),wireCol=`rgb(${Math.round(lerp(148,255,hc))},${Math.round(lerp(163,80,hc))},${Math.round(lerp(184,40,hc))})`;const wp=[[bx+40*s,by-20*s],[gx-100*s,by-20*s],[gx-100*s,gy0+20*s],[gx-80*s,gy0+20*s]];pipe(c,wp,7*s,wireCol);
+   if(I>0)flow(c,wp,t,Math.min(I,25)*5*s,18*s,3*s,'#ffd24a');
+   AP.forEach((a,i)=>{const y=gy0+i*(gh+10*s),on=st.on[i],pow=on&&!st.trip;c.fillStyle=pow?'rgba(255,210,74,.22)':'rgba(255,255,255,.07)';rr(c,gx-80*s,y,160*s,gh,10*s);c.fill();c.strokeStyle=on?'#ffd24a':'rgba(255,255,255,.25)';c.lineWidth=2*s;c.stroke();
+     label(c,a[0],gx-66*s,y+gh/2,13*s,'#fff','left');label(c,(on?'ON · ':'')+a[1]+' W',gx+70*s,y+gh/2,12*s,on?'#ffd24a':'rgba(255,255,255,.6)','right')});
+   const ty=gy0+4*(gh+10*s)+16*s;meter(c,w*.5,ty+10*s,s,I.toFixed(1)+' A',I>15?'#f87171':'#ffd24a');
+   label(c,st.trip?'Breaker tripped to protect the wire.':I>15?'Over 15 A: the wire is heating up…':'Under 15 A: safe',w*.5,ty+46*s,13.5*s,st.trip?'#fca5a5':I>15?'#fdba74':'#86efac');label(c,'tap appliances to plug them in',w*.5,ty+68*s,11.5*s,'rgba(255,255,255,.6)')}
+];
+
+/* ===== LEVERS ===== */
+function tri(c,x,y,s,col){c.fillStyle=col||'#facc15';c.beginPath();c.moveTo(x,y);c.lineTo(x-16*s,y+26*s);c.lineTo(x+16*s,y+26*s);c.closePath();c.fill()}
+function beam(c,px,py,L1,L2,a,s,col){const x0=px-Math.cos(a)*L1,y0=py+Math.sin(a)*L1,x1=px+Math.cos(a)*L2,y1=py-Math.sin(a)*L2;c.strokeStyle=col||'#cbd5e1';c.lineWidth=9*s;c.lineCap='round';c.beginPath();c.moveTo(x0,y0);c.lineTo(x1,y1);c.stroke();return[[x0,y0],[x1,y1]]}
+const MEC=[
+ function(c,w,h,t,st,s,dpr){const gy=h*.62,px=w*.42,a=-.08+.06*Math.sin(t*1.4);c.strokeStyle='rgba(255,255,255,.25)';c.lineWidth=2*s;c.beginPath();c.moveTo(0,gy+26*s);c.lineTo(w,gy+26*s);c.stroke();tri(c,px,gy,s);
+   const [L,R]=beam(c,px,gy,75*s,150*s,a,s);c.fillStyle='#78716c';c.beginPath();c.ellipse(L[0]-22*s,L[1]-26*s,44*s,32*s,0,0,7);c.fill();label(c,'LOAD',L[0]-22*s,L[1]-26*s,12*s,'#fff');
+   drip(c,R[0],R[1]-34*s,.6*s,t,{squash:.3+.3*Math.sin(t*1.4),happy:true});arrow(c,R[0]-30*s,R[1]-80*s,R[0]-30*s,R[1]-40*s,'#ffd24a',3*s);label(c,'EFFORT (push down)',R[0]-30*s,R[1]-96*s,12*s,'#ffd24a');label(c,'LOAD lifts',L[0]-22*s,L[1]-72*s,12*s,'#e7e5e4');label(c,'PIVOT (fulcrum)',px,gy+44*s,12*s,'#facc15')},
+ function(c,w,h,t,st,s,dpr){const f=dragV(st,w,dpr,.28),Lt=280*s,x0=w*.5-Lt/2,px=x0+lerp(.08,.62,f)*Lt,L1=px-x0,L2=x0+Lt-px,MA=L2/L1,load=400,eff=load/MA;const gy=h*.56,a=.1*Math.sin(t*1.2);
+   tri(c,px,gy,s);const [A,B]=beam(c,px,gy,L1,L2,a,s);c.fillStyle='#64748b';rr(c,A[0]-28*s,A[1]-46*s,56*s,42*s,6*s);c.fill();label(c,'400 lb',A[0],A[1]-25*s,12*s,'#fff');
+   arrow(c,B[0],B[1]-60*s,B[0],B[1]-10*s,'#ffd24a',3*s);label(c,Math.round(eff)+' lb',B[0],B[1]-74*s,14*s,'#ffd24a');
+   c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=1.5*s;c.setLineDash([4*s,4*s]);c.beginPath();c.arc(px,gy,L1,Math.PI-.12,Math.PI+.12);c.stroke();c.beginPath();c.arc(px,gy,L2,-.12,.12);c.stroke();c.setLineDash([]);
+   label(c,'load arm',x0+L1/2,gy+44*s,11*s,'#cbd5e1');label(c,'effort arm',px+L2/2,gy+44*s,11*s,'#cbd5e1');
+   const y=gy+90*s;label(c,`Mechanical advantage = ${(L2/(L1)).toFixed(1)}`,w*.5,y,17*s,'#fff');label(c,`Push ${Math.round(eff)} lb to lift 400 lb`,w*.5,y+26*s,13.5*s,'#ffd24a');
+   label(c,`…but your end moves ${MA.toFixed(1)}× as far as the load`,w*.5,y+48*s,13*s,'#fca5a5');label(c,'↔ drag to move the pivot',w*.5,y+74*s,12*s,'rgba(255,255,255,.6)')},
+ function(c,w,h,t,st,s,dpr){const rows=[h*.33,h*.53,h*.73],a=.08*Math.sin(t*1.5);
+   {const y=rows[0],px=w*.42;tri(c,px,y,s*.8);const [L,R]=beam(c,px,y,60*s,140*s,a,s*.8);c.fillStyle='#78716c';c.beginPath();c.arc(L[0]-10*s,L[1]-18*s,18*s,0,7);c.fill();arrow(c,R[0],R[1]-40*s,R[0],R[1]-8*s,'#ffd24a',2.5*s);label(c,'CLASS 1 · pivot in the middle',w*.5,y+36*s,12.5*s,'#fff');label(c,'pry bar, seesaw',w*.5,y+54*s,11*s,'rgba(255,255,255,.6)')}
+   {const y=rows[1],wx=w*.22;c.strokeStyle='#cbd5e1';c.lineWidth=7*s;const ex=wx+220*s,ey=y-20*s-40*s*a*5;c.beginPath();c.moveTo(wx,y);c.lineTo(ex,ey);c.stroke();c.fillStyle='#1f2937';c.beginPath();c.arc(wx,y+8*s,14*s,0,7);c.fill();c.strokeStyle='#facc15';c.lineWidth=3*s;c.stroke();
+     const lx=wx+90*s,ly=y-8*s-16*s*a*5;c.fillStyle='#78716c';rr(c,lx-24*s,ly-30*s,48*s,26*s,5*s);c.fill();arrow(c,ex,ey+40*s,ex,ey+4*s,'#ffd24a',2.5*s);label(c,'CLASS 2 · load in the middle',w*.5,y+40*s,12.5*s,'#fff');label(c,'wheelbarrow, nutcracker: always gains force',w*.5,y+58*s,11*s,'rgba(255,255,255,.6)')}
+   {const y=rows[2],ex=w*.24,ang=.25+a*2,L=200*s,hx=ex+Math.cos(ang)*L,hy=y-Math.sin(ang)*L;c.strokeStyle='#cbd5e1';c.lineWidth=8*s;c.beginPath();c.moveTo(ex,y);c.lineTo(hx,hy);c.stroke();c.fillStyle='#facc15';c.beginPath();c.arc(ex,y,9*s,0,7);c.fill();
+     const mx=ex+Math.cos(ang)*40*s,my=y-Math.sin(ang)*40*s;arrow(c,mx,my+40*s,mx,my+6*s,'#ffd24a',2.5*s);c.fillStyle='#f97316';c.beginPath();c.arc(hx,hy-12*s,12*s,0,7);c.fill();label(c,'CLASS 3 · effort in the middle',w*.5,y+30*s,12.5*s,'#fff');label(c,'forearm, excavator boom: trades force for speed',w*.5,y+48*s,11*s,'rgba(255,255,255,.6)')}},
+ function(c,w,h,t,st,s,dpr){const P=[w*.2,h*.55],L=230*s,a0=.35+.18*Math.sin(t*.9),att=.4*L,base=[P[0]+50*s,P[1]+70*s];const tip=a=>[P[0]+Math.cos(a)*L,P[1]-Math.sin(a)*L],ap=a=>[P[0]+Math.cos(a)*att,P[1]-Math.sin(a)*att],cl=a=>{const q=ap(a);return Math.hypot(q[0]-base[0],q[1]-base[1])};
+   const T=tip(a0),A=ap(a0);c.strokeStyle='#facc15';c.lineWidth=14*s;c.lineCap='round';c.beginPath();c.moveTo(P[0],P[1]);c.lineTo(T[0],T[1]);c.stroke();c.fillStyle='#6b7280';c.beginPath();c.arc(T[0],T[1]+10*s,16*s,0,7);c.fill();
+   const dx=A[0]-base[0],dy=A[1]-base[1],d=Math.hypot(dx,dy),ux=dx/d,uy=dy/d;const bl=Math.min(70*s,d*.62);c.strokeStyle=C.steel;c.lineWidth=5*s;c.beginPath();c.moveTo(base[0]+ux*(bl-6*s),base[1]+uy*(bl-6*s));c.lineTo(A[0],A[1]);c.stroke();c.strokeStyle='#374151';c.lineWidth=13*s;c.beginPath();c.moveTo(base[0],base[1]);c.lineTo(base[0]+ux*bl,base[1]+uy*bl);c.stroke();c.fillStyle='#334155';rr(c,P[0]-30*s,P[1]+60*s,130*s,30*s,6*s);c.fill();label(c,'machine frame',P[0]+35*s,P[1]+75*s,10*s,'#94a3b8');
+   c.fillStyle='#111';[P,A,base].forEach(q=>{c.beginPath();c.arc(q[0],q[1],5*s,0,7);c.fill()});label(c,'pivot',P[0]-10*s,P[1]+22*s,11*s,'#facc15');label(c,'boom cylinder',(base[0]+A[0])/2+16*s,(base[1]+A[1])/2+6*s,11*s,'#cbd5e1','left');label(c,'bucket tip',T[0],T[1]-24*s,11*s,'#fff');
+   const lo=.17,hi=.53,dCyl=Math.abs(cl(hi)-cl(lo)),dTip=L*(hi-lo);c.strokeStyle='rgba(255,210,74,.4)';c.lineWidth=2*s;c.setLineDash([5*s,5*s]);c.beginPath();c.arc(P[0],P[1],L,-hi,-lo);c.stroke();c.setLineDash([]);
+   const y=h*.75;label(c,'same swing, measured along the dashed arc:',w*.5,y,12.5*s,'#cbd5e1');label(c,`the tip moves ≈ ${(dTip/dCyl).toFixed(0)}× further than the cylinder rod`,w*.5,y+22*s,13*s,'#fff');
+   label(c,`so the cylinder must push ≈ ${(dTip/dCyl).toFixed(0)}× harder`,w*.5,y+52*s,16*s,'#ffd24a');label(c,'than the force at the bucket tip',w*.5,y+74*s,13*s,'#fca5a5')}
+];
+
+/* ===== QUADCOPTER ===== */
+function quad(c,cx,cy,s,yaw,sp,t,st,opt){opt=opt||{};const dirs=[1,-1,-1,1];/* FL,FR,RL,RR: CW=+1 */const pos=[[-1,-1],[1,-1],[-1,1],[1,1]];const R=78*s;
+  c.save();c.translate(cx,cy);c.rotate(yaw);c.strokeStyle='#334155';c.lineWidth=10*s;c.lineCap='round';c.beginPath();c.moveTo(-R*.7,-R*.7);c.lineTo(R*.7,R*.7);c.moveTo(R*.7,-R*.7);c.lineTo(-R*.7,R*.7);c.stroke();
+  c.fillStyle='#1f2937';rr(c,-26*s,-34*s,52*s,68*s,10*s);c.fill();c.fillStyle='#ef4444';c.beginPath();c.moveTo(0,-44*s);c.lineTo(-10*s,-30*s);c.lineTo(10*s,-30*s);c.closePath();c.fill();
+  st.pa=st.pa||[0,0,0,0];
+  pos.forEach(([px,py],i)=>{const x=px*R*.7,y=py*R*.7;st.pa[i]+=dirs[i]*sp[i]*st.dt*14;c.fillStyle=dirs[i]>0?'rgba(96,165,250,.16)':'rgba(251,146,60,.16)';c.beginPath();c.arc(x,y,34*s,0,7);c.fill();
+    c.strokeStyle=dirs[i]>0?'#93c5fd':'#fdba74';c.lineWidth=(2+sp[i]*2)*s;c.beginPath();c.arc(x,y,34*s,0,7);c.stroke();c.fillStyle='#0f172a';c.beginPath();c.arc(x,y,9*s,0,7);c.fill();
+    c.strokeStyle='#e5e7eb';c.lineWidth=5*s;c.beginPath();c.moveTo(x+Math.cos(st.pa[i])*30*s,y+Math.sin(st.pa[i])*30*s);c.lineTo(x-Math.cos(st.pa[i])*30*s,y-Math.sin(st.pa[i])*30*s);c.stroke();
+    const a0=-Math.PI/2,a1=a0+dirs[i]*1.2;c.strokeStyle=dirs[i]>0?'#93c5fd':'#fdba74';c.lineWidth=2*s;c.beginPath();c.arc(x,y,44*s,Math.min(a0,a1),Math.max(a0,a1));c.stroke();const ex=x+Math.cos(a1)*44*s,ey=y+Math.sin(a1)*44*s;c.fillStyle=c.strokeStyle;c.beginPath();c.arc(ex,ey,3.5*s,0,7);c.fill()});
+  c.restore();
+  if(opt.bars)pos.forEach(([px,py],i)=>{const x=cx+px*R*1.45,y=cy+py*R*1.05;c.fillStyle='rgba(255,255,255,.12)';c.fillRect(x-5*s,y-24*s,10*s,48*s);c.fillStyle=dirs[i]>0?'#93c5fd':'#fdba74';const hh=48*s*sp[i];c.fillRect(x-5*s,y+24*s-hh,10*s,hh);label(c,dirs[i]>0?'CW':'CCW',x,y+36*s,10*s,'#fff')})}
+const DRN=[
+ function(c,w,h,t,st,s,dpr){quad(c,w*.5,h*.53,s,0,[.6,.6,.6,.6],t,st,{bars:true});label(c,'blue = clockwise · orange = counter-clockwise',w*.5,h*.76,12*s,'rgba(255,255,255,.75)');label(c,'twisting forces cancel → no spin',w*.5,h*.8,14*s,'#86efac');label(c,'red arrow = front',w*.5,h*.84,11*s,'#fca5a5')},
+ function(c,w,h,t,st,s,dpr){const k=(t%9)/9,mode=k<.33?1:k<.5?0:k<.83?-1:0,spd=mode>0?.9:mode<0?.35:.6;st.alt=clamp((st.alt==null?.5:st.alt)+st.dt*mode*.12,.1,.9);const sh=(1-st.alt)*0+st.alt*34*s;
+   c.fillStyle='rgba(0,0,0,.28)';c.beginPath();c.ellipse(w*.46+sh,h*.56+sh,62*s*(1-st.alt*.3),40*s*(1-st.alt*.3),0,0,7);c.fill();label(c,'shadow',w*.46+sh,h*.56+sh+48*s*(1-st.alt*.3),10*s,'rgba(255,255,255,.4)');quad(c,w*.46,h*.53,s*(.85+st.alt*.25),0,[spd,spd,spd,spd],t,st,{});
+   const mx=w*.88,y0=h*.36,y1=h*.7;c.fillStyle='rgba(255,255,255,.1)';c.fillRect(mx-4*s,y0,8*s,y1-y0);c.fillStyle='#ffd24a';c.beginPath();c.arc(mx,lerp(y1,y0,st.alt),9*s,0,7);c.fill();label(c,'altitude',mx,y1+18*s,10.5*s,'#cbd5e1');
+   label(c,mode>0?'all motors fast: thrust > weight → climb':mode<0?'all motors slow: thrust < weight → descend':'thrust = weight → hover',w*.5,h*.8,14*s,mode>0?'#86efac':mode<0?'#fca5a5':'#fff')},
+ function(c,w,h,t,st,s,dpr){const k=(t%8)/8,fw=k>.15&&k<.75,ang=fw?.32*Math.min(1,(k-.15)*8):0;st.gx=(st.gx||0)+st.dt*ang*160*s;const gy=h*.72;
+   c.strokeStyle='rgba(255,255,255,.25)';c.lineWidth=2*s;c.beginPath();c.moveTo(0,gy);c.lineTo(w,gy);c.stroke();for(let x=-((st.gx)%(60*s));x<w;x+=60*s){c.beginPath();c.moveTo(x,gy);c.lineTo(x-14*s,gy+14*s);c.stroke()}
+   const cx=w*.5,cy=h*.5;c.save();c.translate(cx,cy);c.rotate(ang);c.fillStyle='#1f2937';rr(c,-90*s,-10*s,180*s,20*s,8*s);c.fill();
+   const fr=fw?.45:.6,rr2=fw?.85:.6;[[70,fr,'front'],[-70,rr2,'rear']].forEach(([x,v,n])=>{c.fillStyle='#0f172a';c.fillRect(x*s-6*s,-26*s,12*s,16*s);c.strokeStyle='#e5e7eb';c.lineWidth=4*s;c.beginPath();c.ellipse(x*s,-28*s,(20+v*24)*s,4*s,0,0,7);c.stroke();arrow(c,x*s,-36*s,x*s,-36*s-v*70*s,'#ffd24a',3*s);label(c,n,x*s,22*s,10.5*s,'#cbd5e1')});
+   c.fillStyle='#ef4444';c.beginPath();c.moveTo(96*s,0);c.lineTo(86*s,-8*s);c.lineTo(86*s,8*s);c.closePath();c.fill();c.restore();
+   if(fw){const T=130*s,ax=cx+Math.sin(ang)*T,ay=cy-Math.cos(ang)*T;arrow(c,cx,cy,ax,ay,'#fff',3*s);c.setLineDash([5*s,4*s]);arrow(c,cx,cy,cx,ay,'#86efac',2.5*s);arrow(c,cx,cy,ax,cy,'#93c5fd',2.5*s);c.setLineDash([]);
+     label(c,'total thrust',ax+8*s,ay-8*s,11*s,'#fff','left');label(c,'lift',cx-8*s,ay+20*s,11*s,'#86efac','right');label(c,'forward push',ax+6*s,cy+16*s,11*s,'#93c5fd','left')}
+   label(c,fw?'rear motors faster → nose tips down → flies forward':'level: all motors equal → hover',w*.5,h*.82,13.5*s,fw?'#ffd24a':'#fff')},
+ function(c,w,h,t,st,s,dpr){const u=st.touched&&st.down?clamp((st.px*dpr-w*.5)/(90*s),-1,1):st.touched?(st.u||0)*.9:Math.sin(t*.6);st.u=u;const cw=.6+.3*u,ccw=.6-.3*u;st.yaw=(st.yaw||0)-st.dt*u*1.4;
+   quad(c,w*.5,h*.5,s,st.yaw,[cw,ccw,ccw,cw],t,st,{});[['clockwise pair',cw,'#93c5fd'],['counter-clockwise pair',ccw,'#fdba74']].forEach(([n,v,col],i)=>{const y=h*.69+i*22*s;label(c,n,w*.5-20*s,y,11*s,col,'right');c.fillStyle='rgba(255,255,255,.1)';c.fillRect(w*.5-10*s,y-5*s,120*s,10*s);c.fillStyle=col;c.fillRect(w*.5-10*s,y-5*s,120*s*v,10*s)});
+   const txt=Math.abs(u)<.08?'pairs equal → no turn':u>0?'clockwise pair faster → body turns counter-clockwise':'counter-clockwise pair faster → body turns clockwise';label(c,txt,w*.5,h*.78,13*s,Math.abs(u)<.08?'#fff':'#ffd24a');
+   label(c,'↔ drag to turn',w*.5,h*.81,12*s,'rgba(255,255,255,.6)')}
+];
+
+/* ===== CAPACITOR / RC ===== */
+function plot(c,x0,y0,W,H,s,fn,tmax,tcur,opts){opts=opts||{};c.strokeStyle='rgba(255,255,255,.5)';c.lineWidth=1.5*s;c.beginPath();c.moveTo(x0,y0-H);c.lineTo(x0,y0);c.lineTo(x0+W,y0);c.stroke();
+  c.strokeStyle='rgba(255,255,255,.12)';c.setLineDash([4*s,4*s]);c.beginPath();c.moveTo(x0,y0-H);c.lineTo(x0+W,y0-H);c.stroke();c.setLineDash([]);label(c,'full',x0-6*s,y0-H,10*s,'rgba(255,255,255,.6)','right');
+  c.strokeStyle=opts.col||'#ffd24a';c.lineWidth=3*s;c.beginPath();const end=tcur==null?tmax:Math.min(tcur,tmax);for(let i=0;i<=120;i++){const tt=end*i/120,x=x0+tt/tmax*W,y=y0-fn(tt)*H;i?c.lineTo(x,y):c.moveTo(x,y)}c.stroke();
+  if(tcur!=null){const tt=Math.min(tcur,tmax);c.fillStyle='#fff';c.beginPath();c.arc(x0+tt/tmax*W,y0-fn(tt)*H,5*s,0,7);c.fill()}
+  if(opts.tau){const sp=opts.tau/tmax*W;for(let k=1;k<=5;k++){const x=x0+opts.tau*k/tmax*W;if(x>x0+W||(sp<22*s&&k>1))break;c.strokeStyle='rgba(255,255,255,.25)';c.beginPath();c.moveTo(x,y0);c.lineTo(x,y0+6*s);c.stroke();label(c,k+'τ',x,y0+16*s,10*s,'rgba(255,255,255,.7)')}
+    const x1=x0+opts.tau/tmax*W,y1=y0-fn(opts.tau)*H;if(x1<x0+W){c.setLineDash([3*s,3*s]);c.strokeStyle='#93c5fd';c.beginPath();c.moveTo(x1,y0);c.lineTo(x1,y1);c.lineTo(x0,y1);c.stroke();c.setLineDash([]);label(c,'63%',x0-6*s,y1,10*s,'#93c5fd','right')}}}
+function capSym(c,x,y,s,fill){c.fillStyle='#cbd5e1';c.fillRect(x-14*s,y-30*s,6*s,60*s);c.fillRect(x+8*s,y-30*s,6*s,60*s);if(fill>0){c.fillStyle=`rgba(255,210,74,${fill})`;c.fillRect(x-8*s,y-30*s*fill,16*s,60*s*fill)}}
+const PEL=[
+ function(c,w,h,t,st,s,dpr){const k=(t%7)/7,q=k<.7?1-Math.exp(-k*7):1;const cx=w*.58,cy=h*.52,gap=40*s,PH=150*s;
+   c.fillStyle='rgba(147,197,253,.14)';c.fillRect(cx-gap/2,cy-PH/2,gap,PH);label(c,'insulator',cx,cy+PH/2+18*s,11*s,'#93c5fd');
+   c.fillStyle='#cbd5e1';c.fillRect(cx-gap/2-10*s,cy-PH/2,10*s,PH);c.fillRect(cx+gap/2,cy-PH/2,10*s,PH);
+   const n=Math.round(q*7);for(let i=0;i<n;i++){const y=cy-PH/2+12*s+i*20*s;label(c,'+',cx-gap/2-24*s,y,16*s,'#fca5a5');label(c,'−',cx+gap/2+24*s,y,16*s,'#93c5fd')}
+   const bx=w*.18;battery(c,bx,cy,s,'9 V');const top=[[bx,cy-52*s],[bx,cy-PH/2-40*s],[cx-gap/2-5*s,cy-PH/2-40*s],[cx-gap/2-5*s,cy-PH/2]],bot=[[cx+gap/2+5*s,cy+PH/2],[cx+gap/2+5*s,cy+PH/2+40*s],[bx,cy+PH/2+40*s],[bx,cy+44*s]];
+   pipe(c,top,5*s,'#94a3b8');pipe(c,bot,5*s,'#94a3b8');const I=k<.7?Math.exp(-k*7):0;if(I>.03){flow(c,top,t,I*120*s,20*s,3*s,'#ffd24a');flow(c,bot,t,I*120*s,20*s,3*s,'#ffd24a')}
+   label(c,'no current crosses the gap',cx,cy-PH/2-62*s,13*s,'#fff');label(c,q>.97?'charged: energy stored':'charging…',w*.5,h*.8,15*s,q>.97?'#86efac':'#ffd24a')},
+ function(c,w,h,t,st,s,dpr){const tau=1.1,T=6*tau,tc=t%(T+1.5);const fn=x=>1-Math.exp(-x/tau);const x0=w*.16,y0=h*.72,W=w*.72,H=150*s;plot(c,x0,y0,W,H,s,fn,T,tc,{tau});
+   label(c,'capacitor voltage',x0,y0-H-20*s,11*s,'#cbd5e1','left');label(c,'time →',x0+W,y0+34*s,11*s,'#cbd5e1','right');
+   const cy=h*.36,bx=w*.25;battery(c,bx,cy,s*.7,'9 V');resistor(c,w*.5,cy-40*s,s,70*s);capSym(c,w*.75,cy,s,fn(Math.min(tc,T)));pipe(c,[[bx,cy-36*s],[bx,cy-40*s],[w*.5-35*s,cy-40*s]],4*s,'#94a3b8');pipe(c,[[w*.5+35*s,cy-40*s],[w*.75-11*s,cy-40*s],[w*.75-11*s,cy-30*s]],4*s,'#94a3b8');pipe(c,[[w*.75+11*s,cy+30*s],[w*.75+11*s,cy+40*s],[bx,cy+40*s],[bx,cy+31*s]],4*s,'#94a3b8');
+   label(c,'R',w*.5,cy-62*s,12*s,'#fff');label(c,'C',w*.75+28*s,cy,12*s,'#fff');label(c,Math.round(fn(Math.min(tc,T))*100)+'% full',w*.5,y0+56*s,16*s,'#ffd24a')},
+ function(c,w,h,t,st,s,dpr){const Rk=[1,2.2,4.7,10,22,47][Math.round(dragV(st,w,dpr,.6)*5)],C=100,tau=Rk*1e3*C*1e-6,T=5;if(st.lr!==Rk){st.lr=Rk;st.t0=t}const tc=(t-st.t0)%Math.max(T+1,1);
+   const fn=x=>1-Math.exp(-x/tau),x0=w*.16,y0=h*.66,W=w*.72,H=150*s;plot(c,x0,y0,W,H,s,fn,T,tc,{tau});for(let i=0;i<=5;i++){label(c,i+' s',x0+i/5*W,y0+34*s,10*s,'rgba(255,255,255,.5)')}
+   label(c,`τ = ${Rk} kΩ × 100 µF = ${tau.toFixed(tau<1?2:1)} s`,w*.5,h*.34,17*s,'#fff');label(c,`full (5τ) after about ${(5*tau).toFixed(tau<1?1:0)} s`,w*.5,h*.34+26*s,13.5*s,'#ffd24a');
+   label(c,'↔ drag to change the resistor',w*.5,y0+64*s,12*s,'rgba(255,255,255,.6)')},
+ function(c,w,h,t,st,s,dpr){const tau=.9,k=t%7,on=k<1.5,v=on?1:Math.exp(-(k-1.5)/tau),Vled=v*9,b=clamp((Vled-1.8)/7.2,0,1);
+   const lx=w*.7,ly=h*.4;c.fillStyle=`rgba(255,80,80,${.15+b*.85})`;c.beginPath();c.arc(lx,ly,22*s,Math.PI,0);c.lineTo(lx+22*s,ly+26*s);c.lineTo(lx-22*s,ly+26*s);c.closePath();c.fill();if(b>.05){c.fillStyle=`rgba(255,90,90,${b*.35})`;c.beginPath();c.arc(lx,ly,60*s*b+10*s,0,7);c.fill()}
+   c.strokeStyle='#cbd5e1';c.lineWidth=3*s;c.beginPath();c.moveTo(lx-8*s,ly+26*s);c.lineTo(lx-8*s,ly+56*s);c.moveTo(lx+8*s,ly+26*s);c.lineTo(lx+8*s,ly+56*s);c.stroke();label(c,'LED',lx+40*s,ly,12*s,'#fff','left');
+   const X0=w*.3;pipe(c,[[X0-11*s,ly+40*s],[X0-11*s,ly+92*s],[lx+8*s,ly+92*s],[lx+8*s,ly+56*s]],4*s,'#94a3b8');pipe(c,[[X0+11*s,ly+40*s],[X0+11*s,ly+78*s],[lx-8*s,ly+78*s],[lx-8*s,ly+56*s]],4*s,'#94a3b8');capSym(c,X0,ly+10*s,s,v);label(c,'C',X0,ly-36*s,12*s,'#fff');label(c,on?'battery connected':'battery disconnected',w*.5,ly+116*s,12*s,on?'#86efac':'#fca5a5');
+   const fn=x=>Math.exp(-x/tau),x0=w*.16,y0=h*.78,W=w*.72,H=110*s;plot(c,x0,y0,W,H,s,fn,5,on?0:k-1.5,{col:'#f87171'});label(c,'voltage while discharging',x0,y0-H-16*s,11*s,'#cbd5e1','left');
+   label(c,on?'LED fully on':b>0?'fading…':'below ~1.8 V the LED goes dark',w*.5,y0+30*s,13*s,b>0?'#ffd24a':'rgba(255,255,255,.7)')}
+];
+
+const PICS={"eng-man": {"ar": 1.5314, "credit": "Olivier Cleynen · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Cutaway_of_a_MAN_V8_Diesel_engine.jpg"}, "emath-panel": {"ar": 0.75, "credit": "Gvolk · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Electrical_panel_and_subpanel_with_cover_removed_from_subpanel.jpg"}, "mech-archimedes": {"ar": 1.4988, "credit": "Mechanics Magazine · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Archimedes_lever_(Small).jpg"}, "drone-proto": {"ar": 1.3333, "credit": "Syced · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Quadcopter_drone_prototype_at_Komaba_Campus,_University_of_Tokyo.jpg"}, "pelec-pcb": {"ar": 1.5015, "credit": "Giovanna 27 · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors_mounted_on_a_circuit_board.jpg"}, "ww1-mother": {"ar": 2.3041, "credit": "British Government Photographer · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:British_prototype_tank_of_1915,_nicknamed_%22Mother%22.jpg"}, "ww1-mark1": {"ar": 1.3316, "credit": "Ernest Brooks · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:British_Mark_I_male_tank_Somme_25_September_1916_(cropped4to3).jpg"}, "ww1-trench": {"ar": 1.2853, "credit": "National Library of Scotland · No known copyright restrictions · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:A_British_Mark_I_type_with_guns_apparently_firing,_crossing_a_trench_or_shell-hole._1918_(4687926165).jpg"}, "watch-balance": {"ar": 1.3263, "credit": "Chris Burks Chetvorno · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Benrus_Watch_Balance_Wheel.JPG"}, "watch-model": {"ar": 1.3333, "credit": "HNH · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Palettenankerhemmung_Funktionsmodell.jpg"}, "watch-movement": {"ar": 0.667, "credit": "Auckland Museum Collections from Auckland, Aotearoa New Zealand · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Watch,_Movement_(48708927298).jpg"}, "punjab-map": {"ar": 1.5015, "credit": "G.H. Swanston (A. Fullarton, Edinburgh, 1859) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:The_Punjab_(%22Five_Rivers%22);_a_physical_map_from_%22Companion_Atlas_to_the_Gazetteer_of_The_World%22_(1859).jpg"}, "punjab-harappa": {"ar": 1.3333, "credit": "Obed Suhail · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:WellAndBathingPlatforms-Harappa.jpg"}, "fiber-laser": {"ar": 1.3333, "credit": "Timwether · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Laser_in_fibre.jpg"}};
+/* ===== photo helpers ===== */
+function picRect(w,h,p){const b=p.box,bx=b[0]*w,by=b[1]*h,bw=b[2]*w,bh=b[3]*h,ar=PICS[p.n].ar;let W=bw,H=bw/ar;if(H>bh){H=bh;W=bh*ar}return{x:bx+(bw-W)/2,y:by+(bh-H)/2,W,H}}
+function pill(c,txt,x,y,s,col,align){c.font=`600 ${12.5*s}px Inter,system-ui,sans-serif`;const tw=c.measureText(txt).width,pw=tw+16*s,ph=24*s;let x0=align==='left'?x:align==='right'?x-pw:x-pw/2;x0=clamp(x0,4*s,c.canvas.width-pw-4*s);
+  c.fillStyle='rgba(8,10,16,.82)';rr(c,x0,y-ph/2,pw,ph,8*s);c.fill();c.strokeStyle=col||'#ffd24a';c.lineWidth=1.5*s;c.stroke();c.fillStyle='#fff';c.textAlign='left';c.textBaseline='middle';c.fillText(txt,x0+8*s,y+.5*s);return{x0,pw}}
+function callouts(c,w,h,t,s,p,list,col){const r=picRect(w,h,p);list.forEach(([u,v,txt,lx,ly],k)=>{const a=clamp((t-.6-k*1.1)/.5,0,1);if(a<=0)return;c.globalAlpha=a;const tx=r.x+u*r.W,ty=r.y+v*r.H,LX=lx*w,LY=ly*h;
+  c.strokeStyle=col||'#ffd24a';c.lineWidth=2*s;c.beginPath();c.moveTo(LX,LY);c.lineTo(tx,ty);c.stroke();const pr=(6+2*Math.sin(t*4+k))*s;c.beginPath();c.arc(tx,ty,pr,0,7);c.stroke();c.fillStyle=col||'#ffd24a';c.beginPath();c.arc(tx,ty,2.5*s,0,7);c.fill();
+  pill(c,txt,LX,LY,s,col);c.globalAlpha=1})}
+function note2(c,txt,x,y,sz,col){label(c,txt,x,y,sz,col||'#fff')}
+
+/* ===== photo scenes added to existing reels ===== */
+const PIC_ENG0={n:'eng-man',box:[.04,.25,.92,.46]};
+const ENG_P0=function(c,w,h,t,st,s){callouts(c,w,h,t,s,PIC_ENG0,[[.505,.27,'fuel injector',.72,.285],[.345,.27,'valve springs',.24,.285],[.50,.63,'piston',.74,.765],[.37,.66,'cylinder',.26,.765]],'#8b2d1a');note2(c,'a real MAN V8 diesel, cut open',w*.5,h*.815,12*s,'#3b2a1a')};
+const PIC_EMA4={n:'emath-panel',box:[.03,.22,.6,.56]};
+const EMA_P4=function(c,w,h,t,st,s){callouts(c,w,h,t,s,PIC_EMA4,[[.22,.09,'wires to each circuit',.8,.34],[.28,.355,'main breaker',.8,.42],[.27,.50,'circuit breakers',.8,.5]],'#9ec5ff');
+  if(t>4.5){c.globalAlpha=clamp((t-4.5)/.6,0,1);pill(c,'15 on the handle = 15 A limit',w*.5,h*.8,s,'#9ec5ff');pill(c,'⚠ never open a live panel',w*.5,h*.84,s,'#ff8a80');c.globalAlpha=1}};
+const PIC_MEC0={n:'mech-archimedes',box:[.04,.27,.92,.42],kb:1};
+const MEC_P0=function(c,w,h,t,st,s){note2(c,'engraving from Mechanics Magazine, London, 1824',w*.5,h*.73,11.5*s,'#333');if(t>3)note2(c,'“Give me a place to stand, and I will move the Earth.”',w*.5,h*.77,12.5*s,'#111')};
+const PIC_DRN0={n:'drone-proto',box:[.04,.26,.92,.46]};
+const DRN_P0=function(c,w,h,t,st,s){callouts(c,w,h,t,s,PIC_DRN0,[[.76,.245,'motor',.8,.29],[.40,.40,'flight controller',.3,.29],[.62,.30,'arm',.78,.765],[.59,.86,'motor',.4,.765]],'#00e5ff')};
+const PIC_PEL4={n:'pelec-pcb',box:[.04,.27,.92,.44]};
+const PEL_P4=function(c,w,h,t,st,s){callouts(c,w,h,t,s,PIC_PEL4,[[.48,.46,'electrolytic capacitor',.3,.3],[.81,.17,'safety vent (the cross)',.72,.3],[.25,.22,'circuit board',.25,.765]],'#f6e27f');
+  if(t>5){c.globalAlpha=clamp((t-5)/.6,0,1);pill(c,'stripe on the sleeve marks the − lead',w*.5,h*.81,s,'#f6e27f');c.globalAlpha=1}};
+
+/* ===== WW1 TANK (newsreel) ===== */
+const PIC_W1={n:'ww1-mother',box:[.03,.3,.94,.32],kb:1},PIC_W2={n:'ww1-mark1',box:[.03,.25,.94,.48]},PIC_W4={n:'ww1-trench',box:[.03,.25,.94,.5],kb:1};
+const WW1=[
+ function(c,w,h,t,st,s){note2(c,'“Mother”: the 1915 prototype',w*.5,h*.69,14*s,'#eee');if(t>4)note2(c,'cover name for workers: “water tanks”',w*.5,h*.73,12.5*s,'#bbb')},
+ function(c,w,h,t,st,s){callouts(c,w,h,t+2,s,PIC_W2,[[.12,.38,'rear steering wheels',.24,.76],[.55,.22,'anti-grenade roof frame',.5,.285],[.79,.31,'tracks run all the way round',.72,.8]],'#f5f5f5');note2(c,'Mark I, Somme, 25 September 1916',w*.5,h*.86,11*s,'#aaa')},
+ function(c,w,h,t,st,s,dpr){const L=lerp(1,6,dragV(st,w,dpr,.6)),W=28000*9.81,wheelA=4*0.25*0.2,trackA=2*L*0.52,pW=W/wheelA/1000,pT=W/trackA/1000;
+   const gy=h*.5,mud=(y)=>{c.fillStyle='#4a3f35';c.fillRect(0,y,w,h*.12);c.fillStyle='#5c4f43';for(let i=0;i<20;i++)c.fillRect((i*53)%w,y+8*s+(i%3)*10*s,22*s,3*s)};
+   const sink=p=>clamp(Math.log10(p/10)*14,0,48)*s;
+   label(c,'4 wheels',w*.25,h*.3,14*s,'#ddd');label(c,'2 tracks',w*.75,h*.3,14*s,'#ddd');
+   mud(gy);const s1=sink(pW),s2=sink(pT);c.fillStyle='#9a9a9a';c.beginPath();c.arc(w*.18,gy-24*s+s1,24*s,0,7);c.arc(w*.32,gy-24*s+s1,24*s,0,7);c.fill();c.fillStyle='#bbb';c.fillRect(w*.12,gy-70*s+s1,w*.26,26*s);
+   const tl=L/6*w*.38;c.fillStyle='#777';rr(c,w*.75-tl/2,gy-30*s+s2,tl,30*s,14*s);c.fill();c.fillStyle='#bbb';c.fillRect(w*.75-tl/2+8*s,gy-70*s+s2,tl-16*s,40*s);
+   c.strokeStyle='#ddd';c.lineWidth=1.5*s;c.setLineDash([4*s,4*s]);c.beginPath();c.moveTo(0,gy);c.lineTo(w,gy);c.stroke();c.setLineDash([]);
+   label(c,`≈ ${Math.round(pW).toLocaleString()} kPa`,w*.25,gy+h*.16,16*s,'#fff');label(c,`≈ ${Math.round(pT)} kPa`,w*.75,gy+h*.16,16*s,'#fff');
+   label(c,'pressure = weight ÷ contact area',w*.5,gy+h*.22,13.5*s,'#ddd');label(c,`same 28 t · track contact ${L.toFixed(1)} m each`,w*.5,gy+h*.255,12*s,'#aaa');label(c,'↔ drag to change track length (illustrative numbers)',w*.5,gy+h*.29,11*s,'#888')},
+ function(c,w,h,t,st,s){note2(c,'a Mark I crossing a trench, 1916',w*.5,h*.8,12*s,'#ccc');if(t>4)note2(c,'top speed ≈ 6 km/h',w*.5,h*.84,14*s,'#fff')}
+];
+
+/* ===== WATCH (black & gold) ===== */
+const GOLD='#d4af37',PIC_T1={n:'watch-balance',box:[.03,.25,.94,.46]},PIC_T2={n:'watch-model',box:[.03,.2,.94,.4]},PIC_T4={n:'watch-movement',box:[.15,.21,.7,.52],kb:1};
+function escSchem(c,cx,cy,s,t,R){const beat=.125,k=Math.floor(t/beat),f=(t%beat)/beat,snap=f<.25?f/.25:1,ang=(k+snap)*Math.PI/15*.5*2;/* half tooth per beat */
+  c.save();c.translate(cx,cy);c.rotate(ang/2);c.strokeStyle=GOLD;c.lineWidth=2*s;c.beginPath();for(let i=0;i<15;i++){const a=i*Math.PI*2/15;c.moveTo(Math.cos(a)*R*.55,Math.sin(a)*R*.55);c.lineTo(Math.cos(a)*R,Math.sin(a)*R);c.lineTo(Math.cos(a+.15)*R*.9,Math.sin(a+.15)*R*.9)}c.stroke();c.beginPath();c.arc(0,0,R*.55,0,7);c.stroke();c.restore();
+  const fa=(k%2?1:-1)*.18;c.save();c.translate(cx-R*1.55,cy);c.rotate(fa);c.strokeStyle='#e8e2cf';c.lineWidth=3*s;c.beginPath();c.moveTo(-R*.4,0);c.lineTo(R*.75,0);c.moveTo(R*.75,0);c.lineTo(R*.95,-R*.35);c.moveTo(R*.75,0);c.lineTo(R*.95,R*.35);c.stroke();c.fillStyle='#c0392b';c.fillRect(R*.9,-R*.42,R*.12,R*.14);c.fillRect(R*.9,R*.28,R*.12,R*.14);c.restore();
+  const ba=Math.sin(t*Math.PI*2*4)*1.4;c.save();c.translate(cx-R*2.4,cy);c.rotate(ba);c.strokeStyle=GOLD;c.lineWidth=3*s;c.beginPath();c.arc(0,0,R*.5,0,7);c.stroke();c.beginPath();c.moveTo(-R*.5,0);c.lineTo(R*.5,0);c.stroke();c.restore()}
+function watchFace(c,cx,cy,R,s,secs){c.fillStyle='#0d0b06';c.beginPath();c.arc(cx,cy,R,0,7);c.fill();c.strokeStyle=GOLD;c.lineWidth=4*s;c.stroke();c.lineWidth=1.5*s;c.beginPath();c.arc(cx,cy,R-8*s,0,7);c.stroke();
+  for(let i=0;i<60;i++){const a=i/60*Math.PI*2,l=i%5?5:12;c.strokeStyle=i%5?'rgba(212,175,55,.5)':GOLD;c.lineWidth=(i%5?1:2.5)*s;c.beginPath();c.moveTo(cx+Math.sin(a)*(R-12*s),cy-Math.cos(a)*(R-12*s));c.lineTo(cx+Math.sin(a)*(R-12*s-l*s),cy-Math.cos(a)*(R-12*s-l*s));c.stroke()}
+  const hand=(a,len,wd,col)=>{c.strokeStyle=col;c.lineWidth=wd;c.lineCap='round';c.beginPath();c.moveTo(cx,cy);c.lineTo(cx+Math.sin(a)*len,cy-Math.cos(a)*len);c.stroke()};
+  const S=secs%60,M=(secs/60)%60,H=(secs/3600)%12;hand(H/12*Math.PI*2,R*.5,6*s,'#f3e7c3');hand(M/60*Math.PI*2,R*.75,4*s,'#f3e7c3');hand(S/60*Math.PI*2,R*.85,1.5*s,'#e74c3c');c.fillStyle=GOLD;c.beginPath();c.arc(cx,cy,5*s,0,7);c.fill()}
+const WAT=[
+ function(c,w,h,t,st,s){callouts(c,w,h,t,s,PIC_T1,[[.36,.76,'balance wheel',.24,.75],[.55,.48,'jewel bearing (a ruby)',.55,.28],[.74,.53,'regulator (+ / −)',.78,.79]],GOLD);note2(c,'8 ticks every second (28,800 per hour)',w*.5,h*.84,12*s,GOLD)},
+ function(c,w,h,t,st,s){callouts(c,w,h,t,s,PIC_T2,[[.12,.47,'balance',.16,.64],[.33,.5,'pallet fork',.4,.68],[.30,.66,'pallet stone',.62,.64],[.77,.45,'escape wheel',.82,.68]],GOLD);
+   escSchem(c,w*.66,h*.8,s,t*.35,34*s);label(c,'simplified animation: one tiny step per swing',w*.5,h*.735,11*s,'#cbb98a')},
+ function(c,w,h,t,st,s,dpr){const sp=lerp(1,1200,Math.pow(dragV(st,w,dpr,0),2));st.sec=(st.sec==null?10*3600+8*60:st.sec)+st.dt*sp;watchFace(c,w*.5,h*.48,120*s,s,st.sec);
+   const hh=Math.floor(st.sec/3600)%12||12,mm=Math.floor(st.sec/60)%60;label(c,`${hh}:${String(mm).padStart(2,'0')}`,w*.5,h*.7,22*s,'#f3e7c3');
+   label(c,'second hand: 60 turns = 1 minute-hand turn',w*.5,h*.745,12*s,GOLD);label(c,'minute hand: 12 turns = 1 hour-hand turn',w*.5,h*.77,12*s,GOLD);label(c,`↔ drag to spin time (${Math.round(sp)}×)`,w*.5,h*.81,11.5*s,'#a89b72')},
+ function(c,w,h,t,st,s){if(t>2)note2(c,'tested dial up, dial down, crown up, crown down…',w*.5,h*.78,12*s,GOLD);if(t>5)note2(c,'heat · magnetism · position change the rate',w*.5,h*.82,12*s,'#cbb98a')}
+];
+
+/* ===== PUNJAB (parchment) ===== */
+const INK='#3b2a1a',RIV='#2f6f9c',PIC_P1={n:'punjab-map',box:[.04,.2,.92,.32],kb:1},PIC_P2={n:'punjab-harappa',box:[.03,.24,.94,.46]};
+function fiveRivers(c,x0,y0,W,H,s,t){const P=(fx,fy)=>[x0+fx*W,y0+fy*H];
+  const R=[['Jhelum',[[.12,.0],[.2,.3],[.3,.52]]],['Chenab',[[.3,.0],[.32,.3],[.3,.52],[.42,.78],[.5,.9]]],['Ravi',[[.5,.0],[.48,.35],[.38,.66]]],['Beas',[[.72,.0],[.7,.28],[.66,.45]]],['Sutlej',[[.9,.0],[.84,.3],[.66,.45],[.56,.75],[.5,.9]]]];
+  R.forEach(([n,pts],i)=>{const q=pts.map(([a,b])=>P(a,b));c.strokeStyle=RIV;c.lineWidth=3.5*s;c.lineCap='round';c.lineJoin='round';c.beginPath();q.forEach((p,j)=>j?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));c.stroke();
+    c.setLineDash([3*s,9*s]);c.lineDashOffset=-t*20*s;c.strokeStyle='rgba(255,255,255,.8)';c.lineWidth=1.5*s;c.stroke();c.setLineDash([]);label(c,n,q[0][0],q[0][1]-10*s,12*s,INK)});
+  const ind=[P(.5,.9),P(.36,1.0)];c.strokeStyle='#1f4e75';c.lineWidth=6*s;c.beginPath();c.moveTo(ind[0][0],ind[0][1]);c.lineTo(ind[1][0],ind[1][1]);c.stroke();label(c,'→ Indus',ind[1][0]-34*s,ind[1][1],12*s,INK);
+  label(c,'N ↑',x0-10*s,y0+H*.2,11*s,INK,'right')}
+const PUN=[
+ function(c,w,h,t,st,s){if(t>2.5){c.globalAlpha=clamp((t-2.5)/.8,0,1);fiveRivers(c,w*.14,h*.58,w*.72,h*.2,s,t);label(c,'simplified diagram (not to scale)',w*.5,h*.83,10.5*s,'#6b5640');c.globalAlpha=1}label(c,'map: Edinburgh, 1859',w*.5,h*.545,11*s,'#6b5640')},
+ function(c,w,h,t,st,s){callouts(c,w,h,t+1,s,PIC_P2,[[.27,.45,'brick well',.2,.76],[.55,.87,'drain channel',.7,.78]],'#8b2d1a');note2(c,'Harappa, Punjab (Pakistan) · c. 2600–1900 BCE',w*.5,h*.84,11*s,INK)},
+ function(c,w,h,t,st,s){const E=[['c. 2600 BCE','Harappa flourishes on the Ravi'],['326 BCE','Alexander fights Porus on the Jhelum'],['1500s–1700s','Mughals rule from Lahore'],['1799','Ranjit Singh takes Lahore'],['1849','British annex Punjab'],['1947','Partition']];
+   const x=w*.2,y0=h*.27,dy=h*.085;c.strokeStyle=INK;c.lineWidth=2.5*s;c.beginPath();c.moveTo(x,y0-10*s);c.lineTo(x,y0+dy*5+10*s);c.stroke();
+   E.forEach(([d,txt],i)=>{const a=clamp((t-.5-i*2.6)/.6,0,1);if(a<=0)return;c.globalAlpha=a;const y=y0+i*dy;c.fillStyle=i===3?'#8b2d1a':INK;c.beginPath();c.arc(x,y,7*s,0,7);c.fill();label(c,d,x+16*s,y-9*s,13*s,i===3?'#8b2d1a':INK,'left');label(c,txt,x+16*s,y+9*s,12.5*s,'#5a4632','left');c.globalAlpha=1})},
+ function(c,w,h,t,st,s){const x=w*.5,top=h*.28,bot=h*.68;c.fillStyle='rgba(59,42,26,.08)';c.fillRect(w*.08,top,w*.84,bot-top);c.strokeStyle='#8b2d1a';c.lineWidth=3*s;c.setLineDash([10*s,7*s]);const a=clamp(t/2.5,0,1);c.beginPath();c.moveTo(x,top);c.lineTo(x+8*s,top+(bot-top)*.5*a);c.lineTo(x-6*s,top+(bot-top)*a);c.stroke();c.setLineDash([]);
+   label(c,'Punjab, Pakistan',w*.29,top+18*s,13*s,INK);label(c,'Punjab, India',w*.71,top+18*s,13*s,INK);label(c,'border, 1947 (schematic)',x,bot+16*s,11*s,'#8b2d1a');
+   if(t>2.5)for(let i=0;i<26;i++){const f=((t*.25+i*.137)%1),y=top+30*s+((i*37)%100)/100*(bot-top-50*s),dir=i%2?1:-1,xx=x+dir*(-90*s+f*180*s);c.fillStyle=dir>0?'#2f6f9c':'#8b2d1a';c.globalAlpha=Math.sin(f*Math.PI);c.beginPath();c.arc(xx,y,3.2*s,0,7);c.fill()}c.globalAlpha=1;
+   label(c,'millions crossed in both directions',w*.5,bot+40*s,14*s,INK)}
+];
+
+/* ===== FIBRE OPTICS (light) ===== */
+const CY='#22d3ee',LG='#4ade80',PIC_F1={n:'fiber-laser',box:[.03,.26,.94,.44]};
+const FIB=[
+ function(c,w,h,t,st,s){callouts(c,w,h,t,s,PIC_F1,[[.06,.55,'laser pointer',.18,.74],[.42,.42,'beam zigzags inside',.45,.3],[.9,.46,'light exits the end',.82,.74]],LG)},
+ function(c,w,h,t,st,s,dpr){const th=lerp(10,75,dragV(st,w,dpr,.35)),inc=90-th,crit=41.8,trapped=inc>crit;const x0=w*.06,x1=w*.94,yT=h*.42,yB=h*.56;
+   c.fillStyle='rgba(34,211,238,.12)';c.fillRect(x0,yT,x1-x0,yB-yT);c.strokeStyle='rgba(34,211,238,.6)';c.lineWidth=2*s;c.strokeRect(x0,yT,x1-x0,yB-yT);label(c,'glass',x0+20*s,yB+14*s,11*s,CY,'left');label(c,'air',x0+20*s,yT-14*s,11*s,'#94a3b8','left');
+   const r=th*Math.PI/180;let x=x0,y=(yT+yB)/2,dir=-1;const pts=[[x,y]];let leak=null;for(let k=0;k<40&&x<x1;k++){const ty=dir<0?yT:yB,dx=Math.abs(ty-y)/Math.tan(r);if(x+dx>x1){pts.push([x1,y+dir*(x1-x)*Math.tan(r)]);break}x+=dx;y=ty;pts.push([x,y]);if(!trapped){leak=[x,y,dir];break}dir=-dir}
+   const L=plen(pts),prog=(t*.6%1.6)/1.2*L;c.strokeStyle=LG;c.lineWidth=3*s;c.shadowColor=LG;c.shadowBlur=12*s;c.beginPath();let acc=0;c.moveTo(pts[0][0],pts[0][1]);for(let i=1;i<pts.length;i++){const sl=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);if(acc+sl>prog){const f=(prog-acc)/sl;c.lineTo(lerp(pts[i-1][0],pts[i][0],f),lerp(pts[i-1][1],pts[i][1],f));break}c.lineTo(pts[i][0],pts[i][1]);acc+=sl}c.stroke();
+   if(leak&&prog>=L){const n1=1.5,sinOut=Math.min(1,n1*Math.sin(inc*Math.PI/180)),ao=Math.asin(sinOut);c.beginPath();c.moveTo(leak[0],leak[1]);c.lineTo(leak[0]+Math.sin(ao)*80*s,leak[1]+leak[2]*Math.cos(ao)*80*s);c.stroke()}c.shadowBlur=0;
+   if(pts.length>1){const p=pts[1];c.strokeStyle='rgba(255,255,255,.5)';c.setLineDash([3*s,3*s]);c.lineWidth=1*s;c.beginPath();c.moveTo(p[0],p[1]-30*s);c.lineTo(p[0],p[1]+30*s);c.stroke();c.setLineDash([]);label(c,'normal',p[0]+4*s,p[1]+(p[1]===yT?-38:38)*s,10*s,'#94a3b8','left')}
+   label(c,`angle to the wall's normal: ${Math.round(inc)}°`,w*.5,h*.65,15*s,'#fff');label(c,trapped?'above 42° → totally reflected, light stays in':'below 42° → part of the light escapes',w*.5,h*.69,13*s,trapped?LG:'#f87171');
+   label(c,'critical angle, glass to air ≈ 42°',w*.5,h*.725,11.5*s,'#94a3b8');label(c,'↔ drag to change the angle',w*.5,h*.76,11.5*s,'rgba(255,255,255,.6)')},
+ function(c,w,h,t,st,s){if(t<9){const tx=w*.18,ty=h*.36;c.fillStyle='rgba(148,197,253,.25)';c.fillRect(tx-50*s,ty-50*s,100*s,100*s);c.strokeStyle='#93c5fd';c.lineWidth=2*s;c.strokeRect(tx-50*s,ty-50*s,100*s,100*s);
+     const jet=u=>[tx+50*s+u*170*s,ty+20*s+u*u*200*s];c.strokeStyle='rgba(147,197,253,.7)';c.lineWidth=12*s;c.beginPath();for(let i=0;i<=30;i++){const p=jet(i/30);i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1])}c.stroke();
+     c.strokeStyle=LG;c.lineWidth=4*s;c.shadowColor=LG;c.shadowBlur=14*s;c.beginPath();const pr=(t*.5)%1;for(let i=0;i<=30*pr;i++){const p=jet(i/30);i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1])}c.stroke();c.shadowBlur=0;
+     arrow(c,tx-90*s,ty+20*s,tx+40*s,ty+20*s,LG,2.5*s);label(c,'light',tx-80*s,ty+6*s,11*s,LG,'left');label(c,'1841 · Daniel Colladon: light follows a jet of water',w*.5,h*.72,13*s,'#fff');label(c,'(the light stays inside the curved stream)',w*.5,h*.755,11.5*s,'#94a3b8')}
+   else{const a=clamp((t-9)/.8,0,1);c.globalAlpha=a;const X0=w*.12,X1=w*.88,yc=h*.45,N=7;const A=['0010100','0100010','1000001','1111111','1000001','1000001','1000001'];
+     for(let i=0;i<N;i++){const y=yc-60*s+i*20*s;c.strokeStyle='rgba(34,211,238,.35)';c.lineWidth=14*s;c.beginPath();c.moveTo(X0+40*s,y);c.bezierCurveTo(w*.4,y+50*s,w*.6,y-50*s,X1-40*s,y);c.stroke()}
+     for(let r=0;r<7;r++)for(let k=0;k<7;k++){const on=A[r][k]==='1';c.fillStyle=on?LG:'rgba(255,255,255,.08)';c.fillRect(X0-30*s+k*9*s,yc-64*s+r*20*s,7*s,16*s);c.fillRect(X1+(k-4)*9*s,yc-64*s+r*20*s,7*s,16*s)}
+     label(c,'image in',X0,yc+90*s,11*s,'#94a3b8');label(c,'image out',X1,yc+90*s,11*s,'#94a3b8');label(c,'1950s · Narinder Singh Kapany (born in Moga, Punjab)',w*.5,h*.66,13*s,'#fff');label(c,'bundles of fibres carry a whole image',w*.5,h*.695,12*s,LG);label(c,'each fibre keeps its place, like pixels',w*.5,h*.725,11.5*s,'#94a3b8');c.globalAlpha=1}},
+ function(c,w,h,t,st,s){const cx=w*.3,cy=h*.43,L=[[95,'#334155','jacket'],[72,'#f59e0b','strength fibres'],[52,'#64748b','buffer coating'],[38,'rgba(34,211,238,.35)','cladding (125 µm)'],[12,LG,'core (≈ 9 µm)']];
+   L.forEach(([r,col],i)=>{c.fillStyle=col;c.beginPath();c.arc(cx,cy,r*s,0,7);c.fill()});c.shadowColor=LG;c.shadowBlur=20*s*(.6+.4*Math.sin(t*6));c.fillStyle=LG;c.beginPath();c.arc(cx,cy,12*s,0,7);c.fill();c.shadowBlur=0;
+   L.forEach(([r,col,n],i)=>{const ly=cy-80*s+i*40*s;c.strokeStyle='rgba(255,255,255,.4)';c.lineWidth=1*s;c.beginPath();c.moveTo(cx+r*s*.7,cy-r*s*.7+i*6*s);c.lineTo(w*.58,ly);c.stroke();label(c,n,w*.6,ly,12*s,i===4?LG:'#e2e8f0','left')});
+   const y=h*.66,x0=w*.08,x1=w*.92;c.fillStyle='rgba(34,211,238,.12)';c.fillRect(x0,y-8*s,x1-x0,16*s);for(let i=0;i<8;i++){const f=((t*.5+i/8)%1),x=x0+f*(x1-x0),on=(i*5+3)%3!==0;if(on){c.fillStyle=LG;c.shadowColor=LG;c.shadowBlur=10*s;c.fillRect(x,y-4*s,16*s,8*s);c.shadowBlur=0}}
+   label(c,'data = pulses of light',w*.5,y+24*s,13*s,'#fff');label(c,'cross-section not to scale',w*.3,h*.43+108*s,10.5*s,'#94a3b8');label(c,'thinner than a hair · across oceans',w*.5,y+46*s,12*s,'#94a3b8')}
+];
+
+const MOTIONS={
+hyd:{topic:'hyd',theme:'cartoon',audio:'hyd',dur:[10.18, 26.21, 14.5, 18.67, 16.92, 17.86, 15.46, 30.26, 13.54],scenes:[
+{a:"hyd-1",title:"Follow one drop of oil",say:"A thirty tonne excavator lifts its arm using nothing but oil under pressure. Let's follow one drop of oil through the whole system, and see exactly how it happens.",hold:600,draw:HYD[0]},
+{a:"hyd-2",title:"The pump makes flow",say:"It starts in the tank. This is the simplest pump, a gear pump. You'll find them on tractors, loaders, and as the pilot pump on excavators. Big excavators use piston pumps for the main work, but the job is the same. Oil gets trapped in the pockets between the teeth, carried around the outside of each gear, and squeezed out where the teeth mesh. And here's the key: a pump makes flow, not pressure. Spin it faster, and you get more flow. Drag sideways to change the engine speed.",hold:2500,draw:HYD[1]},
+{a:"hyd-3",title:"Pressure comes from resistance",say:"Pressure only shows up when the oil hits resistance. With a light load, the gauge barely moves. Add weight to the cylinder, and pressure climbs until it can lift it. Pressure equals force divided by area. Tap to stack on more weight.",hold:3000,draw:HYD[2]},
+{a:"hyd-4",title:"The valve decides where it goes",say:"Your joystick moves a spool inside the control valve. Push one way, and pump oil goes to one end of the cylinder, while oil from the other end drains back to the tank. Push the other way, and it all reverses. Let go, and springs center the spool, holding the cylinder in place. Drag the joystick to try it.",hold:3000,draw:HYD[3]},
+{a:"hyd-5",title:"Inside the cylinder",say:"Inside the cylinder, oil pushes on the full face of the piston to extend. To retract, it only pushes on the ring around the rod. Less area means less force, but the cylinder moves faster. And the oil itself? At three thousand psi, it only shrinks by about one percent.",hold:800,draw:HYD[4]},
+{a:"hyd-6",title:"The relief valve keeps it alive",say:"When the bucket hits something it can't move, pressure keeps rising. The relief valve's spring holds a poppet shut until the pressure beats it. Then it cracks open, and dumps oil back to the tank. That groan you hear from a stalled machine? That's the relief valve working. Hold the screen to push against the rock.",hold:3000,draw:HYD[5]},
+{a:"hyd-7",title:"Air is the enemy",say:"Air is the enemy. Oil barely squeezes, but air squeezes easily. Bubbles act like little springs, so the boom bounces and the controls feel spongy. Air also makes the pump noisy, and can damage it. Tap to drop the load on both cylinders.",hold:2500,draw:HYD_AIR},
+{a:"hyd-8",title:"How bleeding works",say:"So how do you get the air out? Air always rises to the highest point. On most machines, you run the engine at low idle, and slowly cycle each cylinder all the way out and all the way in, four or five times. The moving oil carries the bubbles back to the tank, where they float up and escape through the breather. Some systems also have a bleed point up high. Crack it open until clear, bubble free oil comes out, then close it. Finally, top up the tank, because the air was taking up space.",hold:1500,draw:HYD_BLEED},
+{a:"hyd-9",title:"Flow = speed. Load = pressure.",say:"So the loop is: tank, pump, valve, cylinder, and back through the filter to the tank. Remember two rules. Flow sets the speed. Load sets the pressure. With those two, you can troubleshoot almost any hydraulic system.",hold:600,draw:HYD[7]}
+]},
+eng:{topic:'eng',theme:'book',audio:'eng',dur:[13.99, 12.29, 17.23, 14.62, 14.66],scenes:[
+{a:"eng0",title:"A real diesel, cut open",say:"This is a real diesel engine, cut open for a display. You can see the pistons sitting in their cylinders, and the injectors and valve gear above them. Every one of those cylinders runs the same four-stroke cycle you're about to see.",hold:1200,draw:ENG_P0,pic:PIC_ENG0},
+{a:"eng-1",title:"Suck, squeeze, bang, blow",say:"Almost every diesel engine works on four strokes: intake, compression, power, and exhaust. It takes two full turns of the crankshaft to complete them once. Let's slow one cylinder right down.",hold:1500,draw:ENG[0]},
+{a:"eng-2",title:"Intake, then compression",say:"On the intake stroke, the piston moves down with the intake valve open, and pulls in air. Only air, no fuel. Then both valves close, and the piston squeezes that air into about one sixteenth of the space. Squeezing it that hard heats it past five hundred degrees Celsius.",hold:1500,draw:ENG[1]},
+{a:"eng-3",title:"Power: no spark needed",say:"Just before the piston reaches the top, the injector sprays in fuel at very high pressure. It hits that hot air and ignites on its own. The burning gas expands, and shoves the piston down. This is the only stroke that makes power.",hold:1500,draw:ENG[2]},
+{a:"eng-4",title:"Exhaust, and repeat",say:"Finally, the exhaust valve opens, and the piston pushes the burnt gas out. Then the whole cycle repeats. A six cylinder engine staggers its cylinders, so one is always firing. Drag sideways to change the engine speed.",hold:1500,draw:ENG[3]}
+]},
+emath:{topic:'emath',theme:'blue',audio:'emath',dur:[13.39, 13.3, 15.55, 17.11, 14.11],scenes:[
+{a:"emath-1",title:"Push, flow, and resistance",say:"Voltage is the push. Current is how much charge actually flows, measured in amps. Resistance is what fights that flow, measured in ohms. Ohm's law ties them together: volts equals amps times ohms.",hold:1500,draw:EMA[0]},
+{a:"emath-2",title:"Ohm's law in action",say:"Here's a twelve volt battery and a resistor. Twelve volts across six ohms pushes two amps. Lower the resistance, and more current flows. Raise it, and less flows. Drag sideways to change the resistance.",hold:1500,draw:EMA[1]},
+{a:"emath-3",title:"Watts: volts times amps",say:"Power, in watts, is volts times amps. A fifteen hundred watt heater on a hundred and twenty volt outlet pulls twelve and a half amps. Household power is alternating current, so the charge actually rocks back and forth, sixty times a second.",hold:1500,draw:EMA[2]},
+{a:"emath-4",title:"Why the breaker trips",say:"A fifteen amp breaker protects the wire, not your appliances. Add a twelve hundred watt kettle to that heater, and you're pulling twenty two and a half amps. The wire heats up, and after a few seconds, the breaker trips. Tap the appliances to plug them in, and tap the breaker to reset it.",hold:1500,draw:EMA[3]},
+{a:"emath4",title:"Inside a real panel",say:"Here's what this looks like in a house. Each breaker in the panel protects one circuit, and the number on its handle, like fifteen or twenty, is the current it allows. Never open a live panel. That's a job for a licensed electrician.",hold:1200,draw:EMA_P4,pic:PIC_EMA4}
+]},
+mech:{topic:'mech',theme:'ink',audio:'mech',dur:[14.35, 8.98, 13.85, 13.13, 13.32],scenes:[
+{a:"mech0",title:"Give me a place to stand",say:"Archimedes is said to have boasted: give me a place to stand, and I will move the Earth. This engraving, printed in London in 1824, shows the idea. With a long enough lever, almost any weight can be moved.",hold:1000,draw:MEC_P0,pic:PIC_MEC0},
+{a:"mech-1",title:"Effort, pivot, load",say:"Every lever has three parts: the effort, where you push; the pivot, also called the fulcrum; and the load. Where you put the pivot changes everything.",hold:1500,draw:MEC[0]},
+{a:"mech-2",title:"Mechanical advantage",say:"Mechanical advantage is the effort arm divided by the load arm. Slide the pivot close to the load, and a small push lifts a big weight. The catch? Your end has to travel much further. Drag sideways to move the pivot.",hold:1500,draw:MEC[1]},
+{a:"mech-3",title:"Three classes of lever",say:"Class one puts the pivot in the middle, like a pry bar. Class two puts the load in the middle, like a wheelbarrow. Class three puts the effort in the middle, like your forearm. That one loses force, but gains speed and reach.",hold:1500,draw:MEC[2]},
+{a:"mech-4",title:"Why booms need huge force",say:"An excavator boom is a class three lever. The cylinder pushes close to the pivot, so a short stroke swings the bucket a long way. But it needs a huge force to do it. That's why those cylinders run at thousands of psi.",hold:1500,draw:MEC[3]}
+]},
+drone:{topic:'drone',theme:'neon',audio:'drone',dur:[11.9, 10.63, 8.83, 11.78, 15.98],scenes:[
+{a:"drone0",title:"A real quadcopter",say:"Here's a real quadcopter frame. A motor sits at the end of each arm, and the flight controller, the drone's brain, sits in the middle. Everything you're about to see is decided by that little board.",hold:1000,draw:DRN_P0,pic:PIC_DRN0},
+{a:"drone-1",title:"Two spin one way, two the other",say:"A quadcopter has four propellers. Diagonal pairs spin the same way: two clockwise, two counter-clockwise. Their twisting forces cancel out, so the body doesn't spin.",hold:1500,draw:DRN[0]},
+{a:"drone-2",title:"Climb, hover, descend",say:"Speed all four motors up equally, and thrust beats weight, so it climbs. Slow them all down, and it descends. Match thrust to weight, and it hovers.",hold:1500,draw:DRN[1]},
+{a:"drone-3",title:"Tilt to fly",say:"To fly forward, the rear motors speed up, and the front motors slow down. The drone tilts nose down, and part of its thrust now pushes it forward. Rolling sideways works the same way.",hold:1500,draw:DRN[2]},
+{a:"drone-4",title:"Spin in place",say:"To turn, it speeds up one diagonal pair and slows the other. A spinning prop twists the body the opposite way, so the drone turns against the faster pair. A flight controller balances all of this hundreds of times a second. Drag sideways to turn.",hold:1500,draw:DRN[3]}
+]},
+pelec:{topic:'pelec',theme:'chalk',audio:'pelec',dur:[13.97, 14.71, 12.34, 13.7, 12.26],scenes:[
+{a:"pelec-1",title:"A tank for charge",say:"A capacitor is two metal plates with an insulator between them. Connect a battery, and charge piles up: positive on one plate, negative on the other. No current crosses the gap, but energy is stored, like a small tank.",hold:1500,draw:PEL[0]},
+{a:"pelec-2",title:"It fills on a curve",say:"Through a resistor, it doesn't fill instantly. The voltage rises fast at first, then slower and slower. After one time constant, R times C, it's at about sixty three percent. After five time constants, it's basically full.",hold:1500,draw:PEL[1]},
+{a:"pelec-3",title:"Change the timing",say:"A bigger resistor, or a bigger capacitor, means a slower fill. Ten kilo-ohms times a hundred microfarads is one second. Drag sideways to change the resistor, and watch the curve stretch.",hold:1500,draw:PEL[2]},
+{a:"pelec-4",title:"Fading out",say:"Disconnect the battery, and it drains the same way, so an LED fades out instead of snapping off. Timers and button debouncing use this curve. Camera flashes use capacitors to dump stored energy in a split second.",hold:1500,draw:PEL[3]},
+{a:"pelec4",title:"Real capacitors",say:"These blue cans are electrolytic capacitors on a real circuit board. The stripe on the side marks the negative lead. They must go in the right way around, or they can fail, sometimes with a pop.",hold:1200,draw:PEL_P4,pic:PIC_PEL4}
+]},
+ww1:{topic:'ww1',theme:'news',audio:'ww1',dur:[14.06, 15.79, 16.22, 14.09],scenes:[
+{a:"ww1-1",title:"Mother: the secret machine",say:"In 1915, Britain secretly built a new kind of armoured war machine. To hide what it was, workers were told they were building water tanks for the desert, and the name tank stuck. The first prototype was nicknamed Mother.",hold:1500,draw:WW1[0],pic:PIC_W1},
+{a:"ww1-2",title:"The Somme, 1916",say:"On the fifteenth of September, 1916, during the Battle of the Somme, tanks went into battle for the first time. This photo shows a Mark One later that same month. Notice the steering wheels at the back, and the sloped frame on the roof to deflect grenades.",hold:1500,draw:WW1[1],pic:PIC_W2},
+{a:"ww1-3",title:"Why tracks?",say:"Why tracks? A wheel presses its weight onto a small patch of ground, so in mud it sinks. A track spreads the same weight over a long strip, so the pressure drops. It's the same reason excavators and dozers run on tracks today. Drag to change the track length.",hold:1500,draw:WW1[2]},
+{a:"ww1-4",title:"Slow, hot, and unstoppable",say:"The Mark One crawled at about six kilometres an hour, and its crew worked in heat, noise, and engine fumes. Many broke down. But they could cross trenches and barbed wire that stopped everything else, and warfare was never the same.",hold:1500,draw:WW1[3],pic:PIC_W4}
+]},
+watch:{topic:'watch',theme:'gold',audio:'watch',dur:[13.94, 14.76, 13.08, 14.4],scenes:[
+{a:"watch-1",title:"The heartbeat",say:"This is the balance wheel inside a real watch. A spring as thin as a hair makes it swing back and forth at a steady rate, like a tiny pendulum that works in any position. Many modern watches tick eight times every second.",hold:1500,draw:WAT[0],pic:PIC_T1},
+{a:"watch-2",title:"The escapement",say:"This model shows the escapement. The pallet fork locks the escape wheel, then releases it for a tiny step each time the balance swings past. As it's released, the wheel gives the balance a small push to keep it going. That's the tick you hear.",hold:1500,draw:WAT[1],pic:PIC_T2},
+{a:"watch-3",title:"Gears do the counting",say:"From there, gears do the counting. The second hand turns sixty times for every turn of the minute hand, and the minute hand turns twelve times for every turn of the hour hand. Drag sideways to spin time forward.",hold:1500,draw:WAT[2]},
+{a:"watch-4",title:"Why it drifts",say:"Even a good mechanical watch drifts a few seconds a day. Heat, magnetism, and even which way the watch is lying change how fast the balance swings. That's why watchmakers test them in several positions before they leave the bench.",hold:1500,draw:WAT[3],pic:PIC_T4}
+]},
+punjab:{topic:'punjab',theme:'parch',audio:'punjab',dur:[16.51, 12.86, 20.35, 16.99],scenes:[
+{a:"punjab-1",title:"Five waters",say:"Punjab means five waters, from the Persian words panj, five, and ab, water. On this map printed in 1859, you can follow them: the Jhelum, the Chenab, the Ravi, the Beas, and the Sutlej, all flowing southwest to join the Indus.",hold:1500,draw:PUN[0],pic:PIC_P1},
+{a:"punjab-2",title:"One of the first cities",say:"About forty five hundred years ago, one of the world's first great cities, Harappa, grew up beside the Ravi river. It had planned streets, brick houses, and covered drains, long before most of the world had cities at all.",hold:1500,draw:PUN[1],pic:PIC_P2},
+{a:"punjab-3",title:"A crossroads of empires",say:"Rich land made Punjab a crossroads. Alexander the Great fought King Porus on the Jhelum river in 326 BCE. The Mughals ruled from Lahore. Then Maharaja Ranjit Singh's Sikh Empire held Punjab from 1799, until the British annexed it in 1849.",hold:1500,draw:PUN[2]},
+{a:"punjab-4",title:"1947: Partition",say:"In 1947, the new border between India and Pakistan was drawn right through Punjab. Millions of people crossed it in both directions, in one of the largest migrations in history. Today there is a Punjab in India, and a Punjab in Pakistan.",hold:1500,draw:PUN[3]}
+]},
+fiber:{topic:'pinv',theme:'light',audio:'fiber',dur:[13.03, 15.55, 19.68, 14.28],scenes:[
+{a:"fiber-1",title:"Light that follows glass",say:"Light normally travels in straight lines. But shine a laser into a clear glass or plastic rod, and the beam stays trapped inside, bouncing from wall to wall. Look closely, and you can see the zigzag.",hold:1500,draw:FIB[0],pic:PIC_F1},
+{a:"fiber-2",title:"Total internal reflection",say:"That's total internal reflection. When light inside the glass hits the edge at a shallow enough angle, it can't escape. It reflects back in, again and again, all the way down. Drag sideways to change the angle, and watch it leak out when it's too steep.",hold:1500,draw:FIB[1]},
+{a:"fiber-3",title:"From a water jet to Punjab's Kapany",say:"The idea is old. In 1841, Daniel Colladon guided light along a curved jet of water. In the 1950s, Narinder Singh Kapany, born in Moga, Punjab, showed that bundles of glass fibres could carry whole images, and he popularized the name fibre optics.",hold:1500,draw:FIB[2]},
+{a:"fiber-4",title:"The internet is light",say:"A real fibre has a glass core, a cladding that keeps the light in, and protective layers outside. Strands thinner than a hair now carry most of the world's internet traffic, as flashes of light, across continents and under oceans.",hold:1500,draw:FIB[3]}
+]}};
+const AUD=new Audio();AUD.preload='auto';AUD.muted=!soundOn;let audOwner=null;
+const fmt=x=>{x=Math.max(0,Math.round(x));return Math.floor(x/60)+':'+String(x%60).padStart(2,'0')};
+function mStarts(M){if(!M._st){let a=0;M._st=M.dur.map(d=>{const v=a;a+=d;return v});M._tot=a}return M._st}
+function gTime(it){const M=MOTIONS[it.key],m=it.m,st=mStarts(M);if(m.i<0)return 0;const off=m.ended?M.dur[m.i]:(audOwner===it?(AUD.currentTime||0):(m.off||0));return st[m.i]+Math.min(off,M.dur[m.i])}
+function seekMotion(it,g){const M=MOTIONS[it.key],st=mStarts(M);g=Math.max(0,Math.min(M._tot-.1,g));let i=0;while(i<st.length-1&&g>=st[i+1])i++;playMotion(it,i,g-st[i])}
+function setPic(it,i){const M=MOTIONS[it.key],sc=M.scenes[i],el=it.el,f=el.querySelector('.mpic'),p=sc.pic;el.classList.toggle('pscene',!!p);if(!p){f.hidden=true;return}
+  const im=f.querySelector('img');f.hidden=false;f.style.left=p.box[0]*100+'%';f.style.top=p.box[1]*100+'%';f.style.width=p.box[2]*100+'%';f.style.height=p.box[3]*100+'%';
+  if(!im.src.endsWith('img/'+p.n+'.jpg'))im.src='img/'+p.n+'.jpg';im.alt=sc.title;f.querySelector('figcaption').textContent=PICS[p.n].credit;im.style.animation='none';void im.offsetWidth;im.style.animation=p.kb?`kb ${M.dur[i]+2}s ease-in-out forwards`:'none'}
+function setSegs(it,i){it.el.querySelectorAll('.segs i').forEach((s,k)=>{s.className=k<i?'done':k===i?'now':''})}
+function playMotion(it,i,off=0){const M=MOTIONS[it.key],m=it.m,tok=++m.tok,same=m.i===i,el=it.el;m.i=i;m.ended=false;m.paused=false;m.pend=false;m.off=off;m.t=off;if(!same)m.st={A2:m.st.A2};
+  el.querySelector('.play').hidden=true;el.querySelector('.mbar').hidden=false;el.querySelector('[data-m=pp]').textContent='⏸';if(!same)setHead(it,i);else setSegs(it,i);setPic(it,i);
+  const done=()=>{if(tok!==m.tok)return;m.ended=true;if(i<M.scenes.length-1)setTimeout(()=>{if(tok!==m.tok)return;if(m.paused){m.pend=true;return}playMotion(it,i+1)},M.scenes[i].hold||900);else{el.querySelectorAll('.segs i').forEach(s=>s.className='done');el.querySelector('[data-m=pp]').textContent='↺'}};
+  if(M.audio){audOwner=it;AUD.onended=done;AUD.onerror=()=>{if(tok===m.tok)speak(M.scenes[i].say,done)};const src=`audio/${M.scenes[i].a||(M.audio+'-'+(i+1))}.mp3`;if(!AUD.src.endsWith(src))AUD.src=src;
+    const go=()=>{if(tok!==m.tok)return;try{AUD.currentTime=off}catch(e){}const p=AUD.play();if(p&&p.catch)p.catch(()=>{if(tok===m.tok){m.paused=true;el.querySelector('.play').hidden=false}})};
+    if(AUD.readyState>=1)go();else AUD.addEventListener('loadedmetadata',go,{once:true})}
+  else speak(M.scenes[i].say,done)}
+function togglePause(it){const M=MOTIONS[it.key],m=it.m,b=it.el.querySelector('[data-m=pp]');
+  if(m.i<0||(m.ended&&m.i===M.scenes.length-1)){playMotion(it,0);return}
+  if(m.paused){m.paused=false;b.textContent='⏸';if(m.pend)playMotion(it,m.i+1);else if(!m.ended){const p=AUD.play();if(p&&p.catch)p.catch(()=>{})}}
+  else{m.paused=true;b.textContent='▶';try{AUD.pause()}catch(e){}}}
+let voiceOK='speechSynthesis' in window,voice=null,motionUnlocked=false;
+function pickVoice(){if(!voiceOK)return;const v=speechSynthesis.getVoices();voice=v.find(x=>/en-CA/i.test(x.lang))||v.find(x=>/en/i.test(x.lang)&&/google|natural|neural/i.test(x.name))||v.find(x=>/^en/i.test(x.lang))||null}
+if(voiceOK){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
+function speak(text,done){const est=text.split(/\s+/).length/2.6*1000;let fired=false;const fin=()=>{if(!fired){fired=true;done()}};
+  if(voiceOK&&soundOn){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);if(voice)u.voice=voice;u.rate=1.02;u.pitch=1.05;u.onend=fin;u.onerror=()=>setTimeout(fin,300);speechSynthesis.speak(u)}catch(e){}}
+  setTimeout(fin,est+(voiceOK?5000:0))}
+function motionEl(it){const M=MOTIONS[it.key],T=TOP[M.topic];mStarts(M);const el=document.createElement('section');el.className='reel motion';if(M.theme)el.dataset.theme=M.theme;
+  el.innerHTML=`<div class="bgx" style="background:${bg(T.g[0])}"></div><figure class="mpic" hidden><img alt=""><figcaption></figcaption></figure><canvas aria-label="Animated lesson"></canvas>
+<div class="mhead"><div class="segs">${M.scenes.map(()=>'<i></i>').join('')}</div><div class="chip">${T.e} ${esc(T.n)} <span class="tier">· Motion reel</span></div><h2></h2></div>
+<div class="play"><button aria-label="Play">▶</button><p>Tap to play · turn your sound up</p></div>
+<div class="mbar" hidden><input class="scrub" type="range" min="0" max="1000" step="1" value="0" aria-label="Timeline"><div class="mrow"><button data-m="back" aria-label="Back 5 seconds">« 5s</button><button data-m="pp" aria-label="Play or pause">⏸</button><button data-m="fwd" aria-label="Forward 5 seconds">5s »</button><span class="mrail"><button data-a="like" aria-label="Like" class="${S.liked.includes('m:'+it.key)?'on':''}">♥</button><button data-a="save" aria-label="Save" class="${S.saved.includes('m:'+it.key)?'on':''}">🔖</button></span><span class="mtime">0:00 / ${fmt(M._tot)}</span></div></div><div class="hint">swipe up ↑</div>`;
+  it.m={i:-1,t:0,st:{},tok:0};
+  el.querySelector('.play button').addEventListener('click',()=>{motionUnlocked=true;try{ensureAC();AC.resume()}catch(e){}if(it.m.i<0)playMotion(it,0);else seekMotion(it,gTime(it))});
+  el.querySelector('.mrow').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!b.dataset.m)return;const a=b.dataset.m;if(a==='pp')togglePause(it);else seekMotion(it,gTime(it)+(a==='fwd'?5:-5))});
+  el.querySelector('.mrail').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const id='m:'+it.key;if(b.dataset.a==='like'){const on=toggleList(S.liked,id);b.classList.toggle('on',on);if(on)sig(M.topic,1.5,0)}else{const on=toggleList(S.saved,id);b.classList.toggle('on',on);if(on)sig(M.topic,1.5,0);toast(on?'Saved 🔖':'Removed from saved')}save()});
+  const sc=el.querySelector('.scrub'),tm=el.querySelector('.mtime');
+  sc.addEventListener('input',()=>{it.m.drag=true;tm.textContent=fmt(sc.value/1000*M._tot)+' / '+fmt(M._tot)});
+  sc.addEventListener('change',()=>{it.m.drag=false;seekMotion(it,sc.value/1000*M._tot)});
+  const cv=el.querySelector('canvas');const pos=e=>{const r=cv.getBoundingClientRect();it.m.st.px=e.clientX-r.left;it.m.st.py=e.clientY-r.top};
+  cv.addEventListener('pointerdown',e=>{it.m.st.down=true;it.m.st.touched=1;pos(e)});cv.addEventListener('pointermove',e=>{if(it.m.st.down)pos(e)});
+  ['pointerup','pointercancel','pointerleave'].forEach(n=>cv.addEventListener(n,()=>{it.m.st.down=false}));
+  setHead(it,0,true);setTimeout(()=>setPic(it,0),0);return el}
+function setHead(it,i,instant){const M=MOTIONS[it.key],h=it.el?it.el.querySelector('.mhead h2'):null;
+  const apply=()=>{const hh=(it.el||{}).querySelector?it.el.querySelector('.mhead h2'):null;if(hh){hh.textContent=M.scenes[i].title;hh.classList.remove('out')}};
+  if(instant||!h){setTimeout(apply,0)}else{h.classList.add('out');setTimeout(apply,300)}
+  if(it.el)setSegs(it,i)}
+function startMotion(it){const cv=it.el.querySelector('canvas'),c=cv.getContext('2d'),dpr=Math.min(2,devicePixelRatio||1),M=MOTIONS[it.key],sc=it.el.querySelector('.scrub'),tm=it.el.querySelector('.mtime');let last=performance.now();
+  const frame=now=>{const w=Math.round(cv.clientWidth*dpr),h=Math.round(cv.clientHeight*dpr);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
+    const dt=Math.min(50,now-last)/1000;last=now;if(!it.m.paused)it.m.t+=dt;it.m.st.dt=dt;c.clearRect(0,0,w,h);const s=Math.min(w/400,h/700);
+    M.scenes[Math.max(0,it.m.i)].draw(c,w,h,it.m.t,it.m.st,s,dpr);
+    if(!it.m.drag&&it.m.i>=0){const g=gTime(it);sc.value=Math.round(g/M._tot*1000);tm.textContent=fmt(g)+' / '+fmt(M._tot)}
+    it.raf=requestAnimationFrame(frame)};
+  it.raf=requestAnimationFrame(frame);if(it.m.i>=0)seekMotion(it,it.m.g||0);else if(motionUnlocked)playMotion(it,0)}
+function stopMotion(it){cancelAnimationFrame(it.raf);if(it.m.i>=0)it.m.g=gTime(it);it.m.tok++;try{AUD.pause()}catch(e){}audOwner=null;if(voiceOK)try{speechSynthesis.cancel()}catch(e){}}
+
+/* ============ SHEETS ============ */
+const open=id=>{document.getElementById(id).classList.add('open')};
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('.sheet').classList.remove('open')));
+function renderSaved(){const L=document.getElementById('savedList');
+  L.innerHTML=S.saved.length?S.saved.slice().reverse().map(id=>{if(id.startsWith('m:')){const M=MOTIONS[id.slice(2)];if(!M)return'';const T=TOP[M.topic];return`<article class="savedcard"><small class="sub">${T.e} ${esc(T.n)} · Video</small><h3>${esc(M.scenes[0].title)}</h3><p>${M.scenes.map(x=>esc(x.title)).join(' → ')}</p><button class="btn ghost" data-go="${esc(id.slice(2))}">▶ Watch</button></article>`}const r=RBYID[id];if(!r)return'';const T=TOP[r.t];return`<article class="savedcard"><small class="sub">${T.e} ${esc(T.n)}</small><h3>${esc(r.h)}</h3><p>${esc(r.b)}</p><div class="take"><b>Takeaway</b>${esc(r.k)}</div></article>`}).join(''):'<p class="sub">Nothing saved yet. Tap 🔖 on any reel.</p>'}
+document.getElementById('savedBtn').addEventListener('click',()=>{renderSaved();open('saved')});
+document.getElementById('savedList').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;const it=items.find(i=>i.type==='motion'&&i.key===b.dataset.go);document.getElementById('saved').classList.remove('open');if(it)it.el.scrollIntoView({behavior:'smooth'})});
+let tt;function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),3200)}
+function start(){decay();append(5)}
+initTopics();start();try{applyMute()}catch(e){}
+try{window.__rw={MOTIONS,bg,TOP,items,seekMotion,mStarts,append}}catch(e){}
+}
+</script>
+</body>
+</html>
