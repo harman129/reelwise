@@ -113,3 +113,15 @@ Object.assign(PICS,{"r043-resistors": {"ar": 1.4286, "credit": "Evan-Amos · Pub
 
 /* photos for r045 */
 Object.assign(PICS,{"r045-profile": {"ar": 0.7499, "credit": "Cjrufe · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Soil_Profile_Containing_an_Argillic_Horizon.jpg"}});
+
+/* photos for r046 */
+Object.assign(PICS,{"r046-jars": {"ar": 0.7651, "credit": "Nutrition, Food Safety & Health · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Canned_pear_jars.jpg"}});
+
+/* photos for r047 */
+Object.assign(PICS,{"r047-magnetron": {"ar": 1.4097, "credit": "geni · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Randall_and_Boot_cavity_magnetron_Science_museum.JPG"}, "r047-tower": {"ar": 0.7499, "credit": "Dave.Dunford · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Chain_Home_Transmitter_Tower,_former_RAF_Stenigot_01.jpg"}});
+
+/* photos for r048 */
+Object.assign(PICS,{"r048-model": {"ar": 1.0063, "credit": "Sebastian Hirnschall (planex2d.org) · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sunflower_seed_head_model,_1000_seeds_at_the_golden_angle.png"}});
+
+/* photos for r049 */
+Object.assign(PICS,{"r049-tir": {"ar": 0.6667, "credit": "KlausFoehl · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Acrylglas_Totalreflexion01_2009-05-07.jpg"}});

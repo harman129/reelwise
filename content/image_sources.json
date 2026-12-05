@@ -1620,5 +1620,65 @@
   "key": "r045",
   "name": "r045-profile",
   "file": "img/r045-profile.jpg"
+ },
+ {
+  "title": "File:Canned pear jars.jpg",
+  "w": 1280,
+  "h": 1673,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Nutrition, Food Safety & Health",
+  "page": "https://commons.wikimedia.org/wiki/File:Canned_pear_jars.jpg",
+  "key": "r046",
+  "name": "r046-jars",
+  "file": "img/r046-jars.jpg"
+ },
+ {
+  "title": "File:Randall and Boot cavity magnetron Science museum.JPG",
+  "w": 1280,
+  "h": 908,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "geni",
+  "page": "https://commons.wikimedia.org/wiki/File:Randall_and_Boot_cavity_magnetron_Science_museum.JPG",
+  "key": "r047",
+  "name": "r047-magnetron",
+  "file": "img/r047-magnetron.jpg"
+ },
+ {
+  "title": "File:Chain Home Transmitter Tower, former RAF Stenigot 01.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Dave.Dunford",
+  "page": "https://commons.wikimedia.org/wiki/File:Chain_Home_Transmitter_Tower,_former_RAF_Stenigot_01.jpg",
+  "key": "r047",
+  "name": "r047-tower",
+  "file": "img/r047-tower.jpg"
+ },
+ {
+  "title": "File:Sunflower seed head model, 1000 seeds at the golden angle.png",
+  "w": 1280,
+  "h": 1272,
+  "mime": "image/png",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Sebastian Hirnschall (planex2d.org)",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunflower_seed_head_model,_1000_seeds_at_the_golden_angle.png",
+  "key": "r048",
+  "name": "r048-model",
+  "file": "img/r048-model.jpg"
+ },
+ {
+  "title": "File:Acrylglas Totalreflexion01 2009-05-07.jpg",
+  "w": 480,
+  "h": 720,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "KlausFoehl",
+  "page": "https://commons.wikimedia.org/wiki/File:Acrylglas_Totalreflexion01_2009-05-07.jpg",
+  "key": "r049",
+  "name": "r049-tir",
+  "file": "img/r049-tir.jpg"
  }
 ]

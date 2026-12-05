@@ -24,7 +24,12 @@ Queue line N is reel r(N-1).
 - r043 done: A|emath|Ohm's law calculations: 7 scenes, af_bella, neon theme, 1 picture (resistors, public domain), worked examples, quiz emath-1.
 - r044 done: A|ai|What machine learning is: 6 scenes, bm_george, transit theme, no pictures, scores labelled made-up, quiz ai-1.
 - r045 done: B|agri|Soil: 6 scenes, af_heart, wood theme, 1 picture (soil profile, CC0), added quiz agri-2.
-Next: queue line 47 (r046).
+- r046 done: B|food|Preservation: 6 scenes, am_michael, collage theme, 1 picture (canned pears, CC0), quiz food-1.
+- r047 done: A|ww2|Magnetron: 6 scenes, bm_george, radar theme, 2 pictures (CC BY-SA), cavity cross-section labelled simplified sketch, quiz ww2-1.
+- r048 done: P|natp|Fibonacci in flowers: 6 scenes, af_bella, mosaic theme, 1 picture (computer model, CC BY-SA 4.0, labelled as model), quiz natp-1.
+- r049 done: A|pinv|Kapany and fibre optics: 6 scenes, bf_emma, night theme, 1 picture (reflection in acrylic, CC BY-SA 3.0), fibre diagram labelled sketch, no portrait found, quiz pinv-1.
+- r050 done: B|mgmt|What managers do: 6 scenes, am_michael, ink theme, no pictures, goal example labelled invented, quiz mgmt-1.
+Next: queue line 52 (r051).
 
 ## Skipped
 (none yet)
