@@ -59,3 +59,6 @@ Object.assign(PICS,{"r023-resistors": {"ar": 1.4286, "credit": "Evan-Amos · Pub
 
 /* photos for r024 — Earth's layers */
 Object.assign(PICS,{"r024-kola": {"ar": 1.5006, "credit": "Alexander Novikov · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Kolskaya-sverhglubokaya-025.jpg"}});
+
+/* photos for r025 — trilateration */
+Object.assign(PICS,{"r025-gps": {"ar": 1.2481, "credit": "NASA · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg"}});

@@ -1067,5 +1067,17 @@
   "key": "r024",
   "name": "r024-kola",
   "file": "img/r024-kola.jpg"
+ },
+ {
+  "title": "File:GPS Satellite NASA art-iif.jpg",
+  "w": 1006,
+  "h": 806,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "NASA",
+  "page": "https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg",
+  "key": "r025",
+  "name": "r025-gps",
+  "file": "img/r025-gps.jpg"
  }
 ]

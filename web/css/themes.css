@@ -121,3 +121,10 @@
 .motion[data-theme=graph] .segs i.done{background:var(--ink)}
 .motion[data-theme=graph] .play{background:rgba(255,255,255,.35)}
 .motion[data-theme=graph] .play p{color:#243049}
+
+/* chart — white-on-blue nautical chart (r025); canvas keeps its own colours so the wax seal stays red */
+.motion[data-theme=chart]{--glass:rgba(255,255,255,.1);--line:rgba(255,255,255,.35);--mut:#b8cdf2;--acc:#ffd24a}
+.motion[data-theme=chart] .bgx{background:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px) 0 0/48px 48px,radial-gradient(ellipse at 50% 40%,#13489f 0%,#0d3b8c 55%,#082a66 100%)!important}
+.motion[data-theme=chart] .bgx::after{content:"";position:absolute;inset:10px;border:3px double rgba(238,245,255,.45);pointer-events:none}
+.motion[data-theme=chart] .mpic img{border:3px solid #eef5ff}
+.motion[data-theme=chart] h2{font-family:"IM Fell English",Georgia,serif;font-weight:400;color:#eef5ff}
