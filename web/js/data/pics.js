@@ -47,3 +47,6 @@ Object.assign(PICS,{"r019-honey": {"ar": 1.3142, "credit": "Matthew T Rader · C
 
 /* photos for r020 — mean, median, mode */
 Object.assign(PICS,{"r020-seesaw": {"ar": 1.3389, "credit": "Killarnee · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Playground_seesaw.jpg"}});
+
+/* photos for r021 — four-stroke cycle */
+Object.assign(PICS,{"r021-engine": {"ar": 1.2832, "credit": "Unknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Adler_six_cylinder_engine_(LA2-Blitz-0426).jpg"}});

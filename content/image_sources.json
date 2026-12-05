@@ -995,5 +995,17 @@
   "key": "r020",
   "name": "r020-seesaw",
   "file": "img/r020-seesaw.jpg"
+ },
+ {
+  "title": "File:Adler six cylinder engine (LA2-Blitz-0426).jpg",
+  "w": 1083,
+  "h": 844,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Adler_six_cylinder_engine_(LA2-Blitz-0426).jpg",
+  "key": "r021",
+  "name": "r021-engine",
+  "file": "img/r021-engine.jpg"
  }
 ]
