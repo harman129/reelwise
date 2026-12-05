@@ -521,5 +521,31 @@
   "key": "r000",
   "name": "r000-clay",
   "file": "img/r000-clay.jpg"
+ },
+ {
+  "title": "File:Heart diagram-en.svg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Heart_diagram-en.svg/1280px-Heart_diagram-en.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1008,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "ZooFari",
+  "page": "https://commons.wikimedia.org/wiki/File:Heart_diagram-en.svg",
+  "key": "r001",
+  "name": "r001-heart",
+  "file": "img/r001-heart.jpg"
+ },
+ {
+  "title": "File:Muscles anterior labeled.png",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Muscles_anterior_labeled.png/1280px-Muscles_anterior_labeled.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1255,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Mikael Häggström",
+  "page": "https://commons.wikimedia.org/wiki/File:Muscles_anterior_labeled.png",
+  "key": "r001",
+  "name": "r001-muscle",
+  "file": "img/r001-muscle.jpg"
  }
 ]
