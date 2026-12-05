@@ -271,7 +271,12 @@ const RAW=[
 ["elecf", "What is the key difference between AC and DC?", "AC keeps reversing; DC flows one way.", "Think about direction.", "Chargers turn AC into DC.", "What supplies direct current?", ["A battery", "An ordinary wall socket", "A mains transformer's output"]],
 ["codes", "What does frequency analysis count?", "How often each symbol appears.", "Some letters are more common.", "Al-Kindi described it long ago.", "Which letter is usually most common in English?", ["E", "Z", "Q"]],
 ["ship", "What does TEU stand for?", "Twenty-foot equivalent unit.", "It counts container capacity.", "A 40 foot box is two.", "How many TEU is one 40 foot container?", ["2", "1", "4"]],
-["pinv", "What first did Dalip Singh Saund achieve in 1956?", "Election as the first Asian American in Congress.", "He had campaigned for citizenship rights.", "He was born in Punjab.", "Which subject was his doctorate in?", ["Mathematics", "Medicine", "Law"]]
+["pinv", "What first did Dalip Singh Saund achieve in 1956?", "Election as the first Asian American in Congress.", "He had campaigned for citizenship rights.", "He was born in Punjab.", "Which subject was his doctorate in?", ["Mathematics", "Medicine", "Law"]],
+["ai", "What do activation functions add to a neural network?", "Nonlinearity.", "Without it, layers collapse into one.", "ReLU is a common choice.", "What does ReLU output for a negative input?", ["Zero", "The same negative number", "One"]],
+["fermi", "Why can't golf balls fill all of a box's volume?", "Spheres leave gaps between them.", "Loose packing is roughly 60%.", "Estimates need stated assumptions.", "Roughly what fraction do loosely poured spheres fill?", ["About 60%", "About 100%", "About 10%"]],
+["ocirc", "Why test near the middle of a long wire run first?", "It rules out half the run at once.", "Repeat on the faulty half.", "Isolate power before testing.", "What does an OL reading in continuity mode usually mean?", ["The path is open", "The path is complete", "The power is on"]],
+["hyd", "What does a hydraulic relief valve do?", "Limits the maximum pressure.", "It opens and returns oil to tank.", "Flow sets speed; direction sets motion.", "Which mainly sets how fast a cylinder moves?", ["Flow rate", "Paint colour", "Tank shape"]],
+["dc", "What carries the servers while a generator starts?", "UPS batteries.", "Starting takes some seconds.", "Then a transfer switch moves the load.", "What sets a generator's output frequency?", ["Its rotational speed", "The fuel tank size", "The enclosure colour"]]
 ];
 const cnt={};
 const REELS=RAW.map(x=>{cnt[x[0]]=(cnt[x[0]]||0)+1;const r={id:x[0]+'-'+cnt[x[0]],t:x[0],h:x[1],b:x[2],k:x[3],d:x[4],q:x[5],o:x[6]};r.exp=Math.max(6,(r.h+' '+r.b+' '+r.k).split(/\s+/).length/3.3);return r});

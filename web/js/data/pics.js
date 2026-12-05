@@ -494,3 +494,12 @@ Object.assign(PICS,{"r199-stacks": {"ar": 1.3333, "credit": "AgainErick · CC BY
 
 /* photos for r200 */
 Object.assign(PICS,{"r200-saund": {"ar": 0.7048, "credit": "Oil on canvas, Jon R. Friedman, 2007 Collection of the U.S. House of Representatives[1] · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Dalip_Singh_Saund.jpg"}});
+
+/* photos for r202 */
+Object.assign(PICS,{"r202-balls": {"ar": 1.4988, "credit": "Lance Cpl. Colton Brownlee · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Golf_Ball_Pile_During_Erik_Anders_Lang%27s_Visit.jpg"}, "r202-bus": {"ar": 1.7778, "credit": "Ben Schumin from Montgomery Village, Maryland, USA · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Right_side_of_Thomas_Built_MVP_ER_school_bus_(13182501015).jpg"}});
+
+/* photos for r203 */
+Object.assign(PICS,{"r203-test": {"ar": 1.5006, "credit": "MinhVN123 · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Continuity_Test.jpg"}});
+
+/* photos for r205 */
+Object.assign(PICS,{"r205-genset": {"ar": 1.3333, "credit": "Gregsedits · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Caterpillar_(Olympian)_Generator_Set.jpg"}});

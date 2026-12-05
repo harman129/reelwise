@@ -1,0 +1,9 @@
+/* ===== r202 · fermi Golf balls in bus — templates only (chalk) ===== */
+MOTIONS.r202={topic:'fermi',quiz:'fermi-2',voice:'am_michael',theme:'chalk',audio:'r202',dur:[7.3, 8.23, 7.32, 8.81, 8.5, 7.2],scenes:[
+{"title": "The puzzle", "say": "How many golf balls fit in a school bus? Nobody expects the exact count. The point is a sensible estimate.", "tpl": "photo", "img": "r202-bus", "caption": "How many golf balls?", "sub": "A school bus"},
+{"title": "Size the bus", "say": "Picture the inside as a simple box. Say ten metres long, two and a half wide, and two high. That is fifty cubic metres.", "tpl": "table", "cols": ["Side", "Guess"], "rows": [["Length", "10 m"], ["Width", "2.5 m"], ["Height", "2 m"], ["Volume", "50 m³"]], "caption": "The bus as a box", "note": "Rough assumptions, not measurements"},
+{"title": "Size the ball", "say": "A golf ball is a little over four centimetres across. Its volume is about forty one cubic centimetres.", "tpl": "photo", "img": "r202-balls", "caption": "About 4.3 cm across", "sub": "About 41 cm³ each"},
+{"title": "Allow for gaps", "say": "Balls cannot fill all the space. Poured in loosely, spheres fill roughly sixty percent. That leaves thirty cubic metres of ball.", "tpl": "card", "big": "About 60%", "body": "50 m³ × 0.6 = 30 m³"},
+{"title": "Divide", "say": "Thirty cubic metres is thirty million cubic centimetres. Divide by forty one, and you get a bit over seven hundred thousand.", "tpl": "steps", "steps": [["Ball space", "30,000,000 cm³"], ["One ball", "about 41 cm³"], ["Count", "about 730,000"]], "caption": "The division"},
+{"title": "Sanity check", "say": "Seats take up room, so round down. Several hundred thousand is a fair answer. Always state your assumptions.", "tpl": "card", "big": "Several hundred thousand", "body": "Show your assumptions"}
+]};

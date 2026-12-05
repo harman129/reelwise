@@ -179,8 +179,13 @@ Queue line N is reel r(N-1).
 - r198 done: P|codes|Frequency analysis: 6 scenes, am_michael, cipher theme, 1 picture (public domain), letter frequencies labelled approximate, added quiz codes-3; check_reel + overlap check passed; audio not listened to.
 - r199 done: P|ship|Container sizes: 6 scenes, af_heart, tin theme, 1 picture (CC BY-SA 4.0), added quiz ship-2; check_reel + overlap check passed (s4 title flag accepted by eye: table column header); audio not listened to.
 - r200 done: A|pinv|Dalip Singh Saund: 6 scenes, bm_george, book theme, 1 picture (public domain portrait painting), added quiz pinv-6; check_reel + overlap check passed; audio not listened to.
+- r201 done: A|ai|Neural network layers: 6 scenes, af_bella, night theme, no pictures, network diagram labelled simplified sketch, added quiz ai-6; check_reel + overlap check passed; audio not listened to.
+- r202 done: P|fermi|Golf balls in bus: 6 scenes, am_michael, chalk theme, 2 pictures (public domain, CC BY-SA 2.0), bus size and packing labelled rough assumptions, added quiz fermi-2; check_reel + overlap check passed; audio not listened to.
+- r203 done: A|ocirc|Broken wire diagnosis: 6 scenes, bf_emma, graph theme, 1 picture (CC0), added quiz ocirc-6; check_reel + overlap check passed; audio not listened to.
+- r204 done: A|hyd|Control valves: 6 scenes, af_heart, blue theme, no pictures, valve shown as labelled block diagram, not a cross-section, added quiz hyd-6; check_reel + overlap check passed after one fix (card repeated title); audio not listened to.
+- r205 done: A|dc|Diesel generators: 6 scenes, bm_george, wood theme, 1 picture (CC BY-SA 3.0), added quiz dc-6; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 202 (r201).
+Next: queue line 207 (r206).
 
 ## Skipped
 (none yet)

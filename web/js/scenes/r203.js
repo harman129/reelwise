@@ -1,0 +1,9 @@
+/* ===== r203 · ocirc Broken wire diagnosis — templates only (graph) ===== */
+MOTIONS.r203={topic:'ocirc',quiz:'ocirc-6',voice:'bf_emma',theme:'graph',audio:'r203',dur:[6.07, 7.06, 5.69, 5.69, 6.27, 6.17],scenes:[
+{"title": "A silent fault", "say": "A wire can break inside its insulation and look perfectly fine. A meter can find what your eyes cannot.", "tpl": "card", "big": "Open circuit", "body": "The path is broken"},
+{"title": "Make it safe", "say": "First switch off and isolate the power. Confirm the circuit is dead with a tester you know works. Then disconnect the wire's end.", "tpl": "steps", "steps": [["Isolate", "Switch off the supply"], ["Prove dead", "Test, with a working tester"], ["Disconnect", "Avoid false paths through other parts"]], "caption": "Before testing"},
+{"title": "Continuity test", "say": "On continuity mode, touching the two probes to a good path gives a very low reading, and usually a beep.", "tpl": "photo", "img": "r203-test", "caption": "Continuity mode", "sub": "Near zero means a complete path"},
+{"title": "Read the result", "say": "A good wire reads close to zero. A broken one shows an open reading, often written as O L.", "tpl": "table", "cols": ["Reading", "Meaning"], "rows": [["Near 0 Ω, beep", "Path is complete"], ["OL, no beep", "Path is open"]], "caption": "Two results", "note": "Display symbols vary by meter"},
+{"title": "Halve the search", "say": "On a long run with access points, test near the middle. That tells you which half holds the break. Repeat on that half.", "tpl": "steps", "steps": [["Test middle", "Pick a point you can reach"], ["Choose half", "Follow the open reading"], ["Repeat", "Narrow it down"]], "caption": "Half-split method"},
+{"title": "Intermittent breaks", "say": "Some breaks only open when the cable moves. Gently flex it while testing, and listen for the beep cutting out.", "tpl": "card", "big": "Flex and listen", "body": "Watch for a dropping beep"}
+]};
