@@ -1215,5 +1215,57 @@
   "key": "r028",
   "name": "r028-cleanout",
   "file": "img/r028-cleanout.jpg"
+ },
+ {
+  "title": "File:Pnyx Bema 1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Pnyx_Bema_1.jpg/1280px-Pnyx_Bema_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Tomisti",
+  "page": "https://commons.wikimedia.org/wiki/File:Pnyx_Bema_1.jpg",
+  "key": "r029",
+  "name": "r029-pnyx",
+  "file": "img/r029-pnyx.jpg"
+ },
+ {
+  "title": "File:AGMA Kleroterion 1.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/AGMA_Kleroterion_1.jpg/1280px-AGMA_Kleroterion_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1004,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "Sharon Mollerus",
+  "page": "https://commons.wikimedia.org/wiki/File:AGMA_Kleroterion_1.jpg",
+  "key": "r029",
+  "name": "r029-kleroterion",
+  "file": "img/r029-kleroterion.jpg"
+ },
+ {
+  "title": "File:Wooden ballot box - Smithsonian.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Wooden_ballot_box_-_Smithsonian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 600,
+  "h": 493,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "National Museum of American History",
+  "page": "https://commons.wikimedia.org/wiki/File:Wooden_ballot_box_-_Smithsonian.jpg",
+  "key": "r029",
+  "name": "r029-ballot",
+  "file": "img/r029-ballot.jpg"
+ },
+ {
+  "title": "File:The 1893 Women's Suffrage Petition (16734429368) (cropped).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/The_1893_Women%27s_Suffrage_Petition_%2816734429368%29_%28cropped%29.jpg/1280px-The_1893_Women%27s_Suffrage_Petition_%2816734429368%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 725,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Archives New Zealand from New Zealand",
+  "page": "https://commons.wikimedia.org/wiki/File:The_1893_Women%27s_Suffrage_Petition_(16734429368)_(cropped).jpg",
+  "key": "r029",
+  "name": "r029-petition",
+  "file": "img/r029-petition.jpg"
  }
 ]

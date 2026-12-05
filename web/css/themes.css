@@ -1,3 +1,16 @@
+/* collage — cut paper on off-white, hard shadows, block-letter title (r029); canvas keeps its own colours */
+.motion[data-theme=collage]{--ink:#2b2b30;--glass:rgba(43,43,48,.07);--line:rgba(43,43,48,.4);--mut:#55525a;--acc:#d94a35;color:#2b2b30}
+.motion[data-theme=collage] .bgx{background:radial-gradient(rgba(43,43,48,.07) 1px,transparent 1.5px) 0 0/9px 9px,#f2ecdd!important}
+.motion[data-theme=collage] .mpic img{border:6px solid #fffdf6;border-radius:0;box-shadow:4px 4px 0 rgba(43,43,48,.45);rotate:-1deg;max-width:calc(100% - 10px);max-height:calc(100% - 10px)}
+.motion[data-theme=collage] .mpic figcaption{background:#fffdf6;color:#2b2b30;border-radius:0;white-space:normal;width:max-content;box-sizing:border-box;text-align:center}
+.motion[data-theme=collage] .mhead h2{align-self:flex-start;font-family:Inter,system-ui,sans-serif;font-weight:900;text-transform:uppercase;font-size:20px;color:#fffdf6;background:#1f3a73;box-shadow:4px 4px 0 #2b2b30;border-radius:0;padding:6px 12px;margin:0;rotate:-1deg;text-shadow:none}
+.motion[data-theme=collage] .chip{background:transparent;color:#2b2b30}
+.motion[data-theme=collage] .mrow button{color:var(--ink)}
+.motion[data-theme=collage] .mrow button[data-m=pp]{background:var(--ink);color:#f2ecdd}
+.motion[data-theme=collage] .segs i{background:rgba(0,0,0,.15)}.motion[data-theme=collage] .segs i.done{background:var(--ink)}
+.motion[data-theme=collage] .play{background:rgba(255,255,255,.25)}
+.motion[data-theme=collage] .hint,.motion[data-theme=collage] .play p{color:#2b2b30}
+
 /* tile — pale bathroom tiles, enamel title plate (r028); canvas keeps its own colours */
 .motion[data-theme=tile]{--ink:#1b2745;--glass:rgba(27,39,69,.07);--line:rgba(27,39,69,.4);--mut:#4d5870;--acc:#12877f;color:#1b2745}
 .motion[data-theme=tile] .bgx{background:linear-gradient(#c3ccd6 2px,transparent 2px) 0 0/44px 44px,linear-gradient(90deg,#c3ccd6 2px,transparent 2px) 0 0/44px 44px,#e9eff3!important}
