@@ -911,5 +911,29 @@
   "key": "r016",
   "name": "r016-octopus",
   "file": "img/r016-octopus.jpg"
+ },
+ {
+  "title": "File:ETA 2801 mechanical watch movement.jpg",
+  "w": 1265,
+  "h": 1130,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "Micky Aldridge from Finland",
+  "page": "https://commons.wikimedia.org/wiki/File:ETA_2801_mechanical_watch_movement.jpg",
+  "key": "r017",
+  "name": "r017-movement",
+  "file": "img/r017-movement.jpg"
+ },
+ {
+  "title": "File:Palettenankerhemmung Funktionsmodell.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "HNH",
+  "page": "https://commons.wikimedia.org/wiki/File:Palettenankerhemmung_Funktionsmodell.jpg",
+  "key": "r017",
+  "name": "r017-escape",
+  "file": "img/r017-escape.jpg"
  }
 ]

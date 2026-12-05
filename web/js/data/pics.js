@@ -34,3 +34,5 @@ Object.assign(PICS,{"r014-helmet": {"ar": 0.7507, "credit": "Ergonomidesign · C
 Object.assign(PICS,{"r015-chip": {"ar": 1.3333, "credit": "Jojhnjoy · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:S5L8960-SoC-Apple-A6.JPG"}, "r015-wafer": {"ar": 1.123, "credit": "FxJ · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:ICC_2008_Poland_Silicon_Wafer_1_edit.png"}});
 /* photos for r016 — octopus hearts */
 Object.assign(PICS,{"r016-octopus": {"ar": 1.5006, "credit": "H. Zell · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Octopus_vulgaris_03.jpg"}});
+/* photos for r017 — what ticks in a watch */
+Object.assign(PICS,{"r017-movement": {"ar": 1.1195, "credit": "Micky Aldridge from Finland · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:ETA_2801_mechanical_watch_movement.jpg"}, "r017-escape": {"ar": 1.3333, "credit": "HNH · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Palettenankerhemmung_Funktionsmodell.jpg"}});
