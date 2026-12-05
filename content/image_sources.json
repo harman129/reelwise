@@ -547,5 +547,44 @@
   "key": "r001",
   "name": "r001-muscle",
   "file": "img/r001-muscle.jpg"
+ },
+ {
+  "title": "File:Measuring-tape.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Measuring-tape.jpg/1280px-Measuring-tape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 818,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Evan-Amos",
+  "page": "https://commons.wikimedia.org/wiki/File:Measuring-tape.jpg",
+  "key": "r002",
+  "name": "r002-tape",
+  "file": "img/r002-tape.jpg"
+ },
+ {
+  "title": "File:Free coiled tape measure healthy living stock photo Creative Commons (3209939998).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Free_coiled_tape_measure_healthy_living_stock_photo_Creative_Commons_%283209939998%29.jpg/1280px-Free_coiled_tape_measure_healthy_living_stock_photo_Creative_Commons_%283209939998%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1920,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "Pink Sherbet Photography from USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Free_coiled_tape_measure_healthy_living_stock_photo_Creative_Commons_(3209939998).jpg",
+  "key": "r002",
+  "name": "r002-coil",
+  "file": "img/r002-coil.jpg"
+ },
+ {
+  "title": "File:Measuring Tape Inch+CM.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/82/Measuring_Tape_Inch%2BCM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1169,
+  "h": 764,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Stilfehler",
+  "page": "https://commons.wikimedia.org/wiki/File:Measuring_Tape_Inch%2BCM.jpg",
+  "key": "r002",
+  "name": "r002-scale",
+  "file": "img/r002-scale.jpg"
  }
 ]
