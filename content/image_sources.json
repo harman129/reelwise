@@ -768,5 +768,57 @@
   "key": "r008",
   "name": "r008-mendeleev",
   "file": "img/r008-mendeleev.jpg"
+ },
+ {
+  "title": "File:Aerial photograph of a cargo ship.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Aerial_photograph_of_a_cargo_ship.jpg/1280px-Aerial_photograph_of_a_cargo_ship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 892,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_a_cargo_ship.jpg",
+  "key": "r009",
+  "name": "r009-ship",
+  "file": "img/r009-ship.jpg"
+ },
+ {
+  "title": "File:Stevedores ny 1912.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Stevedores_ny_1912.jpg/1280px-Stevedores_ny_1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1009,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Lewis Hine",
+  "page": "https://commons.wikimedia.org/wiki/File:Stevedores_ny_1912.jpg",
+  "key": "r009",
+  "name": "r009-cargo",
+  "file": "img/r009-cargo.jpg"
+ },
+ {
+  "title": "File:Ideal X.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ideal_X.jpg/1280px-Ideal_X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 279,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Karsten Kunibert",
+  "page": "https://commons.wikimedia.org/wiki/File:Ideal_X.jpg",
+  "key": "r009",
+  "name": "r009-idealx",
+  "file": "img/r009-idealx.jpg"
+ },
+ {
+  "title": "File:Container 01 KMJ.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/df/Container_01_KMJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 854,
+  "h": 654,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "KMJ at German Wikipedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Container_01_KMJ.jpg",
+  "key": "r009",
+  "name": "r009-container",
+  "file": "img/r009-container.jpg"
  }
 ]
