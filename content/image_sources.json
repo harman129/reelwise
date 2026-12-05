@@ -3252,5 +3252,53 @@
   "key": "r190",
   "name": "r190-ups",
   "file": "img/r190-ups.jpg"
+ },
+ {
+  "title": "File:Penrose tiling at Oxford Mathematical Institute.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Pierre Marshall",
+  "page": "https://commons.wikimedia.org/wiki/File:Penrose_tiling_at_Oxford_Mathematical_Institute.jpg",
+  "key": "r192",
+  "name": "r192-penrose",
+  "file": "img/r192-penrose.jpg"
+ },
+ {
+  "title": "File:GPS Block IIIA (cropped).jpg",
+  "w": 1280,
+  "h": 909,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "U.S. Air Force",
+  "page": "https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA_(cropped).jpg",
+  "key": "r193",
+  "name": "r193-sat",
+  "file": "img/r193-sat.jpg"
+ },
+ {
+  "title": "File:View of the Battle of Sobraon with the defeat of the Sikh army of the Punjab.jpg",
+  "w": 1280,
+  "h": 729,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Robert Burford",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Battle_of_Sobraon_with_the_defeat_of_the_Sikh_army_of_the_Punjab.jpg",
+  "key": "r194",
+  "name": "r194-sobraon",
+  "file": "img/r194-sobraon.jpg"
+ },
+ {
+  "title": "File:Western honey bee on a honeycomb.jpg",
+  "w": 1280,
+  "h": 974,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Matthew T Rader",
+  "page": "https://commons.wikimedia.org/wiki/File:Western_honey_bee_on_a_honeycomb.jpg",
+  "key": "r195",
+  "name": "r195-bee",
+  "file": "img/r195-bee.jpg"
  }
 ]

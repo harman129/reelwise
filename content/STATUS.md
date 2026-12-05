@@ -169,8 +169,13 @@ Queue line N is reel r(N-1).
 - r188 done: D|weld|TIG basics: 6 scenes, af_bella, night theme, 1 picture (CC0), torch diagram labelled sketch, added quiz weld-2; check_reel + overlap check passed; audio not listened to.
 - r189 done: A|emath|Kirchhoff in numbers: 6 scenes, bf_emma, graph theme, no pictures, example values labelled, added quiz emath-5; check_reel + overlap check passed; audio not listened to.
 - r190 done: A|dc|Backup power and UPS: 6 scenes, am_michael, transit theme, 1 picture (CC0), simplified diagram, added quiz dc-5; check_reel + overlap check passed; audio not listened to.
+- r191 done: A|electr|Three-way switches: 7 scenes, bm_george, blue theme, no pictures, simplified circuit labelled not a wiring guide, added quiz electr-6; check_reel + overlap check passed; audio not listened to.
+- r192 done: R|pattern|Pattern breather 5: 6 scenes, bf_emma, mosaic theme, 1 picture (CC0), tilings drawn as data, added quiz natp-5; check_reel + overlap check passed; audio not listened to.
+- r193 done: P|gps|Satellites: 6 scenes, af_heart, radar theme, 1 picture (public domain, labelled illustration), orbit diagram labelled not to scale, added quiz gps-2; check_reel + overlap check passed; audio not listened to.
+- r194 done: A|sikh|Sikh artillery vs British: 6 scenes, am_michael, parch theme, 1 picture (public domain, labelled British depiction), added quiz sikh-6; check_reel + overlap check passed; audio not listened to.
+- r195 done: P|natp|Honeycomb hexagons: 6 scenes, af_bella, nature theme, 1 picture (CC BY-SA 4.0), perimeter values calculated, added quiz natp-6; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 192 (r191).
+Next: queue line 197 (r196).
 
 ## Skipped
 (none yet)

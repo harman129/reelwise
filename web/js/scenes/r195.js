@@ -1,0 +1,9 @@
+/* ===== r195 · natp Honeycomb hexagons — templates only (nature) ===== */
+MOTIONS.r195={topic:'natp',quiz:'natp-6',voice:'af_bella',theme:'nature',audio:'r195',dur:[8.16, 7.71, 7.08, 7.06, 8.52, 7.2],scenes:[
+{"title": "Look at the comb", "say": "A honeybee walks across a field of six-sided cells. The comb stores honey and pollen, and it is also where young bees are raised.", "tpl": "photo", "img": "r195-bee", "caption": "A honeybee on comb", "sub": "Cells share their walls"},
+{"title": "Made of bee wax", "say": "Worker bees make the wax themselves, from glands on the underside of the abdomen. Making it takes a lot of energy from food.", "tpl": "card", "big": "Wax is costly", "body": "So less wall is useful"},
+{"title": "No gaps", "say": "Circles would leave spaces between them. Hexagons fit edge to edge, and neighbouring cells can share every inner wall.", "tpl": "diagram", "shapes": [{"line": [20, 22, 30, 12, 44, 12, 54, 22, 44, 32, 30, 32, 20, 22]}, {"line": [44, 32, 54, 22, 68, 22, 78, 32, 68, 42, 54, 42, 44, 32]}, {"line": [20, 42, 30, 32, 44, 32, 54, 42, 44, 52, 30, 52, 20, 42]}], "caption": "Shared walls", "note": "Simplified flat view"},
+{"title": "Less wall", "say": "For the same area, a hexagon needs less edge than a square, and a square needs less than an equal-sided triangle.", "tpl": "bars", "items": [["Triangle", 4.56, "4.56"], ["Square", 4.0, "4.00"], ["Hexagon", 3.72, "3.72"]], "caption": "Perimeter for one unit of area", "note": "Calculated for regular shapes"},
+{"title": "A proof", "say": "Mathematician Thomas Hales proved that a hexagonal grid uses the least total edge to divide a flat surface into equal areas.", "tpl": "card", "big": "Honeycomb theorem", "body": "Proved around 1999"},
+{"title": "How do they do it", "say": "How the neat shape emerges is still studied. Bee behaviour matters, and the softness of warm wax may play a part too.", "tpl": "card", "big": "Still being studied", "body": "Instinct and physics"}
+]};

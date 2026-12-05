@@ -467,3 +467,15 @@ Object.assign(PICS,{"r188-torch": {"ar": 1.3333, "credit": "Erik Wannee · CC0 �
 
 /* photos for r190 */
 Object.assign(PICS,{"r190-ups": {"ar": 1.3333, "credit": "MSDN.WhiteKnight · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:APC_Back-UPS_ES525.jpg"}});
+
+/* photos for r192 */
+Object.assign(PICS,{"r192-penrose": {"ar": 1.3333, "credit": "Pierre Marshall · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Penrose_tiling_at_Oxford_Mathematical_Institute.jpg"}});
+
+/* photos for r193 */
+Object.assign(PICS,{"r193-sat": {"ar": 1.4081, "credit": "U.S. Air Force · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA_(cropped).jpg"}});
+
+/* photos for r194 */
+Object.assign(PICS,{"r194-sobraon": {"ar": 1.7558, "credit": "Robert Burford · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Battle_of_Sobraon_with_the_defeat_of_the_Sikh_army_of_the_Punjab.jpg"}});
+
+/* photos for r195 */
+Object.assign(PICS,{"r195-bee": {"ar": 1.3142, "credit": "Matthew T Rader · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Western_honey_bee_on_a_honeycomb.jpg"}});
