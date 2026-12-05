@@ -1956,5 +1956,65 @@
   "key": "r075",
   "name": "r075-panel",
   "file": "img/r075-panel.jpg"
+ },
+ {
+  "title": "File:Ducson S12 engine.JPG",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY 3.0",
+  "artist": "Peprovira",
+  "page": "https://commons.wikimedia.org/wiki/File:Ducson_S12_engine.JPG",
+  "key": "r076",
+  "name": "r076-engine",
+  "file": "img/r076-engine.jpg"
+ },
+ {
+  "title": "File:Floppy drive spindle motor open.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY 3.0",
+  "artist": "Sebastian Koppehel",
+  "page": "https://commons.wikimedia.org/wiki/File:Floppy_drive_spindle_motor_open.jpg",
+  "key": "r077",
+  "name": "r077-spindle",
+  "file": "img/r077-spindle.jpg"
+ },
+ {
+  "title": "File:Continuity Test.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "MinhVN123",
+  "page": "https://commons.wikimedia.org/wiki/File:Continuity_Test.jpg",
+  "key": "r078",
+  "name": "r078-cont",
+  "file": "img/r078-cont.jpg"
+ },
+ {
+  "title": "File:Complete neuron cell diagram en.svg",
+  "w": 1280,
+  "h": 932,
+  "mime": "image/svg+xml",
+  "lic": "Public domain",
+  "artist": "LadyofHats",
+  "page": "https://commons.wikimedia.org/wiki/File:Complete_neuron_cell_diagram_en.svg",
+  "key": "r079",
+  "name": "r079-neuron",
+  "file": "img/r079-neuron.jpg"
+ },
+ {
+  "title": "File:The Punjab (\"Five Rivers\"); a physical map from \"Companion Atlas to the Gazetteer of The World\" (1859).jpg",
+  "w": 900,
+  "h": 600,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "G.H. Swanston (A. Fullarton, Edinburgh, 1859)",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Punjab_(%22Five_Rivers%22);_a_physical_map_from_%22Companion_Atlas_to_the_Gazetteer_of_The_World%22_(1859).jpg",
+  "key": "r080",
+  "name": "r080-map",
+  "file": "img/r080-map.jpg"
  }
 ]

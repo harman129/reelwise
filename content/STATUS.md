@@ -54,7 +54,12 @@ Queue line N is reel r(N-1).
 - r073 done: A|ww1|Trench design and drainage: 6 scenes, am_michael, ink theme, 2 pictures (public domain), trench diagrams labelled sketches, added quiz ww1-2.
 - r074 done: A|hyd|Why oil not air: 6 scenes, af_heart, blue theme, 1 picture (public domain), squeeze diagram labelled not to scale, added quiz hyd-2.
 - r075 done: A|electr|Reading a panel: 6 scenes, af_bella, graph theme, 1 picture (public domain), North American values stated as typical, added quiz electr-2.
-Next: queue line 77 (r076).
+- r076 done: A|eng|Two-stroke engines: 6 scenes, bm_george, tin theme, 1 picture (CC BY 3.0), port diagram labelled simplified sketch, added quiz eng-3.
+- r077 done: A|drone|Brushless motors: 6 scenes, af_heart, neon theme, 1 picture (CC BY 3.0), floppy spindle motor used as the example; two titles renamed after overlap check, added quiz drone-2.
+- r078 done: A|ocirc|Finding a break with a meter: 6 scenes, am_michael, chalk theme, 1 picture (CC0), power-off safety scene, added quiz ocirc-2.
+- r079 done: A|ai|Neurons and weights: 6 scenes, bf_emma, night theme, 1 picture (public domain), arithmetic example labelled made-up, added quiz ai-2.
+- r080 done: A|punjab|The five rivers: 6 scenes, af_bella, mosaic theme, 1 picture (public domain), 1859 map, river junctions as a labelled schematic, added quiz punjab-2.
+Next: queue line 82 (r081).
 
 ## Skipped
 (none yet)

@@ -176,3 +176,18 @@ Object.assign(PICS,{"r074-excavator": {"ar": 1.5006, "credit": "Bureau of Land M
 
 /* photos for r075 */
 Object.assign(PICS,{"r075-panel": {"ar": 0.9282, "credit": "Where at English Wikipedia · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:OpenClosedPanelboardEEUU(GE)CloseupTop.jpg"}});
+
+/* photos for r076 */
+Object.assign(PICS,{"r076-engine": {"ar": 1.3333, "credit": "Peprovira · CC BY 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Ducson_S12_engine.JPG"}});
+
+/* photos for r077 */
+Object.assign(PICS,{"r077-spindle": {"ar": 1.3333, "credit": "Sebastian Koppehel · CC BY 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Floppy_drive_spindle_motor_open.jpg"}});
+
+/* photos for r078 */
+Object.assign(PICS,{"r078-cont": {"ar": 1.5006, "credit": "MinhVN123 · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Continuity_Test.jpg"}});
+
+/* photos for r079 */
+Object.assign(PICS,{"r079-neuron": {"ar": 1.3734, "credit": "LadyofHats · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Complete_neuron_cell_diagram_en.svg"}});
+
+/* photos for r080 */
+Object.assign(PICS,{"r080-map": {"ar": 1.5, "credit": "G.H. Swanston (A. Fullarton, Edinburgh, 1859) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:The_Punjab_(%22Five_Rivers%22);_a_physical_map_from_%22Companion_Atlas_to_the_Gazetteer_of_The_World%22_(1859).jpg"}});
