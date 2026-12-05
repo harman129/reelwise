@@ -3744,5 +3744,41 @@
   "key": "r234",
   "name": "r234-injector",
   "file": "img/r234-injector.jpg"
+ },
+ {
+  "title": "File:XLabs Shrike V2 200 mm quadcopter frame with components.jpg",
+  "w": 1280,
+  "h": 912,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Lucasbosch",
+  "page": "https://commons.wikimedia.org/wiki/File:XLabs_Shrike_V2_200_mm_quadcopter_frame_with_components.jpg",
+  "key": "r236",
+  "name": "r236-frame",
+  "file": "img/r236-frame.jpg"
+ },
+ {
+  "title": "File:SYAM Rolls-Royce Merlin III.jpg",
+  "w": 1280,
+  "h": 767,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Nimbus227",
+  "page": "https://commons.wikimedia.org/wiki/File:SYAM_Rolls-Royce_Merlin_III.jpg",
+  "key": "r237",
+  "name": "r237-merlin",
+  "file": "img/r237-merlin.jpg"
+ },
+ {
+  "title": "File:Single-circuit pylon 70 kV Opwijk BE 2016.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "Luc.T",
+  "page": "https://commons.wikimedia.org/wiki/File:Single-circuit_pylon_70_kV_Opwijk_BE_2016.jpg",
+  "key": "r239",
+  "name": "r239-pylon",
+  "file": "img/r239-pylon.jpg"
  }
 ]

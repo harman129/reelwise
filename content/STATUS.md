@@ -214,8 +214,13 @@ Queue line N is reel r(N-1).
 - r233 done: B|nego|Listening first: 6 scenes, af_heart, nature theme, no pictures, quiz nego-4; check_reel + overlap check passed; audio not listened to.
 - r234 done: A|eng|Fuel injection: 6 scenes, bm_george, chalk theme, 1 picture, quiz eng-8; check_reel + overlap check passed; audio not listened to.
 - r235 done: B|plumb|Sizing pipes: 6 scenes, bf_emma, blue theme, no pictures, quiz plumb-4; check_reel + overlap check passed; audio not listened to.
+- r236 done: A|drone|Frame materials: 6 scenes, am_michael, graph theme, 1 picture (CC BY-SA 3.0), quiz drone-7; check_reel + overlap check passed; audio not listened to.
+- r237 done: A|ww2|Rolls-Royce Merlin engine: 6 scenes, bm_george, news theme, 1 picture (CC0), quiz ww2-7; check_reel + overlap check passed; audio not listened to.
+- r238 done: B|chain|Proof of work: 6 scenes, af_heart, cipher theme, no pictures, quiz chain-4; check_reel + overlap check passed (1 fix: card repeated the title); audio not listened to.
+- r239 done: A|elecf|Why 3 phase: 6 scenes, af_bella, radar theme, 1 picture (CC BY 2.0), quiz elecf-7; check_reel + overlap check passed; audio not listened to.
+- r240 done: B|pol|Separation of powers: 6 scenes, bf_emma, parch theme, no pictures, quiz pol-5; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 237 (r236).
+Next: queue line 242 (r241).
 
 ## Skipped
 (none yet)

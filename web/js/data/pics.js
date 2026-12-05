@@ -566,3 +566,12 @@ Object.assign(PICS,{"r232-marcus": {"ar": 0.6507, "credit": "Jebulon · CC0 · W
 
 /* photos for r234 */
 Object.assign(PICS,{"r234-injector": {"ar": 3.4877, "credit": "L.Kenzel · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Injektor_Schnitt.JPG"}});
+
+/* photos for r236 */
+Object.assign(PICS,{"r236-frame": {"ar": 1.4035, "credit": "Lucasbosch · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:XLabs_Shrike_V2_200_mm_quadcopter_frame_with_components.jpg"}});
+
+/* photos for r237 */
+Object.assign(PICS,{"r237-merlin": {"ar": 1.6688, "credit": "Nimbus227 · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:SYAM_Rolls-Royce_Merlin_III.jpg"}});
+
+/* photos for r239 */
+Object.assign(PICS,{"r239-pylon": {"ar": 0.7499, "credit": "Luc.T · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Single-circuit_pylon_70_kV_Opwijk_BE_2016.jpg"}});
