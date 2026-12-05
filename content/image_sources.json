@@ -1055,5 +1055,17 @@
   "key": "r023",
   "name": "r023-resistors",
   "file": "img/r023-resistors.jpg"
+ },
+ {
+  "title": "File:Kolskaya-sverhglubokaya-025.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alexander Novikov",
+  "page": "https://commons.wikimedia.org/wiki/File:Kolskaya-sverhglubokaya-025.jpg",
+  "key": "r024",
+  "name": "r024-kola",
+  "file": "img/r024-kola.jpg"
  }
 ]

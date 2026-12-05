@@ -56,3 +56,6 @@ Object.assign(PICS,{"r022-uruk": {"ar": 1.3333, "credit": "Marjon Verburg · CC0
 
 /* photos for r023 — reading resistor colours */
 Object.assign(PICS,{"r023-resistors": {"ar": 1.4286, "credit": "Evan-Amos · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg"}});
+
+/* photos for r024 — Earth's layers */
+Object.assign(PICS,{"r024-kola": {"ar": 1.5006, "credit": "Alexander Novikov · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Kolskaya-sverhglubokaya-025.jpg"}});
