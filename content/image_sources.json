@@ -1680,5 +1680,41 @@
   "key": "r049",
   "name": "r049-tir",
   "file": "img/r049-tir.jpg"
+ },
+ {
+  "title": "File:Quadcopter Drone in flight.jpg",
+  "w": 1280,
+  "h": 720,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Project Kei",
+  "page": "https://commons.wikimedia.org/wiki/File:Quadcopter_Drone_in_flight.jpg",
+  "key": "r051",
+  "name": "r051-quad",
+  "file": "img/r051-quad.jpg"
+ },
+ {
+  "title": "File:Tacoma-narrows-bridge-collapse.jpg",
+  "w": 365,
+  "h": 300,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Tacoma-narrows-bridge-collapse.jpg",
+  "key": "r053",
+  "name": "r053-fall",
+  "file": "img/r053-fall.jpg"
+ },
+ {
+  "title": "File:Die (the 'heart') of a microprocessor Intel 80486 with 1.2 millions of transistors, ca. 1990 (turned horizontal).jpg",
+  "w": 960,
+  "h": 856,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Thomy pc at German Wikipedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Die_(the_%27heart%27)_of_a_microprocessor_Intel_80486_with_1.2_millions_of_transistors,_ca._1990_(turned_horizontal).jpg",
+  "key": "r054",
+  "name": "r054-die",
+  "file": "img/r054-die.jpg"
  }
 ]

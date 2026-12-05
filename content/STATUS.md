@@ -29,7 +29,12 @@ Queue line N is reel r(N-1).
 - r048 done: P|natp|Fibonacci in flowers: 6 scenes, af_bella, mosaic theme, 1 picture (computer model, CC BY-SA 4.0, labelled as model), quiz natp-1.
 - r049 done: A|pinv|Kapany and fibre optics: 6 scenes, bf_emma, night theme, 1 picture (reflection in acrylic, CC BY-SA 3.0), fibre diagram labelled sketch, no portrait found, quiz pinv-1.
 - r050 done: B|mgmt|What managers do: 6 scenes, am_michael, ink theme, no pictures, goal example labelled invented, quiz mgmt-1.
-Next: queue line 52 (r051).
+- r051 done: A|drone|How a quadcopter flies: 6 scenes, af_heart, chart theme, 1 picture (quadcopter, CC BY-SA 4.0), force diagram labelled sketch, quiz drone-1.
+- r052 done: A|elecf|Voltage current resistance: 6 scenes, bm_george, chalk theme, no pictures, water analogy labelled, quiz elecf-1.
+- r053 done: D|fail|Tacoma Narrows: 6 scenes, bf_emma, news theme, 1 picture (collapse, public domain), twist diagram labelled sketch, 1 title fix, quiz fail-1.
+- r054 done: B|comp|What a CPU does: 6 scenes, am_michael, cipher theme, 1 picture (486 die, public domain), quiz comp-1.
+- r055 done: A|ocirc|What an open circuit is: 6 scenes, af_bella, graph theme, no pictures (the one tried was a hand sketch, dropped), simplified diagrams, quiz ocirc-1.
+Next: queue line 57 (r056).
 
 ## Skipped
 (none yet)

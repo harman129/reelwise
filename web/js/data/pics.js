@@ -125,3 +125,12 @@ Object.assign(PICS,{"r048-model": {"ar": 1.0063, "credit": "Sebastian Hirnschall
 
 /* photos for r049 */
 Object.assign(PICS,{"r049-tir": {"ar": 0.6667, "credit": "KlausFoehl · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Acrylglas_Totalreflexion01_2009-05-07.jpg"}});
+
+/* photos for r051 */
+Object.assign(PICS,{"r051-quad": {"ar": 1.7778, "credit": "Project Kei · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Quadcopter_Drone_in_flight.jpg"}});
+
+/* photos for r053 */
+Object.assign(PICS,{"r053-fall": {"ar": 1.2167, "credit": " · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Tacoma-narrows-bridge-collapse.jpg"}});
+
+/* photos for r054 */
+Object.assign(PICS,{"r054-die": {"ar": 1.1215, "credit": "Thomy pc at German Wikipedia · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Die_(the_%27heart%27)_of_a_microprocessor_Intel_80486_with_1.2_millions_of_transistors,_ca._1990_(turned_horizontal).jpg"}});
