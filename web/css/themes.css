@@ -180,3 +180,17 @@
 .motion[data-theme=woodblock] .mrow button[data-m=pp]{background:var(--ink);color:#f6f0e1}
 .motion[data-theme=woodblock] .segs i{background:rgba(0,0,0,.15)}.motion[data-theme=woodblock] .segs i.done{background:var(--ink)}
 .motion[data-theme=woodblock] .play{background:rgba(255,255,255,.25)}
+
+/* tin — lithographed tin toy: cream enamel, tomato-red title plate (r030); canvas keeps its own colours */
+.motion[data-theme=tin]{--ink:#27201c;--glass:rgba(39,32,28,.07);--line:rgba(39,32,28,.4);--mut:#6b5a4c;--acc:#c8372d;color:#27201c}
+.motion[data-theme=tin] .bgx{background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.5) 50%,transparent 60%),#f6e6bd!important}
+.motion[data-theme=tin] .bgx::after{content:"";position:absolute;inset:2px;border:3px solid #1f7f7a;border-radius:14px;pointer-events:none}
+.motion[data-theme=tin] .mpic img{border:5px solid #1f7f7a;outline:2px solid #27201c;outline-offset:-1px;border-radius:12px;max-width:calc(100% - 6px);max-height:calc(100% - 6px)}
+.motion[data-theme=tin] .mpic figcaption{background:#fff4d6;color:#27201c;white-space:normal;width:max-content;max-width:96%;box-sizing:border-box;text-align:center}
+.motion[data-theme=tin] .mhead h2{align-self:flex-start;font-family:Inter,system-ui,sans-serif;font-weight:900;font-size:20px;color:#fff4d6;background:#c8372d;border:3px solid #27201c;border-radius:12px;box-shadow:inset 0 3px 0 rgba(255,255,255,.3);padding:5px 14px;margin:0;text-shadow:none}
+.motion[data-theme=tin] .chip{background:transparent;color:#27201c}
+.motion[data-theme=tin] .mrow button{color:var(--ink)}
+.motion[data-theme=tin] .mrow button[data-m=pp]{background:var(--ink);color:#f6e6bd}
+.motion[data-theme=tin] .segs i{background:rgba(0,0,0,.15)}.motion[data-theme=tin] .segs i.done{background:var(--ink)}
+.motion[data-theme=tin] .play{background:rgba(255,255,255,.25)}
+.motion[data-theme=tin] .hint,.motion[data-theme=tin] .play p{color:#27201c}

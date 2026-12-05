@@ -1267,5 +1267,70 @@
   "key": "r029",
   "name": "r029-petition",
   "file": "img/r029-petition.jpg"
+ },
+ {
+  "title": "File:Model T's coming off the assembly line at the Highland Park plant LCCN2011661047.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Model_T%27s_coming_off_the_assembly_line_at_the_Highland_Park_plant_LCCN2011661047.jpg/1280px-Model_T%27s_coming_off_the_assembly_line_at_the_Highland_Park_plant_LCCN2011661047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1019,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Library of Congress",
+  "page": "https://commons.wikimedia.org/wiki/File:Model_T%27s_coming_off_the_assembly_line_at_the_Highland_Park_plant_LCCN2011661047.jpg",
+  "key": "r030",
+  "name": "r030-offline",
+  "file": "img/r030-offline.jpg"
+ },
+ {
+  "title": "File:Ford assembly line - 1913.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ford_assembly_line_-_1913.jpg/1280px-Ford_assembly_line_-_1913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 924,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_assembly_line_-_1913.jpg",
+  "key": "r030",
+  "name": "r030-magneto",
+  "file": "img/r030-magneto.jpg"
+ },
+ {
+  "title": "File:Assembly line at the Ford Motor Company's Highland Park plant LCCN2011661021.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Assembly_line_at_the_Ford_Motor_Company%27s_Highland_Park_plant_LCCN2011661021.jpg/1280px-Assembly_line_at_the_Ford_Motor_Company%27s_Highland_Park_plant_LCCN2011661021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1030,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Library of Congress",
+  "page": "https://commons.wikimedia.org/wiki/File:Assembly_line_at_the_Ford_Motor_Company%27s_Highland_Park_plant_LCCN2011661021.jpg",
+  "key": "r030",
+  "name": "r030-chassis",
+  "file": "img/r030-chassis.jpg"
+ },
+ {
+  "title": "File:Ford Motor Company change of worker shift.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Ford_Motor_Company_change_of_worker_shift.jpg/1280px-Ford_Motor_Company_change_of_worker_shift.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1025,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Detroit Publishing Company",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_Motor_Company_change_of_worker_shift.jpg",
+  "key": "r030",
+  "name": "r030-shift",
+  "file": "img/r030-shift.jpg"
+ },
+ {
+  "title": "File:BMW Leipzig MEDIA 050719 Download Karosseriebau max.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/BMW_Leipzig_MEDIA_050719_Download_Karosseriebau_max.jpg/1280px-BMW_Leipzig_MEDIA_050719_Download_Karosseriebau_max.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 854,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0 de",
+  "artist": "BMW Werk Leipzig",
+  "page": "https://commons.wikimedia.org/wiki/File:BMW_Leipzig_MEDIA_050719_Download_Karosseriebau_max.jpg",
+  "key": "r030",
+  "name": "r030-robots",
+  "file": "img/r030-robots.jpg"
  }
 ]
