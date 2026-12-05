@@ -947,5 +947,41 @@
   "key": "r018",
   "name": "r018-dice",
   "file": "img/r018-dice.jpg"
+ },
+ {
+  "title": "File:Western honey bee on a honeycomb.jpg",
+  "w": 1280,
+  "h": 974,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Matthew T Rader",
+  "page": "https://commons.wikimedia.org/wiki/File:Western_honey_bee_on_a_honeycomb.jpg",
+  "key": "r019",
+  "name": "r019-honey",
+  "file": "img/r019-honey.jpg"
+ },
+ {
+  "title": "File:Pflanze-Sonnenblume1-Asio (cropped).JPG",
+  "w": 1280,
+  "h": 947,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Chiswick Chap",
+  "page": "https://commons.wikimedia.org/wiki/File:Pflanze-Sonnenblume1-Asio_(cropped).JPG",
+  "key": "r019",
+  "name": "r019-sunflower",
+  "file": "img/r019-sunflower.jpg"
+ },
+ {
+  "title": "File:Wilson A. Bentley snowflake, 1890.jpg",
+  "w": 525,
+  "h": 525,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Wilson Bentley",
+  "page": "https://commons.wikimedia.org/wiki/File:Wilson_A._Bentley_snowflake,_1890.jpg",
+  "key": "r019",
+  "name": "r019-snow",
+  "file": "img/r019-snow.jpg"
  }
 ]
