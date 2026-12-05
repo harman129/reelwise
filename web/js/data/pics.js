@@ -455,3 +455,15 @@ Object.assign(PICS,{"r183-zepp": {"ar": 1.3778, "credit": "Unknown author · Pub
 
 /* photos for r184 */
 Object.assign(PICS,{"r184-alex": {"ar": 0.7503, "credit": "Unknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg"}});
+
+/* photos for r186 */
+Object.assign(PICS,{"r186-caps": {"ar": 1.5006, "credit": "Giovanna 27 · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors_mounted_on_a_circuit_board.jpg"}});
+
+/* photos for r187 */
+Object.assign(PICS,{"r187-ramp": {"ar": 1.5006, "credit": "Bjankuloski06 · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Wheelchair_ramp,_Whitford_Community_Hall.jpg"}});
+
+/* photos for r188 */
+Object.assign(PICS,{"r188-torch": {"ar": 1.3333, "credit": "Erik Wannee · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:TIG-toorts.jpg"}});
+
+/* photos for r190 */
+Object.assign(PICS,{"r190-ups": {"ar": 1.3333, "credit": "MSDN.WhiteKnight · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:APC_Back-UPS_ES525.jpg"}});

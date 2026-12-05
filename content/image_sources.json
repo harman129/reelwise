@@ -3204,5 +3204,53 @@
   "key": "r184",
   "name": "r184-alex",
   "file": "img/r184-alex.jpg"
+ },
+ {
+  "title": "File:Electrolytic capacitors mounted on a circuit board.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "Giovanna 27",
+  "page": "https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors_mounted_on_a_circuit_board.jpg",
+  "key": "r186",
+  "name": "r186-caps",
+  "file": "img/r186-caps.jpg"
+ },
+ {
+  "title": "File:Wheelchair ramp, Whitford Community Hall.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "Bjankuloski06",
+  "page": "https://commons.wikimedia.org/wiki/File:Wheelchair_ramp,_Whitford_Community_Hall.jpg",
+  "key": "r187",
+  "name": "r187-ramp",
+  "file": "img/r187-ramp.jpg"
+ },
+ {
+  "title": "File:TIG-toorts.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Erik Wannee",
+  "page": "https://commons.wikimedia.org/wiki/File:TIG-toorts.jpg",
+  "key": "r188",
+  "name": "r188-torch",
+  "file": "img/r188-torch.jpg"
+ },
+ {
+  "title": "File:APC Back-UPS ES525.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "MSDN.WhiteKnight",
+  "page": "https://commons.wikimedia.org/wiki/File:APC_Back-UPS_ES525.jpg",
+  "key": "r190",
+  "name": "r190-ups",
+  "file": "img/r190-ups.jpg"
  }
 ]

@@ -164,8 +164,13 @@ Queue line N is reel r(N-1).
 - r183 done: A|ww1|Zeppelins and early bombing: 6 scenes, af_bella, news theme, 1 picture (public domain), added quiz ww1-5; check_reel + overlap check passed; audio not listened to.
 - r184 done: A|punjab|Alexander in Punjab: 6 scenes, bf_emma, parch theme, 1 picture (public domain), added quiz punjab-5; check_reel + overlap check passed; audio not listened to.
 - r185 done: A|ai|Overfitting: 6 scenes, am_michael, chalk theme, no pictures, labelled illustrative diagrams, added quiz ai-5; check_reel + overlap check passed; audio not listened to.
+- r186 done: A|pelec|Capacitors in practice: 6 scenes, af_heart, tile theme, 1 picture (CC BY 4.0), waveform labelled illustrative, added quiz pelec-6; check_reel + overlap check passed; audio not listened to.
+- r187 done: A|mech|Inclined plane: 6 scenes, bm_george, wood theme, 1 picture (CC BY 4.0), example values labelled, added quiz mech-6; check_reel + overlap check passed; audio not listened to.
+- r188 done: D|weld|TIG basics: 6 scenes, af_bella, night theme, 1 picture (CC0), torch diagram labelled sketch, added quiz weld-2; check_reel + overlap check passed; audio not listened to.
+- r189 done: A|emath|Kirchhoff in numbers: 6 scenes, bf_emma, graph theme, no pictures, example values labelled, added quiz emath-5; check_reel + overlap check passed; audio not listened to.
+- r190 done: A|dc|Backup power and UPS: 6 scenes, am_michael, transit theme, 1 picture (CC0), simplified diagram, added quiz dc-5; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 187 (r186).
+Next: queue line 192 (r191).
 
 ## Skipped
 (none yet)
