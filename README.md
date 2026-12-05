@@ -4,19 +4,27 @@
 - `web/` — the app (plain HTML/CSS/JS, no framework, no build step). This folder is what gets published.
   - `index.html` — page markup; loads the CSS and scripts below, in order
   - `css/` — `fonts` (local @font-face), `base`, `feed`, `sheets`, `motion`, `themes` (per-video art styles)
-  - `js/data/` — `reels.js` (topics + all text reels), `pics.js` (photo credits)
+  - `js/data/` — `reels.js` (topics, plus the text reels that supply each video's quiz question), `pics.js` (photo credits)
   - `js/core/` — `state` (saved progress), `algorithm` (recommendations), `feed` (rendering, swipe tracking), `ui` (Saved sheet, toast), `patterns` (breathers), `sound` (generated music, mute)
   - `js/motion/` — `draw.js` (shared canvas drawing helpers), `engine.js` (video playback, narration, scrubbing)
   - `js/scenes/` — one file per video (`hyd`, `eng`, `emath`, …): its drawings plus its scene list (titles, narration text, timings), registered in `MOTIONS`
   - `js/main.js` — starts the app; `js/pwa.js` — registers the service worker
   - `sw.js` — service worker (offline support); `manifest.json`, `icons/` — home-screen app
-  - `audio/` — narration clips (Kokoro TTS, voice `af_heart`, 56 kbps mono MP3)
+  - `audio/` — narration clips (Kokoro TTS, 56 kbps mono MP3), one voice per video (see Voices below)
   - `img/` — public-domain / Creative Commons photos from Wikimedia Commons (credits shown in-app)
   - `fonts/` — Google Fonts served locally (licences in `fonts/README.txt`)
 - `content/` — source material: narration scripts, scene code drafts, image source list (titles, licenses, authors)
 - `.github/workflows/pages.yml` — publishes `web/` to GitHub Pages on every push to `main`
 
-Adding a video: create `js/scenes/<name>.js` (drawings + `MOTIONS.<name>={topic,quiz,…}`, where `quiz` is the id of a text reel whose question fits) and add a `<script>` tag for it in `index.html` before `js/main.js`. The algorithm picks it up automatically.
+The feed is videos only: after every 3 videos comes a quick quiz about one you just watched, and every 6 a pattern breather. `pickVideo()` in `js/core/algorithm.js` chooses each video (your interests / related topics / wildcard, with cooldowns), so the app opens on a different video each time.
+
+Adding a video: create `js/scenes/<name>.js` (drawings + `MOTIONS.<name>={topic,quiz,voice,theme,audio,dur,scenes}`, where `quiz` is the id of a text reel whose question fits) and add a `<script>` tag for it in `index.html` before `js/main.js`. Then generate its narration (below). The algorithm picks it up automatically.
+
+## Narration and voices
+- `tools/narrate.py` reads every scene's `say` text, makes the MP3s with Kokoro TTS and writes the clip lengths back into the video's `dur:[…]`.
+- Setup once: `python3 -m venv venv && venv/bin/pip install kokoro-onnx soundfile`, `brew install lame`, and the model files `kokoro-v1.0.onnx` + `voices-v1.0.bin` from github.com/thewh1teagle/kokoro-onnx releases.
+- Run: `venv/bin/python tools/narrate.py --models <folder with the model files> <video names>` (add `--force` to redo existing clips; then bump `MEDIA_VERSION`).
+- Voices (set per video with `voice:`): `af_heart`, `af_bella` (US female), `am_michael` (US male), `bf_emma` (UK female), `bm_george` (UK male).
 
 ## Run locally
 Use a server that supports byte ranges (Safari won't play audio otherwise; `python -m http.server` doesn't):
@@ -45,7 +53,7 @@ Then open http://localhost:8080. Locally the service worker fetches app files fr
 
 ## Phases
 1. Baseline + split + PWA + GitHub Pages deploy (see PROMPTS.md, Phase 1).
-   - Next, right after Phase 1: narrator voices — 5 Kokoro voices (3 female / 2 male; 3 US + 2 British), one per video, matched to the topic. Bump `MEDIA_VERSION` in `web/sw.js` when the MP3s are replaced.
+   - Done after Phase 1: 5 narrator voices, one per video; 13 more animated videos with Wikimedia Commons photos (23 videos total).
 2. Mind Games (42 reels).
 3. Content batches, Core topics first, each reel visually reviewed before shipping.
-4. Regenerate narration locally when needed: `pip install kokoro-onnx soundfile`, model files from github.com/thewh1teagle/kokoro-onnx releases (voice `af_heart`, speed 1.02, 56 kbps mono MP3).
+4. Regenerate narration locally when needed with `tools/narrate.py` (see Narration and voices).
