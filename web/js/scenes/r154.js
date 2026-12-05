@@ -1,0 +1,9 @@
+/* ===== r154 · B|whist|Bronze Age collapse — templates only (gold) ===== */
+MOTIONS.r154={topic:'whist',quiz:'whist-4',voice:'af_bella',theme:'gold',audio:'r154',dur:[7.2, 6.55, 6.29, 7.35, 7.44, 5.91],scenes:[
+{"title": "A world unravels", "say": "Around twelve hundred BCE, several powerful societies of the eastern Mediterranean broke down within decades.", "tpl": "card", "big": "c. 1200 BCE", "body": "Eastern Mediterranean"},
+{"title": "What was lost", "say": "Mycenaean palaces fell, the Hittite capital was abandoned, and the port city of Ugarit was destroyed.", "tpl": "table", "cols": ["Place", "What happened"], "rows": [["Mycenaean Greece", "Palaces fell"], ["Hattusa", "Capital abandoned"], ["Ugarit", "City destroyed"]]},
+{"title": "Egypt holds on", "say": "Egypt under Ramesses the third fought off the so called Sea Peoples, but later lost much of its power.", "tpl": "photo", "img": "r154-habu", "caption": "Sea battle, Medinet Habu", "sub": "Line drawing of an Egyptian relief"},
+{"title": "A linked economy", "say": "Bronze needs copper and tin, often moved over long distances. Broken routes would have hurt many places at once.", "tpl": "steps", "steps": [["Copper", "Cyprus was a major source"], ["Tin", "Came from far away"], ["Bronze", "Tools and weapons"]]},
+{"title": "Many suspects", "say": "Historians debate drought, earthquakes, raids, migration and revolt. No single cause explains everything.", "tpl": "table", "cols": ["Proposed cause", "Status"], "rows": [["Drought", "Debated"], ["Earthquakes", "Debated"], ["Raids and migration", "Debated"], ["Internal revolt", "Debated"]], "caption": "Likely several together"},
+{"title": "Not the end", "say": "Some places came through better than others, and iron working spread widely in the centuries that followed.", "tpl": "card", "big": "Iron spreads", "body": "New states and networks emerged"}
+]};

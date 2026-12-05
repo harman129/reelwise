@@ -1,0 +1,9 @@
+/* ===== r152 · B|nego|Anchoring — templates only (collage) ===== */
+MOTIONS.r152={topic:'nego',quiz:'nego-3',voice:'af_heart',theme:'collage',audio:'r152',dur:[3.77, 8.55, 6.24, 6.36, 4.83, 4.63],scenes:[
+{"title": "The first number", "say": "Anchoring means the first number you meet can pull your judgement towards it.", "tpl": "card", "big": "Anchor", "body": "A starting point that sticks"},
+{"title": "A famous experiment", "say": "Tversky and Kahneman spun a wheel rigged to stop at ten or sixty five, then asked about African nations in the United Nations.", "tpl": "steps", "steps": [["Spin", "Wheel shows 10 or 65"], ["Compare", "Higher or lower than that?"], ["Estimate", "What percentage is it?"]], "caption": "Published in 1974"},
+{"title": "The pull", "say": "People who saw ten guessed a median of twenty five percent. Those who saw sixty five guessed forty five.", "tpl": "bars", "items": [["Wheel showed 10", 25, "25%"], ["Wheel showed 65", 45, "45%"]], "caption": "Median estimates"},
+{"title": "At the table", "say": "In a negotiation, an opening offer can act as an anchor. Later counteroffers often drift around it.", "tpl": "beforeafter", "before": {"label": "Opening offer", "lines": ["Sets a reference point"]}, "after": {"label": "Talks that follow", "lines": ["Often adjust from it, but not far enough"]}},
+{"title": "Prepare first", "say": "Before you meet, decide your target and your walk away point, using outside evidence.", "tpl": "steps", "steps": [["Research", "Find comparable prices"], ["Aim", "Set a target"], ["Limit", "Know when to leave"]]},
+{"title": "Answering an anchor", "say": "If their number is extreme, say so calmly, and bring the talk back to evidence.", "tpl": "table", "cols": ["Instead of", "Try"], "rows": [["Haggling around it", "Naming it as far off"], ["Guessing a reply", "Citing comparable facts"]]}
+]};

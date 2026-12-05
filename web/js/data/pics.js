@@ -371,3 +371,12 @@ Object.assign(PICS,{"r149-helix": {"ar": 1.3289, "credit": "National Human Genom
 
 /* photos for r150 */
 Object.assign(PICS,{"r150-cloud": {"ar": 1.5094, "credit": "NASA · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_cloud_over_Africa.jpg"}});
+
+/* photos for r151 */
+Object.assign(PICS,{"r151-contour": {"ar": 0.9329, "credit": "Zerodamage · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Gradient_descent.svg"}});
+
+/* photos for r153 */
+Object.assign(PICS,{"r153-allard": {"ar": 1.5077, "credit": "Unknown artist · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Painting_of_General_Jean-Fran%C3%A7ois_Allard_and_family_in_Lahore,_1836.jpg"}});
+
+/* photos for r154 */
+Object.assign(PICS,{"r154-habu": {"ar": 2.0157, "credit": "Unknown artist · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Nordostwand_Abzeichnung_01.jpg"}});

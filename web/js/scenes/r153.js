@@ -1,0 +1,9 @@
+/* ===== r153 · A|sikh|Khalsa army drill — templates only (book) ===== */
+MOTIONS.r153={topic:'sikh',quiz:'sikh-4',voice:'bm_george',theme:'book',audio:'r153',dur:[6.31, 7.51, 6.31, 4.61, 5.47, 7.68],scenes:[
+{"title": "Fighting in step", "say": "Under Maharaja Ranjit Singh, much of the Sikh army learned to march and fire as drilled units.", "tpl": "card", "big": "Drill", "body": "Moving and firing together"},
+{"title": "European instructors", "say": "Officers who had served in Napoleon's time, including Allard and Ventura, joined the court in eighteen twenty two.", "tpl": "timeline", "events": [["1801", "Ranjit Singh becomes Maharaja"], ["1822", "Allard and Ventura arrive"], ["1839", "Ranjit Singh dies"]]},
+{"title": "A general in Lahore", "say": "This painting shows General Allard with his family in Lahore. Allard led the training of cavalry.", "tpl": "photo", "img": "r153-allard", "caption": "Allard and family, 1836"},
+{"title": "The model brigade", "say": "The Fauj-i-Khas was a showpiece brigade, trained on French lines.", "tpl": "table", "cols": ["Officer", "Main role"], "rows": [["Ventura", "Infantry"], ["Allard", "Cavalry"], ["Court", "Artillery"]], "caption": "Key European officers"},
+{"title": "Why drill muskets?", "say": "Muskets were slow to reload. Drilled ranks could take turns, keeping fire coming.", "tpl": "steps", "steps": [["Fire", "One rank shoots"], ["Reload", "It readies again"], ["Take turns", "Another rank fires"]], "caption": "General musket-era method"},
+{"title": "A change of style", "say": "Horsemen had long been central to Sikh warfare. The reforms gave disciplined infantry and artillery far more weight.", "tpl": "beforeafter", "before": {"label": "Earlier emphasis", "lines": ["Mobile horsemen"]}, "after": {"label": "After reforms", "lines": ["Drilled infantry", "Strong artillery", "Cavalry too"]}}
+]};

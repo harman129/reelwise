@@ -2856,5 +2856,41 @@
   "key": "r150",
   "name": "r150-cloud",
   "file": "img/r150-cloud.jpg"
+ },
+ {
+  "title": "File:Gradient descent.svg",
+  "w": 1280,
+  "h": 1372,
+  "mime": "image/svg+xml",
+  "lic": "Public domain",
+  "artist": "Zerodamage",
+  "page": "https://commons.wikimedia.org/wiki/File:Gradient_descent.svg",
+  "key": "r151",
+  "name": "r151-contour",
+  "file": "img/r151-contour.jpg"
+ },
+ {
+  "title": "File:Painting of General Jean-François Allard and family in Lahore, 1836.jpg",
+  "w": 1280,
+  "h": 849,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown artistUnknown artist",
+  "page": "https://commons.wikimedia.org/wiki/File:Painting_of_General_Jean-Fran%C3%A7ois_Allard_and_family_in_Lahore,_1836.jpg",
+  "key": "r153",
+  "name": "r153-allard",
+  "file": "img/r153-allard.jpg"
+ },
+ {
+  "title": "File:Medinet Habu Ramses III. Tempel Nordostwand Abzeichnung 01.jpg",
+  "w": 1280,
+  "h": 635,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown artistUnknown artist in pay of Ramesses III",
+  "page": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Nordostwand_Abzeichnung_01.jpg",
+  "key": "r154",
+  "name": "r154-habu",
+  "file": "img/r154-habu.jpg"
  }
 ]

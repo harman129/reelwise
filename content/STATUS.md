@@ -129,7 +129,12 @@ Queue line N is reel r(N-1).
 - r148 done: B|food|Pasteurisation: 6 scenes, af_heart, tin theme, 1 picture(s) (public domain), added quiz food-3; check_reel + overlap check passed; audio not listened to.
 - r149 done: C|bio|DNA: 6 scenes, am_michael, nature theme, 1 picture(s) (public domain), added quiz bio-2; check_reel + overlap check passed; audio not listened to. One fix round (step label matched title).
 - r150 done: B|space|Weather: 6 scenes, bf_emma, radar theme, 1 picture(s) (public domain), added quiz space-4; check_reel + overlap check passed; audio not listened to. One fix round (table cell matched title).
-Next: queue line 152 (r151).
+- r151 done: A|ai|Gradient descent: 6 scenes, am_michael, chalk theme, 1 picture(s) (public domain), added quiz ai-4; check_reel + overlap check passed; audio not listened to.
+- r152 done: B|nego|Anchoring: 6 scenes, af_heart, collage theme, 0 picture(s), added quiz nego-3; check_reel + overlap check passed; audio not listened to.
+- r153 done: A|sikh|Khalsa army drill: 6 scenes, bm_george, book theme, 1 picture(s) (public domain), added quiz sikh-4; check_reel + overlap check passed; audio not listened to.
+- r154 done: B|whist|Bronze Age collapse: 6 scenes, af_bella, gold theme, 1 picture(s) (public domain), added quiz whist-4; check_reel + overlap check passed; audio not listened to.
+- r155 done: B|comp|Binary: 6 scenes, bf_emma, tile theme, 0 picture(s), added quiz comp-3; check_reel + overlap check passed; audio not listened to. One fix round (table header matched title).
+Next: queue line 157 (r156).
 
 ## Skipped
 (none yet)
