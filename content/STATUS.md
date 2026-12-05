@@ -34,7 +34,12 @@ Queue line N is reel r(N-1).
 - r053 done: D|fail|Tacoma Narrows: 6 scenes, bf_emma, news theme, 1 picture (collapse, public domain), twist diagram labelled sketch, 1 title fix, quiz fail-1.
 - r054 done: B|comp|What a CPU does: 6 scenes, am_michael, cipher theme, 1 picture (486 die, public domain), quiz comp-1.
 - r055 done: A|ocirc|What an open circuit is: 6 scenes, af_bella, graph theme, no pictures (the one tried was a hand sketch, dropped), simplified diagrams, quiz ocirc-1.
-Next: queue line 57 (r056).
+- r056 done: C|nutr|Calories: 6 scenes, af_heart, light theme, 1 picture (FDA sample label, public domain), quiz nutr-1.
+- r057 done: B|econ|Supply and demand: 6 scenes, bm_george, chart theme, no pictures, curves labelled sketches, quiz econ-1.
+- r058 done: B|groc|Store layout: 6 scenes, am_michael, mosaic theme, 1 picture (supermarket aisle, CC BY-SA 4.0), floor plan labelled simplified, quiz groc-1.
+- r059 done: B|deep|What deep work is: 6 scenes, bf_emma, night theme, no pictures, 1 title fix, quiz deep-1.
+- r060 done: A|mech|Levers explained: 6 scenes, af_bella, blue theme, 1 picture (wheelbarrows, CC BY 4.0), example values, added quiz mech-2.
+Next: queue line 62 (r061).
 
 ## Skipped
 (none yet)

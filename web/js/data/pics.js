@@ -134,3 +134,12 @@ Object.assign(PICS,{"r053-fall": {"ar": 1.2167, "credit": " · Public domain · 
 
 /* photos for r054 */
 Object.assign(PICS,{"r054-die": {"ar": 1.1215, "credit": "Thomy pc at German Wikipedia · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Die_(the_%27heart%27)_of_a_microprocessor_Intel_80486_with_1.2_millions_of_transistors,_ca._1990_(turned_horizontal).jpg"}});
+
+/* photos for r056 */
+Object.assign(PICS,{"r056-label": {"ar": 0.5208, "credit": "U.S. Food and Drug Administration · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:FDA_Nutrition_Facts_Label_2016.png"}});
+
+/* photos for r058 */
+Object.assign(PICS,{"r058-aisle": {"ar": 1.6121, "credit": "Wilfredo Rodríguez (Wilfredor) · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Aisle_in_L_Intermarche_supermarket_in_Quebec_City.jpg"}});
+
+/* photos for r060 */
+Object.assign(PICS,{"r060-barrow": {"ar": 1.7158, "credit": "Oto Zapletal · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Two_wheelbarrows.jpg"}});

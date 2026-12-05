@@ -1716,5 +1716,41 @@
   "key": "r054",
   "name": "r054-die",
   "file": "img/r054-die.jpg"
+ },
+ {
+  "title": "File:FDA Nutrition Facts Label 2016.png",
+  "w": 752,
+  "h": 1444,
+  "mime": "image/png",
+  "lic": "Public domain",
+  "artist": "U.S. Food and Drug Administration",
+  "page": "https://commons.wikimedia.org/wiki/File:FDA_Nutrition_Facts_Label_2016.png",
+  "key": "r056",
+  "name": "r056-label",
+  "file": "img/r056-label.jpg"
+ },
+ {
+  "title": "File:Aisle in L Intermarche supermarket in Quebec City.jpg",
+  "w": 1280,
+  "h": 794,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "page": "https://commons.wikimedia.org/wiki/File:Aisle_in_L_Intermarche_supermarket_in_Quebec_City.jpg",
+  "key": "r058",
+  "name": "r058-aisle",
+  "file": "img/r058-aisle.jpg"
+ },
+ {
+  "title": "File:Two wheelbarrows.jpg",
+  "w": 1280,
+  "h": 746,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "Oto Zapletal",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_wheelbarrows.jpg",
+  "key": "r060",
+  "name": "r060-barrow",
+  "file": "img/r060-barrow.jpg"
  }
 ]
