@@ -703,5 +703,44 @@
   "key": "r004",
   "name": "r004-cond",
   "file": "img/r004-cond.jpg"
+ },
+ {
+  "title": "File:Curveball grip.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Curveball_grip.jpg/1280px-Curveball_grip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Benjamin Charles Baird",
+  "page": "https://commons.wikimedia.org/wiki/File:Curveball_grip.jpg",
+  "key": "r005",
+  "name": "r005-grip",
+  "file": "img/r005-grip.jpg"
+ },
+ {
+  "title": "File:Magnus effect Strömung.png",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Magnus_effect_Str%C3%B6mung.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1023,
+  "h": 1147,
+  "mime": "image/png",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Bartosz Kosiorek / Gang65, derivative work Lämpel",
+  "page": "https://commons.wikimedia.org/wiki/File:Magnus_effect_Str%C3%B6mung.png",
+  "key": "r005",
+  "name": "r005-magnus",
+  "file": "img/r005-magnus.jpg"
+ },
+ {
+  "title": "File:Roberto Hernandez Astros May 2015 Minute Maid windup.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Roberto_Hernandez_Astros_May_2015_Minute_Maid_windup.jpg/1280px-Roberto_Hernandez_Astros_May_2015_Minute_Maid_windup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1921,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "EricEnfermero",
+  "page": "https://commons.wikimedia.org/wiki/File:Roberto_Hernandez_Astros_May_2015_Minute_Maid_windup.jpg",
+  "key": "r005",
+  "name": "r005-pitcher",
+  "file": "img/r005-pitcher.jpg"
  }
 ]
