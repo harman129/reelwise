@@ -234,8 +234,13 @@ Queue line N is reel r(N-1).
 - r253 done: A|emath|RMS of AC: 7 scenes, bm_george, neon theme, 1 picture(s), quiz emath-5; check_reel + overlap check passed; audio not listened to.
 - r254 done: D|geo|Time zones: 7 scenes, af_heart, parch theme, 1 picture(s), quiz geo-2; check_reel + overlap check passed; audio not listened to.
 - r255 done: D|fin|Budgeting: 7 scenes, bf_emma, news theme, 0 picture(s), quiz fin-2; check_reel + overlap check passed; audio not listened to.
+- r256 done: C|wild|Wombat cubes: 7 scenes, am_michael, collage theme, 1 picture(s), quiz wild-4; check_reel + overlap check passed; audio not listened to.
+- r257 done: A|pelec|Diodes: 7 scenes, bm_george, chalk theme, 1 picture(s), quiz pelec-8; check_reel + overlap check passed after one fix; audio not listened to.
+- r258 done: D|fail|Challenger: 7 scenes, af_bella, radar theme, 2 picture(s), quiz fail-2; check_reel + overlap check passed; audio not listened to.
+- r259 done: A|sikh|Golden Temple construction: 7 scenes, af_heart, gold theme, 2 picture(s), quiz sikh-8; check_reel + overlap check passed; audio not listened to.
+- r260 done: D|mfg|Milling: 7 scenes, am_michael, blue theme, 2 picture(s), quiz mfg-3; check_reel + overlap check passed after one fix; audio not listened to.
 
-Next: queue line 257 (r256).
+Next: queue line 262 (r261).
 
 ## Skipped
 (none yet)

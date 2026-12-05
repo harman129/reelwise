@@ -1,0 +1,10 @@
+/* ===== r256 · wild Wombat cubes — templates only (collage) ===== */
+MOTIONS.r256={topic:'wild',quiz:'wild-4',voice:'am_michael',theme:'collage',audio:'r256',dur:[7.63, 5.79, 6.36, 7.9, 7.73, 11.11, 7.59],scenes:[
+{"title": "Meet the wombat", "say": "Wombats are sturdy, burrowing marsupials from Australia. And some of what they leave behind is a very odd shape.", "tpl": "photo", "img": "r256-wombat", "caption": "A common wombat", "sub": "Maria Island, Tasmania"},
+{"title": "Cube-shaped droppings", "say": "The common, or bare-nosed, wombat produces droppings shaped roughly like little cubes.", "tpl": "card", "big": "Cubes", "body": "Flat faces and rounded corners, not perfect dice."},
+{"title": "Not a square exit", "say": "The shape does not come from a square opening. It forms inside, in the last part of the intestine.", "tpl": "card", "big": "Shaped inside", "body": "The exit is round like other animals'."},
+{"title": "Uneven walls", "say": "Researchers found that the intestine wall is not the same all the way round. Some bands are stiffer, and others stretch more.", "tpl": "table", "cols": ["Part of the wall", "What it does"], "rows": [["Stiffer bands", "Move more strongly"], ["Softer bands", "Stretch more"]], "note": "Simplified from laboratory and modelling studies"},
+{"title": "Corners appear", "say": "As the gut squeezes again and again, and the contents dry out, those differences help build flat sides and corners.", "tpl": "steps", "steps": [["Dry out", "The gut absorbs water"], ["Squeeze", "Repeated contractions"], ["Uneven push", "Stiff and soft bands differ"], ["Cubes", "Sides and corners form"]]},
+{"title": "Why cubes?", "say": "Wombats use droppings as scent markers, often on rocks or logs. A flat sided cube may roll less, but that is a suggested benefit, not a proven reason.", "tpl": "card", "big": "A possible perk", "body": "Cubes may stay where they are left."},
+{"title": "A prize for it", "say": "The research won an Ig Nobel Prize in physics in twenty nineteen, an award for work that makes you laugh, then think.", "tpl": "card", "big": "Ig Nobel 2019", "body": "Funny question, real physics of soft materials."}
+]};

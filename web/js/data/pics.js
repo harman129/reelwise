@@ -608,3 +608,18 @@ Object.assign(PICS,{"r253-scope": {"ar": 1.2391, "credit": "Pittigrilli · CC BY
 
 /* photos for r254 */
 Object.assign(PICS,{"r254-meridian": {"ar": 1.3333, "credit": "Christine Matthews · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Meridian_Line,_Greenwich_-_geograph.org.uk_-_2336396.jpg"}});
+
+/* photos for r256 */
+Object.assign(PICS,{"r256-wombat": {"ar": 1.5006, "credit": "Charles J. Sharp · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Common_wombat_(Vombatus_ursinus)_Maria_Island.jpg"}});
+
+/* photos for r257 */
+Object.assign(PICS,{"r257-diode": {"ar": 1.7778, "credit": "Zxelt · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Diode_1N4007.jpg"}});
+
+/* photos for r258 */
+Object.assign(PICS,{"r258-crew": {"ar": 1.25, "credit": "NASA · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Challenger_flight_51-l_crew.jpg"}, "r258-smoke": {"ar": 1.4359, "credit": "NASA; derived by Bcs78 at Hungarian Wikipedia · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:STS51L-10144_black_smoke.jpg"}});
+
+/* photos for r259 */
+Object.assign(PICS,{"r259-temple": {"ar": 1.522, "credit": "Dey.sandip · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Harmandir_Sahib,_Amritsar,_India.jpg"}, "r259-drawing": {"ar": 1.7778, "credit": "Unknown authorUnknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Drawing_of_the_Golden_Temple_at_Amritsar._Temple_in_a_large_lake_(sarovar)._Shrine_and_pilgrimage_site_for_Sikhs,_circa_1860.jpg"}});
+
+/* photos for r260 */
+Object.assign(PICS,{"r260-cutters": {"ar": 0.6138, "credit": "Progress and Poverty · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:End_Mills_and_Drill_Bit.jpg"}, "r260-mill": {"ar": 1.3333, "credit": "Photograph by Clem Rutter, Rochester, Kent. (www.clemrutter.net). · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Leeds_Industrial_Museum_machine_tools_vertical_milling_machine_7175.JPG"}});

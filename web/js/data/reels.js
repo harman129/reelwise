@@ -326,7 +326,12 @@ const RAW=[
 ["natp", "What angle places each new seed in the sunflower model?", "About 137.5 degrees.", "The golden angle.", "It produces visible spirals.", "What is a fiddlehead?", ["A young coiled fern frond", "A kind of seed", "A snail shell"]],
 ["emath", "What is the RMS of a sine wave with a 10 V peak?", "About 7.07 V.", "Peak divided by the square root of two.", "This factor is for sine waves.", "What does an RMS voltage match with a steady DC voltage?", ["Average heating in a resistor", "Peak voltage", "Frequency"]],
 ["geo", "How many degrees of longitude equal one hour?", "15 degrees.", "360 divided by 24.", "Real zones follow borders too.", "What is India's offset from UTC?", ["+5:30", "+5:00", "+8:00"]],
-["fin", "In the 50/30/20 guideline, what is the 20 for?", "Saving or extra debt payments.", "50 for needs, 30 for wants.", "It is only a starting point.", "A $600 yearly bill needs how much each month?", ["$50", "$60", "$600"]]
+["fin", "In the 50/30/20 guideline, what is the 20 for?", "Saving or extra debt payments.", "50 for needs, 30 for wants.", "It is only a starting point.", "A $600 yearly bill needs how much each month?", ["$50", "$60", "$600"]],
+["wild", "Where do wombat droppings get their cube shape?", "In the last part of the intestine.", "Wall stiffness varies around the gut.", "The exit itself is not square.", "What differs around the intestine wall?", ["Stiffness", "Colour", "Temperature"]],
+["pelec", "Which end of a diode does the band mark?", "The cathode.", "Conventional current leaves through it.", "Silicon drops about 0.6 to 0.7 V forward.", "What is turning AC into one-way current called?", ["Rectification", "Amplification", "Insulation"]],
+["fail", "What failed on Challenger?", "An O-ring seal in a booster joint.", "Cold made the rubber less resilient.", "Engineers had warned the night before.", "Which part held the failed seal?", ["The right solid rocket booster", "The crew cabin", "The landing gear"]],
+["sikh", "Why does the Golden Temple have four entrances?", "To welcome people from all directions.", "It signals openness to everyone.", "The Adi Granth was installed in 1604.", "Who built the shrine in the pool?", ["Guru Arjan", "Guru Nanak", "Maharaja Ranjit Singh"]],
+["mfg", "In milling, what spins?", "The cutter.", "On a lathe the workpiece spins.", "A basic mill has X, Y and Z axes.", "In climb milling, how does the chip change?", ["Thick to thin", "Thin to thick", "It stays the same"]]
 ];
 const cnt={};
 const REELS=RAW.map(x=>{cnt[x[0]]=(cnt[x[0]]||0)+1;const r={id:x[0]+'-'+cnt[x[0]],t:x[0],h:x[1],b:x[2],k:x[3],d:x[4],q:x[5],o:x[6]};r.exp=Math.max(6,(r.h+' '+r.b+' '+r.k).split(/\s+/).length/3.3);return r});

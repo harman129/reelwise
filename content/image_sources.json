@@ -3924,5 +3924,101 @@
   "key": "r252",
   "name": "r252-fern",
   "file": "img/r252-fern.jpg"
+ },
+ {
+  "title": "File:Diode 1N4007.jpg",
+  "w": 1280,
+  "h": 720,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Zxelt",
+  "page": "https://commons.wikimedia.org/wiki/File:Diode_1N4007.jpg",
+  "key": "r257",
+  "name": "r257-diode",
+  "file": "img/r257-diode.jpg"
+ },
+ {
+  "title": "File:Challenger flight 51-l crew.jpg",
+  "w": 1280,
+  "h": 1024,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "NASA",
+  "page": "https://commons.wikimedia.org/wiki/File:Challenger_flight_51-l_crew.jpg",
+  "key": "r258",
+  "name": "r258-crew",
+  "file": "img/r258-crew.jpg"
+ },
+ {
+  "title": "File:STS51L-10144 black smoke.jpg",
+  "w": 751,
+  "h": 523,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "NASA; derived by Bcs78 at Hungarian Wikipedia",
+  "page": "https://commons.wikimedia.org/wiki/File:STS51L-10144_black_smoke.jpg",
+  "key": "r258",
+  "name": "r258-smoke",
+  "file": "img/r258-smoke.jpg"
+ },
+ {
+  "title": "File:Harmandir Sahib, Amritsar, India.jpg",
+  "w": 1280,
+  "h": 841,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Dey.sandip",
+  "page": "https://commons.wikimedia.org/wiki/File:Harmandir_Sahib,_Amritsar,_India.jpg",
+  "key": "r259",
+  "name": "r259-temple",
+  "file": "img/r259-temple.jpg"
+ },
+ {
+  "title": "File:Drawing of the Golden Temple at Amritsar. Temple in a large lake (sarovar). Shrine and pilgrimage site for Sikhs, circa 1860.jpg",
+  "w": 1280,
+  "h": 720,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Drawing_of_the_Golden_Temple_at_Amritsar._Temple_in_a_large_lake_(sarovar)._Shrine_and_pilgrimage_site_for_Sikhs,_circa_1860.jpg",
+  "key": "r259",
+  "name": "r259-drawing",
+  "file": "img/r259-drawing.jpg"
+ },
+ {
+  "title": "File:Common wombat (Vombatus ursinus) Maria Island.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Charles J. Sharp",
+  "page": "https://commons.wikimedia.org/wiki/File:Common_wombat_(Vombatus_ursinus)_Maria_Island.jpg",
+  "key": "r256",
+  "name": "r256-wombat",
+  "file": "img/r256-wombat.jpg"
+ },
+ {
+  "title": "File:End Mills and Drill Bit.jpg",
+  "w": 1257,
+  "h": 2048,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "Progress and Poverty",
+  "page": "https://commons.wikimedia.org/wiki/File:End_Mills_and_Drill_Bit.jpg",
+  "key": "r260",
+  "name": "r260-cutters",
+  "file": "img/r260-cutters.jpg"
+ },
+ {
+  "title": "File:Leeds Industrial Museum machine tools vertical milling machine 7175.JPG",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Photograph by Clem Rutter, Rochester, Kent. (www.clemrutter.net).",
+  "page": "https://commons.wikimedia.org/wiki/File:Leeds_Industrial_Museum_machine_tools_vertical_milling_machine_7175.JPG",
+  "key": "r260",
+  "name": "r260-mill",
+  "file": "img/r260-mill.jpg"
  }
 ]
