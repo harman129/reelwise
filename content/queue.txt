@@ -1,0 +1,750 @@
+B|house|Choosing land
+C|long|Exercise
+D|tools|Tape measure
+A|dc|What a data center is
+B|hvac|Refrigeration cycle
+M|colormem|Color memory: 4 steps
+C|sport|Why baseballs curve
+M|maze|Maze: warm-up
+A|ww1|Why a tank is called a tank
+M|chess|Mate in one: back-rank
+D|bias|Confirmation bias
+A|chem|Atoms and elements
+M|sudoku|Mini sudoku 6x6: easy
+M|hanoi|Tower of Hanoi: 3 discs
+P|ship|Malcolm McLean
+B|math|Zero
+D|canh|First Nations
+C|lift|Progressive overload
+A|punjab|Punjab means five waters
+D|weld|MIG basics
+M|sliding|Sliding puzzle 5x5: first
+B|phone|Chips and SoCs
+C|wild|Octopus hearts
+B|watch|What ticks in a watch
+D|cyber|Passwords
+R|pattern|Pattern breather 1
+D|stats|Mean median mode
+A|eng|Four-stroke cycle
+B|whist|First cities of Mesopotamia
+A|pelec|Reading resistor colours
+B|space|Earth's layers
+P|gps|Trilateration
+A|electr|Apprenticeship path
+B|jwood|Why Japanese saws pull
+B|plumb|Drain and vent system
+B|pol|Democracy
+B|car|Assembly line
+P|fermi|Piano tuners
+P|codes|Caesar cipher
+A|sikh|Ranjit Singh's modernised army
+D|safe|PPE
+M|riddle|Riddle: the river crossing
+B|phys|Newton's laws
+M|picture|Picture puzzle 6x6: harbour
+B|philo|Socrates
+B|chain|What a blockchain is
+B|psych|Memory
+B|nego|BATNA
+D|mfg|Lathe
+C|bio|Cells
+A|hyd|Pascal's law
+A|emath|Ohm's law calculations
+A|ai|What machine learning is
+B|agri|Soil
+B|food|Preservation
+A|ww2|The magnetron that won the war
+P|natp|Fibonacci in flowers
+A|pinv|Kapany and fibre optics
+B|mgmt|What managers do
+A|drone|How a quadcopter flies
+A|elecf|Voltage current resistance
+M|schulte|Schulte table 3x3
+D|fail|Tacoma Narrows
+B|comp|What a CPU does
+A|ocirc|What an open circuit is
+C|nutr|Calories
+B|econ|Supply and demand
+B|groc|Store layout
+B|deep|What deep work is
+A|mech|Levers explained
+D|geo|Continents
+A|elecf|Ohm's law
+D|metal|Steel vs iron
+D|comm|Clear sentences
+D|fin|Compound interest
+A|dc|Racks and servers
+R|pattern|Pattern breather 2
+A|emath|Power formula
+A|pinv|Why light stays in glass
+A|chem|Periodic table logic
+A|sikh|Cannons on camels (zamburak)
+A|mech|The wheel and axle
+A|ww1|Trench design and drainage
+A|hyd|Why oil not air
+A|electr|Reading a panel
+A|eng|Two-stroke engines
+A|drone|Brushless motors
+A|ocirc|Finding a break with a meter
+A|ai|Neurons and weights
+A|punjab|The five rivers
+B|car|Dealerships
+A|ww2|How radar works
+B|phone|Supply chain
+A|pelec|Breadboard basics
+B|space|Plate tectonics
+B|plumb|P-traps
+B|deep|Shallow work
+B|psych|Habits
+B|econ|Opportunity cost
+A|dc|Cooling systems
+A|elecf|Series circuits
+B|jwood|Kanna plane
+R|pattern|Pattern breather 3
+A|emath|Series resistance sums
+B|phys|Gravity
+B|hvac|Compressor
+B|math|Prime numbers
+A|mech|Pulleys and mechanical advantage
+B|comp|Memory and storage
+A|chem|Electrons and shells
+A|ww2|Enigma and the bombes
+B|house|Site drainage
+B|nego|ZOPA
+A|punjab|Indus Valley roots
+B|watch|The mainspring
+B|food|Canning
+A|sikh|Lahore fort engineering
+B|philo|Plato's cave
+A|drone|Propeller pitch
+A|pelec|Using a multimeter
+B|pol|Republics
+A|hyd|Hydraulic jack
+B|chain|Hashes explained
+B|mgmt|Delegation
+A|eng|Diesel vs petrol
+B|agri|Fertiliser
+A|pinv|Punjabi inventors overview
+A|ai|Training and loss
+A|eng|Crankshaft and pistons
+A|ww1|Barbed wire and wire cutters
+A|electr|Breakers and GFCI
+A|punjab|Harappa's cities
+A|elecf|Parallel circuits
+M|chess|Mate in two: smothered hint
+A|ocirc|Continuity testing
+A|pinv|Har Gobind Khorana and the genetic code
+A|ww2|Colossus the codebreaker
+A|emath|Parallel resistance
+B|groc|Why milk is at the back
+A|drone|Flight controllers
+B|whist|Ancient Egypt
+C|sport|Marathon physiology
+R|pattern|Pattern breather 4
+A|dc|PUE efficiency
+A|electr|Wire colours and sizes
+A|mech|Gears and gear ratios
+A|hyd|Excavator arm
+B|philo|Aristotle
+A|ww1|The Haber-Bosch process at war
+A|ocirc|Blown fuse as open circuit
+A|pelec|Soldering well
+C|wild|Honey never spoils
+C|nutr|Macros
+C|lift|Muscle growth
+B|mgmt|One-on-ones
+A|chem|Ionic bonds
+B|chain|Blocks and chains
+C|long|Sleep
+B|food|Pasteurisation
+C|bio|DNA
+B|space|Weather
+A|ai|Gradient descent
+B|nego|Anchoring
+A|sikh|Khalsa army drill
+B|whist|Bronze Age collapse
+B|comp|Binary
+B|hvac|Evaporator and condenser
+B|plumb|Water pressure
+B|watch|Escapement
+B|econ|Inflation
+B|deep|Rituals
+B|jwood|Nomi chisels
+B|groc|Margins
+A|elecf|Power in watts
+M|picture|Picture puzzle 6x6: mountain
+A|hyd|Hydraulic pumps
+B|agri|Crop rotation
+B|phys|Energy conservation
+B|car|Platform sharing
+A|emath|Voltage divider math
+A|eng|Camshaft and valves
+B|psych|Motivation
+A|pinv|Sikh engineers in history
+B|phone|Screens
+M|maze|Maze: the long way
+A|ww2|Mulberry floating harbours
+A|chem|Covalent bonds
+B|math|Fractions
+B|pol|Parliament vs presidential
+A|drone|LiPo batteries
+B|house|Foundations types
+A|ocirc|Switches are controlled opens
+A|sikh|Foundry of Lahore guns
+A|pelec|LEDs and resistors
+A|electr|Conduit bending
+A|ww1|Zeppelins and early bombing
+A|punjab|Alexander in Punjab
+M|sudoku|Mini sudoku 6x6: steady
+M|hanoi|Tower of Hanoi: 4 discs
+M|chess|Fork the king and queen
+A|ai|Overfitting
+A|pelec|Capacitors in practice
+A|mech|Inclined plane
+D|weld|TIG basics
+A|emath|Kirchhoff in numbers
+A|dc|Backup power and UPS
+A|electr|Three-way switches
+R|pattern|Pattern breather 5
+P|gps|Satellites
+A|sikh|Sikh artillery vs British
+P|natp|Honeycomb hexagons
+A|ww1|Dazzle camouflage on ships
+A|elecf|AC vs DC
+P|codes|Frequency analysis
+P|ship|Container sizes
+A|pinv|Dalip Singh Saund
+A|ai|Neural network layers
+P|fermi|Golf balls in bus
+A|ocirc|Broken wire diagnosis
+A|hyd|Control valves
+A|dc|Diesel generators
+A|ww2|The Spitfire's elliptical wing
+A|mech|Screws
+A|drone|ESCs
+B|mgmt|Feedback
+R|pattern|Pattern breather 6
+B|math|Percentages
+B|whist|Classical Greece
+A|punjab|Mauryan and Gupta influence
+B|car|Suppliers tiers
+B|agri|Irrigation
+A|dc|Network fabric
+M|colormem|Color memory: 6 steps
+A|eng|Turbocharger
+B|phys|Momentum
+M|schulte|Schulte table 4x4
+B|deep|Time blocking
+B|watch|Balance wheel
+B|psych|Attention
+B|econ|Interest rates
+A|chem|Moles
+B|jwood|Joinery without nails
+B|groc|Inventory
+B|food|Packaging
+A|ai|Transformers and attention
+B|house|Footings
+B|hvac|Furnace basics
+B|comp|Operating systems
+B|phone|Cameras
+B|philo|Stoicism
+B|nego|Listening first
+A|eng|Fuel injection
+B|plumb|Sizing pipes
+A|drone|Frame materials
+A|ww2|Rolls-Royce Merlin engine
+B|chain|Proof of work
+A|elecf|Why 3 phase
+B|pol|Separation of powers
+B|space|Seasons
+A|punjab|Mughal Punjab
+A|electr|Grounding and bonding
+A|ww1|Sound ranging to find guns
+A|sikh|Havelis and Sikh architecture
+M|chess|Pin and win the piece
+A|hyd|Cylinders and rods
+A|ocirc|Loose connections
+A|chem|Balancing equations
+A|pinv|Amar Bose and sound
+A|pelec|Transistor as switch
+C|long|Blood pressure
+R|pattern|Pattern breather 7
+A|emath|RMS of AC
+D|geo|Time zones
+D|fin|Budgeting
+C|wild|Wombat cubes
+M|riddle|Riddle: the two doors
+A|pelec|Diodes
+D|fail|Challenger
+A|sikh|Golden Temple construction
+D|mfg|Milling
+D|canh|Vikings in Newfoundland
+D|cyber|Phishing
+C|bio|Genes
+A|mech|Cams and followers
+C|sport|Olympic origin
+D|stats|Standard deviation
+C|lift|Protein
+D|tools|Calipers
+C|nutr|Fibre
+A|mech|Linkages and four-bar
+A|electr|Lockout tagout
+D|comm|Short words
+A|chem|Acids and bases
+A|ww1|The creeping barrage
+D|metal|Alloys
+D|bias|Anchoring
+B|mgmt|Goals and OKRs
+A|dc|Fibre between buildings
+D|safe|Lockout tagout
+A|pinv|Jagdish Chandra Bose's radio work
+A|hyd|Pressure relief valves
+A|elecf|Magnetism and current
+A|punjab|Guru Nanak's birth
+A|emath|Phase angle
+A|eng|Spark plugs
+A|drone|Radio links
+B|house|Framing basics
+B|agri|Tractors
+B|plumb|Copper vs PEX
+B|chain|Mining
+B|comp|IP addresses
+A|ocirc|Open vs short
+A|ww2|Proximity fuzes
+B|nego|Concessions
+B|math|Algebra intuition
+A|ai|Tokens and language models
+R|pattern|Pattern breather 8
+B|deep|Attention residue
+B|hvac|Heat pumps
+B|phone|Batteries
+B|phys|Waves
+B|space|Tides
+B|pol|Constitutions
+B|econ|GDP
+B|jwood|Dovetail variations
+B|car|Just-in-time
+B|food|Additives
+B|watch|Jewels in watches
+A|ocirc|Series circuit failures
+B|whist|Rise of Rome
+B|philo|Epicurus
+B|psych|Sleep
+M|maze|Maze: dead-end trap
+M|sudoku|Mini sudoku 6x6: tricky
+A|eng|Engine cooling
+A|hyd|Hydraulic fluid
+B|groc|Supply chain
+A|ww1|Mustard gas and gas masks
+M|picture|Picture puzzle 6x6: bridge
+A|pelec|Voltage dividers
+A|emath|Power factor
+A|electr|Load calculations
+A|drone|FPV video
+A|punjab|The ten Gurus
+A|ai|Embeddings
+M|chess|Skewer the rook
+A|elecf|Generators
+A|chem|pH
+A|mech|Friction and bearings
+A|ww2|Bouncing bomb physics
+A|pinv|Pushpa Bhargava
+A|sikh|Canals and irrigation under Ranjit Singh
+A|dc|Hot aisle cold aisle
+B|plumb|Soldering copper
+B|nego|Principled negotiation
+A|punjab|Formation of the Khalsa
+A|electr|Code basics
+B|jwood|Mortise and tenon
+A|pinv|Punjabi tractor innovation
+A|ocirc|Christmas lights puzzle
+A|dc|Water use
+B|phys|Light and colour
+B|agri|Seeds
+A|emath|Three-phase maths
+B|mgmt|Hiring
+A|chem|Oxidation and rust
+A|drone|Gyro and PID
+R|pattern|Pattern breather 9
+B|comp|DNS
+A|ai|Reinforcement learning
+A|eng|Lubrication
+A|hyd|Accumulators
+B|chain|Wallets and keys
+B|whist|Silk Road
+A|elecf|Transformers
+B|pol|Federalism
+A|sikh|Forts of the Sikh frontier
+B|deep|Digital minimalism
+A|mech|Springs
+B|food|Food safety
+B|groc|Cold chain
+B|hvac|Thermostats
+B|watch|Quartz crystals
+A|ww2|Sherman tank design
+B|car|Model years
+A|ww1|Early aircraft synchronizer gear
+B|philo|Descartes
+A|pelec|Relays
+A|chem|States of matter
+B|econ|Comparative advantage
+A|electr|Outlets and receptacles
+B|space|The Moon
+B|house|Load paths
+B|math|Geometry proofs
+B|phone|Apps stores
+P|codes|Vigenere
+P|gps|Atomic clocks
+A|ocirc|Voltage across an open
+A|mech|Torque
+B|psych|Stress
+M|chess|Discovered attack
+A|pelec|Arduino basics
+M|sliding|Sliding puzzle 5x5: second
+A|drone|Thrust-to-weight
+A|punjab|Misls and confederacies
+C|wild|Bananas radioactive
+A|dc|Storage arrays
+R|pattern|Pattern breather 10
+C|bio|Proteins
+A|ww1|U-boats and convoy defence
+M|hanoi|Tower of Hanoi: 5 discs
+C|sport|Offside
+P|ship|Stacking
+M|colormem|Color memory: 8 steps
+D|weld|Stick welding
+R|pattern|Pattern breather 11
+A|emath|Decibels
+C|long|Cholesterol
+C|nutr|Vitamins
+A|ai|Image recognition
+P|natp|Fractals in ferns
+A|ww2|Liberty ship mass production
+A|elecf|Capacitance
+A|eng|Compression ratio
+A|hyd|Hydraulic hose rules
+A|pinv|The Jugaad mindset
+M|schulte|Schulte table 5x5
+P|fermi|Atoms in a grain
+B|space|The Sun
+B|hvac|Ductwork
+B|philo|Hume
+A|sikh|Sikh swords and talwar steel
+A|dc|Tier ratings
+B|psych|Emotions
+B|econ|Money creation
+C|lift|Rest days
+B|math|Pythagoras
+B|deep|Boredom
+B|groc|Barcodes
+B|pol|Elections
+A|emath|Time constants RC
+B|food|Supply chain
+B|comp|HTTP
+A|pelec|Pull-up resistors
+B|whist|Han China
+B|chain|Digital signatures
+B|nego|Silence
+A|electr|Residential service entry
+B|mgmt|Meetings
+B|jwood|Sharpening on stones
+A|elecf|Inductance
+A|sikh|Chakram design
+B|plumb|Water heaters
+B|watch|Automatic winding
+B|phys|Sound
+A|chem|Solutions
+B|phone|Carriers
+A|punjab|Ranjit Singh's kingdom
+A|ww2|Jet engine race
+A|hyd|Loader bucket
+A|ai|Bias in data
+B|house|Roof trusses
+A|pinv|Sikh turban helmet research
+B|car|Recalls
+B|agri|Pests
+A|mech|Belts and chains
+A|ocirc|Corroded terminals
+A|eng|Engine balance and firing order
+A|punjab|Anglo-Sikh wars
+A|drone|GPS return home
+A|ww1|Railway guns
+A|sikh|Armour and Sikh warriors
+A|eng|Flywheel and clutch
+A|pelec|Power supplies
+A|mech|Ratchets and pawls
+A|hyd|Pilot controls
+R|pattern|Pattern breather 12
+A|ocirc|Thermal fuses
+A|electr|Troubleshooting a dead outlet
+A|dc|Power density
+A|emath|Reactance
+A|elecf|Grounding
+A|ww1|The Big Bertha howitzer
+A|ai|Hallucinations
+M|maze|Maze: spiral
+A|chem|Reaction rates
+B|psych|Conditioning
+B|space|Planets
+B|plumb|Toilets work
+M|chess|Deflect the defender
+A|drone|Battery safety
+A|ww2|V-2 rocket engineering
+M|picture|Picture puzzle 7x7: city
+M|sudoku|Mini sudoku 6x6: harder
+A|pinv|Tractor trolley engineering
+B|chain|Double spend
+B|agri|Harvest
+B|food|Shelf life
+B|deep|Training focus
+B|whist|Islamic Golden Age
+B|phone|Subsidies
+B|econ|Central banks
+B|mgmt|Motivation at work
+B|house|Sheathing and wrap
+R|pattern|Pattern breather 13
+A|ww1|Mark I tank mechanics
+B|philo|Kant
+B|nego|Good cop bad cop
+B|math|Pi
+A|drone|Props and balance
+B|watch|Gear trains
+B|comp|Routers
+A|chem|Catalysts
+A|mech|Flywheels
+A|sikh|Mint and coinage
+A|ai|Fine-tuning
+B|jwood|Dai block adjustment
+A|punjab|Canal colonies
+A|hyd|Hydraulic motors
+B|car|Depreciation
+D|comm|Emails
+B|pol|Voting systems
+A|emath|Impedance
+B|groc|Loyalty cards
+A|dc|Liquid cooling
+B|phys|Heat and temperature
+D|bias|Availability
+A|elecf|Static electricity
+A|ww2|Penicillin mass production
+A|pelec|Batteries
+A|eng|Transmission basics
+C|bio|Mitosis
+A|pinv|Green Revolution machinery
+C|nutr|Minerals
+C|lift|Squat form
+D|safe|Fall protection
+D|fin|Emergency fund
+D|tools|Micrometer
+M|riddle|Riddle: the missing dollar
+B|hvac|Airflow and CFM
+C|sport|Basketball physics
+A|ocirc|Car circuit faults
+D|geo|Maps projections
+D|cyber|Two-factor
+M|chess|Mate in two: queen sacrifice
+D|canh|Cartier
+C|long|Smoking
+C|wild|Sharks older than trees
+D|metal|Heat treatment
+D|stats|Sampling
+A|electr|Tools of the trade
+R|pattern|Pattern breather 14
+D|mfg|CNC
+A|mech|Center of gravity
+B|deep|Quitting social media
+A|ww1|Field telephones and wireless
+D|fail|Comet airliner
+A|pelec|Fuses
+B|house|Windows
+A|dc|Fire suppression
+A|ai|Prompting
+A|sikh|Fauj-i-Khas
+B|mgmt|Conflict
+A|eng|Driveshaft and differential
+B|math|Trigonometry
+A|elecf|Conductors and insulators
+A|drone|Motor KV rating
+A|hyd|Pressure vs flow
+A|ocirc|Tracing with half-split method
+A|electr|Aluminum wiring
+A|emath|Transformer ratio
+A|pinv|Punjabi inventor of the ATM-like device
+B|watch|Complications
+B|phone|Design cycles
+B|pol|Political parties
+A|chem|Energy in reactions
+A|ww2|Sonar and ASDIC
+B|plumb|Faucet cartridges
+B|psych|Social proof
+B|agri|Greenhouses
+R|pattern|Pattern breather 15
+A|punjab|1947 Partition
+B|econ|Markets
+B|phys|Entropy
+B|car|Leasing
+B|philo|Utilitarianism
+B|whist|Medieval Europe
+B|food|Flavour science
+P|codes|Enigma
+B|chain|Consensus
+A|ww2|Norden bombsight
+A|emath|Wire voltage drop
+B|hvac|Filters
+P|natp|Spiral shells
+B|nego|Deadlines
+B|groc|Private label
+A|punjab|Green Revolution
+A|hyd|Heat in hydraulics
+A|dc|Location choices
+A|mech|Hooke's joint
+A|drone|Camera gimbals
+B|jwood|Shou sugi ban
+A|ocirc|Neutral open dangers
+B|comp|Wi-Fi
+B|space|Stars life
+M|hanoi|Tower of Hanoi: 6 discs
+P|ship|Cranes
+A|ai|GPUs and AI
+P|gps|Relativity in GPS
+A|electr|Smoke detector wiring
+A|pinv|Fibre in endoscopes
+D|weld|Weld joints
+P|fermi|Heartbeats in life
+M|schulte|Schulte table 5x5 timed
+M|colormem|Color memory: 10 steps
+A|pelec|Reading schematics
+A|emath|Kilowatt-hours
+A|chem|Organic carbon
+A|eng|Hybrid powertrains
+A|pelec|Oscilloscope basics
+A|sikh|Bridges of boats over rivers
+R|pattern|Pattern breather 16
+A|elecf|Wire gauge
+A|punjab|Punjabi language and Gurmukhi
+A|ai|Training data scale
+A|ww1|Tunnelling and mine warfare
+M|sudoku|Mini sudoku 6x6: tough
+A|ww2|Radio jamming
+A|sikh|Gunpowder supply
+M|picture|Picture puzzle 7x7: engine
+B|hvac|Humidity
+A|hyd|Contamination and filters
+A|mech|Differential gear
+A|drone|Drone regulations
+A|ocirc|Open ground
+A|ww1|Steel helmets
+A|eng|Electric motor vs engine
+A|electr|Motor starters
+M|chess|Remove the guard
+B|pol|Lobbying
+M|maze|Maze: big grid
+B|whist|Mongol Empire
+B|psych|Conformity
+B|jwood|Kumiko lattice
+A|chem|Polymers
+B|math|Exponents
+A|elecf|Kirchhoff's laws
+B|phys|Pressure
+B|groc|Shrinkage
+B|food|Frozen foods
+A|pinv|Fibre in the internet
+A|dc|GPU clusters
+C|sport|Swimming drag
+B|phone|Rare earths
+B|agri|Dairy farming
+B|mgmt|Prioritising
+B|space|Black holes
+B|watch|Chronograph
+B|comp|Packets
+B|plumb|Shutoff valves
+B|nego|Win-win
+C|wild|Oxford older than Aztecs
+B|philo|Free will
+C|lift|Deadlift
+B|car|EV transition
+B|deep|Shutdown routines
+B|house|Insulation
+C|long|Social ties
+C|bio|Evolution
+A|drone|Telemetry
+B|econ|Monopolies
+B|chain|Proof of stake
+A|ai|Backpropagation
+R|pattern|Pattern breather 17
+A|dc|CDNs
+A|electr|Arc faults
+C|nutr|Water
+A|emath|Efficiency
+A|elecf|Batteries
+A|ww1|Flamethrowers
+A|pinv|Medical fibre scopes
+A|ww2|PLUTO fuel pipeline
+A|chem|Electrolysis
+A|pelec|Op-amps
+A|hyd|Brakes with hydraulics
+A|eng|Exhaust and catalytic converter
+A|pinv|Sundar-style innovation lessons
+A|sikh|Engineers from Europe
+A|punjab|Bhangra origins
+A|chem|Gases and pressure
+A|ocirc|Breaker trips
+A|dc|Redundancy N+1
+A|sikh|The Battle of Chillianwala
+A|emath|Resonance frequency
+M|chess|Endgame: opposition
+A|electr|EV charger install
+A|mech|Worm gears
+A|ww1|Hydrophones against submarines
+B|groc|Produce handling
+R|pattern|Pattern breather 18
+A|mech|Governors
+B|chain|Smart contracts
+B|phone|Assembly in factories
+A|punjab|Langar tradition
+B|agri|Livestock
+A|ww2|Manhattan Project engineering
+A|pelec|Motor drivers
+A|ocirc|Relay coil open
+A|elecf|Frequency
+A|hyd|Pressure injection danger
+B|mgmt|Org structure
+B|phys|Electromagnetism
+B|comp|TCP
+B|whist|Black Death
+B|house|Vapor barrier
+A|drone|Wiring and soldering
+B|econ|Externalities
+B|philo|Mind and body
+B|food|Processing levels
+B|psych|Learning styles myth
+B|space|Galaxies
+B|pol|Courts
+B|jwood|Tools of the miyadaiku
+B|plumb|Leaks
+B|car|Batteries cost
+A|eng|Knock and octane
+B|deep|Flow
+A|ai|Diffusion image models
+B|hvac|Ventilation
+A|sikh|Legacy of Sikh military engineering
+B|nego|Information gathering
+A|ww1|Logistics of the Western Front
+A|elecf|Electrical safety
+B|math|Logarithms
+A|pinv|Kapany's legacy
+B|watch|Tourbillon
+A|ocirc|Safe troubleshooting steps
+A|ai|Evaluating models
+A|chem|Lab safety
+A|dc|Data center energy use
+A|drone|First flight checklist
+A|eng|Engine tuning basics
+A|ww2|Landing craft design
+A|hyd|Load-sensing systems
+A|punjab|Punjab today
+A|electr|A day on the job
+A|pelec|Debugging a circuit
+R|pattern|Pattern breather 19
+A|mech|Gearbox in a drill
+A|emath|Complex numbers for AC
