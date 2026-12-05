@@ -623,3 +623,15 @@ Object.assign(PICS,{"r259-temple": {"ar": 1.522, "credit": "Dey.sandip · CC BY-
 
 /* photos for r260 */
 Object.assign(PICS,{"r260-cutters": {"ar": 0.6138, "credit": "Progress and Poverty · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:End_Mills_and_Drill_Bit.jpg"}, "r260-mill": {"ar": 1.3333, "credit": "Photograph by Clem Rutter, Rochester, Kent. (www.clemrutter.net). · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Leeds_Industrial_Museum_machine_tools_vertical_milling_machine_7175.JPG"}});
+
+/* photos for r264 */
+Object.assign(PICS,{"r264-camshaft": {"ar": 1.5006, "credit": "HReuter · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:XK_engine_camshafts-2826.jpg"}});
+
+/* photos for r265 */
+Object.assign(PICS,{"r265-stadium": {"ar": 1.5006, "credit": "dronepicr · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Ancient_Olympia_Stadium_in_Greece_(51224128585).jpg"}, "r265-athens": {"ar": 1.3333, "credit": "Unknown authorUnknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Athens_1896-Pan-Athenian_stadium.jpg"}});
+
+/* photos for r263 */
+Object.assign(PICS,{"r263-helix": {"ar": 1.3289, "credit": "National Human Genome Research Institute · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:DNA_Double_Helix_by_NHGRI.jpg"}});
+
+/* photos for r261 */
+Object.assign(PICS,{"r261-house": {"ar": 1.7778, "credit": "D. Gordon E. Robertson · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:L%27Anse_aux_Meadows,_entrance_to_long_house.jpg"}, "r261-sculpture": {"ar": 1.5023, "credit": "Gordon Leggett · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:2022-08-27_04_Silhouette_sculpture_of_Norsemen_above_L%27Anse_aux_Meadows,_NFL_CAN.jpg"}});

@@ -4020,5 +4020,77 @@
   "key": "r260",
   "name": "r260-mill",
   "file": "img/r260-mill.jpg"
+ },
+ {
+  "title": "File:XK engine camshafts-2826.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "HReuter",
+  "page": "https://commons.wikimedia.org/wiki/File:XK_engine_camshafts-2826.jpg",
+  "key": "r264",
+  "name": "r264-camshaft",
+  "file": "img/r264-camshaft.jpg"
+ },
+ {
+  "title": "File:Ancient Olympia Stadium in Greece (51224128585).jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "dronepicr",
+  "page": "https://commons.wikimedia.org/wiki/File:Ancient_Olympia_Stadium_in_Greece_(51224128585).jpg",
+  "key": "r265",
+  "name": "r265-stadium",
+  "file": "img/r265-stadium.jpg"
+ },
+ {
+  "title": "File:Athens 1896-Pan-Athenian stadium.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Athens_1896-Pan-Athenian_stadium.jpg",
+  "key": "r265",
+  "name": "r265-athens",
+  "file": "img/r265-athens.jpg"
+ },
+ {
+  "title": "File:DNA Double Helix by NHGRI.jpg",
+  "w": 1192,
+  "h": 897,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "National Human Genome Research Institute",
+  "page": "https://commons.wikimedia.org/wiki/File:DNA_Double_Helix_by_NHGRI.jpg",
+  "key": "r263",
+  "name": "r263-helix",
+  "file": "img/r263-helix.jpg"
+ },
+ {
+  "title": "File:L'Anse aux Meadows, entrance to long house.jpg",
+  "w": 1280,
+  "h": 720,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "D. Gordon E. Robertson",
+  "page": "https://commons.wikimedia.org/wiki/File:L%27Anse_aux_Meadows,_entrance_to_long_house.jpg",
+  "key": "r261",
+  "name": "r261-house",
+  "file": "img/r261-house.jpg"
+ },
+ {
+  "title": "File:2022-08-27 04 Silhouette sculpture of Norsemen above L'Anse aux Meadows, NFL CAN.jpg",
+  "w": 1280,
+  "h": 852,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Gordon Leggett",
+  "page": "https://commons.wikimedia.org/wiki/File:2022-08-27_04_Silhouette_sculpture_of_Norsemen_above_L%27Anse_aux_Meadows,_NFL_CAN.jpg",
+  "key": "r261",
+  "name": "r261-sculpture",
+  "file": "img/r261-sculpture.jpg"
  }
 ]

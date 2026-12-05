@@ -239,8 +239,13 @@ Queue line N is reel r(N-1).
 - r258 done: D|fail|Challenger: 7 scenes, af_bella, radar theme, 2 picture(s), quiz fail-2; check_reel + overlap check passed; audio not listened to.
 - r259 done: A|sikh|Golden Temple construction: 7 scenes, af_heart, gold theme, 2 picture(s), quiz sikh-8; check_reel + overlap check passed; audio not listened to.
 - r260 done: D|mfg|Milling: 7 scenes, am_michael, blue theme, 2 picture(s), quiz mfg-3; check_reel + overlap check passed after one fix; audio not listened to.
+- r261 done: D|canh|Vikings in Newfoundland: 7 scenes, bm_george, parch theme, 2 picture(s); check_reel + overlap check passed; audio not listened to.
+- r262 done: D|cyber|Phishing: 7 scenes, af_bella, cipher theme, 0 picture(s); check_reel + overlap check passed after one fix; audio not listened to.
+- r263 done: C|bio|Genes: 7 scenes, bf_emma, nature theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
+- r264 done: A|mech|Cams and followers: 7 scenes, am_michael, graph theme, 1 picture(s); check_reel + overlap check passed (cam diagram geometry adjusted); audio not listened to.
+- r265 done: C|sport|Olympic origin: 7 scenes, af_heart, mosaic theme, 2 picture(s); check_reel + overlap check passed after one fix; audio not listened to.
 
-Next: queue line 262 (r261).
+Next: queue line 267 (r266).
 
 ## Skipped
 (none yet)
