@@ -524,3 +524,15 @@ Object.assign(PICS,{"r213-lions": {"ar": 0.7499, "credit": "lisa bat · CC BY 2.
 
 /* photos for r215 */
 Object.assign(PICS,{"r215-drip": {"ar": 1.3333, "credit": "abhiriksh · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Drip_irrigation_work_in_a_farm_1.jpg"}, "r215-pivot": {"ar": 1.3333, "credit": "Workman · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_center_pivot_irrigation.jpg"}});
+
+/* photos for r216 */
+Object.assign(PICS,{"r216-rack": {"ar": 1.3389, "credit": "Stefan Funke from Frankfurt, Germany · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:DE-CIX_GERMANY_-_Switch_Rack_(6218137120).jpg"}});
+
+/* photos for r217 */
+Object.assign(PICS,{"r217-cut": {"ar": 1.3333, "credit": "Tommi Nummelin · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sectioned_Garrett_AiResearch_turbocharger.JPG"}});
+
+/* photos for r218 */
+Object.assign(PICS,{"r218-cradle": {"ar": 0.75, "credit": "Nysam1 at English Wikipedia · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Newton%27s_cradle_2.jpg"}});
+
+/* photos for r220 */
+Object.assign(PICS,{"r220-balance": {"ar": 1.0, "credit": "Chris Burks (Chetvorno) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Pocket_Watch_Balance_Wheel.jpg"}});

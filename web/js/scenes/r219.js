@@ -1,0 +1,9 @@
+/* ===== r219 · deep Time blocking — templates only (light) ===== */
+MOTIONS.r219={topic:'deep',quiz:'deep-4',voice:'af_bella',theme:'light',audio:'r219',dur:[6.55, 8.07, 8.81, 6.27, 9.0, 6.36],scenes:[
+{"title": "Give hours a job", "say": "A to-do list says what to do, but not when. Time blocking gives each part of your day a task in advance.", "tpl": "card", "big": "A slot for each task", "body": "Decide when, not only what"},
+{"title": "A sample day", "say": "Here is a sample. Hard writing gets a long morning block. Messages are grouped later, and a spare block catches what runs over.", "tpl": "table", "cols": ["Time", "Block"], "rows": [["9:00", "Write report"], ["11:00", "Email and messages"], ["11:30", "Meeting"], ["1:00", "Study"], ["3:00", "Spare time"]], "caption": "An example, not a rule"},
+{"title": "Build the plan", "say": "List what must happen. Estimate how long each task needs. Place the demanding work first where you can, then fit smaller jobs around it.", "tpl": "steps", "steps": [["List", "What needs doing"], ["Estimate", "How long it takes"], ["Place", "Hard work first"], ["Leave slack", "Room for surprises"]], "caption": "Planning in four moves"},
+{"title": "One block, one task", "say": "During a block, work on that item only. Fewer switches mean less time spent finding your place again.", "tpl": "card", "big": "One thing at a time", "body": "Messages can wait for their block"},
+{"title": "Plans will break", "say": "Tasks often take longer than expected. When that happens, redraw the rest of the day. The aim is deliberate choice, not a perfect schedule.", "tpl": "card", "big": "Redraw, don't quit", "body": "A changed plan is still a plan"},
+{"title": "Learn your pace", "say": "At the end of the day, compare the plan with what happened. Over time, your estimates have a chance to improve.", "tpl": "card", "big": "Plan, then compare", "body": "Better guesses come from feedback"}
+]};

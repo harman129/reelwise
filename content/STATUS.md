@@ -194,8 +194,13 @@ Queue line N is reel r(N-1).
 - r213 done: A|punjab|Mauryan and Gupta influence: 6 scenes, bm_george, mosaic theme, 3 pictures (CC BY 2.0, CC BY-SA 3.0, public domain), dates labelled approximate, added quiz punjab-6; check_reel + overlap check passed; audio not listened to.
 - r214 done: B|car|Suppliers tiers: 6 scenes, af_bella, transit theme, no pictures, seat example labelled illustrative, added quiz car-5; check_reel + overlap check passed; audio not listened to.
 - r215 done: B|agri|Irrigation: 6 scenes, af_heart, collage theme, 2 pictures (CC BY-SA 3.0), added quiz agri-5; check_reel + overlap check passed; audio not listened to.
+- r216 done: A|dc|Network fabric: 6 scenes, am_michael, radar theme, 1 picture (CC BY-SA 2.0, internet exchange racks, labelled as such), leaf-spine diagram, capacity numbers labelled illustrative, added quiz dc-7; check_reel + overlap check passed; audio not listened to.
+- r217 done: A|eng|Turbocharger: 6 scenes, bf_emma, ink theme, 1 picture (CC BY-SA 3.0), added quiz eng-7; check_reel + overlap check passed; audio not listened to.
+- r218 done: B|phys|Momentum: 6 scenes, bm_george, chart theme, 1 picture (public domain), added quiz phys-4, one fix round (title repeated on canvas); check_reel + overlap check passed; audio not listened to.
+- r219 done: B|deep|Time blocking: 6 scenes, af_bella, light theme, no pictures, sample day labelled as example, added quiz deep-4, one fix round (title repeated on canvas); check_reel + overlap check passed; audio not listened to.
+- r220 done: B|watch|Balance wheel: 6 scenes, am_michael, gold theme, 1 picture (public domain), added quiz watch-4; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 217 (r216).
+Next: queue line 222 (r221).
 
 ## Skipped
 (none yet)

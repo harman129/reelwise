@@ -1,0 +1,9 @@
+/* ===== r217 · eng Turbocharger — templates only (ink) ===== */
+MOTIONS.r217={topic:'eng',quiz:'eng-7',voice:'bf_emma',theme:'ink',audio:'r217',dur:[6.55, 7.47, 7.47, 6.87, 7.2, 7.75],scenes:[
+{"title": "Power needs air", "say": "An engine can only burn as much fuel as its air supply allows. A turbocharger packs more air into the cylinders.", "tpl": "card", "big": "More air in", "body": "So more fuel can burn"},
+{"title": "Two wheels, one shaft", "say": "This cut-open turbocharger shows two wheels on a shared shaft. The turbine sits in the exhaust. The compressor sits in the intake.", "tpl": "photo", "img": "r217-cut", "caption": "A sectioned turbocharger", "sub": "Exhaust and intake gases do not mix here", "callouts": [[0.26, 0.4, "Turbine"], [0.52, 0.48, "Shaft"], [0.7, 0.45, "Compressor"]]},
+{"title": "Follow the energy", "say": "Hot exhaust spins the turbine. The shaft turns the compressor. The compressor pushes fresh air toward the engine at raised pressure.", "tpl": "steps", "steps": [["Exhaust", "Spins the turbine"], ["Shaft", "Passes on the motion"], ["Compressor", "Squeezes intake air"], ["Engine", "Gets more air per stroke"]], "caption": "How boost is made"},
+{"title": "Cool it down", "say": "Squeezing air heats it, and hot air is less dense. Many engines pass it through an intercooler before it reaches the cylinders.", "tpl": "card", "big": "The intercooler", "body": "Cooler air packs more oxygen"},
+{"title": "Too much of a good thing", "say": "Boost must be limited to protect the engine. A common method is a wastegate, a valve that lets some exhaust go around the turbine.", "tpl": "card", "big": "Wastegate", "body": "A bypass around the turbine"},
+{"title": "A short wait", "say": "The turbine needs exhaust flow to speed up. So after you press the pedal, boost can arrive a moment late. This delay is called turbo lag.", "tpl": "card", "big": "Turbo lag", "body": "The wheels must spin up first"}
+]};
