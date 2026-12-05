@@ -16,7 +16,7 @@
 - `content/` — source material: narration scripts, scene code drafts, image source list (titles, licenses, authors)
 - `.github/workflows/pages.yml` — publishes `web/` to GitHub Pages on every push to `main`
 
-Adding a video: create `js/scenes/<name>.js` (drawings + `MOTIONS.<name>={…}`), add a `<script>` tag for it in `index.html` before `js/main.js`, and add its key to `MQ` in `js/core/feed.js`.
+Adding a video: create `js/scenes/<name>.js` (drawings + `MOTIONS.<name>={topic,quiz,…}`, where `quiz` is the id of a text reel whose question fits) and add a `<script>` tag for it in `index.html` before `js/main.js`. The algorithm picks it up automatically.
 
 ## Run locally
 Use a server that supports byte ranges (Safari won't play audio otherwise; `python -m http.server` doesn't):

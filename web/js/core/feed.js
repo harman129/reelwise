@@ -4,13 +4,13 @@ const items=[];let active=null,reelCount=0,sinceQuiz=0,sincePat=0,patN=0;const w
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function bg(gid,alt){const c=GROUPS[gid].c;return`radial-gradient(120% 70% at ${alt?'15%':'85%'} 0%,${c[1]}d9,transparent 62%),radial-gradient(90% 60% at 50% 110%,${c[1]}55,transparent 70%),linear-gradient(165deg,${c[0]},#07080c 80%)`}
 
-const MQ=['hyd','eng','emath','mech','drone','pelec','ww1','watch','punjab','fiber'];let mqi=0,sinceM=99;
+/* The feed is videos only, with a quick quiz after every 3 videos (about one you just watched)
+   and a pattern breather every 6. Which video comes next is decided by pickVideo() in algorithm.js. */
 function nextItem(){
-  if(mqi<MQ.length){reelCount++;return{type:'motion',key:MQ[mqi++]}}
-  if(sincePat>=9){sincePat=0;return{type:'pat',seed:(patN++*7919+Date.now())%100000}}
-  if(sinceQuiz>=5){const cands=watched.slice(-8).filter(id=>!quizzed.has(id));if(cands.length){sinceQuiz=0;const id=cands[Math.floor(Math.random()*cands.length)];quizzed.add(id);return{type:'quiz',data:RBYID[id]}}}
-  const p=pickReel();recent.push(p.r.id);if(recent.length>30)recent.shift();
-  reelCount++;sinceQuiz++;sincePat++;return{type:'reel',data:p.r,why:p.why};
+  if(sincePat>=6){sincePat=0;return{type:'pat',seed:(patN++*7919+Date.now())%100000}}
+  if(sinceQuiz>=3){const cands=watched.slice(-6).filter(k=>!quizzed.has(k)&&RBYID[MOTIONS[k].quiz]);if(cands.length){sinceQuiz=0;const k=cands[Math.floor(Math.random()*cands.length)];quizzed.add(k);return{type:'quiz',data:RBYID[MOTIONS[k].quiz],vkey:k}}}
+  const p=pickVideo();recent.push(p.k);if(recent.length>30)recent.shift();
+  reelCount++;sinceQuiz++;sincePat++;return{type:'motion',key:p.k,why:p.why};
 }
 function append(n){for(let i=0;i<n;i++){const it=nextItem();it.acc=0;it.el=render(it);it.el._it=it;items.push(it);feed.appendChild(it.el);io.observe(it.el)}}
 
@@ -36,7 +36,7 @@ function render(it){
     el.innerHTML=`<div class="bgx" style="background:${bg('fun')}"></div><div class="inner"><div class="chip">🧩 Quick check · ${esc(T.n)}</div><h2>${esc(r.q)}</h2><div class="opts">${opts.map(o=>`<button class="opt">${esc(o)}</button>`).join('')}</div><p class="res"></p></div><div class="hint">answer, then swipe up ↑</div>`;
     el.querySelector('.opts').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||it.done)return;it.done=1;const ok=b.textContent===r.o[0];
       el.querySelectorAll('.opt').forEach(x=>{if(x.textContent===r.o[0])x.classList.add('right')});
-      const s=rs(r.id);sessQ++;
+      const s=rs(it.vkey?vid(it.vkey):r.id);sessQ++;
       if(ok){sessRight++;S.stats.right++;sig(r.t,.3,0);s.due=0;el.querySelector('.res').textContent='✅ Nice! '+r.k}
       else{b.classList.add('wrong');S.stats.wrong++;s.due=Date.now()+10*60*1000;s.cool=0;el.querySelector('.res').textContent='❌ Not quite — this one will come back soon for review.'}
       save()});
@@ -52,18 +52,27 @@ function toggleList(arr,id){const i=arr.indexOf(id);if(i>=0){arr.splice(i,1);ret
 function enter(it){it.t0=performance.now();
   if(it.type==='reel'){if(it.visited&&!it.rewatch){it.rewatch=1;sig(it.data.t,1,0)}it.visited=1}
   if(it.type==='pat'){startPat(it);if(soundOn)startMusic(it.seed)}
-  if(it.type==='motion')startMotion(it);
+  if(it.type==='motion'){startMotion(it);S.recent=(S.recent||[]).filter(k=>k!==it.key).concat(it.key).slice(-8);save()}
   const idx=items.indexOf(it);if(idx>=items.length-3)append(4);
 }
 function leave(it){if(it.t0==null)return;const dwell=(it.acc+(performance.now()-it.t0))/1000;it.acc=0;it.t0=null;
   if(it.type==='pat'){stopPat(it);stopMusic()}
-  if(it.type==='motion'){stopMotion(it);const tp=MOTIONS[it.key].topic;if(dwell>=2)sig(tp,dwell>20?1:.3,0);else sig(tp,0,1);save();return}
+  if(it.type==='motion'){stopMotion(it);scoreVideo(it,dwell);return}
   if(it.type!=='reel'||it.scored||it.nope)return;it.scored=1;
   const r=it.data,s=rs(r.id),now=Date.now();s.seen++;S.stats.seen++;
   if(dwell<2){s.skips++;sig(r.t,0,1);s.cool=now+(s.skips>=3?30:7)*DAY}
   else{watched.push(r.id);if(dwell<r.exp*.5){sig(r.t,0,.3);s.cool=now+3*DAY}else{sig(r.t,.5,0);if(dwell>r.exp*1.5)sig(r.t,.5,0);s.cool=now+4*DAY}}
   save();
 }
+/* Video signals: skip (<2 s) = less of this topic + cooldown; short look = slight minus;
+   watched most or all = more of this topic. Coming back to a video later is a small plus. */
+function scoreVideo(it,dwell){const M=MOTIONS[it.key],tp=M.topic,s=rs(vid(it.key)),now=Date.now();
+  const done=it.m&&it.m.ended&&it.m.i===M.scenes.length-1,frac=dwell/(M._tot||60);
+  if(it.scored){if(dwell>=2)sig(tp,.3,0);save();return}
+  it.scored=1;s.seen++;S.stats.seen++;
+  if(dwell<2&&!done){s.skips++;sig(tp,0,1);s.cool=now+(s.skips>=3?30:7)*DAY}
+  else{watched.push(it.key);if(frac<.25&&!done){sig(tp,0,.3);s.cool=now+DAY}else{sig(tp,.5,0);if(done||frac>.8)sig(tp,.5,0);s.cool=now+3*DAY}}
+  save()}
 const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&e.intersectionRatio>=.6){const it=e.target._it;if(active===it)continue;if(active)leave(active);active=it;enter(it)}}},{root:feed,threshold:[.6]});
 document.addEventListener('visibilitychange',()=>{if(!active)return;if(document.hidden){if(active.t0!=null){active.acc+=performance.now()-active.t0;active.t0=null}stopMusic();if(voiceOK)try{speechSynthesis.cancel()}catch(e){}
     /* leaving the app mid-video: pause through the player so it shows ▶ and resumes with one tap */

@@ -35,7 +35,7 @@ const PEL_P4=function(c,w,h,t,st,s){callouts(c,w,h,t,s,PIC_PEL4,[[.48,.46,'elect
   if(t>5){c.globalAlpha=clamp((t-5)/.6,0,1);pill(c,'stripe on the sleeve marks the − lead',w*.5,h*.81,s,'#f6e27f');c.globalAlpha=1}};
 
 /* ----- scene list: titles, narration, timings ----- */
-MOTIONS.pelec={topic:'pelec',theme:'chalk',audio:'pelec',dur:[13.97, 14.71, 12.34, 13.7, 12.26],scenes:[
+MOTIONS.pelec={topic:'pelec',quiz:'pelec-1',theme:'chalk',audio:'pelec',dur:[13.97, 14.71, 12.34, 13.7, 12.26],scenes:[
 {a:"pelec-1",title:"A tank for charge",say:"A capacitor is two metal plates with an insulator between them. Connect a battery, and charge piles up: positive on one plate, negative on the other. No current crosses the gap, but energy is stored, like a small tank.",hold:1500,draw:PEL[0]},
 {a:"pelec-2",title:"It fills on a curve",say:"Through a resistor, it doesn't fill instantly. The voltage rises fast at first, then slower and slower. After one time constant, R times C, it's at about sixty three percent. After five time constants, it's basically full.",hold:1500,draw:PEL[1]},
 {a:"pelec-3",title:"Change the timing",say:"A bigger resistor, or a bigger capacitor, means a slower fill. Ten kilo-ohms times a hundred microfarads is one second. Drag sideways to change the resistor, and watch the curve stretch.",hold:1500,draw:PEL[2]},

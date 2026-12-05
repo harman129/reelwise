@@ -19,7 +19,7 @@ const PUN=[
 ];
 
 /* ----- scene list: titles, narration, timings ----- */
-MOTIONS.punjab={topic:'punjab',theme:'parch',audio:'punjab',dur:[16.51, 12.86, 20.35, 16.99],scenes:[
+MOTIONS.punjab={topic:'punjab',quiz:'punjab-1',theme:'parch',audio:'punjab',dur:[16.51, 12.86, 20.35, 16.99],scenes:[
 {a:"punjab-1",title:"Five waters",say:"Punjab means five waters, from the Persian words panj, five, and ab, water. On this map printed in 1859, you can follow them: the Jhelum, the Chenab, the Ravi, the Beas, and the Sutlej, all flowing southwest to join the Indus.",hold:1500,draw:PUN[0],pic:PIC_P1},
 {a:"punjab-2",title:"One of the first cities",say:"About forty five hundred years ago, one of the world's first great cities, Harappa, grew up beside the Ravi river. It had planned streets, brick houses, and covered drains, long before most of the world had cities at all.",hold:1500,draw:PUN[1],pic:PIC_P2},
 {a:"punjab-3",title:"A crossroads of empires",say:"Rich land made Punjab a crossroads. Alexander the Great fought King Porus on the Jhelum river in 326 BCE. The Mughals ruled from Lahore. Then Maharaja Ranjit Singh's Sikh Empire held Punjab from 1799, until the British annexed it in 1849.",hold:1500,draw:PUN[2]},

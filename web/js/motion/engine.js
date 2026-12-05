@@ -29,7 +29,7 @@ function speak(text,done){const est=text.split(/\s+/).length/2.6*1000;let fired=
   setTimeout(fin,est+(voiceOK?5000:0))}
 function motionEl(it){const M=MOTIONS[it.key],T=TOP[M.topic];mStarts(M);const el=document.createElement('section');el.className='reel motion';if(M.theme)el.dataset.theme=M.theme;
   el.innerHTML=`<div class="bgx" style="background:${bg(T.g[0])}"></div><figure class="mpic" hidden><img alt=""><figcaption></figcaption></figure><canvas aria-label="Animated lesson"></canvas>
-<div class="mhead"><div class="segs">${M.scenes.map(()=>'<i></i>').join('')}</div><div class="chip">${T.e} ${esc(T.n)} <span class="tier">· Motion reel</span></div><h2></h2></div>
+<div class="mhead"><div class="segs">${M.scenes.map(()=>'<i></i>').join('')}</div><div class="chip">${T.e} ${esc(T.n)} <span class="tier">· Video</span> <span class="whyi" aria-label="Why this video?">ⓘ</span></div><h2></h2></div>
 <div class="play"><button aria-label="Play">▶</button><p>Tap to play · turn your sound up</p></div>
 <div class="mbar" hidden><input class="scrub" type="range" min="0" max="1000" step="1" value="0" aria-label="Timeline"><div class="mrow"><button data-m="back" aria-label="Back 5 seconds">« 5s</button><button data-m="pp" aria-label="Play or pause">⏸</button><button data-m="fwd" aria-label="Forward 5 seconds">5s »</button><span class="mrail"><button data-a="like" aria-label="Like" class="${S.liked.includes('m:'+it.key)?'on':''}">♥</button><button data-a="save" aria-label="Save" class="${S.saved.includes('m:'+it.key)?'on':''}">🔖</button></span><span class="mtime">0:00 / ${fmt(M._tot)}</span></div></div><div class="hint">swipe up ↑</div>`;
   it.m={i:-1,t:0,st:{},tok:0};
@@ -42,6 +42,7 @@ function motionEl(it){const M=MOTIONS[it.key],T=TOP[M.topic];mStarts(M);const el
   const cv=el.querySelector('canvas');const pos=e=>{const r=cv.getBoundingClientRect();it.m.st.px=e.clientX-r.left;it.m.st.py=e.clientY-r.top};
   cv.addEventListener('pointerdown',e=>{it.m.st.down=true;it.m.st.touched=1;pos(e)});cv.addEventListener('pointermove',e=>{if(it.m.st.down)pos(e)});
   ['pointerup','pointercancel','pointerleave'].forEach(n=>cv.addEventListener(n,()=>{it.m.st.down=false}));
+  el.querySelector('.mhead .chip').addEventListener('click',()=>toast(it.why||'🎬 Picked for you.'));
   setHead(it,0,true);setTimeout(()=>setPic(it,0),0);return el}
 function setHead(it,i,instant){const M=MOTIONS[it.key],h=it.el?it.el.querySelector('.mhead h2'):null;
   const apply=()=>{const hh=(it.el||{}).querySelector?it.el.querySelector('.mhead h2'):null;if(hh){hh.textContent=M.scenes[i].title;hh.classList.remove('out')}};
