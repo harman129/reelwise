@@ -206,3 +206,18 @@ Object.assign(PICS,{"r084-bread": {"ar": 1.4988, "credit": "oomlout · CC BY-SA 
 
 /* photos for r085 */
 Object.assign(PICS,{"r085-plates": {"ar": 1.4645, "credit": "Map:USGS\nDescription:Scott Nash · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Plates_tect2_en.svg"}});
+
+/* photos for r086 */
+Object.assign(PICS,{"r086-trap": {"ar": 1.5478, "credit": "Tony Webster · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Leaking_PVC_Pipe_Under_Sink_-_P_Trap_(52842956605).jpg"}});
+
+/* photos for r087 */
+Object.assign(PICS,{"r087-office": {"ar": 1.3333, "credit": "LetsdabbleAnthony Bernas · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sticky_Notes.jpg"}});
+
+/* photos for r088 */
+Object.assign(PICS,{"r088-brush": {"ar": 1.5006, "credit": "Steve Buissinne, South Africa · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Toothbrush,_Toothpaste,_Dental_Care_(571741).jpg"}});
+
+/* photos for r089 */
+Object.assign(PICS,{"r089-fork": {"ar": 1.4988, "credit": "Bill Nicholls · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Fork_in_the_Path_-_geograph.org.uk_-_740757.jpg"}});
+
+/* photos for r090 */
+Object.assign(PICS,{"r090-tower": {"ar": 1.3333, "credit": "Rsparks3 · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Data_center_cooling_tower.jpg"}});

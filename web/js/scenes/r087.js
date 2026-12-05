@@ -1,0 +1,9 @@
+/* ===== r087 · B|deep|Shallow work — templates only (night) ===== */
+MOTIONS.r087={topic:'deep',quiz:'deep-2',voice:'af_heart',theme:'night',audio:'r087',dur:[6.79, 5.59, 4.9, 6.17, 3.48, 3.75],scenes:[
+{"title": "Shallow work", "say": "Cal Newport uses the term shallow work for easier tasks, often logistical, that can be done while distracted.", "tpl": "photo", "img": "r087-office", "caption": "Small tasks pile up like notes"},
+{"title": "Two kinds of work", "say": "Deep work needs full concentration on something demanding. Shallow work usually does not.", "tpl": "table", "cols": ["", "Deep", "Shallow"], "rows": [["Focus", "Full", "Partial"], ["Example", "Hard problem", "Routine email"], ["To copy", "Harder", "Easier"]], "note": "Typical cases, not strict rules"},
+{"title": "A test to try", "say": "Newport suggests asking how long it would take to train a bright newcomer to do the task.", "tpl": "card", "big": "How long to teach it?", "body": "Quick to teach points to shallow. Long training points to deeper work.", "note": "A rough guide from Newport's book Deep Work"},
+{"title": "Not useless", "say": "Shallow work is not worthless. Replies and scheduling matter. The risk is letting them fill the whole day.", "tpl": "card", "big": "Needed, but limited", "body": "Busy is not the same as producing something valuable."},
+{"title": "Batch it", "say": "Group small tasks into set windows, so they interrupt you less.", "tpl": "beforeafter", "before": {"label": "Scattered", "lines": ["Check messages constantly", "Focus keeps breaking"]}, "after": {"label": "Batched", "lines": ["Set times for messages", "Longer stretches of focus"]}},
+{"title": "Plan the day", "say": "Block out focus time first, then fit the shallow tasks around it.", "tpl": "steps", "steps": [["Pick the hard task", "What matters most today?"], ["Reserve a block", "Silence notifications"], ["Add a shallow window", "Handle the rest together"]]}
+]};

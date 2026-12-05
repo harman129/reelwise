@@ -1,0 +1,9 @@
+/* ===== r089 · B|econ|Opportunity cost — templates only (chart) ===== */
+MOTIONS.r089={topic:'econ',quiz:'econ-2',voice:'af_bella',theme:'chart',audio:'r089',dur:[5.02, 5.21, 5.4, 3.36, 4.42, 6.03],scenes:[
+{"title": "Every choice costs", "say": "When you take one path, you give up another. Economists call that opportunity cost.", "tpl": "photo", "img": "r089-fork", "caption": "Take one path, give up the other"},
+{"title": "The next best", "say": "It is the value of the best option you did not choose, not of every option added together.", "tpl": "card", "big": "Next best option", "body": "Opportunity cost is what that one alternative would have given you."},
+{"title": "A Saturday", "say": "Say you can work a shift, study, or rest, and you rank them in that order for second and third.", "tpl": "table", "cols": ["Your ranking", "Option"], "rows": [["Chosen", "Study"], ["Next best", "Work a shift"], ["Third", "Rest"]], "hi": [[1, 1]], "note": "Made-up example: studying costs you the shift"},
+{"title": "Free is not free", "say": "A free event still costs the time you could have spent another way.", "tpl": "number", "value": 0, "prefix": "$", "label": "Ticket price", "sub": "Your evening is still used up", "note": "Made-up example"},
+{"title": "Add it up", "say": "The full cost of a choice can include money paid and the earnings you give up.", "tpl": "bars", "items": [["Course fee", 500, "$500"], ["Wages given up", 800, "$800"], ["Total cost", 1300, "$1,300"]], "hi": 2, "note": "Made-up numbers"},
+{"title": "Look forward", "say": "Money already spent and not recoverable is a sunk cost. Compare what you can still gain from here.", "tpl": "beforeafter", "before": {"label": "Sunk cost", "lines": ["Already spent", "Cannot get it back"]}, "after": {"label": "Future cost", "lines": ["Still ahead of you", "Depends on your choice"]}}
+]};

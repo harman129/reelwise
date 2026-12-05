@@ -64,7 +64,12 @@ Queue line N is reel r(N-1).
 - r083 done: B|phone|Supply chain: 6 scenes, af_bella, transit theme, 1 picture (CC BY-SA 4.0), added quiz phone-2.
 - r084 done: A|pelec|Breadboard basics: 6 scenes, am_michael, tile theme, 1 picture (CC BY-SA 2.0), added quiz pelec-2.
 - r085 done: B|space|Plate tectonics: 6 scenes, bf_emma, nature theme, 1 picture (public domain, USGS map), added quiz space-3.
-Next: queue line 87 (r086).
+- r086 done: B|plumb|P-traps: 6 scenes, am_michael, blue theme, 1 picture (CC BY 2.0), seal diagram labelled schematic, added quiz plumb-2.
+- r087 done: B|deep|Shallow work: 6 scenes, af_heart, night theme, 1 picture (public domain), Newport ideas in own words, added quiz deep-2.
+- r088 done: B|psych|Habits: 6 scenes, bm_george, collage theme, 1 picture (CC0), habit loop labelled simplified model, added quiz psych-3.
+- r089 done: B|econ|Opportunity cost: 6 scenes, af_bella, chart theme, 1 picture (CC BY-SA 2.0), money example labelled made-up, one label fixed after overlap check, added quiz econ-2.
+- r090 done: A|dc|Cooling systems: 6 scenes, bm_george, neon theme, 1 picture (CC0), loop diagram labelled schematic, added quiz dc-3.
+Next: queue line 92 (r091).
 
 ## Skipped
 (none yet)

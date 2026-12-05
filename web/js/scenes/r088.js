@@ -1,0 +1,9 @@
+/* ===== r088 · B|psych|Habits — templates only (collage) ===== */
+MOTIONS.r088={topic:'psych',quiz:'psych-3',voice:'bm_george',theme:'collage',audio:'r088',dur:[6.34, 4.51, 6.24, 5.57, 5.52, 7.23],scenes:[
+{"title": "On autopilot", "say": "A habit is an action that has become fairly automatic through repeating it in a familiar setting.", "tpl": "photo", "img": "r088-brush", "caption": "Brushing: a common daily habit"},
+{"title": "The habit loop", "say": "A popular model has three parts: a cue, a routine and a reward.", "tpl": "steps", "steps": [["Cue", "Something that prompts you"], ["Routine", "What you do"], ["Reward", "What makes it worth repeating"]], "caption": "A simplified model"},
+{"title": "Context is a trigger", "say": "Places, times and earlier actions can all become cues, even when you are not thinking about them.", "tpl": "table", "cols": ["Cue type", "Example"], "rows": [["Place", "Sofa, then snack"], ["Time", "Morning, then coffee"], ["Action", "Dinner, then dishes"]], "note": "Everyday examples"},
+{"title": "If, then", "say": "A specific plan helps. Decide in advance: if this happens, then I will do that.", "tpl": "card", "big": "If X, then Y", "body": "After I pour my morning coffee, I will read one page.", "note": "Researchers call this an implementation intention"},
+{"title": "Change the setting", "say": "Make a good habit easy to start, and add a few extra steps to the one you want to drop.", "tpl": "beforeafter", "before": {"label": "To do more", "lines": ["Keep the book in sight", "Start very small"]}, "after": {"label": "To do less", "lines": ["Put the phone in another room", "Log out of the app"]}},
+{"title": "Give it time", "say": "How long a habit takes varies a lot between people and actions. One missed day does not erase your progress.", "tpl": "card", "big": "Keep returning", "body": "Repetition in the same setting matters more than a perfect streak."}
+]};
