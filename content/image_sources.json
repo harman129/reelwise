@@ -742,5 +742,31 @@
   "key": "r005",
   "name": "r005-pitcher",
   "file": "img/r005-pitcher.jpg"
+ },
+ {
+  "title": "File:Gold nugget (Australia) 4 (16848647509).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Gold_nugget_%28Australia%29_4_%2816848647509%29.jpg/1280px-Gold_nugget_%28Australia%29_4_%2816848647509%29.jpg",
+  "w": 1280,
+  "h": 826,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "James St. John",
+  "page": "https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg",
+  "key": "r008",
+  "name": "r008-gold",
+  "file": "img/r008-gold.jpg"
+ },
+ {
+  "title": "File:Dmitri Mendeleev 1890s.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Dmitri_Mendeleev_1890s.jpg",
+  "w": 478,
+  "h": 608,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev_1890s.jpg",
+  "key": "r008",
+  "name": "r008-mendeleev",
+  "file": "img/r008-mendeleev.jpg"
  }
 ]
