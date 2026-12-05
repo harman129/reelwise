@@ -3864,5 +3864,65 @@
   "key": "r250",
   "name": "r250-trans",
   "file": "img/r250-trans.jpg"
+ },
+ {
+  "title": "File:Sphygmomanometer, automatic blood pressure monitor. Oscillometric measurements, millimeter of mercury (mmHg) unit.jpg",
+  "w": 1280,
+  "h": 952,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Albarubescens",
+  "page": "https://commons.wikimedia.org/wiki/File:Sphygmomanometer,_automatic_blood_pressure_monitor._Oscillometric_measurements,_millimeter_of_mercury_(mmHg)_unit.jpg",
+  "key": "r251",
+  "name": "r251-monitor",
+  "file": "img/r251-monitor.jpg"
+ },
+ {
+  "title": "File:Sine wave 10 kHz displayed on analog oscilloscope.jpg",
+  "w": 1280,
+  "h": 1033,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pittigrilli",
+  "page": "https://commons.wikimedia.org/wiki/File:Sine_wave_10_kHz_displayed_on_analog_oscilloscope.jpg",
+  "key": "r253",
+  "name": "r253-scope",
+  "file": "img/r253-scope.jpg"
+ },
+ {
+  "title": "File:Meridian Line, Greenwich - geograph.org.uk - 2336396.jpg",
+  "w": 1024,
+  "h": 768,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Christine Matthews",
+  "page": "https://commons.wikimedia.org/wiki/File:Meridian_Line,_Greenwich_-_geograph.org.uk_-_2336396.jpg",
+  "key": "r254",
+  "name": "r254-meridian",
+  "file": "img/r254-meridian.jpg"
+ },
+ {
+  "title": "File:Sunflower seed head model, 1000 seeds at the golden angle.png",
+  "w": 1280,
+  "h": 1272,
+  "mime": "image/png",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Sebastian Hirnschall (planex2d.org)",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunflower_seed_head_model,_1000_seeds_at_the_golden_angle.png",
+  "key": "r252",
+  "name": "r252-model",
+  "file": "img/r252-model.jpg"
+ },
+ {
+  "title": "File:Fern Fiddlehead (6802974757).jpg",
+  "w": 1024,
+  "h": 883,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "U. S. Fish and Wildlife Service - Northeast Region",
+  "page": "https://commons.wikimedia.org/wiki/File:Fern_Fiddlehead_(6802974757).jpg",
+  "key": "r252",
+  "name": "r252-fern",
+  "file": "img/r252-fern.jpg"
  }
 ]

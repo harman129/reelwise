@@ -229,8 +229,13 @@ Queue line N is reel r(N-1).
 - r248 done: A|chem|Balancing equations: 6 scenes, af_bella, chart theme, no pictures, quiz chem-7; check_reel + overlap check passed; audio not listened to.
 - r249 done: A|pinv|Amar Bose and sound: 7 scenes, af_heart, gold theme, 1 picture (CC BY-SA 4.0), quiz pinv-7; check_reel + overlap check passed; audio not listened to.
 - r250 done: A|pelec|Transistor as switch: 6 scenes, bf_emma, graph theme, 1 picture (CC0), quiz pelec-7; check_reel + overlap check passed; audio not listened to.
+- r251 done: C|long|Blood pressure: 7 scenes, am_michael, light theme, 1 picture(s), quiz long-2; check_reel + overlap check passed; audio not listened to.
+- r252 done: R|pattern|Pattern breather 7: 6 scenes, af_bella, nature theme, 2 picture(s), quiz natp-7; check_reel + overlap check passed; audio not listened to.
+- r253 done: A|emath|RMS of AC: 7 scenes, bm_george, neon theme, 1 picture(s), quiz emath-5; check_reel + overlap check passed; audio not listened to.
+- r254 done: D|geo|Time zones: 7 scenes, af_heart, parch theme, 1 picture(s), quiz geo-2; check_reel + overlap check passed; audio not listened to.
+- r255 done: D|fin|Budgeting: 7 scenes, bf_emma, news theme, 0 picture(s), quiz fin-2; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 252 (r251).
+Next: queue line 257 (r256).
 
 ## Skipped
 (none yet)

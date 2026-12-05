@@ -1,0 +1,10 @@
+/* ===== r255 · fin Budgeting — templates only (news) ===== */
+MOTIONS.r255={topic:'fin',quiz:'fin-2',voice:'bf_emma',theme:'news',audio:'r255',dur:[4.25, 6.48, 7.99, 5.74, 6.05, 5.23, 5.69],scenes:[
+{"title": "A plan for money", "say": "A budget is a plan for money coming in and going out, made before you spend it.", "tpl": "card", "big": "Plan first", "body": "Income, spending and saving on one page"},
+{"title": "Build it", "say": "Start with take home income. List the fixed costs, then the costs that change, then compare the total with what you earn.", "tpl": "steps", "steps": [["Income", "What actually arrives"], ["Fixed", "Rent, insurance, loan payments"], ["Variable", "Food, fuel, fun"], ["Compare", "Is anything left over?"]]},
+{"title": "A rough guide", "say": "One popular rule of thumb splits take home pay into fifty percent needs, thirty percent wants and twenty percent saving or extra debt payments.", "tpl": "bars", "items": [["Needs", 50, "50%"], ["Wants", 30, "30%"], ["Save or repay debt", 20, "20%"]], "caption": "The 50/30/20 guideline", "note": "A starting point, not a law"},
+{"title": "Try an example", "say": "On an example income of three thousand dollars a month, that is fifteen hundred, nine hundred and six hundred.", "tpl": "table", "cols": ["Part", "Per month"], "rows": [["Needs", "$1,500"], ["Wants", "$900"], ["Save or repay", "$600"], ["Total", "$3,000"]], "note": "Made-up example income"},
+{"title": "Surprise bills", "say": "Yearly costs are easy to forget. A six hundred dollar annual bill means setting aside fifty dollars each month.", "tpl": "card", "big": "$600 ÷ 12 = $50", "body": "Save a little each month for yearly bills."},
+{"title": "A cushion", "say": "An emergency fund helps you cover a surprise without borrowing. Starting small still helps.", "tpl": "card", "big": "Emergency fund", "body": "Money kept for the unexpected"},
+{"title": "Check and adjust", "say": "Compare the plan with what really happened. Then change the plan. A budget is meant to be revised.", "tpl": "steps", "steps": [["Track", "Record real spending"], ["Compare", "Against the plan"], ["Adjust", "Next month"]]}
+]};

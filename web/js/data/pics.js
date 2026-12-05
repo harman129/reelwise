@@ -596,3 +596,15 @@ Object.assign(PICS,{"r249-901": {"ar": 0.966, "credit": "Lambtron · CC BY-SA 4.
 
 /* photos for r250 */
 Object.assign(PICS,{"r250-trans": {"ar": 1.3389, "credit": "Pxchanh · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Transistor_-_1.jpg"}});
+
+/* photos for r251 */
+Object.assign(PICS,{"r251-monitor": {"ar": 1.3445, "credit": "Albarubescens · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sphygmomanometer,_automatic_blood_pressure_monitor._Oscillometric_measurements,_millimeter_of_mercury_(mmHg)_unit.jpg"}});
+
+/* photos for r252 */
+Object.assign(PICS,{"r252-fern": {"ar": 1.1597, "credit": "U. S. Fish and Wildlife Service - Northeast Region · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Fern_Fiddlehead_(6802974757).jpg"}, "r252-model": {"ar": 1.0063, "credit": "Sebastian Hirnschall (planex2d.org) · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sunflower_seed_head_model,_1000_seeds_at_the_golden_angle.png"}});
+
+/* photos for r253 */
+Object.assign(PICS,{"r253-scope": {"ar": 1.2391, "credit": "Pittigrilli · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sine_wave_10_kHz_displayed_on_analog_oscilloscope.jpg"}});
+
+/* photos for r254 */
+Object.assign(PICS,{"r254-meridian": {"ar": 1.3333, "credit": "Christine Matthews · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Meridian_Line,_Greenwich_-_geograph.org.uk_-_2336396.jpg"}});

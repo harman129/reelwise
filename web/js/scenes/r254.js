@@ -1,0 +1,10 @@
+/* ===== r254 · geo Time zones — templates only (parch) ===== */
+MOTIONS.r254={topic:'geo',quiz:'geo-2',voice:'af_heart',theme:'parch',audio:'r254',dur:[4.3, 6.67, 5.95, 5.79, 9.72, 8.23, 6.7],scenes:[
+{"title": "Noon moves", "say": "The Earth turns, so the sun is highest at different moments in different places.", "tpl": "card", "big": "Whose noon?", "body": "Local solar time changes as you go east or west."},
+{"title": "Fifteen degrees an hour", "say": "A full turn is three hundred and sixty degrees in about a day. That is fifteen degrees of longitude each hour.", "tpl": "steps", "steps": [["360°", "One full turn"], ["24 hours", "About one day"], ["15°", "One hour of difference"]]},
+{"title": "A starting line", "say": "An international conference in eighteen eighty four chose the meridian through Greenwich as zero longitude.", "tpl": "photo", "img": "r254-meridian", "caption": "Greenwich Meridian marker", "sub": "London"},
+{"title": "The reference clock", "say": "Today, zones are described as offsets from coordinated universal time, or U T C.", "tpl": "card", "big": "UTC", "body": "East is usually ahead, west usually behind."},
+{"title": "Not always whole hours", "say": "Governments set the zones, so they follow politics as well as the sun. India is five and a half hours ahead of U T C, and Nepal five and three quarters.", "tpl": "table", "cols": ["Place", "Offset from UTC"], "rows": [["India", "+5:30"], ["Nepal", "+5:45"], ["China (official)", "+8:00"], ["Newfoundland (standard)", "−3:30"]]},
+{"title": "The date line", "say": "Near the opposite side of the world is the International Date Line. Cross it going west and you skip ahead a day. Go east and you repeat one.", "tpl": "card", "big": "Date line", "body": "West: add a day. East: go back a day."},
+{"title": "Before you call", "say": "Some places also move their clocks for daylight saving, and not on the same dates. Check before you schedule a call.", "tpl": "card", "big": "Check the date", "body": "The gap between two cities can change."}
+]};
