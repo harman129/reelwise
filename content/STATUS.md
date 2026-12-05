@@ -114,7 +114,12 @@ Queue line N is reel r(N-1).
 - r133 done: A|dc|PUE efficiency: 6 scenes, af_bella, blue theme, 1 picture (CC0), example figures labelled as made up, added quiz dc-4.
 - r134 done: A|electr|Wire colours and sizes: 6 scenes, bm_george, graph theme, 1 picture (CC0), added quiz electr-4.
 - r135 done: A|mech|Gears and gear ratios: 6 scenes, af_heart, wood theme, 1 picture (CC BY-SA 4.0, not viewed; title states tooth counts), added quiz mech-5.
-Next: queue line 137 (r136).
+- r136 done: A|hyd|Excavator arm: 6 scenes, am_michael, tin theme, 1 picture (CC BY-SA 4.0), added quiz hyd-3.
+- r137 done: B|philo|Aristotle: 6 scenes, bm_george, parch theme, 1 picture (public domain, not viewed), added quiz philo-2; one fix (caption repeated title).
+- r138 done: A|ww1|Haber-Bosch at war: 6 scenes, bf_emma, news theme, 1 picture (CC BY-SA 4.0, not viewed), added quiz ww1-3.
+- r139 done: A|ocirc|Blown fuse as open circuit: 6 scenes, af_bella, chalk theme, 1 picture (CC BY 4.0), added quiz ocirc-3.
+- r140 done: A|pelec|Soldering well: 6 scenes, am_michael, nature theme, 1 picture (CC BY-SA 2.0), added quiz pelec-3.
+Next: queue line 142 (r141).
 
 ## Skipped
 (none yet)

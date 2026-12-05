@@ -332,3 +332,18 @@ Object.assign(PICS,{"r134-wire": {"ar": 1.3333, "credit": "Erik Wannee · CC0 ·
 
 /* photos for r135 */
 Object.assign(PICS,{"r135-crank": {"ar": 1.3319, "credit": "Petar Milošević · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Bicycle_crankset_Shimano_105_R7000_(chainring_50-34,_length_172.5mm,_11_speed).jpg"}});
+
+/* photos for r136 */
+Object.assign(PICS,{"r136-excavator": {"ar": 1.5006, "credit": "Matthew T Rader · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Caterpillar_330_excavator_on_a_pile_of_dirt.jpg"}});
+
+/* photos for r137 */
+Object.assign(PICS,{"r137-bust": {"ar": 0.7472, "credit": "After Lysippos · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"}});
+
+/* photos for r138 */
+Object.assign(PICS,{"r138-reactor": {"ar": 0.6667, "credit": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Karlsruhe,_Hochdruckreaktor_zur_Ammoniak-Synthese_--_2013_--_5282.jpg"}});
+
+/* photos for r139 */
+Object.assign(PICS,{"r139-fuse": {"ar": 1.3333, "credit": "TheresNothingOutThere · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Blown_10A_250V_fuse.jpg"}});
+
+/* photos for r140 */
+Object.assign(PICS,{"r140-kit": {"ar": 1.5006, "credit": "oomlout · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Soldering_iron_and_accessories.jpg"}});

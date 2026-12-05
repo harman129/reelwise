@@ -2688,5 +2688,65 @@
   "key": "r135",
   "name": "r135-crank",
   "file": "img/r135-crank.jpg"
+ },
+ {
+  "title": "File:Caterpillar 330 excavator on a pile of dirt.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Matthew T Rader",
+  "page": "https://commons.wikimedia.org/wiki/File:Caterpillar_330_excavator_on_a_pile_of_dirt.jpg",
+  "key": "r136",
+  "name": "r136-excavator",
+  "file": "img/r136-excavator.jpg"
+ },
+ {
+  "title": "File:Aristotle Altemps Inv8575.jpg",
+  "w": 1280,
+  "h": 1713,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "After Lysippos",
+  "page": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+  "key": "r137",
+  "name": "r137-bust",
+  "file": "img/r137-bust.jpg"
+ },
+ {
+  "title": "File:Karlsruhe, Hochdruckreaktor zur Ammoniak-Synthese -- 2013 -- 5282.jpg",
+  "w": 1280,
+  "h": 1920,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Dietmar Rabich",
+  "page": "https://commons.wikimedia.org/wiki/File:Karlsruhe,_Hochdruckreaktor_zur_Ammoniak-Synthese_--_2013_--_5282.jpg",
+  "key": "r138",
+  "name": "r138-reactor",
+  "file": "img/r138-reactor.jpg"
+ },
+ {
+  "title": "File:Blown 10A 250V fuse.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "TheresNothingOutThere",
+  "page": "https://commons.wikimedia.org/wiki/File:Blown_10A_250V_fuse.jpg",
+  "key": "r139",
+  "name": "r139-fuse",
+  "file": "img/r139-fuse.jpg"
+ },
+ {
+  "title": "File:Soldering iron and accessories.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "oomlout",
+  "page": "https://commons.wikimedia.org/wiki/File:Soldering_iron_and_accessories.jpg",
+  "key": "r140",
+  "name": "r140-kit",
+  "file": "img/r140-kit.jpg"
  }
 ]
