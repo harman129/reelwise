@@ -419,3 +419,12 @@ Object.assign(PICS,{"r168-pot": {"ar": 0.8538, "credit": "Iainf · CC BY 2.5 · 
 
 /* photos for r169 */
 Object.assign(PICS,{"r169-head": {"ar": 1.3333, "credit": "Stahlkocher · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:DOHC-Zylinderkopf-Schnitt.jpg"}});
+
+/* photos for r171 */
+Object.assign(PICS,{"r171-college": {"ar": 2.397, "credit": "Joe mon bkk · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Khalsacollege_3.jpg"}});
+
+/* photos for r172 */
+Object.assign(PICS,{"r172-pixels": {"ar": 1.0019, "credit": "No machine-readable author provided. Lozère assumed (based on copyright claims). · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Color-LCD_Display_Macro-View.jpg"}});
+
+/* photos for r173 */
+Object.assign(PICS,{"r173-harbour": {"ar": 1.4832, "credit": "Allen, E E (Lt), Royal Navy official photographer · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:The_Mulberry_artificial_harbour_at_Arromanches_in_Normandy,_June_1944._A24675.jpg"}, "r173-phoenix": {"ar": 1.0095, "credit": "No 5 Army Film & Photographic Unit, Harrison (Sgt) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:A_line_of_Phoenix_caisson_units,_part_of_the_%27Mulberry%27_artificial_harbour_at_Arromanches,_12_June_1944._B5726.jpg"}});

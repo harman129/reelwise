@@ -3048,5 +3048,53 @@
   "key": "r169",
   "name": "r169-head",
   "file": "img/r169-head.jpg"
+ },
+ {
+  "title": "File:Khalsacollege 3.jpg",
+  "w": 1280,
+  "h": 534,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Joe mon bkk",
+  "page": "https://commons.wikimedia.org/wiki/File:Khalsacollege_3.jpg",
+  "key": "r171",
+  "name": "r171-college",
+  "file": "img/r171-college.jpg"
+ },
+ {
+  "title": "File:Color-LCD Display Macro-View.jpg",
+  "w": 516,
+  "h": 515,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "No machine-readable author provided. Lozère assumed (based on copyright claims).",
+  "page": "https://commons.wikimedia.org/wiki/File:Color-LCD_Display_Macro-View.jpg",
+  "key": "r172",
+  "name": "r172-pixels",
+  "file": "img/r172-pixels.jpg"
+ },
+ {
+  "title": "File:The Mulberry artificial harbour at Arromanches in Normandy, June 1944. A24675.jpg",
+  "w": 1280,
+  "h": 863,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Allen, E E (Lt), Royal Navy official photographer",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Mulberry_artificial_harbour_at_Arromanches_in_Normandy,_June_1944._A24675.jpg",
+  "key": "r173",
+  "name": "r173-harbour",
+  "file": "img/r173-harbour.jpg"
+ },
+ {
+  "title": "File:A line of Phoenix caisson units, part of the 'Mulberry' artificial harbour at Arromanches, 12 June 1944. B5726.jpg",
+  "w": 1280,
+  "h": 1268,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "No 5 Army Film &amp; Photographic Unit, Harrison (Sgt)",
+  "page": "https://commons.wikimedia.org/wiki/File:A_line_of_Phoenix_caisson_units,_part_of_the_%27Mulberry%27_artificial_harbour_at_Arromanches,_12_June_1944._B5726.jpg",
+  "key": "r173",
+  "name": "r173-phoenix",
+  "file": "img/r173-phoenix.jpg"
  }
 ]

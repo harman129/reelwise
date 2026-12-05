@@ -149,8 +149,13 @@ Queue line N is reel r(N-1).
 - r168 done: A|emath|Voltage divider math: 6 scenes, bm_george, neon theme, 1 picture (CC BY 2.5), added quiz emath-4; check_reel + overlap check passed; audio not listened to.
 - r169 done: A|eng|Camshaft and valves: 6 scenes, af_heart, blue theme, 1 picture (CC BY-SA 3.0), added quiz eng-6; check_reel + overlap check passed; audio not listened to.
 - r170 done: B|psych|Motivation: 6 scenes, am_michael, collage theme, 0 pictures, added quiz psych-4; check_reel + overlap check passed; audio not listened to.
+- r171 done: A|pinv|Sikh engineers in history: 6 scenes, bm_george, parch theme, 1 picture (CC BY-SA 4.0), added quiz pinv-5; check_reel + overlap check passed; audio not listened to.
+- r172 done: B|phone|Screens: 6 scenes, af_bella, neon theme, 1 picture (public domain), added quiz phone-3; check_reel + overlap check passed (after one title fix); audio not listened to.
+- r173 done: A|ww2|Mulberry floating harbours: 6 scenes, am_michael, radar theme, 2 pictures (public domain), added quiz ww2-5; check_reel + overlap check passed; audio not listened to.
+- r174 done: B|chem|Covalent bonds: 6 scenes, bf_emma, light theme, 0 pictures, added quiz chem-5; check_reel + overlap check passed; audio not listened to.
+- r175 done: B|math|Fractions: 6 scenes, af_heart, chalk theme, 0 pictures, added quiz math-4; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 172 (r171).
+Next: queue line 177 (r176).
 
 ## Skipped
 (none yet)
