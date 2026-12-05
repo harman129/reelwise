@@ -17,7 +17,7 @@ function obox(c,x,y,bw,bh,txt,size,col,lw){c.strokeStyle=col||W;c.lineWidth=lw||
 
 /* ================= Scene 1 — Title: what MIG means ================= */
 function S1(c,w,h,t,st,s){
-  const full='MIG basics';
+  const full='MIG';
   const k=Math.floor(clamp((t-.2)/.5,0,1)*full.length);
   const shown=full.slice(0,k);
   mono(c,shown,w*.5,h*.20,46*s,W);

@@ -20,6 +20,15 @@ The feed is videos only: after every 3 videos comes a quick quiz about one you j
 
 Adding a video: create `js/scenes/<name>.js` (drawings + `MOTIONS.<name>={topic,quiz,voice,theme,audio,dur,scenes}`, where `quiz` is the id of a text reel whose question fits) and add a `<script>` tag for it in `index.html` before `js/main.js`. Then generate its narration (below). The algorithm picks it up automatically.
 
+## Layout zones (motion engine)
+Every video screen has fixed zones, top to bottom: header (progress + topic chip), title (the HTML heading, the only title; scenes never draw one), **stage**, caption (photo credit, wraps to 2 lines), controls (scrubber + buttons; nothing is ever drawn there; respects the iPhone safe areas via `--sat`/`--sab` in `base.css`).
+- Scenes draw in a fixed design space (`MV`: 400×700 for `rNNN` reels, 390×844 for the first 23 videos) and get `w,h,s` in design px with `dpr=1`.
+- `engine.js` measures each scene's content box once (offscreen, sampled over its duration), then applies one uniform transform that fits it into the stage, centred, and clips to the stage. The canvas renders at the device pixel ratio (3× on iPhone 13). A scene can set `fit:[x,y,w,h]` (design px) when decoration (e.g. a starfield) would inflate the box.
+- Photos (`pic`) are placed with the same transform; their credit goes in the caption line.
+
+## Layout review
+`node tools/review.mjs [keys…]` renders every scene in Playwright WebKit at iPhone 13 size (390×844, 3×, safe areas 47/34 px), saves screenshots to `content/review/iphone/<key>/` and checks: text vs text, text vs photo, text under the heading, text clipped by the stage, photo/credit in the control zone, credit truncated, titles drawn on the canvas. Scenes checked by eye where a flag is a false positive are listed in `tools/review-allow.json` (shown as `accepted` in the report). `node tools/sheet.mjs out.jpg imgs…` makes a contact sheet.
+
 ## Narration and voices
 - `tools/narrate.py` reads every scene's `say` text, makes the MP3s with Kokoro TTS and writes the clip lengths back into the video's `dur:[…]`.
 - Setup once: `python3 -m venv venv && venv/bin/pip install kokoro-onnx soundfile`, `brew install lame`, and the model files `kokoro-v1.0.onnx` + `voices-v1.0.bin` from github.com/thewh1teagle/kokoro-onnx releases.

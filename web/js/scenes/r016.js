@@ -70,7 +70,6 @@ function S1(c,w,h,t,st,s){
   particles(c,w,h,s,t);
   /* big title fades in (below the header) */
   const ta=ap(t,.1,.5);
-  if(ta>0){c.globalAlpha=ta;hl(c,'Octopus hearts',w*.5,205*s,32*s,WH);c.globalAlpha=1}
   /* octopus silhouette, drawn arms-inward */
   const cx=w*.5, hy=398*s;
   octoArms(c,cx,hy,s,CO,ap(t,.15,.7));
@@ -252,7 +251,7 @@ function S6(c,w,h,t,st,s){
 
 const D=[S1,S2,S3,S4,S5,S6];
 MOTIONS.r016={topic:'wild',quiz:'wild-2',voice:'af_bella',theme:'night',audio:'r016',dur:[1.63, 4.08, 7.25, 6.43, 6.55, 4.06],scenes:[
-{title:"Three hearts",say:"An octopus has three hearts.",hold:1400,draw:S1},
+{title:"Three hearts",say:"An octopus has three hearts.",hold:1400,draw:S1,fit:[40,280,320,310]},
 {title:"A real octopus",say:"This is a common octopus, a soft-bodied animal with no bones.",hold:1400,draw:S2,pic:P2},
 {title:"Two for the gills",say:"Two hearts push blood through the gills, where it picks up oxygen. The third heart pumps that blood around the rest of the body.",hold:1400,draw:S3},
 {title:"Why the blood is blue",say:"Octopus blood is blue. It carries oxygen with a copper-based molecule, where our blood uses iron.",hold:1400,draw:S4},

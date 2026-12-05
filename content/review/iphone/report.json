@@ -1,0 +1,2040 @@
+{
+ "hyd": [
+  {
+   "scene": 1,
+   "k": 1.01,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.95,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.41,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.13,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 7,
+   "k": 1.36,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 8,
+   "k": 1.13,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 9,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "eng": [
+  {
+   "scene": 1,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "emath": [
+  {
+   "scene": 1,
+   "k": 0.94,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.14,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.11,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.26,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.92,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "mech": [
+  {
+   "scene": 1,
+   "k": 1.06,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.22,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.2,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.97,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.08,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "drone": [
+  {
+   "scene": 1,
+   "k": 0.97,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.13,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.01,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.13,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "pelec": [
+  {
+   "scene": 1,
+   "k": 1.14,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.21,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "ww1": [
+  {
+   "scene": 1,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.83,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.95,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "watch": [
+  {
+   "scene": 1,
+   "k": 0.91,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.88,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.88,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "punjab": [
+  {
+   "scene": 1,
+   "k": 0.86,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.15,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.17,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "fiber": [
+  {
+   "scene": 1,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.11,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.05,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.08,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "ww2": [
+  {
+   "scene": 1,
+   "k": 0.95,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.13,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.99,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "sikh": [
+  {
+   "scene": 1,
+   "k": 1.05,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.06,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.01,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "ocirc": [
+  {
+   "scene": 1,
+   "k": 1.01,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.2,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.15,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "ai": [
+  {
+   "scene": 1,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.11,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.18,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"“The cat sat on the …”\""
+   ]
+  }
+ ],
+ "dc": [
+  {
+   "scene": 1,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.32,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.06,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.1,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "chem": [
+  {
+   "scene": 1,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.21,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.27,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.3,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "elecf": [
+  {
+   "scene": 1,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.05,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.06,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.09,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "jwood": [
+  {
+   "scene": 1,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.17,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.17,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "house": [
+  {
+   "scene": 1,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.11,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.13,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.16,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "chain": [
+  {
+   "scene": 1,
+   "k": 1.16,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.05,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "phys": [
+  {
+   "scene": 1,
+   "k": 0.99,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "math": [
+  {
+   "scene": 1,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.4,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.23,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.29,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "space": [
+  {
+   "scene": 1,
+   "k": 1.13,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.13,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.18,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r000": [
+  {
+   "scene": 1,
+   "k": 1.47,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"Water\"",
+    "possible title drawn on the canvas: \"Soil\""
+   ]
+  },
+  {
+   "scene": 2,
+   "k": 0.92,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.12,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.86,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r001": [
+  {
+   "scene": 1,
+   "k": 1.08,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.95,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.92,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.9,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.01,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r002": [
+  {
+   "scene": 1,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.86,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.94,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.91,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.92,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r003": [
+  {
+   "scene": 1,
+   "k": 0.85,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.88,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.94,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.88,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.56,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.82,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r004": [
+  {
+   "scene": 1,
+   "k": 0.87,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.91,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.93,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.91,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.91,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.86,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r005": [
+  {
+   "scene": 1,
+   "k": 1.08,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.15,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.94,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.88,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.13,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r006": [
+  {
+   "scene": 1,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.08,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.08,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r007": [
+  {
+   "scene": 1,
+   "k": 1.48,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"Agrees with me\""
+   ]
+  },
+  {
+   "scene": 2,
+   "k": 0.9,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.91,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"secret rule: ?\""
+   ]
+  },
+  {
+   "scene": 4,
+   "k": 0.91,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.9,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r008": [
+  {
+   "scene": 1,
+   "k": 1.14,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.91,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.91,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r009": [
+  {
+   "scene": 1,
+   "k": 0.91,
+   "issues": [],
+   "accepted": [
+    "canvas draws the title \"MALCOLM McLEAN\""
+   ]
+  },
+  {
+   "scene": 2,
+   "k": 0.91,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.93,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.87,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.97,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r010": [
+  {
+   "scene": 1,
+   "k": 1.6,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.14,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"Hundreds\"",
+    "possible title drawn on the canvas: \"Ones\"",
+    "possible title drawn on the canvas: \"Tens\""
+   ]
+  },
+  {
+   "scene": 3,
+   "k": 1.12,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.09,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 7,
+   "k": 1.08,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r011": [
+  {
+   "scene": 1,
+   "k": 1.08,
+   "issues": [],
+   "accepted": [
+    "canvas draws the title \"First Nations\""
+   ]
+  },
+  {
+   "scene": 2,
+   "k": 0.83,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"Haida\""
+   ]
+  },
+  {
+   "scene": 3,
+   "k": 0.87,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"Haudenosaunee Confederacy\""
+   ]
+  },
+  {
+   "scene": 4,
+   "k": 1.1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r012": [
+  {
+   "scene": 1,
+   "k": 1.15,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.2,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.05,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.05,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r013": [
+  {
+   "scene": 1,
+   "k": 1.51,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"Punjab\""
+   ]
+  },
+  {
+   "scene": 2,
+   "k": 1.06,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.01,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.15,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.38,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.94,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r014": [
+  {
+   "scene": 1,
+   "k": 1.13,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"MIG\""
+   ]
+  },
+  {
+   "scene": 2,
+   "k": 1.17,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.92,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.24,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.95,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.88,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r015": [
+  {
+   "scene": 1,
+   "k": 1.22,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.14,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.84,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.83,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r016": [
+  {
+   "scene": 1,
+   "k": 0.67,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.19,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.99,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.95,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.85,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.23,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r017": [
+  {
+   "scene": 1,
+   "k": 1.23,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.2,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.92,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.9,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.13,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 7,
+   "k": 0.97,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r018": [
+  {
+   "scene": 1,
+   "k": 1.18,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.08,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.2,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.08,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.89,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r019": [
+  {
+   "scene": 1,
+   "k": 0.92,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.11,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.92,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.97,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.18,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r020": [
+  {
+   "scene": 1,
+   "k": 1.08,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.01,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.11,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.08,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"median\""
+   ]
+  },
+  {
+   "scene": 6,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 7,
+   "k": 1.01,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"Mean\""
+   ]
+  }
+ ],
+ "r021": [
+  {
+   "scene": 1,
+   "k": 1.13,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.04,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"INTAKE ↓\""
+   ]
+  },
+  {
+   "scene": 3,
+   "k": 1.04,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"COMPRESSION ↑\""
+   ]
+  },
+  {
+   "scene": 4,
+   "k": 0.99,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"POWER ↓\""
+   ]
+  },
+  {
+   "scene": 5,
+   "k": 0.99,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"EXHAUST ↑\"",
+    "possible title drawn on the canvas: \"INTAKE ↓\""
+   ]
+  },
+  {
+   "scene": 6,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 7,
+   "k": 1.13,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r022": [
+  {
+   "scene": 1,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.97,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r023": [
+  {
+   "scene": 1,
+   "k": 1.24,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.05,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r024": [
+  {
+   "scene": 1,
+   "k": 1.09,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.11,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.16,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.08,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r025": [
+  {
+   "scene": 1,
+   "k": 1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.01,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.02,
+   "issues": [],
+   "accepted": [
+    "canvas draws the title \"Trilateration\""
+   ]
+  }
+ ],
+ "r026": [
+  {
+   "scene": 1,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.99,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.05,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"apply\"",
+    "text under the heading: \"apply\"",
+    "possible title drawn on the canvas: \"apprentice\""
+   ]
+  }
+ ],
+ "r027": [
+  {
+   "scene": 1,
+   "k": 0.44,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.48,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.53,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.53,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.46,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.47,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r028": [
+  {
+   "scene": 1,
+   "k": 1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.05,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.01,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.07,
+   "issues": [
+    "text clipped by the stage: \"to drain ↓\""
+   ],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.97,
+   "issues": [],
+   "accepted": [
+    "text on the photo: \"room side\"",
+    "text clipped by the stage: \"to drain ↓\"",
+    "text clipped by the stage: \"water stays level\"",
+    "text overlaps text: \"room pressure\" / \"Vent pipe above a roof edge (black, left), photo\""
+   ]
+  },
+  {
+   "scene": 6,
+   "k": 0.99,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r029": [
+  {
+   "scene": 1,
+   "k": 0.97,
+   "issues": [],
+   "accepted": [
+    "canvas draws the title \"DEMOCRACY\"",
+    "text overlaps text: \"DEMOS\" / \"KRATOS\"",
+    "text overlaps text: \"DEMOS\" / \"DEMOCRACY\"",
+    "text overlaps text: \"KRATOS\" / \"DEMOCRACY\""
+   ]
+  },
+  {
+   "scene": 2,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.06,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"VOTE\""
+   ]
+  },
+  {
+   "scene": 4,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.01,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 7,
+   "k": 1,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r030": [
+  {
+   "scene": 1,
+   "k": 1.01,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.99,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 7,
+   "k": 0.9,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r031": [
+  {
+   "scene": 1,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 7,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r032": [
+  {
+   "scene": 1,
+   "k": 1.1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.15,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.14,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"try every shift\""
+   ]
+  },
+  {
+   "scene": 6,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 7,
+   "k": 1.05,
+   "issues": [],
+   "accepted": []
+  }
+ ]
+}

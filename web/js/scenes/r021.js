@@ -99,9 +99,6 @@ function sweep(t,d,a0,a1){return a0+(a1-a0)*clamp((t-.5)/Math.max(d-1.5,1),0,1)}
 /* ===== Scene 1 — four steps (assembly, then the crank turns) ===== */
 function S1(c,w,h,t,st,s){frame(c,w,s,()=>{
   const th=Math.max(0,t-3.4)*55;
-  fade(c,ap(t,.1,.7),()=>mono(c,'FOUR STROKES,',CX,206,26,W));
-  fade(c,ap(t,.4,.7),()=>mono(c,'ONE PUSH',CX,240,26,W));
-  fade(c,ap(t,1,.6),()=>line(c,70,262,330,262,W3,2,[3,5]));
   engine(c,th,'start',{cyl:ap(t,.9,.6),head:ap(t,1.4,.6),gas:0,pis:ap(t,1.9,.5),rod:ap(t,2.3,.5),crk:ap(t,2.6,.5)});
   fade(c,ap(t,3,.6),()=>sch(c));
 })}
@@ -179,7 +176,6 @@ function S6(c,w,h,t,st,s){frame(c,w,s,()=>{
 /* ===== Scene 7 — a real engine (photo) ===== */
 const P7={n:'r021-engine',box:[.08,.33,.84,.38],kb:false};
 function S7(c,w,h,t,st,s){frame(c,w,s,()=>{
-  fade(c,ap(t,.2,.6),()=>mono(c,'REAL ENGINE',CX,206,22,W));
   fade(c,ap(t,.5,.6),()=>{mono(c,'Real engine, photo.',CX,526,13,W);mono(c,'Not an animation.',CX,546,13,W)});
   fade(c,ap(t,1.2,.6),()=>mono(c,'cylinders at different points',CX,590,12,W2));
   fade(c,ap(t,1.4,.6),()=>mono(c,'of the cycle',CX,608,12,W2));

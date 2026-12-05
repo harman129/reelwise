@@ -6,7 +6,7 @@ const GROUT='#d9ccae',STONE='#f3ecda',DARK='#2f2a26',TERRA='#b4573a',OCHRE='#c89
 const A='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const shift=(str,k)=>str.replace(/[A-Z]/g,ch=>A[(A.indexOf(ch)+k+26)%26]);
 /* short screens (under 760 design px tall) get an extra drop so the title does not cover the drawings */
-const lift=(c,s)=>{const H=c.canvas.height/s;return clamp((H-700)*.4,0,60)+(H<760?18:0)};
+const lift=(c,s)=>{const H=MV.h/s;return clamp((H-700)*.4,0,60)+(H<760?18:0)};
 const dur=i=>MOTIONS.r032.dur[i];
 function ap(t,t0,d){const u=clamp((t-t0)/(d||.5),0,1);return u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2}
 function fade(c,a,fn){if(a<=0)return;c.save();c.globalAlpha*=a;fn();c.restore()}
@@ -48,7 +48,7 @@ function S1(c,w,h,t,st,s){const d=dur(0);frame(c,w,s,()=>{
 /* ===== 2 · Caesar's habit ===== */
 const P2={n:'r032-caesar',box:[.04,.256,.60,.46],kb:false};
 function S2(c,w,h,t,st,s){const d=dur(1);frame(c,w,s,()=>{
-  const yb=(P2.box[1]+P2.box[3])*c.canvas.height/s-lift(c,s);
+  const yb=(P2.box[1]+P2.box[3])*MV.h/s-lift(c,s);
   /* a marker slides three places down the column A → D */
   const X=332,Y=i=>222+i*70,m=clamp((t-d*.5)/(d*.36),0,1)*3,n=Math.floor(m),mm=n+ap(m-n,0,1);
   ['A','B','C','D'].forEach((ch,i)=>tile(c,ch,X,Y(i),5.6,i===3&&mm>=2.99?GOLD:null));

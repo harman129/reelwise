@@ -1,0 +1,40 @@
+{
+ "r016": [
+  {
+   "scene": 1,
+   "k": 1.22,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.17,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.93,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.83,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.2,
+   "issues": [],
+   "accepted": []
+  }
+ ]
+}

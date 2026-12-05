@@ -15,7 +15,6 @@ function glow(c,col,blur){c.shadowColor=col;c.shadowBlur=blur}
 function S1(c,w,h,t,st,s){
   /* title glows on */
   const ta=ap(t,.3,.6);
-  if(ta>0){c.globalAlpha=ta;c.save();glow(c,PK,16*s);hl(c,'Chips and SoCs',w*.5,h*.285,34*s,WH);c.restore();c.globalAlpha=1}
   /* glowing phone outline, drawn from its edges */
   const pw=150*s, ph=316*s, px=w*.5, py=h*.545, R=22*s;
   const per=2*((pw-2*R)+(ph-2*R))+2*Math.PI*R;

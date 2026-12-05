@@ -3,7 +3,7 @@
 /* 400x700 design space. Circle radii and crossing points are computed from the positions, never eyeballed. */
 const INK='#eef5ff',MUT='#b8cdf2',HI='#ffd24a',WAX='#c0392b';
 /* tall phones: the header sits lower, so shift the drawing down into the spare height */
-const lift=(c,s)=>clamp((c.canvas.height/s-700)*.4,0,60);
+const lift=(c,s)=>clamp((MV.h/s-700)*.4,0,60);
 function frame(c,w,s,fn){c.save();c.translate((w-400*s)/2,0);c.scale(s,s);c.translate(0,lift(c,s));fn();c.restore()}
 const dur=i=>MOTIONS.r025.dur[i];
 function ap(t,t0,d){const u=clamp((t-t0)/d,0,1);return u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2}

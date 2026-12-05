@@ -69,8 +69,7 @@ function S2(c,w,h,t,st,s){
     if(i>0){const py=y-r-13*s;c.strokeStyle=DINK;c.lineWidth=2*s;c.lineCap='round';
       [[pxL,py],[pxR,py]].forEach(([px,pyy])=>{c.beginPath();c.moveTo(px-5*s,pyy);c.lineTo(px+5*s,pyy);c.moveTo(px,pyy-5*s);c.lineTo(px,pyy+5*s);c.stroke()})}
     c.globalAlpha=1}
-  const sa=ap(t,3.3,.5);
-  if(sa>0){c.globalAlpha=sa;stamp(c,'Progressive overload',w*.5,h*.25,26*s,DINK);c.globalAlpha=1}
+
   const ia=ap(t,3.6,.5);
   if(ia>0){c.globalAlpha=ia;lbl(c,'Simplified illustration',w*.5,h*.46,12*s,DMUT);c.globalAlpha=1}
   const ra=ap(t,3.9,.5);
@@ -138,9 +137,8 @@ function S4(c,w,h,t,st,s){
 /* ================= Scene 5 — An old story (photo scene) ================= */
 function S5(c,w,h,t,st,s){
   const a1=ap(t,.5,.5);
-  if(a1>0){c.globalAlpha=a1;stamp(c,'Milo of Croton',w*.5,h*.27,26*s,DINK);c.globalAlpha=1}
   const a2=ap(t,1.0,.5);
-  if(a2>0){c.globalAlpha=a2;lbl(c,'marble by Pierre Puget, Louvre',w*.5,h*.315,12.5*s,DMUT);c.globalAlpha=1}
+  if(a2>0){c.globalAlpha=a2;lbl(c,'Milo of Croton · marble by Pierre Puget, Louvre',w*.5,h*.315,12.5*s,DMUT);c.globalAlpha=1}
   const a3=ap(t,2.0,.5);
   if(a3>0){c.globalAlpha=a3;lbl(c,'Legend, not documented fact',w*.5,h*.86,13.5*s,DINK);c.globalAlpha=1}
   const a4=ap(t,3.0,.5);

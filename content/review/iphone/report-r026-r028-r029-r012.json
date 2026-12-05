@@ -1,0 +1,162 @@
+{
+ "r012": [
+  {
+   "scene": 1,
+   "k": 1.14,
+   "issues": []
+  },
+  {
+   "scene": 2,
+   "k": 1.03,
+   "issues": [
+    "possible title drawn on the canvas: \"Progressive overload\""
+   ]
+  },
+  {
+   "scene": 3,
+   "k": 1.07,
+   "issues": [
+    "text clipped by the stage: \"More weight\""
+   ]
+  },
+  {
+   "scene": 4,
+   "k": 1.2,
+   "issues": []
+  },
+  {
+   "scene": 5,
+   "k": 0.96,
+   "issues": [
+    "possible title drawn on the canvas: \"Milo of Croton\""
+   ]
+  },
+  {
+   "scene": 6,
+   "k": 1.04,
+   "issues": []
+  }
+ ],
+ "r026": [
+  {
+   "scene": 1,
+   "k": 1.02,
+   "issues": []
+  },
+  {
+   "scene": 2,
+   "k": 1.03,
+   "issues": []
+  },
+  {
+   "scene": 3,
+   "k": 0.99,
+   "issues": []
+  },
+  {
+   "scene": 4,
+   "k": 1.03,
+   "issues": []
+  },
+  {
+   "scene": 5,
+   "k": 1.06,
+   "issues": []
+  },
+  {
+   "scene": 6,
+   "k": 1.05,
+   "issues": [
+    "possible title drawn on the canvas: \"apply\"",
+    "text under the heading: \"apply\"",
+    "text clipped by the stage: \"apply\"",
+    "text clipped by the stage: \"find a program near you\"",
+    "possible title drawn on the canvas: \"apprentice\""
+   ]
+  }
+ ],
+ "r028": [
+  {
+   "scene": 1,
+   "k": 0.98,
+   "issues": []
+  },
+  {
+   "scene": 2,
+   "k": 1.05,
+   "issues": []
+  },
+  {
+   "scene": 3,
+   "k": 1.01,
+   "issues": []
+  },
+  {
+   "scene": 4,
+   "k": 1.06,
+   "issues": []
+  },
+  {
+   "scene": 5,
+   "k": 0.97,
+   "issues": [
+    "text clipped by the stage: \"sewer gas leaves above the roof\"",
+    "text clipped by the stage: \"roof\"",
+    "text on the photo: \"room side\"",
+    "text clipped by the stage: \"to drain ↓\"",
+    "text clipped by the stage: \"water stays level\"",
+    "text overlaps text: \"room pressure\" / \"Vent pipe above a roof edge (black, left), photo\""
+   ]
+  },
+  {
+   "scene": 6,
+   "k": 0.99,
+   "issues": []
+  }
+ ],
+ "r029": [
+  {
+   "scene": 1,
+   "k": 1.02,
+   "issues": [
+    "text clipped by the stage: \"DEMOS\"",
+    "text clipped by the stage: \"KRATOS\"",
+    "text overlaps text: \"DEMOS\" / \"KRATOS\"",
+    "text overlaps text: \"DEMOS\" / \"DEMOCRACY\"",
+    "text overlaps text: \"KRATOS\" / \"DEMOCRACY\""
+   ]
+  },
+  {
+   "scene": 2,
+   "k": 1.02,
+   "issues": []
+  },
+  {
+   "scene": 3,
+   "k": 1.06,
+   "issues": [
+    "possible title drawn on the canvas: \"VOTE\""
+   ]
+  },
+  {
+   "scene": 4,
+   "k": 1.03,
+   "issues": []
+  },
+  {
+   "scene": 5,
+   "k": 1,
+   "issues": []
+  },
+  {
+   "scene": 6,
+   "k": 1.04,
+   "issues": []
+  },
+  {
+   "scene": 7,
+   "k": 1.04,
+   "issues": []
+  }
+ ]
+}

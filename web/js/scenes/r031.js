@@ -4,7 +4,7 @@
    upward, brass tracker bar as the divider, tally strip on the right. Perforations are decoration only. */
 const INK='#2a211a',MUT='#6e5c46',CARD='#fbf3dc',BRASS='#b08d3c',BRASS_L='#e2c77a',BRASS_D='#6f561f',RED_='#a8322a';
 const CX=150; /* centre of the main column, left of the bar */
-const lift=(c,s)=>clamp((c.canvas.height/s-700)*.4,0,60);
+const lift=(c,s)=>clamp((MV.h/s-700)*.4,0,60);
 const dur=i=>MOTIONS.r031.dur[i];
 function ap(t,t0,d){const u=clamp((t-t0)/(d||.5),0,1);return u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2}
 function fade(c,a,fn){if(a<=0)return;c.save();c.globalAlpha*=a;fn();c.restore()}
@@ -41,7 +41,7 @@ function strip(c,on,note){
 }
 function frame(c,w,s,t,on,fn,note){c.save();c.translate((w-400*s)/2,0);c.scale(s,s);c.translate(0,lift(c,s));roll(c,t);strip(c,on,note);fn();c.restore()}
 /* pictures: the engine places the photo; this returns the design-space y of the bottom of its box */
-const under=(c,s,P)=>(P.box[1]+P.box[3])*c.canvas.height/s-lift(c,s);
+const under=(c,s,P)=>(P.box[1]+P.box[3])*MV.h/s-lift(c,s);
 function person(c,x,y,k){c.save();c.translate(x,y);c.scale(k,k);c.fillStyle=INK;c.beginPath();c.arc(0,-13,5,0,7);c.fill();rr(c,-6,-7,12,17,5);c.fill();c.restore()}
 function house(c,x,y,w,h,col){c.beginPath();c.moveTo(x-w/2,y-h*.1);c.lineTo(x,y-h/2);c.lineTo(x+w/2,y-h*.1);c.lineTo(x+w/2-3,y-h*.1);c.lineTo(x+w/2-3,y+h/2);c.lineTo(x-w/2+3,y+h/2);c.lineTo(x-w/2+3,y-h*.1);c.closePath();
   c.fillStyle=col;c.fill();c.lineWidth=1.5;c.lineJoin='round';c.strokeStyle=INK;c.stroke()}
@@ -51,7 +51,6 @@ function piano(c,x,y){c.fillStyle=INK;c.fillRect(x-9,y-8,18,15);c.fillStyle='#ff
 /* ===== 1 · the question ===== */
 const SKY=[[28,46],[56,74],[88,52],[116,96],[152,64],[180,84],[212,50],[240,68]];
 function S1(c,w,h,t,st,s){const d=dur(0);frame(c,w,s,t,[ap(t,d*.28,.7)],()=>{
-  punch(c,'PIANO TUNERS',CX,184,27,clamp((t-.1)/1.2,0,1));
   SKY.forEach(([x,ht],i)=>{const v=ht*ap(t,.3+i*.08,.8),base=338;if(v<1)return;box(c,x,base-v,26,v,i%2?'#8a7659':'#5c4d3b',1,INK);
     c.fillStyle=CARD;for(let yy=base-v+8;yy<base-8;yy+=14){c.fillRect(x+5,yy,5,6);c.fillRect(x+16,yy,5,6)}});
   c.fillStyle=INK;c.fillRect(20,338,260,2.5);

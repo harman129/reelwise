@@ -24,9 +24,9 @@ const D=[
  /* 3 · direct vs slanted light */
  function(c,w,h,t,st,s){const el=lerp(18,75,.5+.5*Math.sin(t*.6)),r=el*Math.PI/180,gy=h*.66,cx=w*.5,bw=60*s,spread=bw/Math.sin(r);
    c.fillStyle='rgba(134,239,172,.15)';c.fillRect(w*.04,gy,w*.92,10*s);
-   const dx=Math.cos(r),dy=Math.sin(r),L=h*.3;c.fillStyle=`rgba(253,224,71,${.15+.5*Math.sin(r)})`;c.beginPath();c.moveTo(cx-spread/2,gy);c.lineTo(cx+spread/2,gy);c.lineTo(cx+spread/2-dx*L+(bw/2)*0,gy-dy*L);c.lineTo(cx-spread/2-dx*L,gy-dy*L);c.closePath();c.fill();
+   const dx=Math.cos(r),dy=Math.sin(r),L=Math.min(h*.3,w*.4);c.fillStyle=`rgba(253,224,71,${.15+.5*Math.sin(r)})`;c.beginPath();c.moveTo(cx-spread/2,gy);c.lineTo(cx+spread/2,gy);c.lineTo(cx+spread/2-dx*L+(bw/2)*0,gy-dy*L);c.lineTo(cx-spread/2-dx*L,gy-dy*L);c.closePath();c.fill();
    c.fillStyle=SU;c.fillRect(cx-spread/2,gy-3*s,spread,6*s);
-   const sx=cx-dx*L*1.05,sy=gy-dy*L*1.05;c.fillStyle=SU;c.beginPath();c.arc(sx,sy,14*s,0,7);c.fill();label(c,`sun ${Math.round(el)}° up`,sx,sy-24*s,12*s,SU);
+   const sx=cx-dx*L*1.05,sy=gy-dy*L*1.05;c.fillStyle=SU;c.beginPath();c.arc(sx,sy,14*s,0,7);c.fill();label(c,`sun ${Math.round(el)}° up`,Math.max(sx,46*s),sy-24*s,12*s,SU);
    label(c,`same light spread over ${(1/Math.sin(r)).toFixed(1)} × the area`,w*.5,h*.71,15*s,WH);label(c,`each patch gets ${Math.round(Math.sin(r)*100)}% as much energy`,w*.5,h*.745,13*s,el>50?OR:BL);label(c,el>50?'high summer sun: concentrated':'low winter sun: spread thin',w*.5,h*.78,12*s,MU)},
  /* 4 · day length */
  function(c,w,h,t,st,s){const jun=Math.floor(t/4)%2===0,dec=jun?23.44:-23.44,lat=50,hrs=v=>{const x=-Math.tan(v*Math.PI/180)*Math.tan(dec*Math.PI/180);return 2*Math.acos(clamp(x,-1,1))*180/Math.PI/15},hN=hrs(lat),hS=hrs(-lat);

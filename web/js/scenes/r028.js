@@ -3,7 +3,7 @@
 /* 400x700 design space; drawings stay between y=158 (below the title) and y=600. Simplified, not to scale.
    Fixed colours: waste water teal, air white with a dark outline, sewer gas mustard. */
 const INK='#1b2745',TEAL='#12877f',MUS='#c4940f',GREY='#b9c0c9',WH='#ffffff',MUT='#4d5870';
-const lift=(c,s)=>clamp((c.canvas.height/s-700)*.4,0,60);
+const lift=(c,s)=>clamp((MV.h/s-700)*.4,0,60);
 function frame(c,w,s,fn){c.save();c.translate((w-400*s)/2,0);c.scale(s,s);c.translate(0,lift(c,s));fn();c.restore()}
 const dur=i=>MOTIONS.r028.dur[i];
 function ap(t,t0,d){const u=clamp((t-t0)/d,0,1);return u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2}
@@ -18,7 +18,7 @@ function collar(c,x,y,wd,vert){c.fillStyle=GREY;c.strokeStyle=INK;c.lineWidth=1.
 function airArrow(c,x0,y0,x1,y1){arrow(c,x0,y0,x1,y1,INK,4.5);arrow(c,x0+(x1-x0)*.04,y0+(y1-y0)*.04,x1-(x1-x0)*.06,y1-(y1-y0)*.06,WH,2)}
 function puff(c,x,y,r){c.fillStyle=MUS;c.beginPath();c.arc(x,y,r,0,7);c.arc(x+r*.9,y+r*.3,r*.7,0,7);c.arc(x-r*.85,y+r*.35,r*.65,0,7);c.fill()}
 /* pictures: the engine places the photo; this returns the design-space y of its bottom edge */
-const under=(c,s,P)=>(P.box[1]+P.box[3])*c.canvas.height/s-lift(c,s);
+const under=(c,s,P)=>(P.box[1]+P.box[3])*MV.h/s-lift(c,s);
 
 /* ---------- the house cross-section ---------- */
 const DRAIN=[[[150,358],[150,382],[162,388],[174,376],[190,378],[250,394]],            /* sink: trap, then branch */

@@ -1,0 +1,110 @@
+{
+ "hyd": [
+  {
+   "scene": 1,
+   "k": 1,
+   "issues": []
+  },
+  {
+   "scene": 2,
+   "k": 0.95,
+   "issues": []
+  },
+  {
+   "scene": 3,
+   "k": 1.41,
+   "issues": []
+  },
+  {
+   "scene": 4,
+   "k": 1,
+   "issues": []
+  },
+  {
+   "scene": 5,
+   "k": 1.13,
+   "issues": []
+  },
+  {
+   "scene": 6,
+   "k": 1.03,
+   "issues": []
+  },
+  {
+   "scene": 7,
+   "k": 1.36,
+   "issues": []
+  },
+  {
+   "scene": 8,
+   "k": 1.13,
+   "issues": []
+  },
+  {
+   "scene": 9,
+   "k": 1.04,
+   "issues": []
+  }
+ ],
+ "math": [
+  {
+   "scene": 1,
+   "k": 1.04,
+   "issues": []
+  },
+  {
+   "scene": 2,
+   "k": 1.39,
+   "issues": []
+  },
+  {
+   "scene": 3,
+   "k": 1.27,
+   "issues": [
+    "text clipped by the stage: \"3 ft\""
+   ]
+  },
+  {
+   "scene": 4,
+   "k": 1.27,
+   "issues": []
+  }
+ ],
+ "r021": [
+  {
+   "scene": 1,
+   "k": 1.03,
+   "issues": []
+  },
+  {
+   "scene": 2,
+   "k": 1.03,
+   "issues": []
+  },
+  {
+   "scene": 3,
+   "k": 1.03,
+   "issues": []
+  },
+  {
+   "scene": 4,
+   "k": 0.99,
+   "issues": []
+  },
+  {
+   "scene": 5,
+   "k": 0.98,
+   "issues": []
+  },
+  {
+   "scene": 6,
+   "k": 1.04,
+   "issues": []
+  },
+  {
+   "scene": 7,
+   "k": 1.06,
+   "issues": []
+  }
+ ]
+}

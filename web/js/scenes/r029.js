@@ -3,7 +3,7 @@
 /* 400x700 design space; drawings stay between y=158 and y=600. Cut paper: torn edges, small hard shadow.
    All people are the same paper figure. No party colours; grey only means "had no vote". */
 const BLUE_='#1f3a73',TOM='#d94a35',MUS='#dba522',CHAR='#2b2b30',PAPER='#fffdf6',GREY='#a9a6a0',MUT='#55525a';
-const lift=(c,s)=>clamp((c.canvas.height/s-700)*.4,0,60);
+const lift=(c,s)=>clamp((MV.h/s-700)*.4,0,60);
 function frame(c,w,s,fn){c.save();c.translate((w-400*s)/2,0);c.scale(s,s);c.translate(0,lift(c,s));fn();c.restore()}
 const dur=i=>MOTIONS.r029.dur[i];
 function ap(t,t0,d){const u=clamp((t-t0)/d,0,1);return u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2}
@@ -26,7 +26,7 @@ const mix=(a,b,f)=>{const h=s=>[1,3,5].map(i=>parseInt(s.substr(i,2),16)),p=h(a)
 function ring(c,x,y,r,seed){const pts=(rad)=>{const p=[];for(let i=0;i<48;i++){const a=i*Math.PI/24;p.push([x+Math.cos(a)*(rad+jit(i,seed)*2),y+Math.sin(a)*(rad+jit(i,seed)*2)])}return p};
   cut(c,pts(r+7),TOM);poly(c,pts(r),PAPER)}
 /* pictures: the engine places the photo; this returns the design-space y of the bottom of its box */
-const under=(c,s,P)=>(P.box[1]+P.box[3])*c.canvas.height/s-lift(c,s);
+const under=(c,s,P)=>(P.box[1]+P.box[3])*MV.h/s-lift(c,s);
 const shift=(c,s,P)=>c.translate(0,Math.max(0,under(c,s,P)-(P.box[1]+P.box[3])*700));
 
 /* ===== 1 · the word ===== */

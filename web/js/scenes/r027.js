@@ -3,7 +3,7 @@
 /* 400x700 design space. The title cartouche sits at x<54 above y=325, so drawings there start at x>=58.
    Drawings are simplified: no chip formation, no tooth bevels. The user's side is always on the right. */
 const INK='#17130f',PAPER='#f6f0e1',IND='#2b4a7e',OCH='#d9a03f',VER='#cc4129',STL='#c9ccd0',MUT='#5d5348';
-const lift=(c,s)=>clamp((c.canvas.height/s-700)*.4,0,60);
+const lift=(c,s)=>clamp((MV.h/s-700)*.4,0,60);
 function frame(c,w,s,fn){c.save();c.translate((w-400*s)/2,0);c.scale(s,s);c.translate(0,lift(c,s));fn();c.restore()}
 const dur=i=>MOTIONS.r027.dur[i];
 function ap(t,t0,d){const u=clamp((t-t0)/d,0,1);return u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2}
@@ -30,7 +30,7 @@ function photo(c,n,cx,y,w){const h=w/PICS[n].ar,im=pic(n);c.fillStyle=IND;c.fill
   if(im.complete&&im.naturalWidth)c.drawImage(im,cx-w/2,y,w,h);c.strokeStyle=INK;c.lineWidth=2.5;c.strokeRect(cx-w/2,y,w,h);return y+h}
 const credit=(c,n,x,y)=>tx(c,PICS[n].credit,x,y,10,MUT,500);
 /* design-space y of the bottom edge of an engine photo box */
-const under=(c,s,P)=>(P.box[1]+P.box[3])*c.canvas.height/s-lift(c,s);
+const under=(c,s,P)=>(P.box[1]+P.box[3])*MV.h/s-lift(c,s);
 
 /* ===== 1 · push saw above, pull saw below ===== */
 const P1={n:'r027-saw',box:[.08,.58,.84,.22],kb:false};

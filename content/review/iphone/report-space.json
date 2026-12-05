@@ -1,0 +1,28 @@
+{
+ "space": [
+  {
+   "scene": 1,
+   "k": 1.13,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.11,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.18,
+   "issues": [],
+   "accepted": []
+  }
+ ]
+}

@@ -29,7 +29,6 @@ function S1(c,w,h,t,st,s){
   for(let i=0;i<n;i++){c.fillStyle=CR;c.beginPath();c.arc((74+i*18)*s,331*s,5*s,0,7);c.fill()}
   const shut=t>4.6, pop=ap(t,4.6,.25);
   fade(c,ap(t,3.6,.5),()=>{lock(c,w/2,470*s-pop*0,s*(1+.12*Math.sin(pop*3.14)),shut,HI)});
-  fade(c,ap(t,5.2,.6),()=>hl(c,'Passwords',w/2,590*s,30*s,HI));
 }
 
 /* ===== Scene 2 — Sites store a hash ===== */

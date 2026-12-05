@@ -10,7 +10,7 @@ const D=[
  function(c,w,h,t,st,s,dpr){const pue=st.touched?lerp(1,2.2,dragV(st,w,dpr,.4)):1.55+.45*Math.sin(t*.5),ov=pue-1;
    const x0=w*.12,bw=w*.76,y=h*.4,bh=40*s,sc=bw/2.2;
    c.fillStyle=IT;rr(c,x0,y,sc,bh,6*s);c.fill();c.fillStyle=OV;rr(c,x0+sc,y,sc*ov,bh,6*s);c.fill();
-   label(c,'computers 1 W',x0+sc/2,y+bh/2,12.5*s,'#1e1b4b');if(ov>.12)label(c,`overhead ${ov.toFixed(2)} W`,x0+sc+sc*ov/2,y+bh/2,12*s,'#431407');
+   label(c,'computers 1 W',x0+sc/2,y+bh/2,12.5*s,'#1e1b4b');if(ov>.45)label(c,`overhead ${ov.toFixed(2)} W`,x0+sc+sc*ov/2,y+bh/2,12*s,'#431407');
    label(c,`the whole building uses ${pue.toFixed(2)} W`,w*.5,y-18*s,14*s,WH);
    const parts=[['cooling',.72,'#fb923c'],['power losses',.22,'#fbbf24'],['lights etc.',.06,'#fde68a']];let px=x0+sc;parts.forEach(([n,f,col],i)=>{const pw=sc*ov*f;c.fillStyle=col;c.fillRect(px,y+bh+6*s,pw,8*s);if(pw>30*s||i===0)label(c,n,px+Math.max(pw,40*s)/2,y+bh+26*s,10.5*s,col);px+=pw});
    const sy=h*.56;c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=2*s;c.beginPath();c.moveTo(x0,sy);c.lineTo(x0+bw,sy);c.stroke();

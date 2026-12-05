@@ -14,7 +14,7 @@ function gable(c,x,y,s,col){col=col||INK;c.save();c.fillStyle=col;
   c.fillStyle=PAPER;c.fillRect(x-5*s,y-2*s,10*s,14*s);      // door
   c.fillRect(x-14*s,y-7*s,6*s,6*s);c.fillRect(x+8*s,y-7*s,6*s,6*s); // windows
   c.restore()}
-function drawPhoto(c,n,x,y,bw){const ar=PICS[n].ar;const H=bw/ar,im=imgFor(n);
+function drawPhoto(c,n,x,y,bw,s){const ar=PICS[n].ar;const H=bw/ar,im=imgFor(n);
   c.fillStyle='rgba(255,255,255,.5)';c.fillRect(x-3*s,y-3*s,bw+6*s,H+6*s);
   c.strokeStyle=INK;c.lineWidth=1.8*s;c.strokeRect(x-3*s,y-3*s,bw+6*s,H+6*s);
   if(im.complete&&im.naturalWidth){c.drawImage(im,x,y,bw,H)}else{c.fillStyle='rgba(47,70,41,.10)';c.fillRect(x,y,bw,H)}
@@ -34,7 +34,7 @@ function S1(c,w,h,t,st,s){const {x0,x1,y0,y1}=plotRect(w,h);
 
 /* Scene 2 — Read the slope */
 function S2(c,w,h,t,st,s){const pw=w*.34,px=w*.5-pw/2,py=h*.18;
-  const ph=drawPhoto(c,'r000-topo',px,py,pw);
+  const ph=drawPhoto(c,'r000-topo',px,py,pw,s);
   if(t>1.0){const a=clamp((t-1.0)/.5,0,1);c.globalAlpha=a;hl(c,'a real USGS topo map',w*.5,py+ph+12*s,13*s,MUT);label(c,PICS['r000-topo'].credit,w*.5,py+ph+26*s,9.5*s,MUT);c.globalAlpha=1}
   const cx=w*.40,cy=h*.50,N=7;
   for(let i=0;i<N;i++){const f=(i+1)/N,ap=clamp((t-i*.42)/.9,0,1);if(ap<=0)continue;
@@ -68,7 +68,7 @@ function S3(c,w,h,t,st,s){const gY=h*.60;
 
 /* Scene 4 — Flood maps and soil */
 function S4(c,w,h,t,st,s){const bw=w*.43,y0=h*.30,gap=w*.05,xL=w*.5-bw-gap/2,xR=w*.5+gap/2;
-  const hL=drawPhoto(c,'r000-flood',xL,y0,bw),hR=drawPhoto(c,'r000-clay',xR,y0,bw);
+  const hL=drawPhoto(c,'r000-flood',xL,y0,bw,s),hR=drawPhoto(c,'r000-clay',xR,y0,bw,s);
   const ty=y0+Math.max(hL,hR)+18*s;
   const a=clamp((t-.6)/.5,0,1);
   if(a>0){c.globalAlpha=a;hl(c,'Real flood map (example)',xL+bw/2,ty,14*s,INK);hl(c,'Dried clay (photo)',xR+bw/2,ty,14*s,INK);

@@ -2,7 +2,7 @@
 (()=>{
 /* 400x700 design space. The route is a diagram of a sequence, not a map or a mechanism. */
 const INK='#1d2430',MUT='#4f596b',RED='#d6452b',BLU='#1456c4',PALE='#fff',GREY='#b9bfc9';
-const lift=(c,s)=>clamp((c.canvas.height/s-700)*.4,0,60);
+const lift=(c,s)=>clamp((MV.h/s-700)*.4,0,60);
 function frame(c,w,s,fn){c.save();c.translate((w-400*s)/2,0);c.scale(s,s);c.translate(0,lift(c,s));fn();c.restore()}
 const dur=i=>MOTIONS.r026.dur[i];
 function ap(t,t0,d){const u=clamp((t-t0)/d,0,1);return u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2}
@@ -17,7 +17,7 @@ function stop(c,x,y,r,lit){c.fillStyle=lit?'#ffd24a':PALE;c.beginPath();c.arc(x,
 /* "you are here" marker */
 function here(c,x,y,t){c.fillStyle=BLU;c.beginPath();c.arc(x,y,6.5+Math.sin(t*4),0,7);c.fill();c.strokeStyle=PALE;c.lineWidth=2;c.stroke()}
 /* design-space y of the bottom edge of the scene's photo box */
-const under=(c,s,P)=>(P.box[1]+P.box[3])*c.canvas.height/s-lift(c,s);
+const under=(c,s,P)=>(P.box[1]+P.box[3])*MV.h/s-lift(c,s);
 const BOX=[.03,.24,.94,.28];
 
 /* ===== Scene 1 — the route draws, first stop lights ===== */

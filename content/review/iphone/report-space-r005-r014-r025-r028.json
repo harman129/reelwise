@@ -1,0 +1,191 @@
+{
+ "space": [
+  {
+   "scene": 1,
+   "k": 1.13,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.11,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.04,
+   "issues": [
+    "text clipped by the stage: \"sun 46° up\""
+   ],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.18,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r005": [
+  {
+   "scene": 1,
+   "k": 1.08,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.15,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.04,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.94,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.88,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.12,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r014": [
+  {
+   "scene": 1,
+   "k": 1.13,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"MIG\""
+   ]
+  },
+  {
+   "scene": 2,
+   "k": 1.17,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.92,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.92,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.92,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 0.88,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r025": [
+  {
+   "scene": 1,
+   "k": 0.97,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.01,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.96,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.02,
+   "issues": [],
+   "accepted": [
+    "canvas draws the title \"Trilateration\""
+   ]
+  }
+ ],
+ "r028": [
+  {
+   "scene": 1,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.05,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.01,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.06,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.97,
+   "issues": [],
+   "accepted": [
+    "text on the photo: \"room side\"",
+    "text clipped by the stage: \"to drain ↓\"",
+    "text clipped by the stage: \"water stays level\"",
+    "text overlaps text: \"room pressure\" / \"Vent pipe above a roof edge (black, left), photo\""
+   ]
+  },
+  {
+   "scene": 6,
+   "k": 0.99,
+   "issues": [],
+   "accepted": []
+  }
+ ]
+}

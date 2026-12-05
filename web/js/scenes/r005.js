@@ -115,7 +115,6 @@ function S3(c,w,h,t,st,s){
   c.strokeStyle=INK;c.lineWidth=2*s;c.strokeRect(px-4*s,py-4*s,dw+8*s,dh+8*s);
   if(im.complete&&im.naturalWidth)c.drawImage(im,px,py,dw,dh);
   else{c.fillStyle='rgba(63,109,46,.10)';c.fillRect(px,py,dw,dh)}
-  hl(c,'The Magnus effect',w*.5,py-16*s,20*s,INK);
   const bot=py+dh;
   hl(c,'Real airflow around a spinning ball — diagram, not animated',w*.5,bot+34*s,15*s,INK);
   hl(c,'named after Heinrich Magnus (1850s)',w*.5,bot+54*s,13*s,MUT);
@@ -173,7 +172,7 @@ function S5(c,w,h,t,st,s){
     hl(c,'gravity only',x1-2*s,h*.44,11*s,GREY,'right');
     hl(c,'curveball · topspin',x1-2*s,h*.585,12*s,BLUE,'right');
     c.globalAlpha=1}
-  cap(c,'schematic, not to scale',w,h,s);
+  if(t<7.5)cap(c,'schematic, not to scale',w,h,s);
   /* closing still: a real pitcher */
   const pa=clamp((t-7.5)/.7,0,1);
   if(pa>0){c.globalAlpha=pa;

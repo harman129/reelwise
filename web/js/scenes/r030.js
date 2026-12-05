@@ -3,7 +3,7 @@
 /* 400x700 design space; drawings stay between y=158 and y=600. Lithographed tin toy: flat enamel,
    thick rounded outlines, rivets, fold tabs, wind-up key. Cars and workers are toy shapes on purpose. */
 const RED_='#c8372d',TEAL='#1f7f7a',MUS='#e3a81c',CREAM='#fff4d6',INK='#27201c',STEEL='#b9b4a6',MUT='#6b5a4c';
-const lift=(c,s)=>clamp((c.canvas.height/s-700)*.4,0,60);
+const lift=(c,s)=>clamp((MV.h/s-700)*.4,0,60);
 function frame(c,w,s,fn){c.save();c.translate((w-400*s)/2,0);c.scale(s,s);c.translate(0,lift(c,s));fn();c.restore()}
 const dur=i=>MOTIONS.r030.dur[i];
 function ap(t,t0,d){const u=clamp((t-t0)/d,0,1);return u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2}
@@ -34,7 +34,7 @@ function belt(c,x0,x1,y,d){box(c,x0,y,x1-x0,16,STEEL,8);
   for(let x=x0+9;x<x1-5;x+=22){dot(c,x,y+8,5,CREAM,2);const a=d/5;c.beginPath();c.moveTo(x,y+8);c.lineTo(x+Math.cos(a)*5,y+8+Math.sin(a)*5);c.stroke()}
   c.save();c.beginPath();c.rect(x0+4,y-3,x1-x0-8,6);c.clip();c.fillStyle=INK;for(let x=x0-20+(d%20);x<x1;x+=20)c.fillRect(x,y-2,8,4);c.restore()}
 /* pictures: the engine places the photo; this returns the design-space y of the bottom of its box */
-const under=(c,s,P)=>(P.box[1]+P.box[3])*c.canvas.height/s-lift(c,s);
+const under=(c,s,P)=>(P.box[1]+P.box[3])*MV.h/s-lift(c,s);
 const shift=(c,s,P)=>c.translate(0,Math.max(0,under(c,s,P)-(P.box[1]+P.box[3])*700));
 
 /* ===== 1 · the hook ===== */

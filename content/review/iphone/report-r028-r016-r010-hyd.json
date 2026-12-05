@@ -1,0 +1,187 @@
+{
+ "hyd": [
+  {
+   "scene": 1,
+   "k": 1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 0.94,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 1.38,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.11,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 7,
+   "k": 1.33,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 8,
+   "k": 1.11,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 9,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r010": [
+  {
+   "scene": 1,
+   "k": 1.6,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.12,
+   "issues": [],
+   "accepted": [
+    "possible title drawn on the canvas: \"Hundreds\"",
+    "possible title drawn on the canvas: \"Ones\"",
+    "possible title drawn on the canvas: \"Tens\""
+   ]
+  },
+  {
+   "scene": 3,
+   "k": 1.1,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.09,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 1.02,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.07,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 7,
+   "k": 1.05,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r016": [
+  {
+   "scene": 1,
+   "k": 0.66,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.17,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.98,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 0.93,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.83,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 6,
+   "k": 1.2,
+   "issues": [],
+   "accepted": []
+  }
+ ],
+ "r028": [
+  {
+   "scene": 1,
+   "k": 0.97,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 2,
+   "k": 1.03,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 3,
+   "k": 0.99,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 4,
+   "k": 1.05,
+   "issues": [],
+   "accepted": []
+  },
+  {
+   "scene": 5,
+   "k": 0.96,
+   "issues": [],
+   "accepted": [
+    "text on the photo: \"room side\"",
+    "text clipped by the stage: \"to drain ↓\"",
+    "text clipped by the stage: \"water stays level\"",
+    "text overlaps text: \"room pressure\" / \"Vent pipe above a roof edge (black, left), photo\""
+   ]
+  },
+  {
+   "scene": 6,
+   "k": 0.97,
+   "issues": [],
+   "accepted": []
+  }
+ ]
+}
