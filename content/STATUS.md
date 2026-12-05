@@ -199,8 +199,13 @@ Queue line N is reel r(N-1).
 - r218 done: B|phys|Momentum: 6 scenes, bm_george, chart theme, 1 picture (public domain), added quiz phys-4, one fix round (title repeated on canvas); check_reel + overlap check passed; audio not listened to.
 - r219 done: B|deep|Time blocking: 6 scenes, af_bella, light theme, no pictures, sample day labelled as example, added quiz deep-4, one fix round (title repeated on canvas); check_reel + overlap check passed; audio not listened to.
 - r220 done: B|watch|Balance wheel: 6 scenes, am_michael, gold theme, 1 picture (public domain), added quiz watch-4; check_reel + overlap check passed; audio not listened to.
+- r221 done: B|psych|Attention: 6 scenes, bf_emma, night theme, no pictures, quiz psych-5; check_reel + overlap check passed; audio not listened to.
+- r222 done: B|econ|Interest rates: 6 scenes, bm_george, ink theme, 1 picture (public domain), example numbers labelled, quiz econ-4; check_reel + overlap check passed; audio not listened to.
+- r223 done: A|chem|Moles: 6 scenes, af_heart, blue theme, 1 picture (public domain), quiz chem-6; check_reel + overlap check passed; audio not listened to.
+- r224 done: B|jwood|Joinery without nails: 6 scenes, am_michael, wood theme, 1 picture (CC BY 4.0, labelled as general examples), sketches labelled, quiz jwood-4, one fix (theme changed for stage size); check_reel + overlap check passed; audio not listened to.
+- r225 done: B|groc|Inventory: 6 scenes, af_bella, transit theme, 1 picture (CC BY-SA 4.0), example numbers labelled, quiz groc-4; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 222 (r221).
+Next: queue line 227 (r226).
 
 ## Skipped
 (none yet)

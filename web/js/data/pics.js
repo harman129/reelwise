@@ -536,3 +536,15 @@ Object.assign(PICS,{"r218-cradle": {"ar": 0.75, "credit": "Nysam1 at English Wik
 
 /* photos for r220 */
 Object.assign(PICS,{"r220-balance": {"ar": 1.0, "credit": "Chris Burks (Chetvorno) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Pocket_Watch_Balance_Wheel.jpg"}});
+
+/* photos for r222 */
+Object.assign(PICS,{"r222-fed": {"ar": 1.4696, "credit": "Federalreserve · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg"}});
+
+/* photos for r224 */
+Object.assign(PICS,{"r224-joints": {"ar": 1.3333, "credit": "Tim Sheerman-Chase · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Examples_of_Wood_Joints.jpg"}});
+
+/* photos for r225 */
+Object.assign(PICS,{"r225-aisle": {"ar": 1.6121, "credit": "Wilfredo Rodríguez (Wilfredor) · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Aisle_in_L_Intermarche_supermarket_in_Quebec_City.jpg"}});
+
+/* photos for r223 */
+Object.assign(PICS,{"r223-avogadro": {"ar": 0.8279, "credit": "The original uploader was Anton at German Wikipedia. · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Amadeo_Avogadro.png"}});
