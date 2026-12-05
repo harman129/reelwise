@@ -1,3 +1,16 @@
+/* tile — pale bathroom tiles, enamel title plate (r028); canvas keeps its own colours */
+.motion[data-theme=tile]{--ink:#1b2745;--glass:rgba(27,39,69,.07);--line:rgba(27,39,69,.4);--mut:#4d5870;--acc:#12877f;color:#1b2745}
+.motion[data-theme=tile] .bgx{background:linear-gradient(#c3ccd6 2px,transparent 2px) 0 0/44px 44px,linear-gradient(90deg,#c3ccd6 2px,transparent 2px) 0 0/44px 44px,#e9eff3!important}
+.motion[data-theme=tile] .mpic img{border:3px solid #1b2745}
+.motion[data-theme=tile] .mpic figcaption{background:rgba(255,255,255,.92);color:#1b2745}
+.motion[data-theme=tile] .mhead h2{align-self:flex-start;font-size:22px;color:#1b2745;background:#fff;border:3px solid #1f3f7a;border-radius:12px;box-shadow:0 3px 8px rgba(27,39,69,.25);padding:6px 14px;margin:0;text-shadow:none}
+.motion[data-theme=tile] .chip{background:transparent;color:#1b2745}
+.motion[data-theme=tile] .mrow button{color:var(--ink)}
+.motion[data-theme=tile] .mrow button[data-m=pp]{background:var(--ink);color:#fff}
+.motion[data-theme=tile] .segs i{background:rgba(0,0,0,.15)}
+.motion[data-theme=tile] .segs i.done{background:var(--ink)}
+.motion[data-theme=tile] .play{background:rgba(255,255,255,.25)}
+.motion[data-theme=tile] .hint,.motion[data-theme=tile] .play p{color:#1b2745}
 /* ===== per-reel art styles ===== */
 .mrail{display:flex;gap:6px}.mrail button{min-width:44px!important;padding:0!important;font-size:17px!important}.mrail button.on{background:var(--acc)!important;color:#16130a!important;border-color:var(--acc)!important}.mtime{font-size:12px!important}
 .motion[data-theme] .bgx{transition:none}

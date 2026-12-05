@@ -1175,5 +1175,45 @@
   "key": "r027",
   "name": "r027-hokusai",
   "file": "img/r027-hokusai.jpg"
+ },
+ {
+  "title": "File:Leaking PVC Pipe Under Sink - P Trap (52842956605).jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Leaking_PVC_Pipe_Under_Sink_-_P_Trap_%2852842956605%29.jpg/1280px-Leaking_PVC_Pipe_Under_Sink_-_P_Trap_%2852842956605%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 827,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "Tony Webster",
+  "page": "https://commons.wikimedia.org/wiki/File:Leaking_PVC_Pipe_Under_Sink_-_P_Trap_(52842956605).jpg",
+  "key": "r028",
+  "name": "r028-trap",
+  "file": "img/r028-trap.jpg"
+ },
+ {
+  "title": "File:'All Saints Church, Nazeing, Essex, England ~ Church Cottage back roof.JPG",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%27All_Saints_Church%2C_Nazeing%2C_Essex%2C_England_~_Church_Cottage_back_roof.JPG/1280px-%27All_Saints_Church%2C_Nazeing%2C_Essex%2C_England_~_Church_Cottage_back_roof.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 840,
+  "h": 840,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Acabashi",
+  "page": "https://commons.wikimedia.org/wiki/File:%27All_Saints_Church,_Nazeing,_Essex,_England_~_Church_Cottage_back_roof.JPG",
+  "key": "r028",
+  "name": "r028-vent",
+  "file": "img/r028-vent.jpg",
+  "note": "cropped to 840x840 from the 1280px thumbnail"
+ },
+ {
+  "title": "File:Sewer cleanout, Amherstburg, Ontario, 2026-05-10.jpg",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Sewer_cleanout%2C_Amherstburg%2C_Ontario%2C_2026-05-10.jpg/1280px-Sewer_cleanout%2C_Amherstburg%2C_Ontario%2C_2026-05-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1280,
+  "h": 1280,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Chris Woodrich",
+  "page": "https://commons.wikimedia.org/wiki/File:Sewer_cleanout,_Amherstburg,_Ontario,_2026-05-10.jpg",
+  "key": "r028",
+  "name": "r028-cleanout",
+  "file": "img/r028-cleanout.jpg"
  }
 ]
