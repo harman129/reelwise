@@ -209,8 +209,13 @@ Queue line N is reel r(N-1).
 - r228 done: B|house|Footings: 6 scenes, am_michael, parch theme, 1 picture (CC BY-SA 3.0), example numbers and sketches labelled, quiz house-5; check_reel + overlap check passed; audio not listened to.
 - r229 done: B|hvac|Furnace basics: 6 scenes, bf_emma, tin theme, 1 picture (CC BY-SA 4.0), sketch labelled, quiz hvac-4; check_reel + overlap check passed; audio not listened to.
 - r230 done: B|comp|Operating systems: 6 scenes, bm_george, graph theme, no pictures, sketches labelled, quiz comp-4; check_reel + overlap check passed; audio not listened to.
+- r231 done: B|phone|Cameras: 6 scenes, af_bella, neon theme, 1 picture, quiz phone-4; check_reel + overlap check passed; audio not listened to.
+- r232 done: B|philo|Stoicism: 6 scenes, am_michael, book theme, 1 picture, quiz philo-5; check_reel + overlap check passed; audio not listened to.
+- r233 done: B|nego|Listening first: 6 scenes, af_heart, nature theme, no pictures, quiz nego-4; check_reel + overlap check passed; audio not listened to.
+- r234 done: A|eng|Fuel injection: 6 scenes, bm_george, chalk theme, 1 picture, quiz eng-8; check_reel + overlap check passed; audio not listened to.
+- r235 done: B|plumb|Sizing pipes: 6 scenes, bf_emma, blue theme, no pictures, quiz plumb-4; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 232 (r231).
+Next: queue line 237 (r236).
 
 ## Skipped
 (none yet)

@@ -557,3 +557,12 @@ Object.assign(PICS,{"r228-rebar": {"ar": 1.3333, "credit": "Khaosaming · CC BY-
 
 /* photos for r229 */
 Object.assign(PICS,{"r229-furnace": {"ar": 0.7499, "credit": "Wtshymanski · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Condensing_Forced_Air_Gas_Furnace.jpg"}});
+
+/* photos for r231 */
+Object.assign(PICS,{"r231-module": {"ar": 1.0, "credit": "Bautsch · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Miniatur-Kameramodul.P1045321.jpg"}});
+
+/* photos for r232 */
+Object.assign(PICS,{"r232-marcus": {"ar": 0.6507, "credit": "Jebulon · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Head_Marcus_Aurelius_archmus_Heraklion.jpg"}});
+
+/* photos for r234 */
+Object.assign(PICS,{"r234-injector": {"ar": 3.4877, "credit": "L.Kenzel · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Injektor_Schnitt.JPG"}});

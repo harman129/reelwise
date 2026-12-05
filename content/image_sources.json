@@ -3708,5 +3708,41 @@
   "key": "r229",
   "name": "r229-furnace",
   "file": "img/r229-furnace.jpg"
+ },
+ {
+  "title": "File:Miniatur-Kameramodul.P1045321.jpg",
+  "w": 1280,
+  "h": 1280,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Bautsch",
+  "page": "https://commons.wikimedia.org/wiki/File:Miniatur-Kameramodul.P1045321.jpg",
+  "key": "r231",
+  "name": "r231-module",
+  "file": "img/r231-module.jpg"
+ },
+ {
+  "title": "File:Head Marcus Aurelius archmus Heraklion.jpg",
+  "w": 1280,
+  "h": 1967,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Jebulon",
+  "page": "https://commons.wikimedia.org/wiki/File:Head_Marcus_Aurelius_archmus_Heraklion.jpg",
+  "key": "r232",
+  "name": "r232-marcus",
+  "file": "img/r232-marcus.jpg"
+ },
+ {
+  "title": "File:Injektor Schnitt.JPG",
+  "w": 1280,
+  "h": 367,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "L.Kenzel",
+  "page": "https://commons.wikimedia.org/wiki/File:Injektor_Schnitt.JPG",
+  "key": "r234",
+  "name": "r234-injector",
+  "file": "img/r234-injector.jpg"
  }
 ]
