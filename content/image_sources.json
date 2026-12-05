@@ -935,5 +935,17 @@
   "key": "r017",
   "name": "r017-escape",
   "file": "img/r017-escape.jpg"
+ },
+ {
+  "title": "File:6sided dice.jpg",
+  "w": 1280,
+  "h": 881,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Diacritica",
+  "page": "https://commons.wikimedia.org/wiki/File:6sided_dice.jpg",
+  "key": "r018",
+  "name": "r018-dice",
+  "file": "img/r018-dice.jpg"
  }
 ]

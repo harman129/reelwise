@@ -36,3 +36,6 @@ Object.assign(PICS,{"r015-chip": {"ar": 1.3333, "credit": "Jojhnjoy · CC BY-SA 
 Object.assign(PICS,{"r016-octopus": {"ar": 1.5006, "credit": "H. Zell · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Octopus_vulgaris_03.jpg"}});
 /* photos for r017 — what ticks in a watch */
 Object.assign(PICS,{"r017-movement": {"ar": 1.1195, "credit": "Micky Aldridge from Finland · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:ETA_2801_mechanical_watch_movement.jpg"}, "r017-escape": {"ar": 1.3333, "credit": "HNH · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Palettenankerhemmung_Funktionsmodell.jpg"}});
+
+/* photos for r018 — passwords */
+Object.assign(PICS,{"r018-dice": {"ar": 1.4529, "credit": "Diacritica · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:6sided_dice.jpg"}});
