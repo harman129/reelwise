@@ -3672,5 +3672,41 @@
   "key": "r223",
   "name": "r223-avogadro",
   "file": "img/r223-avogadro.jpg"
+ },
+ {
+  "title": "File:Konservendose-1.jpg",
+  "w": 1280,
+  "h": 1385,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims).",
+  "page": "https://commons.wikimedia.org/wiki/File:Konservendose-1.jpg",
+  "key": "r226",
+  "name": "r226-can",
+  "file": "img/r226-can.jpg"
+ },
+ {
+  "title": "File:Thai House Footing Base Rebar Mesh.JPG",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Khaosaming",
+  "page": "https://commons.wikimedia.org/wiki/File:Thai_House_Footing_Base_Rebar_Mesh.JPG",
+  "key": "r228",
+  "name": "r228-rebar",
+  "file": "img/r228-rebar.jpg"
+ },
+ {
+  "title": "File:Condensing Forced Air Gas Furnace.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Wtshymanski",
+  "page": "https://commons.wikimedia.org/wiki/File:Condensing_Forced_Air_Gas_Furnace.jpg",
+  "key": "r229",
+  "name": "r229-furnace",
+  "file": "img/r229-furnace.jpg"
  }
 ]

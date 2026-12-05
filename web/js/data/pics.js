@@ -548,3 +548,12 @@ Object.assign(PICS,{"r225-aisle": {"ar": 1.6121, "credit": "Wilfredo Rodríguez 
 
 /* photos for r223 */
 Object.assign(PICS,{"r223-avogadro": {"ar": 0.8279, "credit": "The original uploader was Anton at German Wikipedia. · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Amadeo_Avogadro.png"}});
+
+/* photos for r226 */
+Object.assign(PICS,{"r226-can": {"ar": 0.9242, "credit": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims). · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Konservendose-1.jpg"}});
+
+/* photos for r228 */
+Object.assign(PICS,{"r228-rebar": {"ar": 1.3333, "credit": "Khaosaming · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Thai_House_Footing_Base_Rebar_Mesh.JPG"}});
+
+/* photos for r229 */
+Object.assign(PICS,{"r229-furnace": {"ar": 0.7499, "credit": "Wtshymanski · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Condensing_Forced_Air_Gas_Furnace.jpg"}});

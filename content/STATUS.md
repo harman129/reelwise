@@ -204,8 +204,13 @@ Queue line N is reel r(N-1).
 - r223 done: A|chem|Moles: 6 scenes, af_heart, blue theme, 1 picture (public domain), quiz chem-6; check_reel + overlap check passed; audio not listened to.
 - r224 done: B|jwood|Joinery without nails: 6 scenes, am_michael, wood theme, 1 picture (CC BY 4.0, labelled as general examples), sketches labelled, quiz jwood-4, one fix (theme changed for stage size); check_reel + overlap check passed; audio not listened to.
 - r225 done: B|groc|Inventory: 6 scenes, af_bella, transit theme, 1 picture (CC BY-SA 4.0), example numbers labelled, quiz groc-4; check_reel + overlap check passed; audio not listened to.
+- r226 done: B|food|Packaging: 6 scenes, bm_george, collage theme, 1 picture (CC BY-SA 3.0), carton sketch labelled, quiz food-4; check_reel + overlap check passed; audio not listened to.
+- r227 done: A|ai|Transformers and attention: 6 scenes, af_heart, cipher theme, no pictures, weights and probabilities labelled made-up, quiz ai-7; check_reel + overlap check passed; audio not listened to.
+- r228 done: B|house|Footings: 6 scenes, am_michael, parch theme, 1 picture (CC BY-SA 3.0), example numbers and sketches labelled, quiz house-5; check_reel + overlap check passed; audio not listened to.
+- r229 done: B|hvac|Furnace basics: 6 scenes, bf_emma, tin theme, 1 picture (CC BY-SA 4.0), sketch labelled, quiz hvac-4; check_reel + overlap check passed; audio not listened to.
+- r230 done: B|comp|Operating systems: 6 scenes, bm_george, graph theme, no pictures, sketches labelled, quiz comp-4; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 227 (r226).
+Next: queue line 232 (r231).
 
 ## Skipped
 (none yet)
