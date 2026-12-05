@@ -443,3 +443,15 @@ Object.assign(PICS,{"r180-zamzama": {"ar": 1.0684, "credit": "See description ·
 
 /* photos for r177 */
 Object.assign(PICS,{"r177-lipo": {"ar": 1.9466, "credit": "Achimd · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Lithium_polymer_battery_(11.1_volts).jpg"}});
+
+/* photos for r181 */
+Object.assign(PICS,{"r181-led": {"ar": 1.5006, "credit": "oomlout · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:5mm_Red_LED.jpg"}});
+
+/* photos for r182 */
+Object.assign(PICS,{"r182-emt": {"ar": 0.5625, "credit": "Jcmorris2 · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:EMT_conduit_after_bending_J._Morris_CC_BY-SA-3.0.jpg"}});
+
+/* photos for r183 */
+Object.assign(PICS,{"r183-zepp": {"ar": 1.3778, "credit": "Unknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Ostfriesland_and_L31_in_1915.jpg"}});
+
+/* photos for r184 */
+Object.assign(PICS,{"r184-alex": {"ar": 0.7503, "credit": "Unknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg"}});

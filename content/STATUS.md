@@ -159,8 +159,13 @@ Queue line N is reel r(N-1).
 - r178 done: B|house|Foundations types: 6 scenes, am_michael, wood theme, 1 picture (CC BY-SA 3.0), added quiz house-2; check_reel + overlap check passed; audio not listened to.
 - r179 done: A|ocirc|Switches are controlled opens: 6 scenes, bf_emma, night theme, 1 picture (CC BY-SA 3.0), added quiz ocirc-4; check_reel + overlap check passed; audio not listened to.
 - r180 done: A|sikh|Foundry of Lahore guns: 6 scenes, af_heart, gold theme, 1 picture (public domain), added quiz sikh-4; check_reel + overlap check passed; audio not listened to.
+- r181 done: A|pelec|LEDs and resistors: 6 scenes, am_michael, neon theme, 1 picture (CC BY-SA 2.0), added quiz pelec-5; check_reel + overlap check passed; audio not listened to.
+- r182 done: A|electr|Conduit bending: 6 scenes, bm_george, blue theme, 1 picture (CC BY-SA 3.0), added quiz electr-5; check_reel + overlap check passed; audio not listened to.
+- r183 done: A|ww1|Zeppelins and early bombing: 6 scenes, af_bella, news theme, 1 picture (public domain), added quiz ww1-5; check_reel + overlap check passed; audio not listened to.
+- r184 done: A|punjab|Alexander in Punjab: 6 scenes, bf_emma, parch theme, 1 picture (public domain), added quiz punjab-5; check_reel + overlap check passed; audio not listened to.
+- r185 done: A|ai|Overfitting: 6 scenes, am_michael, chalk theme, no pictures, labelled illustrative diagrams, added quiz ai-5; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 182 (r181).
+Next: queue line 187 (r186).
 
 ## Skipped
 (none yet)
