@@ -1,0 +1,9 @@
+/* ===== r064 · D|comm|Clear sentences — templates only (book) ===== */
+MOTIONS.r064={topic:'comm',quiz:'comm-1',voice:'am_michael',theme:'book',audio:'r064',dur:[5.35, 3.36, 4.63, 2.91, 4.23, 5.04],scenes:[
+{"title": "Reader first", "say": "A clear sentence lets the reader understand it on the first pass. A few habits help.", "tpl": "card", "big": "Understood the first time", "body": "That is the goal"},
+{"title": "Name who acts", "say": "Say who did what. Put the actor first, then the action.", "tpl": "beforeafter", "before": {"label": "Foggy", "lines": ["A decision was made to delay the launch."]}, "after": {"label": "Clear", "lines": ["The team delayed the launch."]}, "caption": "Assumes you know who decided"},
+{"title": "Use real verbs", "say": "Actions often hide inside long nouns. Turn them back into verbs.", "tpl": "table", "cols": ["Instead of", "Write"], "rows": [["make a decision", "decide"], ["give consideration to", "consider"], ["carry out an inspection of", "inspect"]]},
+{"title": "Cut padding", "say": "Remove words that add length but no meaning.", "tpl": "table", "cols": ["Padded", "Plain"], "rows": [["due to the fact that", "because"], ["at this point in time", "now"], ["in order to", "to"]]},
+{"title": "Point first", "say": "Lead with what the reader needs. Some call this bottom line up front.", "tpl": "beforeafter", "before": {"label": "Buried", "lines": ["We checked the pump, called the supplier, and so work stops Friday."]}, "after": {"label": "Up front", "lines": ["Work stops Friday.", "The pump needs a part."]}, "caption": "Bottom line up front"},
+{"title": "Check your draft", "say": "Then read it aloud. If you stumble or run out of breath, try splitting the sentence.", "tpl": "steps", "steps": [["Find the actor", "Who is doing it?"], ["Find the verb", "What are they doing?"], ["Trim", "Delete what adds nothing"], ["Read aloud", "Split where you stumble"]]}
+]};

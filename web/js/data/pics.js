@@ -143,3 +143,9 @@ Object.assign(PICS,{"r058-aisle": {"ar": 1.6121, "credit": "Wilfredo Rodríguez 
 
 /* photos for r060 */
 Object.assign(PICS,{"r060-barrow": {"ar": 1.7158, "credit": "Oto Zapletal · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Two_wheelbarrows.jpg"}});
+
+/* photos for r063 */
+Object.assign(PICS,{"r063-bridge": {"ar": 1.3333, "credit": "The Singing Badger · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Iron_Bridge.JPG"}, "r063-pan": {"ar": 1.3333, "credit": "NMorales (WMF) · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Griswold_cast_iron_skillet.jpg"}});
+
+/* photos for r061 */
+Object.assign(PICS,{"r061-map": {"ar": 2.1695, "credit": "Unknown author · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Continents_by_colour.png"}});

@@ -1752,5 +1752,41 @@
   "key": "r060",
   "name": "r060-barrow",
   "file": "img/r060-barrow.jpg"
+ },
+ {
+  "title": "File:Continents by colour.png",
+  "w": 1280,
+  "h": 590,
+  "mime": "image/png",
+  "lic": "CC BY-SA 3.0",
+  "artist": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Continents_by_colour.png",
+  "key": "r061",
+  "name": "r061-map",
+  "file": "img/r061-map.jpg"
+ },
+ {
+  "title": "File:Iron Bridge.JPG",
+  "w": 1120,
+  "h": 840,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "The Singing Badger",
+  "page": "https://commons.wikimedia.org/wiki/File:Iron_Bridge.JPG",
+  "key": "r063",
+  "name": "r063-bridge",
+  "file": "img/r063-bridge.jpg"
+ },
+ {
+  "title": "File:Griswold cast iron skillet.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "NMorales (WMF)",
+  "page": "https://commons.wikimedia.org/wiki/File:Griswold_cast_iron_skillet.jpg",
+  "key": "r063",
+  "name": "r063-pan",
+  "file": "img/r063-pan.jpg"
  }
 ]

@@ -39,7 +39,12 @@ Queue line N is reel r(N-1).
 - r058 done: B|groc|Store layout: 6 scenes, am_michael, mosaic theme, 1 picture (supermarket aisle, CC BY-SA 4.0), floor plan labelled simplified, quiz groc-1.
 - r059 done: B|deep|What deep work is: 6 scenes, bf_emma, night theme, no pictures, 1 title fix, quiz deep-1.
 - r060 done: A|mech|Levers explained: 6 scenes, af_bella, blue theme, 1 picture (wheelbarrows, CC BY 4.0), example values, added quiz mech-2.
-Next: queue line 62 (r061).
+- r061 done: D|geo|Continents: 6 scenes, bm_george, parch theme, 1 picture (continents map, CC BY-SA 3.0, author not given), added quiz geo-2.
+- r062 done: A|elecf|Ohm's law: 6 scenes, af_heart, neon theme, no pictures, example values, 1 table-header fix, added quiz elecf-2.
+- r063 done: D|metal|Steel vs iron: 6 scenes, bf_emma, tin theme, 2 pictures (public domain, CC BY-SA 4.0), carbon ranges labelled approximate, added quiz metal-2.
+- r064 done: D|comm|Clear sentences: 6 scenes, am_michael, book theme, no pictures, quiz comm-1.
+- r065 done: D|fin|Compound interest: 6 scenes, af_bella, gold theme, no pictures, example values, added quiz fin-2.
+Next: queue line 67 (r066).
 
 ## Skipped
 (none yet)
