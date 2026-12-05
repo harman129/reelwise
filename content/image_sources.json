@@ -2184,5 +2184,89 @@
   "key": "r093",
   "name": "r093-mud",
   "file": "img/r093-mud.jpg"
+ },
+ {
+  "title": "File:Reciprocating Compressor from an Industrial Refrigeration System.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Endora6398",
+  "page": "https://commons.wikimedia.org/wiki/File:Reciprocating_Compressor_from_an_Industrial_Refrigeration_System.jpg",
+  "key": "r096",
+  "name": "r096-compressor",
+  "file": "img/r096-compressor.jpg"
+ },
+ {
+  "title": "File:An adult periodical cicada emerges from its 17-year nymph stage, molts and arises as a winged adult.jpg",
+  "w": 1280,
+  "h": 1033,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "USDAgov",
+  "page": "https://commons.wikimedia.org/wiki/File:An_adult_periodical_cicada_emerges_from_its_17-year_nymph_stage,_molts_and_arises_as_a_winged_adult.jpg",
+  "key": "r097",
+  "name": "r097-cicada",
+  "file": "img/r097-cicada.jpg"
+ },
+ {
+  "title": "File:Block and tacle pulley system.jpg",
+  "w": 1280,
+  "h": 2279,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Pasixxxx",
+  "page": "https://commons.wikimedia.org/wiki/File:Block_and_tacle_pulley_system.jpg",
+  "key": "r098",
+  "name": "r098-tackle",
+  "file": "img/r098-tackle.jpg"
+ },
+ {
+  "title": "File:RAM Module (SDRAM-DDR4).jpg",
+  "w": 1280,
+  "h": 490,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "ElooKoN",
+  "page": "https://commons.wikimedia.org/wiki/File:RAM_Module_(SDRAM-DDR4).jpg",
+  "key": "r099",
+  "name": "r099-ram",
+  "file": "img/r099-ram.jpg"
+ },
+ {
+  "title": "File:Open hard-drive.jpg",
+  "w": 1280,
+  "h": 1116,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Zzubnik",
+  "page": "https://commons.wikimedia.org/wiki/File:Open_hard-drive.jpg",
+  "key": "r099",
+  "name": "r099-hdd",
+  "file": "img/r099-hdd.jpg"
+ },
+ {
+  "title": "File:Flammenfärbung Lithium (Li).jpg",
+  "w": 1097,
+  "h": 1755,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "S k y r",
+  "page": "https://commons.wikimedia.org/wiki/File:Flammenf%C3%A4rbung_Lithium_(Li).jpg",
+  "key": "r100",
+  "name": "r100-lithium",
+  "file": "img/r100-lithium.jpg"
+ },
+ {
+  "title": "File:Flammenfärbung Kalium (K).jpg",
+  "w": 1076,
+  "h": 1721,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "S k y r",
+  "page": "https://commons.wikimedia.org/wiki/File:Flammenf%C3%A4rbung_Kalium_(K).jpg",
+  "key": "r100",
+  "name": "r100-potassium",
+  "file": "img/r100-potassium.jpg"
  }
 ]

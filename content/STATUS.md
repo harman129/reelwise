@@ -74,7 +74,12 @@ Queue line N is reel r(N-1).
 - r093 done: R|pattern|Pattern breather 3: 6 scenes, bf_emma, mosaic theme, 2 pictures (CC BY-SA), unclear beach photo dropped, hexagons drawn as data, added quiz natp-3.
 - r094 done: A|emath|Series resistance sums: 6 scenes, af_bella, light theme, no pictures, example values, added quiz emath-2.
 - r095 done: B|phys|Gravity: 6 scenes, bm_george, night theme, 1 picture (public domain), diagram labelled not to scale, added quiz phys-2.
-Next: queue line 97 (r096).
+- r096 done: B|hvac|Compressor: 6 scenes, am_michael, tin theme, 1 picture (CC BY-SA 4.0), added quiz hvac-2; one step label fixed after review.
+- r097 done: B|math|Prime numbers: 6 scenes, bf_emma, chalk theme, 1 picture (CC BY 2.0), cicada explanation labelled hypothesis, added quiz math-3.
+- r098 done: A|mech|Pulleys and mechanical advantage: 6 scenes, af_heart, transit theme, 1 picture (CC BY-SA 4.0), schematic and example values, added quiz mech-4.
+- r099 done: B|comp|Memory and storage: 6 scenes, bm_george, graph theme, 2 pictures (CC BY-SA 4.0, public domain), added quiz comp-2.
+- r100 done: A|chem|Electrons and shells: 7 scenes, af_bella, neon theme, 2 pictures (CC BY 4.0), shells labelled simplified model, added quiz chem-3.
+Next: queue line 102 (r101).
 
 ## Skipped
 (none yet)

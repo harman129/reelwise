@@ -1,0 +1,9 @@
+/* ===== r096 · B|hvac|Compressor — templates only (tin) ===== */
+MOTIONS.r096={topic:'hvac',quiz:'hvac-2',voice:'am_michael',theme:'tin',audio:'r096',dur:[4.83, 6.75, 6.63, 8.88, 6.05, 6.39],scenes:[
+{"title": "The pump of the loop", "say": "A compressor is the pump that keeps refrigerant moving around a cooling system.", "tpl": "photo", "img": "r096-compressor", "caption": "An industrial refrigeration compressor and its motor"},
+{"title": "Squeeze the vapour", "say": "It draws in cool, low pressure vapour and squeezes it. The vapour leaves at high pressure, and much hotter.", "tpl": "beforeafter", "before": {"label": "Going in", "lines": ["Vapour", "Low pressure", "Cool"]}, "after": {"label": "Coming out", "lines": ["Vapour", "High pressure", "Hot"]}},
+{"title": "Why squeeze it", "say": "Because it is now hotter than the surroundings, the refrigerant can give its heat away, even on a warm day.", "tpl": "card", "big": "Heat flows from hot to cooler", "body": "Compression makes the refrigerant hot enough to shed heat"},
+{"title": "Around the loop", "say": "Next it condenses, then passes a restriction that drops its pressure, then evaporates and absorbs heat, and returns to the compressor.", "tpl": "steps", "steps": [["Squeeze", "Compressor raises pressure"], ["Condenser", "Gives off heat"], ["Expansion device", "Drops pressure"], ["Evaporator", "Absorbs heat"]]},
+{"title": "Several designs", "say": "Some use pistons. Others use spiral scrolls, a rolling rotor, or a pair of meshing screws.", "tpl": "table", "cols": ["Type", "Squeezes with"], "rows": [["Reciprocating", "Pistons"], ["Scroll", "Two spirals"], ["Rotary", "A rotor"], ["Screw", "Meshing screws"]]},
+{"title": "Vapour only", "say": "Compressors are built for vapour. Liquid barely compresses, so a slug of it can damage the machine.", "tpl": "card", "big": "Liquid can wreck it", "body": "Systems are designed so that vapour returns to the compressor"}
+]};

@@ -1,0 +1,9 @@
+/* ===== r097 · B|math|Prime numbers — templates only (chalk) ===== */
+MOTIONS.r097={topic:'math',quiz:'math-3',voice:'bf_emma',theme:'chalk',audio:'r097',dur:[4.9, 3.67, 5.79, 5.57, 7.59, 7.42],scenes:[
+{"title": "Only two divisors", "say": "A prime number is a whole number above one that divides evenly only by one and itself.", "tpl": "card", "big": "2, 3, 5, 7, 11", "body": "Each has exactly two divisors", "note": "1 is not prime: it has only one"},
+{"title": "Primes up to thirty", "say": "There are ten primes up to thirty. Two is the only even one.", "tpl": "table", "cols": ["Range", "Primes"], "rows": [["1 to 10", "2, 3, 5, 7"], ["11 to 20", "11, 13, 17, 19"], ["21 to 30", "23, 29"]]},
+{"title": "Building blocks", "say": "Every whole number above one is either prime, or a product of primes in just one way, apart from order.", "tpl": "number", "value": 60, "label": "= 2 × 2 × 3 × 5", "sub": "Its prime factors"},
+{"title": "A quick test", "say": "To test ninety seven, try dividing by two, three, five and seven. None works, so it is prime.", "tpl": "steps", "steps": [["Find the limit", "The square root of 97 is under 10"], ["Try each prime", "2, 3, 5, 7"], ["No exact division", "97 is prime"]]},
+{"title": "They never end", "say": "Euclid showed there is no largest prime. Multiply any list of primes and add one: the result has a prime factor missing from your list.", "tpl": "card", "big": "No largest prime", "body": "Example: 2 × 3 × 5 + 1 = 31", "note": "Proof idea from Euclid"},
+{"title": "Primes in nature", "say": "Some cicadas emerge every thirteen or seventeen years. One idea is that prime cycles help them avoid matching predator cycles.", "tpl": "photo", "img": "r097-cicada", "caption": "Periodical cicada beside its shed skin", "sub": "The prime-cycle explanation is a hypothesis"}
+]};

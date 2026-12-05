@@ -230,3 +230,18 @@ Object.assign(PICS,{"r093-nautilus": {"ar": 0.7751, "credit": "Florian Elias Rie
 
 /* photos for r095 */
 Object.assign(PICS,{"r095-moon": {"ar": 1.0, "credit": "NASA on The Commons · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Cernan_Jump_Salutes_Flag_(9460247018).jpg"}});
+
+/* photos for r096 */
+Object.assign(PICS,{"r096-compressor": {"ar": 1.3333, "credit": "Endora6398 · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Reciprocating_Compressor_from_an_Industrial_Refrigeration_System.jpg"}});
+
+/* photos for r097 */
+Object.assign(PICS,{"r097-cicada": {"ar": 1.2391, "credit": "USDAgov · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:An_adult_periodical_cicada_emerges_from_its_17-year_nymph_stage,_molts_and_arises_as_a_winged_adult.jpg"}});
+
+/* photos for r098 */
+Object.assign(PICS,{"r098-tackle": {"ar": 0.5616, "credit": "Pasixxxx · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Block_and_tacle_pulley_system.jpg"}});
+
+/* photos for r099 */
+Object.assign(PICS,{"r099-ram": {"ar": 2.6122, "credit": "ElooKoN · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:RAM_Module_(SDRAM-DDR4).jpg"}, "r099-hdd": {"ar": 1.147, "credit": "Zzubnik · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Open_hard-drive.jpg"}});
+
+/* photos for r100 */
+Object.assign(PICS,{"r100-lithium": {"ar": 0.6251, "credit": "S k y r · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Flammenf%C3%A4rbung_Lithium_(Li).jpg"}, "r100-potassium": {"ar": 0.6252, "credit": "S k y r · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Flammenf%C3%A4rbung_Kalium_(K).jpg"}});
