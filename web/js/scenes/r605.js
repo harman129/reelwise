@@ -1,0 +1,9 @@
+/* ===== r605 · elecf — templates only (neon) ===== */
+MOTIONS.r605={topic:'elecf',quiz:'elecf-14',voice:'af_bella',theme:'neon',audio:'r605',dur:[8.43, 7.44, 8.47, 8.67, 10.08, 7.13],scenes:[
+{"title": "Two rules", "say": "Kirchhoff's laws are two rules for analysing circuits. One is about current at junctions. The other is about voltage around loops.", "tpl": "card", "big": "Current law, voltage law", "body": "Two tools for circuits.", "note": "Overview"},
+{"title": "Current law", "say": "At any junction, the current flowing in equals the current flowing out. Charge does not pile up or vanish at the junction.", "tpl": "beforeafter", "before": {"label": "Into junction", "lines": ["3 A + 2 A"]}, "after": {"label": "Out of junction", "lines": ["5 A total"]}, "caption": "Currents in equal currents out"},
+{"title": "Voltage law", "say": "Going once around any closed loop in a circuit, the voltage rises and drops add up to zero. This reflects conservation of energy.", "tpl": "card", "big": "Loop sum is zero", "body": "Rises equal drops.", "note": "Loop rule"},
+{"title": "A worked loop", "say": "Take a 12 volt source in series with a 4 ohm and a 2 ohm resistor. The total resistance is 6 ohms, so the current is 2 amps.", "tpl": "steps", "steps": [["Total R", "4 + 2 = 6 ohms"], ["Current", "12 ÷ 6 = 2 A"], ["Drops", "8 V and 4 V"]], "caption": "Series loop"},
+{"title": "Check the sum", "say": "The drops are 8 volts across the larger resistor and 4 volts across the smaller one. Together they equal the 12 volt source, just as the loop law says.", "tpl": "number", "value": 12, "from": 0, "dec": 0, "suffix": " V", "label": "8 V + 4 V", "sub": "equals the source", "note": "Loop law check"},
+{"title": "Takeaway", "say": "With current at junctions and voltage around loops, you can write equations for many circuits and solve for the unknowns.", "tpl": "card", "big": "Junctions and loops", "body": "Write equations, then solve.", "note": "In short"}
+]};

@@ -626,3 +626,8 @@ Next: queue line 287 (r286).
 - r598 done: A|electr|Motor starters: woodblock theme, bf_emma, quiz electr-15; 6 scenes, 0 pictures; overlap check passed (r596 title-repeat fixed); durations match audio; audio not listened to.
 - r599 done: B|pol|Lobbying: ink theme, af_bella, quiz pol-11; 6 scenes, 0 pictures; overlap check passed (r596 title-repeat fixed); durations match audio; audio not listened to.
 - r600 done: B|whist|Mongol Empire: parch theme, bm_george, quiz whist-11; 6 scenes, 0 pictures; overlap check passed (r596 title-repeat fixed); durations match audio; audio not listened to.
+- r601 done: psych|Conformity: night theme, am_michael, quiz psych-9; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed); durations match audio; audio not listened to.
+- r602 done: jwood|Kumiko lattice: wood theme, bf_emma, quiz jwood-8; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed); durations match audio; audio not listened to.
+- r603 done: chem|Polymers: chalk theme, af_heart, quiz chem-15; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed); durations match audio; audio not listened to.
+- r604 done: math|Exponents: transit theme, bm_george, quiz math-9; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed); durations match audio; audio not listened to.
+- r605 done: elecf|Kirchhoff's laws: neon theme, af_bella, quiz elecf-14; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed); durations match audio; audio not listened to.
