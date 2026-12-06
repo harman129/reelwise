@@ -1,0 +1,9 @@
+/* ===== r503 · fin — templates only (parch) ===== */
+MOTIONS.r503={topic:'fin',quiz:'fin-4',voice:'bf_emma',theme:'parch',audio:'r503',dur:[6.0, 5.98, 7.85, 7.54, 3.53, 7.87],scenes:[
+{"title": "A cushion for surprises", "say": "An emergency fund is money set aside for sudden costs, so one bad surprise does not turn into debt.", "tpl": "card", "big": "Money for surprises", "body": "Kept apart from daily spending.", "note": "Money basics"},
+{"title": "What counts", "say": "Real emergencies are unplanned and necessary. A sale or a holiday is a want, not an emergency.", "tpl": "beforeafter", "before": {"label": "Emergency", "lines": ["Job loss", "Urgent home repair", "Unexpected medical bill"]}, "after": {"label": "Not an emergency", "lines": ["A big sale", "A holiday trip", "A new gadget"]}, "caption": "Need or want"},
+{"title": "How much", "say": "A common rule of thumb is three to six months of essential expenses. Your own number depends on your income, family, and job security.", "tpl": "card", "big": "3 to 6 months", "body": "Of essential expenses, as a rule of thumb.", "note": "Rule of thumb"},
+{"title": "How to build it", "say": "Start small, even a little each pay. Automate the transfer. Keep it in an account you can reach easily. Refill it after you use it.", "tpl": "steps", "steps": [["Start small", "Any amount counts"], ["Automate", "Move money each pay"], ["Keep handy", "Easy to reach account"], ["Refill", "Top up after use"]], "caption": "Four habits"},
+{"title": "Why it helps", "say": "With a cushion, you can handle a surprise without high-interest borrowing.", "tpl": "card", "big": "Less borrowing", "body": "A buffer reduces stress.", "note": "Benefit"},
+{"title": "In short", "say": "Save for surprises, aim for a few months of essentials, and build it step by step. This is general information, not financial advice.", "tpl": "card", "big": "Small steps add up", "body": "General info only.", "note": "Recap"}
+]};

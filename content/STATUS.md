@@ -526,3 +526,8 @@ Next: queue line 287 (r286).
 - r498 done: bio|Mitosis: 6 scenes, af_bella, nature theme, 0 pictures, quiz bio-3. check_reel + overlap check passed; audio not listened to.
 - r499 done: pinv|Green Revolution machinery: 6 scenes, bm_george, news theme, 0 pictures, quiz pinv-12. check_reel + overlap check passed; audio not listened to.
 - r500 done: nutr|Minerals: 6 scenes, af_heart, collage theme, 0 pictures, quiz nutr-3. check_reel + overlap check passed; audio not listened to.
+- r501 done: lift|Squat form: 6 scenes, bm_george, neon theme, 0 pictures, quiz lift-4. check_reel + overlap check passed; audio not listened to.
+- r502 done: safe|Fall protection: 6 scenes, af_bella, tin theme, 0 pictures, quiz safe-3. check_reel + overlap check passed; audio not listened to.
+- r503 done: fin|Emergency fund: 6 scenes, bf_emma, parch theme, 0 pictures, quiz fin-4. check_reel + overlap check passed; audio not listened to.
+- r504 done: tools|Micrometer: 6 scenes, am_michael, graph theme, 0 pictures, quiz tools-3. check_reel + overlap check passed; audio not listened to.
+- r505 done: hvac|Airflow and CFM: 6 scenes, af_heart, night theme, 0 pictures, quiz hvac-8. check_reel + overlap check passed; audio not listened to.

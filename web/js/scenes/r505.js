@@ -1,0 +1,9 @@
+/* ===== r505 · hvac — templates only (night) ===== */
+MOTIONS.r505={topic:'hvac',quiz:'hvac-8',voice:'af_heart',theme:'night',audio:'r505',dur:[5.88, 6.7, 6.7, 8.64, 8.4, 5.98],scenes:[
+{"title": "How much air moves", "say": "CFM stands for cubic feet per minute. It tells you how much air moves past a point every minute.", "tpl": "card", "big": "Cubic feet per minute", "body": "The volume of air that moves.", "note": "CFM"},
+{"title": "The formula", "say": "Airflow equals air speed times the cross section area of the duct. Speed in feet per minute, area in square feet.", "tpl": "card", "big": "CFM = speed × area", "body": "Feet per minute × square feet.", "note": "Formula"},
+{"title": "A worked example", "say": "A duct with an area of two square feet and air moving at three hundred feet per minute gives six hundred CFM.", "tpl": "table", "cols": ["Quantity", "Value"], "rows": [["Area", "2 ft²"], ["Air speed", "300 ft/min"], ["Airflow", "600 CFM"]], "caption": "2 × 300"},
+{"title": "Cooling rule", "say": "A common rule of thumb for cooling is roughly four hundred CFM per ton, but the exact need depends on the system and the manufacturer.", "tpl": "card", "big": "About 400 per ton", "body": "A rough rule, not a design.", "note": "Approximate"},
+{"title": "What changes airflow", "say": "Anything that restricts the path reduces airflow. A clogged filter or closed registers make the blower work against more resistance.", "tpl": "beforeafter", "before": {"label": "Good airflow", "lines": ["Clean filter", "Open registers", "Clear ducts"]}, "after": {"label": "Reduced airflow", "lines": ["Dirty filter", "Closed registers", "Crushed ducts"]}, "caption": "Resistance"},
+{"title": "In short", "say": "Airflow is speed times area. Keep the path clear, and use manufacturer data for real design.", "tpl": "card", "big": "Speed × area", "body": "Keep the path clear.", "note": "Recap"}
+]};
