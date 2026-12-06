@@ -551,3 +551,8 @@ Next: queue line 287 (r286).
 - r523 done: pelec|Fuses: 6 scenes, am_michael, tin theme, 0 pictures, quiz pelec-14; check_reel + overlap check passed; audio not listened to.
 - r524 done: house|Windows: 6 scenes, bf_emma, chalk theme, 0 pictures, quiz house-7; check_reel + overlap check passed (one fix: card note repeated a title); audio not listened to.
 - r525 done: dc|Fire suppression: 6 scenes, af_heart, neon theme, 0 pictures, quiz dc-13; check_reel + overlap check passed; audio not listened to.
+- r526 done: ai|Prompting: 6 scenes, am_michael, ink theme, 0 pictures, quiz ai-15; check_reel + overlap check passed; audio not listened to.
+- r527 done: sikh|Fauj-i-Khas: 6 scenes, bm_george, book theme, 0 pictures, quiz sikh-15; check_reel + overlap check passed; audio not listened to.
+- r528 done: mgmt|Conflict: 6 scenes, af_bella, blue theme, 0 pictures, quiz mgmt-7; check_reel + overlap check passed; audio not listened to.
+- r529 done: eng|Driveshaft and differential: 6 scenes, af_heart, radar theme, 0 pictures, quiz eng-13; check_reel + overlap check passed; audio not listened to.
+- r530 done: math|Trigonometry: 6 scenes, am_michael, graph theme, 0 pictures, quiz math-8; check_reel + overlap check passed (one fix: card note repeated title); audio not listened to.
