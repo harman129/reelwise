@@ -641,3 +641,8 @@ Next: queue line 287 (r286).
 - r613 done: agri|Dairy farming: wood theme, bm_george, quiz agri-10; 6 scenes, 0 pictures; overlap check passed (note renamed after title-repeat fix); durations match audio; audio not listened to.
 - r614 done: mgmt|Prioritising: neon theme, bm_george, quiz mgmt-8; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
 - r615 done: space|Black holes: transit theme, af_bella, quiz space-9; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
+- r616 done: watch|Chronograph: ink theme, bf_emma, quiz watch-11; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
+- r617 done: comp|Packets: graph theme, am_michael, quiz comp-9; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
+- r618 done: plumb|Shutoff valves: light theme, af_heart, quiz plumb-9; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
+- r619 done: nego|Win-win: news theme, bm_george, quiz nego-10; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
+- r620 done: wild|Oxford older than Aztecs: collage theme, am_michael, quiz wild-6; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.

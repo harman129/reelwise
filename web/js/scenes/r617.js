@@ -1,0 +1,9 @@
+/* ===== r617 · comp — templates only (graph) ===== */
+MOTIONS.r617={topic:'comp',quiz:'comp-9',voice:'am_michael',theme:'graph',audio:'r617',dur:[4.15, 8.19, 5.31, 5.35, 8.21, 6.67],scenes:[
+{"title": "What it is", "say": "Data sent over a network is split into small chunks called packets.", "tpl": "card", "big": "Small chunks", "body": "Data is split into packets.", "note": "Overview"},
+{"title": "Inside a packet", "say": "Each packet carries a piece of the data, called the payload, plus a header with details such as where it came from and where it is going.", "tpl": "table", "cols": ["Part", "Holds"], "rows": [["Header", "Source and destination"], ["Payload", "A piece of the data"]], "caption": "Simplified"},
+{"title": "The journey", "say": "Routers along the way read each header and pass the packet on towards its destination.", "tpl": "steps", "steps": [["Split", "Data into packets"], ["Forward", "Routers pass them on"], ["Arrive", "At the destination"]], "caption": "Simplified"},
+{"title": "Different routes", "say": "Packets from the same message can take different routes, so they may arrive out of order.", "tpl": "card", "big": "Routes may differ", "body": "Order is not guaranteed.", "note": "Arrival"},
+{"title": "Putting it back", "say": "Protocols such as TCP number the data, so the receiver can put it back in order and ask again for anything that went missing.", "tpl": "steps", "steps": [["Number", "Sequence on the data"], ["Reorder", "Receiver sorts them"], ["Resend", "Missing parts requested"]], "caption": "How TCP helps"},
+{"title": "Takeaway", "say": "Packets let many conversations share the same links, and a lost piece can be sent again without starting over.", "tpl": "card", "big": "Share the links", "body": "Lost pieces can be resent.", "note": "In short"}
+]};

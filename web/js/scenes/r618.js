@@ -1,0 +1,9 @@
+/* ===== r618 · plumb — templates only (light) ===== */
+MOTIONS.r618={topic:'plumb',quiz:'plumb-9',voice:'af_heart',theme:'light',audio:'r618',dur:[6.43, 6.77, 8.43, 8.64, 7.51, 6.6],scenes:[
+{"title": "What it is", "say": "A shutoff valve lets you stop the water to one fixture or to the whole home, so you can repair something without flooding.", "tpl": "card", "big": "Stops the water", "body": "Fixture or whole home.", "note": "Overview"},
+{"title": "Where they are", "say": "There is usually a main shutoff where water enters the house, and smaller stop valves under sinks and behind toilets.", "tpl": "table", "cols": ["Valve", "Controls"], "rows": [["Main", "Whole house"], ["Fixture stop", "One sink or toilet"]], "caption": "Common places"},
+{"title": "Two common types", "say": "Gate valves use a round wheel handle that turns many times. Ball valves use a lever, and a quarter turn takes them from open to closed.", "tpl": "table", "cols": ["Type", "Handle"], "rows": [["Gate", "Wheel, many turns"], ["Ball", "Lever, quarter turn"]], "caption": "Common types"},
+{"title": "Open or closed", "say": "Turn a wheel handle clockwise to close it. On a lever valve, a handle across the pipe usually means closed, and along the pipe means open.", "tpl": "steps", "steps": [["Wheel", "Clockwise to close"], ["Lever across", "Usually closed"], ["Lever along", "Usually open"]], "caption": "Rules of thumb"},
+{"title": "Before you need it", "say": "A valve that is never used can stick, so it helps to find your main shutoff and turn it gently now and then, before an emergency.", "tpl": "card", "big": "Know your main", "body": "Find it before a leak.", "note": "Preparing"},
+{"title": "Takeaway", "say": "Shutoff valves give you control. Know where they are, know which way they close, and a leak becomes a smaller problem.", "tpl": "card", "big": "Know where and which way", "body": "Then a leak is manageable.", "note": "In short"}
+]};

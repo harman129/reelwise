@@ -1,0 +1,9 @@
+/* ===== r616 · watch — templates only (ink) ===== */
+MOTIONS.r616={topic:'watch',quiz:'watch-11',voice:'bf_emma',theme:'ink',audio:'r616',dur:[5.52, 5.88, 5.79, 7.9, 5.76, 6.79],scenes:[
+{"title": "What it is", "say": "A chronograph is a watch with a built-in stopwatch, so it can time short events as well as tell the time.", "tpl": "card", "big": "Watch plus stopwatch", "body": "Times short events.", "note": "Overview"},
+{"title": "Start, stop, reset", "say": "On a typical chronograph, one pusher starts and stops the stopwatch, and a second pusher resets it to zero.", "tpl": "steps", "steps": [["Start", "Upper pusher"], ["Stop", "Same pusher"], ["Reset", "Lower pusher"]], "caption": "Typical layout"},
+{"title": "The dials", "say": "A central hand usually counts the timed seconds, while the small dials count minutes, and sometimes hours.", "tpl": "table", "cols": ["Part", "Counts"], "rows": [["Centre hand", "Timed seconds"], ["Small dials", "Minutes, hours"]], "caption": "Common arrangement"},
+{"title": "Speed scale", "say": "Many chronographs have a tachymeter scale around the edge. Time how long one fixed distance takes, and the scale can show an average speed per hour.", "tpl": "card", "big": "Tachymeter", "body": "Time one distance, read the speed.", "note": "Edge scale"},
+{"title": "Two kinds", "say": "Chronographs come with mechanical movements and with quartz movements. Both give you the same stopwatch function.", "tpl": "card", "big": "Mechanical or quartz", "body": "Same stopwatch function.", "note": "Movements"},
+{"title": "Takeaway", "say": "A chronograph is a normal watch with a stopwatch added. Learn the pushers and the small dials, and it becomes easy to read.", "tpl": "card", "big": "Stopwatch on your wrist", "body": "Pushers start, stop, reset.", "note": "In short"}
+]};
