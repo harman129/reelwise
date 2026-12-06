@@ -601,3 +601,8 @@ Next: queue line 287 (r286).
 - r573 done: gps|Relativity in GPS: graph theme, bf_emma, quiz gps-3; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated the title); audio not listened to.
 - r574 done: electr|Smoke detector wiring: chalk theme, am_michael, quiz electr-13; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
 - r575 done: pinv|Fibre in endoscopes: book theme, af_heart, quiz pinv-2; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r576 done: weld|Weld joints: tin theme, am_michael, quiz weld-3; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r577 done: fermi|Heartbeats in life: nature theme, bf_emma, quiz fermi-3; 6 scenes, 0 pictures (one fix: caption repeated title); check_reel + overlap check passed; audio not listened to.
+- r578 done: pelec|Reading schematics: blue theme, af_bella, quiz pelec-4; 6 scenes, 0 pictures (one fix: note repeated title); check_reel + overlap check passed; audio not listened to.
+- r579 done: emath|Kilowatt-hours: gold theme, bm_george, quiz emath-7; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r580 done: chem|Organic carbon: mosaic theme, af_heart, quiz chem-5; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.

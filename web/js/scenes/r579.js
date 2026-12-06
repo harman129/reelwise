@@ -1,0 +1,9 @@
+/* ===== r579 · emath — templates only (gold) ===== */
+MOTIONS.r579={topic:'emath',quiz:'emath-7',voice:'bm_george',theme:'gold',audio:'r579',dur:[5.4, 8.83, 4.83, 9.24, 10.92, 8.91],scenes:[
+{"title": "Bills use energy", "say": "Your electricity bill counts energy, not power. The unit is the kilowatt-hour.", "tpl": "card", "big": "Energy, not power", "body": "Power is how fast; energy is how much.", "note": "Bill"},
+{"title": "The recipe", "say": "A kilowatt-hour is one kilowatt of power used for one hour. To find it, multiply the power in kilowatts by the time in hours.", "tpl": "steps", "steps": [["Power", "In kilowatts"], ["x Time", "In hours"], ["= Energy", "In kilowatt-hours"]], "caption": "kWh = kW x hours"},
+{"title": "A heater", "say": "A two kilowatt heater running for three hours uses six kilowatt-hours.", "tpl": "number", "value": 6, "from": 0, "dec": 0, "suffix": " kWh", "label": "2 kW for 3 hours", "sub": "2 x 3 = 6", "note": "Example"},
+{"title": "A small bulb", "say": "Watts are thousandths of a kilowatt. A hundred watt bulb is 0.1 kilowatts, so it takes ten hours to use one kilowatt-hour.", "tpl": "table", "cols": ["Device", "Time", "Energy"], "rows": [["100 W bulb", "10 hours", "1 kWh"], ["2 kW heater", "3 hours", "6 kWh"]], "caption": "Power times time"},
+{"title": "The cost", "say": "Cost is energy times the price per unit. If the price were 0.20 a unit, which is only an example, six units would cost 1.20.", "tpl": "steps", "steps": [["6 kWh", "Energy used"], ["x 0.20", "Example price per kWh"], ["= 1.20", "Example cost"]], "caption": "Prices differ by place"},
+{"title": "Takeaway", "say": "Do not say kilowatts per hour. A kilowatt-hour is already power times time. One kilowatt-hour equals 3.6 million joules.", "tpl": "card", "big": "1 kWh = 3.6 MJ", "body": "Power times time.", "note": "In short"}
+]};
