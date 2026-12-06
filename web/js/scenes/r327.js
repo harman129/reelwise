@@ -1,0 +1,9 @@
+/* ===== r327 · pinv Pushpa Bhargava — templates only (chalk) ===== */
+MOTIONS.r327={topic:'pinv',quiz:'pinv-7',voice:'af_bella',theme:'chalk',audio:'r327',dur:[6.58, 5.91, 6.41, 5.98, 8.86, 8.04],scenes:[
+{"title": "A scientist and organiser", "say": "Pushpa Mittra Bhargava was an Indian scientist who helped build modern biology research in the country.", "tpl": "card", "big": "Pushpa M. Bhargava", "body": "1928 to 2017"},
+{"title": "From chemistry to biology", "say": "Born in Ajmer, Bhargava trained as a chemist, then turned to the biology of living cells.", "tpl": "beforeafter", "before": {"label": "Trained in", "lines": ["Chemistry"]}, "after": {"label": "Moved into", "lines": ["Cell and molecular biology"]}},
+{"title": "A new centre", "say": "Bhargava was the founding director of the Centre for Cellular and Molecular Biology in Hyderabad.", "tpl": "photo", "img": "r327-ccmb", "caption": "CCMB campus, Hyderabad"},
+{"title": "What the field studies", "say": "Molecular biology asks how DNA, RNA and proteins carry out the work of a cell.", "tpl": "diagram", "shapes": [{"box": [4, 40, 24, 18], "fill": true, "label": "DNA"}, {"arrow": [29, 49, 38, 49], "col": "acc"}, {"box": [39, 40, 24, 18], "label": "RNA"}, {"arrow": [64, 49, 72, 49], "col": "acc"}, {"box": [73, 40, 25, 18], "fill": true, "label": "Protein"}], "note": "A simplified flow of information"},
+{"title": "Scientific temper", "say": "Bhargava also argued for scientific temper: asking for evidence, and questioning claims, in public life as well as in laboratories.", "tpl": "card", "big": "Ask for evidence", "body": "Science as a habit of mind"},
+{"title": "Speaking out", "say": "In twenty fifteen, Bhargava returned the Padma Bhushan award in protest, citing concerns about rationalism and free thought.", "tpl": "card", "big": "Award returned, 2015", "body": "A public protest"}
+]};

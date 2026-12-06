@@ -4944,5 +4944,65 @@
   "key": "r324",
   "name": "r324-tubes",
   "file": "img/r324-tubes.jpg"
+ },
+ {
+  "title": "File:Bouncing bomb training - IWM FLM 2343.jpg",
+  "w": 1280,
+  "h": 1134,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Official film maker / IWM staff photographers",
+  "page": "https://commons.wikimedia.org/wiki/File:Bouncing_bomb_training_-_IWM_FLM_2343.jpg",
+  "key": "r326",
+  "name": "r326-trial",
+  "file": "img/r326-trial.jpg"
+ },
+ {
+  "title": "File:CCMB Hyderabad India.jpg",
+  "w": 1280,
+  "h": 682,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Laldharwaja",
+  "page": "https://commons.wikimedia.org/wiki/File:CCMB_Hyderabad_India.jpg",
+  "key": "r327",
+  "name": "r327-ccmb",
+  "file": "img/r327-ccmb.jpg"
+ },
+ {
+  "title": "File:Watercolour painting titled 'Persian wheel near Amritsar', painted in 1864–65 by William Simpson.jpg",
+  "w": 1280,
+  "h": 931,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "William Simpson",
+  "page": "https://commons.wikimedia.org/wiki/File:Watercolour_painting_titled_%27Persian_wheel_near_Amritsar%27,_painted_in_1864%E2%80%9365_by_William_Simpson.jpg",
+  "key": "r328",
+  "name": "r328-wheel",
+  "file": "img/r328-wheel.jpg"
+ },
+ {
+  "title": "File:Cern datacenter.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Hugovanmeijeren",
+  "page": "https://commons.wikimedia.org/wiki/File:Cern_datacenter.jpg",
+  "key": "r329",
+  "name": "r329-racks",
+  "file": "img/r329-racks.jpg"
+ },
+ {
+  "title": "File:Propane torch soldering copper pipe.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "neffk (talk)",
+  "page": "https://commons.wikimedia.org/wiki/File:Propane_torch_soldering_copper_pipe.jpg",
+  "key": "r330",
+  "name": "r330-torch",
+  "file": "img/r330-torch.jpg"
  }
 ]

@@ -794,3 +794,18 @@ Object.assign(PICS,{"r325-bearing": {"ar": 1.6667, "credit": "Pearson Scott Fore
 
 /* photos for r324 */
 Object.assign(PICS,{"r324-tubes": {"ar": 0.7499, "credit": "Danny William Wilson · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:PH_Indicator_Collection.jpg"}});
+
+/* photos for r326 */
+Object.assign(PICS,{"r326-trial": {"ar": 1.1287, "credit": "Official film maker / IWM staff photographers · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Bouncing_bomb_training_-_IWM_FLM_2343.jpg"}});
+
+/* photos for r327 */
+Object.assign(PICS,{"r327-ccmb": {"ar": 1.8768, "credit": "Laldharwaja · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:CCMB_Hyderabad_India.jpg"}});
+
+/* photos for r328 */
+Object.assign(PICS,{"r328-wheel": {"ar": 1.3749, "credit": "William Simpson · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Watercolour_painting_titled_%27Persian_wheel_near_Amritsar%27,_painted_in_1864%E2%80%9365_by_William_Simpson.jpg"}});
+
+/* photos for r329 */
+Object.assign(PICS,{"r329-racks": {"ar": 1.5006, "credit": "Hugovanmeijeren · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Cern_datacenter.jpg"}});
+
+/* photos for r330 */
+Object.assign(PICS,{"r330-torch": {"ar": 1.5006, "credit": "neffk (talk) · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Propane_torch_soldering_copper_pipe.jpg"}});

@@ -1,0 +1,9 @@
+/* ===== r326 · ww2 Bouncing bomb physics — templates only (news) ===== */
+MOTIONS.r326={topic:'ww2',quiz:'ww2-7',voice:'am_michael',theme:'news',audio:'r326',dur:[7.32, 5.74, 6.94, 4.3, 7.08, 7.92],scenes:[
+{"title": "The problem", "say": "In nineteen forty-three, Britain wanted to breach German dams. Nets in the water guarded against torpedoes.", "tpl": "card", "big": "Hit a guarded dam", "body": "Torpedo nets blocked the underwater route"},
+{"title": "Skipping", "say": "Barnes Wallis designed a drum-shaped weapon that could skip across the water, over the nets.", "tpl": "photo", "img": "r326-trial", "caption": "Wartime film still of a bouncing bomb trial"},
+{"title": "Backspin", "say": "It was spun backwards before release. Backspin helped it skip, and kept it close to the dam after impact.", "tpl": "diagram", "shapes": [{"box": [80, 20, 10, 60], "fill": true, "label": "Dam"}, {"line": [4, 40, 80, 40], "col": "acc"}, {"line": [6, 18, 22, 40, 34, 27, 46, 40, 56, 32, 66, 40, 73, 36, 78, 40, 78, 68], "col": "ink"}, {"circle": [78, 68, 3], "fill": true, "col": "acc"}, {"text": [30, 52, "Water"]}, {"text": [60, 70, "Sinks"]}], "note": "Simplified path, not to scale"},
+{"title": "At the wall", "say": "Against the wall it sank. At a set depth, a pressure fuse fired it.", "tpl": "steps", "steps": [["Skip", "Cross the water and nets"], ["Sink", "Stay close to the dam face"], ["Explode", "Fuse responds to water pressure"]]},
+{"title": "Why under water", "say": "Water pressed the blast against the structure, so far more of its force reached the dam than an explosion in air would.", "tpl": "card", "big": "Water holds the blast in", "body": "More of the shock reaches the wall"},
+{"title": "The cost", "say": "The Möhne and Eder dams were breached. The floods killed many civilians and prisoner workers, and many aircrew never returned.", "tpl": "card", "big": "A heavy human cost", "body": "Civilians, forced labourers and aircrew died"}
+]};

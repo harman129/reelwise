@@ -1,0 +1,9 @@
+/* ===== r330 · plumb Soldering copper — templates only (tin) ===== */
+MOTIONS.r330={topic:'plumb',quiz:'plumb-4',voice:'bf_emma',theme:'tin',audio:'r330',dur:[5.38, 5.28, 4.51, 4.85, 6.03, 6.17],scenes:[
+{"title": "Sweating a joint", "say": "Plumbers can join copper pipe to a fitting with molten solder. It is often called sweating a joint.", "tpl": "photo", "img": "r330-torch", "caption": "Soldering a copper pipe with a propane torch"},
+{"title": "Prepare", "say": "Cut the pipe square, remove the burr, then clean the pipe end and the inside of the fitting until bright.", "tpl": "steps", "steps": [["Cut", "Square end"], ["Deburr", "Smooth the edge"], ["Clean", "Bright metal, inside and out"]]},
+{"title": "Flux and fit", "say": "Brush on flux, which helps keep oxide off while heating, then push the parts together.", "tpl": "steps", "steps": [["Flux", "Thin, even coat"], ["Assemble", "Pipe fully into the fitting"], ["Drain", "No water in the line"]]},
+{"title": "Heat the metal", "say": "Heat the fitting, not the solder. When the joint is hot enough, the solder melts on touching it.", "tpl": "card", "big": "Heat the fitting", "body": "Let the hot metal melt the solder"},
+{"title": "Capillary action", "say": "Capillary action draws molten solder into the narrow gap, even upwards. Let it cool without moving it.", "tpl": "diagram", "shapes": [{"box": [30, 10, 40, 42], "fill": true, "label": "Fitting"}, {"box": [38, 32, 24, 58], "label": "Pipe"}, {"arrow": [34, 66, 34, 42], "col": "acc"}, {"arrow": [66, 66, 66, 42], "col": "acc"}, {"text": [17, 64, "Solder"]}, {"text": [83, 64, "Solder"]}], "note": "Cross-section, gap exaggerated"},
+{"title": "Stay safe", "say": "Use lead-free solder on drinking water pipes. Shield anything that can burn, ventilate, and follow local rules.", "tpl": "card", "big": "Fire and lead", "body": "Lead-free, shielded and ventilated"}
+]};
