@@ -359,3 +359,6 @@ Next: queue line 287 (r286).
 - hanoi-4 done: M|hanoi|Tower of Hanoi: 6 discs: solvable in 63 moves; touch test to win + layout check passed; not tried on a real iPhone.
 - sliding-1 done: M|sliding|Sliding puzzle 5x5: first: solvable (42-move solution found by search); touch test to win + layout check passed; not tried on a real iPhone.
 - sliding-2 done: M|sliding|Sliding puzzle 5x5: second: solvable (102-move solution found by search); touch test to win + layout check passed; not tried on a real iPhone.
+- riddle-1 done: M|riddle|Riddle: the river crossing: original riddle, river crossing: shortest plan is 5 crossings, found by search; touch test to answer + layout check passed; not tried on a real iPhone.
+- riddle-2 done: M|riddle|Riddle: the two doors: original riddle, the two doors: only one door satisfies the signs; touch test to answer + layout check passed; not tried on a real iPhone.
+- riddle-3 done: M|riddle|Riddle: the missing dollar: original riddle, the missing dollar: the money checked by arithmetic; touch test to answer + layout check passed; not tried on a real iPhone.
