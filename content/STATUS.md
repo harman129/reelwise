@@ -531,3 +531,8 @@ Next: queue line 287 (r286).
 - r503 done: fin|Emergency fund: 6 scenes, bf_emma, parch theme, 0 pictures, quiz fin-4. check_reel + overlap check passed; audio not listened to.
 - r504 done: tools|Micrometer: 6 scenes, am_michael, graph theme, 0 pictures, quiz tools-3. check_reel + overlap check passed; audio not listened to.
 - r505 done: hvac|Airflow and CFM: 6 scenes, af_heart, night theme, 0 pictures, quiz hvac-8. check_reel + overlap check passed; audio not listened to.
+- r506 done: philo|Kant: 6 scenes, bm_george, ink theme, 0 pictures, quiz philo-10. check_reel + overlap check passed; audio not listened to.
+- r507 done: nego|Good cop bad cop: 6 scenes, af_bella, news theme, 0 pictures, quiz nego-8. check_reel + overlap check passed; audio not listened to.
+- r508 done: math|Pi: 6 scenes, am_michael, chalk theme, 0 pictures, quiz math-9. check_reel + overlap check passed; audio not listened to.
+- r509 done: drone|Props and balance: 6 scenes, bf_emma, radar theme, 0 pictures, quiz drone-13. check_reel + overlap check passed; audio not listened to.
+- r510 done: watch|Gear trains: 6 scenes, af_heart, wood theme, 0 pictures, quiz watch-9. check_reel + overlap check passed; audio not listened to.

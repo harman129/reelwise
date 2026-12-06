@@ -1,0 +1,9 @@
+/* ===== r508 · math — templates only (chalk) ===== */
+MOTIONS.r508={topic:'math',quiz:'math-9',voice:'am_michael',theme:'chalk',audio:'r508',dur:[8.31, 6.75, 9.46, 8.57, 12.94, 6.24],scenes:[
+{"title": "One ratio for every circle", "say": "Pi is the circumference of a circle divided by its diameter. For any circle, big or small, that ratio is the same.", "tpl": "card", "big": "π = C ÷ d", "body": "Same for every circle.", "note": "Definition"},
+{"title": "About three and a bit", "say": "It is a little more than three. To five decimal places, pi is three point one four one five nine.", "tpl": "number", "value": 3.14159, "dec": 5, "label": "π ≈", "note": "Approximate value"},
+{"title": "Using it", "say": "Multiply a diameter by pi to get the distance around. A circle with diameter ten has a circumference of about thirty-one point four.", "tpl": "table", "cols": ["Diameter", "Circumference ≈"], "rows": [["1", "3.14"], ["10", "31.4"], ["100", "314"]], "caption": "C = π × d"},
+{"title": "Never-ending", "say": "Pi is irrational. Its decimals go on forever without settling into a repeating pattern, so no fraction equals it exactly.", "tpl": "card", "big": "No final digit", "body": "And no repeating pattern.", "note": "Irrational"},
+{"title": "Archimedes' squeeze", "say": "The ancient Greek Archimedes trapped pi between two fractions by using polygons with ninety-six sides. It lies between two hundred twenty-three over seventy-one and twenty-two over seven.", "tpl": "bars", "items": [["223/71", 3.1408, "≈ 3.1408"], ["π", 3.14159, "≈ 3.14159"], ["22/7", 3.1429, "≈ 3.1429"]], "caption": "Values rounded"},
+{"title": "In short", "say": "Pi is the ratio of circumference to diameter, a bit over three, and its digits never end.", "tpl": "card", "big": "π ≈ 3.14159…", "body": "Circumference ÷ diameter.", "note": "Recap"}
+]};
