@@ -646,3 +646,8 @@ Next: queue line 287 (r286).
 - r618 done: plumb|Shutoff valves: light theme, af_heart, quiz plumb-9; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
 - r619 done: nego|Win-win: news theme, bm_george, quiz nego-10; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
 - r620 done: wild|Oxford older than Aztecs: collage theme, am_michael, quiz wild-6; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
+- r621 done: philo|Free will: parch theme, af_bella, quiz philo-7; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
+- r622 done: lift|Deadlift: night theme, am_michael, quiz lift-3; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
+- r623 done: car|EV transition: transit theme, bf_emma, quiz car-7; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
+- r624 done: deep|Shutdown routines: night theme, bm_george, quiz deep-9; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
+- r625 done: house|Insulation: chalk theme, af_heart, quiz house-9; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.

@@ -1,0 +1,9 @@
+/* ===== r625 · house — templates only (chalk) ===== */
+MOTIONS.r625={topic:'house',quiz:'house-9',voice:'af_heart',theme:'chalk',audio:'r625',dur:[8.28, 7.32, 9.05, 7.71, 8.04, 5.04],scenes:[
+{"title":"Slowing heat","say":"Insulation slows the flow of heat through walls, roofs and floors. In winter it helps keep heat in, and in summer it helps keep heat out.","tpl":"card","big":"Slows heat flow","body":"Keeps warmth where you want it.","note":"Overview"},
+{"title":"Trapped air","say":"Many insulating materials work by trapping tiny pockets of air or gas, because still air is a poor conductor of heat.","tpl":"table","cols":["Material","How it helps"],"rows":[["Mineral wool and glass fibre","Fibres trap air"],["Foam boards","Closed cells hold gas"],["Reflective foil","Reflects radiant heat"]],"caption":"Common types"},
+{"title":"R-value","say":"Insulation is rated by R-value, a measure of resistance to heat flow. A higher R-value means better insulation for the same thickness.","tpl":"card","big":"Higher R is better","body":"Resistance to heat flow.","note":"A rating"},
+{"title":"Where to start","say":"Roofs and lofts are a common place to start, because a lot of warm air leaves a house through the top. Walls and floors matter too.","tpl":"steps","steps":[["Roof or loft","A common first step"],["Walls","Cavity or solid wall options"],["Floors","Especially above cold spaces"]],"caption":"Where it goes"},
+{"title":"Gaps matter","say":"Gaps and thin spots let heat slip past, so insulation must be fitted snugly. Good airtightness and ventilation matter as well.","tpl":"card","big":"No gaps","body":"Fit snugly, seal and ventilate.","note":"Fitting"},
+{"title":"Takeaway","say":"Insulation is one of the simplest ways to cut heat loss and keep a home comfortable.","tpl":"card","big":"Warmer, cheaper","body":"Less heat loss all year.","note":"In short"}
+]};

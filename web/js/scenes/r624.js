@@ -1,0 +1,9 @@
+/* ===== r624 · deep — templates only (night) ===== */
+MOTIONS.r624={topic:'deep',quiz:'deep-9',voice:'bm_george',theme:'night',audio:'r624',dur:[7.01, 11.19, 11.38, 8.67, 6.19, 4.75],scenes:[
+{"title":"The idea","say":"A shutdown routine is a short, fixed ritual at the end of your workday that tells your mind the work is finished.","tpl":"card","big":"End the day on purpose","body":"A short closing ritual.","note":"Overview"},
+{"title":"Why bother","say":"Cal Newport argues in Deep Work that unfinished tasks keep pulling at your attention in the evening. A clear stopping point is meant to let you rest and come back fresher.","tpl":"beforeafter","before":{"label":"No routine","lines":["Loose ends linger","Work leaks into the evening"]},"after":{"label":"With a routine","lines":["Open items captured","A clear stopping point"]},"caption":"The case for stopping"},
+{"title":"A simple routine","say":"One simple version: check your tasks and messages, write down any loose ends, glance at tomorrow, then close with a fixed phrase. Newport uses the words shutdown complete.","tpl":"steps","steps":[["Review","Check tasks and messages"],["Capture","Write down loose ends"],["Plan","Glance at tomorrow"],["Say it","Close with a fixed phrase"]],"caption":"Four small steps"},
+{"title":"Trust the list","say":"The routine works because every open item has a place to live. Once it is written down, you do not need to keep holding it in your head.","tpl":"card","big":"A place for everything","body":"Written down, so you can let go.","note":"Why it works"},
+{"title":"Be consistent","say":"Do it the same way each day. A routine you repeat becomes a clear signal that work is over.","tpl":"card","big":"Same every day","body":"Repeat it daily.","note":"Consistency"},
+{"title":"Takeaway","say":"Rest is part of deep work, and a clean ending to the day helps protect it.","tpl":"card","big":"Stop on purpose","body":"Rest feeds focus.","note":"In short"}
+]};
