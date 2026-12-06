@@ -1,0 +1,9 @@
+/* ===== r368 · space — templates only (radar) ===== */
+MOTIONS.r368={topic:'space',quiz:'space-7',voice:'am_michael',theme:'radar',audio:'r368',dur:[8.07, 6.94, 7.25, 7.75, 8.59, 7.9],scenes:[
+{"title": "Our nearest neighbour", "say": "The Moon is about a quarter as wide as Earth. On average it is roughly three hundred eighty four thousand kilometres away.", "tpl": "photo", "img": "r368-moon", "caption": "The near side of the Moon", "sub": "Average distance about 384,400 km"},
+{"title": "The same face", "say": "The Moon turns once on its axis in the same time it takes to orbit Earth. So we keep seeing the same side.", "tpl": "card", "big": "It does rotate", "body": "One spin per orbit, about 27 days."},
+{"title": "Why it has phases", "say": "Half the Moon is always sunlit. Phases come from how much of that lit half we can see, not from Earth's shadow.", "tpl": "table", "cols": ["Phase", "What we see"], "rows": [["New", "Lit half faces away"], ["First quarter", "Half of the disc lit"], ["Full", "Lit half faces us"], ["Last quarter", "Other half of the disc lit"]], "note": "Phases repeat about every 29.5 days"},
+{"title": "The dark patches", "say": "The dark areas are called maria, Latin for seas. They are not water. They are old plains of solidified lava.", "tpl": "photo", "img": "r368-moon", "crop": [0.15, 0.08, 0.85, 0.6], "caption": "Dark maria and brighter highlands"},
+{"title": "Tides", "say": "The Moon's gravity pulls more strongly on the near side of Earth than the far side. That difference is the main cause of ocean tides.", "tpl": "card", "big": "A difference in pull", "body": "The Sun contributes too, but less."},
+{"title": "Footprints", "say": "People first walked on the Moon in July nineteen sixty nine. Between then and nineteen seventy two, twelve people did.", "tpl": "timeline", "events": [["1959", "Luna 3 photographs the far side"], ["1969", "Apollo 11: first crewed landing"], ["1972", "Apollo 17: last Apollo landing"]]}
+]};

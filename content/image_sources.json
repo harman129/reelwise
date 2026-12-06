@@ -5460,5 +5460,65 @@
   "key": "r365",
   "name": "r365-dryice",
   "file": "img/r365-dryice.jpg"
+ },
+ {
+  "title": "File:VPA Ship.jpg",
+  "w": 1200,
+  "h": 900,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Virginia Port Authority",
+  "page": "https://commons.wikimedia.org/wiki/File:VPA_Ship.jpg",
+  "key": "r366",
+  "name": "r366-ship",
+  "file": "img/r366-ship.jpg"
+ },
+ {
+  "title": "File:NEMA 5-15 Outlet 120V-15A.jpg",
+  "w": 480,
+  "h": 641,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "JAK83; transferred to the Wikimedia Commons by BPK.",
+  "page": "https://commons.wikimedia.org/wiki/File:NEMA_5-15_Outlet_120V-15A.jpg",
+  "key": "r367",
+  "name": "r367-outlet",
+  "file": "img/r367-outlet.jpg"
+ },
+ {
+  "title": "File:FullMoon2010.jpg",
+  "w": 1280,
+  "h": 1216,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Gregory H. Revera",
+  "page": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+  "key": "r368",
+  "name": "r368-moon",
+  "file": "img/r368-moon.jpg"
+ },
+ {
+  "title": "File:Wood-framed house.jpg",
+  "w": 1083,
+  "h": 546,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Jaksmata",
+  "page": "https://commons.wikimedia.org/wiki/File:Wood-framed_house.jpg",
+  "key": "r369",
+  "name": "r369-frame",
+  "file": "img/r369-frame.jpg"
+ },
+ {
+  "title": "File:Byrne 1847 Pythagoras Querformat.jpg",
+  "w": 1280,
+  "h": 868,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Dr Mirko Junge",
+  "page": "https://commons.wikimedia.org/wiki/File:Byrne_1847_Pythagoras_Querformat.jpg",
+  "key": "r370",
+  "name": "r370-byrne",
+  "file": "img/r370-byrne.jpg"
  }
 ]

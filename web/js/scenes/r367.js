@@ -1,0 +1,9 @@
+/* ===== r367 · electr — templates only (light) ===== */
+MOTIONS.r367={topic:'electr',quiz:'electr-10',voice:'af_bella',theme:'light',audio:'r367',dur:[5.86, 5.79, 7.54, 5.88, 7.35, 10.42],scenes:[
+{"title": "Three openings", "say": "This is a common receptacle in the United States and Canada. Each opening has its own job.", "tpl": "photo", "img": "r367-outlet", "caption": "A 15 amp, 120 volt receptacle (NEMA 5-15)", "sub": "Other countries use different designs"},
+{"title": "Which is which", "say": "The narrower slot is hot. The wider slot is neutral. The round hole is the equipment ground.", "tpl": "table", "cols": ["Opening", "Wire", "Normal job"], "rows": [["Narrow slot", "Hot", "Supplies voltage"], ["Wide slot", "Neutral", "Return path"], ["Round hole", "Ground", "Safety path"]]},
+{"title": "A quiet safety wire", "say": "Ground normally carries no current. If a fault energizes a metal case, it gives current a path that helps trip the breaker.", "tpl": "card", "big": "Ground waits", "body": "It matters when something goes wrong."},
+{"title": "Why one blade is wider", "say": "A polarized plug fits only one way. That helps a device keep its switch on the hot side.", "tpl": "card", "big": "One way in", "body": "The wide blade matches the wide neutral slot."},
+{"title": "Near water", "say": "A ground fault circuit interrupter compares current going out and coming back. If they differ by a small amount, it shuts off.", "tpl": "steps", "steps": [["Compare", "Hot current and neutral current"], ["Spot a difference", "Some current is leaking elsewhere"], ["Shut off", "Power is cut quickly"]], "caption": "How a GFCI protects"},
+{"title": "Respect the box", "say": "Many newer receptacles also have internal shutters against inserted objects. For wiring work, shut off power, verify it is off, and follow your local code.", "tpl": "card", "big": "Test before touching", "body": "If unsure, call a qualified electrician."}
+]};

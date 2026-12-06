@@ -911,3 +911,18 @@ Object.assign(PICS,{"r364-relay": {"ar": 1.5006, "credit": "Vivan755 · CC BY-SA
 
 /* photos for r365 */
 Object.assign(PICS,{"r365-dryice": {"ar": 1.7877, "credit": "Christopher from Salem, OR, USA · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Dry_Ice_Sublimation_1.jpg"}});
+
+/* photos for r366 */
+Object.assign(PICS,{"r366-ship": {"ar": 1.3333, "credit": "Virginia Port Authority · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:VPA_Ship.jpg"}});
+
+/* photos for r367 */
+Object.assign(PICS,{"r367-outlet": {"ar": 0.7488, "credit": "JAK83; transferred to the Wikimedia Commons by BPK. · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:NEMA_5-15_Outlet_120V-15A.jpg"}});
+
+/* photos for r368 */
+Object.assign(PICS,{"r368-moon": {"ar": 1.0526, "credit": "Gregory H. Revera · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg"}});
+
+/* photos for r369 */
+Object.assign(PICS,{"r369-frame": {"ar": 1.9835, "credit": "Jaksmata · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Wood-framed_house.jpg"}});
+
+/* photos for r370 */
+Object.assign(PICS,{"r370-byrne": {"ar": 1.4747, "credit": "Dr Mirko Junge · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Byrne_1847_Pythagoras_Querformat.jpg"}});
