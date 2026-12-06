@@ -491,3 +491,8 @@ Next: queue line 287 (r286).
 - r463 done: chain|Double spend: 6 scenes, am_michael, graph theme, 0 picture(s), quiz chain-6. check_reel + overlap check passed; audio not listened to.
 - r464 done: agri|Harvest: 6 scenes, bf_emma, nature theme, 0 picture(s), quiz agri-6. check_reel + overlap check passed; audio not listened to.
 - r465 done: food|Shelf life: 6 scenes, af_heart, collage theme, 0 picture(s), quiz food-7. check_reel + overlap check passed; audio not listened to.
+- r466 done: deep|Training focus: 6 scenes, am_michael, ink theme, 0 picture(s), quiz deep-7. check_reel + overlap check passed; audio not listened to.
+- r467 done: whist|Islamic Golden Age: 6 scenes, bf_emma, woodblock theme, 0 picture(s), quiz whist-7. check_reel + overlap check passed; audio not listened to. Scale 0.56 (dense tables).
+- r468 done: phone|Subsidies: 5 scenes, bm_george, transit theme, 0 picture(s), quiz phone-7. check_reel + overlap check passed; audio not listened to.
+- r469 done: econ|Central banks: 5 scenes, af_bella, gold theme, 0 picture(s), quiz econ-7. check_reel + overlap check passed; audio not listened to.
+- r470 done: mgmt|Motivation at work: 5 scenes, af_heart, light theme, 0 picture(s), quiz mgmt-6. check_reel + overlap check passed; audio not listened to. 1 title fix.
