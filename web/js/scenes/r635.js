@@ -1,0 +1,9 @@
+/* ===== r635 · nutr — templates only (collage) ===== */
+MOTIONS.r635={topic:'nutr',quiz:'nutr-1',voice:'af_heart',theme:'collage',audio:'r635',dur:[6.72, 1.99, 4.83, 7.71, 9.29, 7.03],scenes:[
+{"title": "The forgotten nutrient", "say": "Water is not a calorie source, but the body needs it constantly. It is the main component of the human body.", "tpl": "card", "big": "H2O, daily", "body": "Essential, and used up daily.", "note": "Overview"},
+{"title": "What it does", "say": "Water has many jobs in the body.", "tpl": "table", "cols": ["Job", "How"], "rows": [["Temperature", "Sweat cools the skin as it evaporates"], ["Transport", "Blood carries nutrients and waste"], ["Joints", "Fluids cushion and lubricate"]], "caption": "Water at work"},
+{"title": "Losing water", "say": "We lose water all day through urine, sweat and breathing, so it needs to be replaced.", "tpl": "steps", "steps": [["Lose", "Urine, sweat, breath"], ["Replace", "Drinks and food"], ["Balance", "Kidneys adjust the rest"]], "caption": "Water balance"},
+{"title": "Where it comes from", "say": "Water does not only come from the glass. Many foods, such as fruit and vegetables, contain a lot of it, and so do soups and milk.", "tpl": "card", "big": "Food counts too", "body": "Fruit, vegetables, soups.", "note": "Sources"},
+{"title": "How much?", "say": "Needs vary with body size, heat, activity and health, so there is no single number for everyone. Thirst is a useful guide for most healthy people.", "tpl": "card", "big": "It depends", "body": "Thirst guides most people.", "note": "Personal"},
+{"title": "Takeaway", "say": "Pale yellow urine is a rough sign of good hydration. If you have a medical condition, ask a doctor about fluids.", "tpl": "card", "big": "Drink when thirsty", "body": "Ask a doctor if unsure.", "note": "In short"}
+]};

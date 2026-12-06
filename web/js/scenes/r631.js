@@ -1,0 +1,9 @@
+/* ===== r631 · ai — templates only (neon) ===== */
+MOTIONS.r631={topic:'ai',quiz:'ai-3',voice:'am_michael',theme:'neon',audio:'r631',dur:[7.73, 10.32, 9.72, 5.98, 4.37, 8.28],scenes:[
+{"title": "Learning from mistakes", "say": "A neural network learns by adjusting its weights. Backpropagation is the method that works out how to adjust each one.", "tpl": "card", "big": "Which weight to change?", "body": "Backpropagation answers.", "note": "Overview"},
+{"title": "Forward pass", "say": "First, an input goes forward through the layers to produce an output. That output is compared with the right answer to get a loss, a number for how wrong it was.", "tpl": "steps", "steps": [["Input", "Goes through the layers"], ["Output", "The network's guess"], ["Loss", "How wrong the guess was"]], "caption": "Going forward"},
+{"title": "Backward pass", "say": "Then the error is sent backwards, layer by layer. Using the chain rule from calculus, each weight gets a number showing how much it affected the loss.", "tpl": "steps", "steps": [["Start at the loss", "Begin at the output end"], ["Chain rule", "Pass blame back a layer"], ["Gradients", "One per weight"]], "caption": "Going back"},
+{"title": "Take a step", "say": "Gradient descent then nudges every weight a small step in the direction that lowers the loss.", "tpl": "card", "big": "Small nudge downhill", "body": "Weights change a little.", "note": "Update"},
+{"title": "Repeat", "say": "Repeating this over many examples gradually improves the network.", "tpl": "steps", "steps": [["Forward", "Make a guess"], ["Backward", "Find the gradients"], ["Update", "Nudge the weights"]], "caption": "The training loop"},
+{"title": "Takeaway", "say": "Backpropagation is not the learning itself. It is the efficient bookkeeping that tells gradient descent which way to move each weight.", "tpl": "card", "big": "Backprop finds the gradients", "body": "Gradient descent uses them.", "note": "In short"}
+]};

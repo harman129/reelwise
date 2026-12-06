@@ -656,3 +656,8 @@ Next: queue line 287 (r286).
 - r628 done: drone|Telemetry: radar theme, am_michael, quiz drone-11; 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 - r629 done: econ|Monopolies: news theme, bf_emma, quiz econ-9; 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 - r630 done: chain|Proof of stake: cipher theme, af_heart, quiz chain-4; 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r631 done: ai|Backpropagation, neon theme, am_michael, quiz ai-3; 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r632 done: natp|Pattern breather 17, light theme, af_bella, quiz natp-17; 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r633 done: dc|CDNs, radar theme, bm_george, quiz dc-6; 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r634 done: electr|Arc faults, night theme, bf_emma, quiz electr-2; 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r635 done: nutr|Water, collage theme, af_heart, quiz nutr-1; 6 scenes, 0 pictures; overlap check passed; audio not listened to.

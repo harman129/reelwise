@@ -1,0 +1,9 @@
+/* ===== r632 · natp — templates only (light) ===== */
+MOTIONS.r632={topic:'natp',quiz:'natp-17',voice:'af_bella',theme:'light',audio:'r632',dur:[5.95, 7.73, 2.33, 7.59, 7.95, 4.92],scenes:[
+{"title": "Round and round", "say": "Spirals show up in many places in nature, from shells to galaxies to the heads of some flowers.", "tpl": "card", "big": "Spirals everywhere", "body": "Shells, flowers, galaxies.", "note": "Pattern"},
+{"title": "How they grow", "say": "A shell spiral comes from growth. The animal keeps adding to the open end, and each turn is a bigger copy of the one before.", "tpl": "steps", "steps": [["Start small", "A tiny first chamber"], ["Add on", "Grow at the open end"], ["Scale up", "Each turn is a larger copy"]], "caption": "A growing spiral"},
+{"title": "Where to look", "say": "Here are a few places to spot a spiral.", "tpl": "table", "cols": ["Example", "What to see"], "rows": [["Nautilus shell", "Chambers curl outward"], ["Sunflower head", "Seeds curve in two directions"], ["Spiral galaxy", "Arms wind around the centre"]], "caption": "Look around"},
+{"title": "Not a golden spiral", "say": "A nautilus shell is a logarithmic spiral, but it is not an exact golden spiral, despite what many posters claim.", "tpl": "card", "big": "Logarithmic, not golden", "body": "A common myth.", "note": "Careful"},
+{"title": "Why it works", "say": "A shape that grows by the same ratio each turn keeps its form as it gets bigger. That suits a shell that must keep fitting its animal.", "tpl": "card", "big": "Same shape, bigger", "body": "Growth keeps its proportions.", "note": "Idea"},
+{"title": "Spot it", "say": "Next time you see a spiral, ask what is growing, and where the new material is added.", "tpl": "card", "big": "Find the growing edge", "body": "Then follow the curve.", "note": "Try this"}
+]};

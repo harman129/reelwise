@@ -1,0 +1,9 @@
+/* ===== r633 · dc — templates only (radar) ===== */
+MOTIONS.r633={topic:'dc',quiz:'dc-6',voice:'bm_george',theme:'radar',audio:'r633',dur:[9.05, 7.9, 9.07, 4.23, 7.71, 6.48],scenes:[
+{"title": "Closer to you", "say": "A content delivery network, or CDN, keeps copies of web content in many places, so it can be served from somewhere closer to the user.", "tpl": "card", "big": "Copies near you", "body": "That is a CDN.", "note": "Overview"},
+{"title": "Far or near", "say": "Without a CDN, every request travels to the origin server. With one, a nearby edge server can answer instead.", "tpl": "beforeafter", "before": {"label": "No CDN", "lines": ["Every request to the origin", "Longer trip"]}, "after": {"label": "With a CDN", "lines": ["Nearby edge server answers", "Shorter trip"]}, "caption": "Compared"},
+{"title": "A cache hit", "say": "If the edge server already has a copy, that is a cache hit. If not, it fetches the content from the origin, keeps a copy, and replies.", "tpl": "steps", "steps": [["Request", "User asks the edge server"], ["Hit or miss", "Is a copy stored?"], ["Reply", "Serve it, or fetch it first"]], "caption": "How it works"},
+{"title": "What gets cached", "say": "Content that stays the same for many users suits caching best.", "tpl": "table", "cols": ["Good fit", "Poor fit"], "rows": [["Images", "Your private account page"], ["Video segments", "Live bank balances"], ["Scripts and styles", "Data unique to each request"]], "caption": "Rule of thumb"},
+{"title": "Other benefits", "say": "Spreading requests over many servers also lowers the load on the origin, and can help absorb surges in traffic.", "tpl": "card", "big": "Less load on the origin", "body": "Traffic is spread out.", "note": "Benefit"},
+{"title": "Takeaway", "say": "A CDN trades storage in many places for shorter trips and a lighter load on the origin.", "tpl": "card", "big": "Shorter trips", "body": "Copies stored at the edge.", "note": "In short"}
+]};
