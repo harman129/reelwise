@@ -576,3 +576,8 @@ Next: queue line 287 (r286).
 - r548 done: econ|Markets: chart theme, am_michael, quiz econ-8; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated a title); audio not listened to.
 - r549 done: phys|Entropy: night theme, af_bella, quiz phys-8; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated a title); audio not listened to.
 - r550 done: car|Leasing: transit theme, af_heart, quiz car-8; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r551 done: philo|Utilitarianism: chalk theme, bm_george, quiz philo-9; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r552 done: whist|Medieval Europe: woodblock theme, am_michael, quiz whist-8; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r553 done: food|Flavour science: nature theme, bf_emma, quiz food-8; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: table header repeated a title); audio not listened to.
+- r554 done: codes|Enigma: radar theme, af_bella, quiz codes-3; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r555 done: chain|Consensus: neon theme, am_michael, quiz chain-7; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: captions repeated titles); audio not listened to.

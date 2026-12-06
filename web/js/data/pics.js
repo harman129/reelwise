@@ -1007,3 +1007,6 @@ Object.assign(PICS,{"r399-sun": {"ar": 1.0475, "credit": "NASA/SDO (AIA) · Publ
 
 /* photos for r398 */
 Object.assign(PICS,{"r398-jugaad": {"ar": 1.3333, "credit": "Etan Doronne · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Market_porter_pedals_jugaad_goods_carrier_tricycle_in_Thoothukudi,_Tamil_Nadu,_India.jpg"}});
+
+/* photos for -h */
+Object.assign(PICS,{});
