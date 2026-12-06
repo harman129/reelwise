@@ -333,3 +333,8 @@ Next: queue line 287 (r286).
 - colormem-2 done: M|colormem|Color memory: 6 steps: 4 pads; touch test to win + layout check passed; sound not listened to; not tried on a real iPhone.
 - colormem-3 done: M|colormem|Color memory: 8 steps: 6 pads; touch test to win + layout check passed; sound not listened to; not tried on a real iPhone.
 - colormem-4 done: M|colormem|Color memory: 10 steps: 6 pads; touch test to win + layout check passed; sound not listened to; not tried on a real iPhone.
+- maze-1 done: M|maze|Maze: warm-up: 7x7, single route verified by code; touch test to win + layout check passed; not tried on a real iPhone.
+- maze-2 done: M|maze|Maze: the long way: 9x9, single route verified by code; touch test to win + layout check passed; not tried on a real iPhone.
+- maze-3 done: M|maze|Maze: dead-end trap: 11x11, single route verified by code; touch test to win + layout check passed; not tried on a real iPhone.
+- maze-4 done: M|maze|Maze: spiral: 13x13, single route verified by code; touch test to win + layout check passed; not tried on a real iPhone.
+- maze-5 done: M|maze|Maze: big grid: 17x17, single route verified by code; touch test to win + layout check passed; not tried on a real iPhone.

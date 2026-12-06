@@ -12,3 +12,11 @@
 .game.turn .pad{opacity:.68}
 .game.won .pad{opacity:1}
 .game .pad.lit{opacity:1;transform:scale(1.03);box-shadow:0 0 0 4px #fff,0 0 34px var(--c)}
+/* maze: the board takes the drag, so the feed is swiped from outside it */
+.maze{width:100%;max-width:390px;max-height:100%;aspect-ratio:1;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.maze *{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.maze .mwall{stroke:#e9e6dc;stroke-width:.12}
+.maze .mtrail{stroke:var(--acc);stroke-width:.2;opacity:.45}
+.maze .mdot{fill:var(--acc)}
+.maze .mgoal{stroke:#5ee6a8;stroke-width:.18}
+.game.won .maze .mdot{fill:#5ee6a8}
