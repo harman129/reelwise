@@ -476,3 +476,8 @@ Next: queue line 287 (r286).
 - r448 done: natp|Pattern breather 12 (snowflakes): 6 scenes, af_bella, mosaic theme, 0 picture(s), quiz natp-13. check_reel + overlap check passed; audio not listened to.
 - r449 done: ocirc|Thermal fuses: 6 scenes, bm_george, neon theme, 0 picture(s), quiz ocirc-11. check_reel + overlap check passed; audio not listened to.
 - r450 done: electr|Troubleshooting a dead outlet: 6 scenes, af_heart, transit theme, 0 picture(s), quiz electr-11. check_reel + overlap check passed; audio not listened to.
+- r451 done: dc|Power density: 6 scenes, bm_george, radar theme, 0 picture(s), quiz dc-11. check_reel + overlap check passed; audio not listened to.
+- r452 done: emath|Reactance: 6 scenes, bf_emma, chart theme, 0 picture(s), quiz emath-10. check_reel + overlap check passed; audio not listened to.
+- r453 done: elecf|Grounding: 6 scenes, am_michael, woodblock theme, 0 picture(s), quiz elecf-11. check_reel + overlap check passed; audio not listened to.
+- r454 done: ww1|The Big Bertha howitzer: 6 scenes, af_bella, ink theme, 0 picture(s), quiz ww1-11. check_reel + overlap check passed; audio not listened to.
+- r455 done: ai|Hallucinations: 6 scenes, af_heart, collage theme, 0 picture(s), quiz ai-12. check_reel + overlap check passed; audio not listened to.
