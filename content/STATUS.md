@@ -596,3 +596,8 @@ Next: queue line 287 (r286).
 - r568 done: ocirc|Neutral open dangers: transit theme, bm_george, quiz ocirc-10; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
 - r569 done: comp|Wi-Fi: collage theme, af_bella, quiz comp-8; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated the title); audio not listened to.
 - r570 done: space|Stars life: night theme, am_michael, quiz space-8; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r571 done: ship|Cranes: woodblock theme, bm_george, quiz ship-3; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r572 done: ai|GPUs and AI: neon theme, af_bella, quiz ai-2; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r573 done: gps|Relativity in GPS: graph theme, bf_emma, quiz gps-3; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated the title); audio not listened to.
+- r574 done: electr|Smoke detector wiring: chalk theme, am_michael, quiz electr-13; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r575 done: pinv|Fibre in endoscopes: book theme, af_heart, quiz pinv-2; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.

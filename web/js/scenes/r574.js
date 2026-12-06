@@ -1,0 +1,9 @@
+/* ===== r574 · electr — templates only (chalk) ===== */
+MOTIONS.r574={topic:'electr',quiz:'electr-13',voice:'am_michael',theme:'chalk',audio:'r574',dur:[6.27, 8.55, 9.91, 5.91, 7.42, 6.58],scenes:[
+{"title": "Hardwired alarms", "say": "Many homes have smoke alarms wired into the house wiring, with a battery inside as backup.", "tpl": "card", "big": "Wired, plus battery", "body": "Power from the house, backup inside.", "note": "The setup"},
+{"title": "Safety first", "say": "Before touching any wire, switch off the breaker and prove the wires dead with a meter. Test the meter on a known live source first.", "tpl": "steps", "steps": [["Breaker off", "Switch off the circuit"], ["Meter check", "Test meter on a live source"], ["Test wires", "Confirm they are dead"]], "caption": "Before you start"},
+{"title": "Three wires", "say": "The alarm's cable typically has a hot, a neutral and a third wire for linking alarms together. Colours can vary, so follow the alarm's instructions.", "tpl": "table", "cols": ["Wire", "Job"], "rows": [["Hot", "Supplies power"], ["Neutral", "Returns the current"], ["Third wire", "Links the alarms"]], "caption": "Typical connections"},
+{"title": "Linked alarms", "say": "Linked alarms are connected by that third wire, so when one detects smoke, they all sound.", "tpl": "card", "big": "One sounds, all sound", "body": "So you hear it from any room.", "note": "Interconnect"},
+{"title": "Follow the code", "say": "Where alarms must go, and how they are powered and linked, is set by your local code and the alarm's instructions.", "tpl": "card", "big": "Local rules apply", "body": "Check the code before you install.", "note": "Rules"},
+{"title": "Takeaway", "say": "A wired smoke alarm needs safe isolation, correct connections, and a working test afterwards.", "tpl": "card", "big": "Isolate, connect, test", "body": "Then press the test button.", "note": "In short"}
+]};

@@ -1,0 +1,9 @@
+/* ===== r572 · ai — templates only (neon) ===== */
+MOTIONS.r572={topic:'ai',quiz:'ai-2',voice:'af_bella',theme:'neon',audio:'r572',dur:[5.26, 7.8, 10.75, 8.47, 7.97, 6.53],scenes:[
+{"title": "Mostly multiplying", "say": "Training a neural network is mostly multiplying and adding huge grids of numbers.", "tpl": "card", "big": "Multiply and add", "body": "Over and over, on big grids.", "note": "The workload"},
+{"title": "One neuron", "say": "Each neuron multiplies its inputs by weights and adds them up. A network repeats this step for a vast number of neurons.", "tpl": "steps", "steps": [["Inputs", "Numbers come in"], ["Weights", "Each is multiplied"], ["Sum", "The results are added"], ["Repeat", "For every neuron"]], "caption": "The same step again and again"},
+{"title": "Few or many", "say": "A CPU has a few powerful cores that handle varied tasks. A GPU has thousands of simpler cores that do the same operation on lots of data at once.", "tpl": "table", "cols": ["", "CPU", "GPU"], "rows": [["Cores", "Few, powerful", "Thousands, simpler"], ["Strength", "Varied tasks", "Same task on much data"]], "caption": "Different designs"},
+{"title": "Made for pictures", "say": "GPUs were first built for graphics, which also means doing the same calculation on many pixels. That suits neural networks too.", "tpl": "card", "big": "Graphics first", "body": "The same kind of maths, so AI borrowed it.", "note": "History"},
+{"title": "Memory counts", "say": "A model's weights must be held in the GPU's memory, so bigger models need more memory, or several GPUs working together.", "tpl": "card", "big": "Weights need room", "body": "Bigger models, more memory.", "note": "A limit"},
+{"title": "Takeaway", "say": "AI training is a lot of simple maths in parallel, which is exactly what a GPU is built to do.", "tpl": "card", "big": "Parallel maths", "body": "That is why GPUs power AI.", "note": "In short"}
+]};

@@ -1,0 +1,9 @@
+/* ===== r571 · ship — templates only (woodblock) ===== */
+MOTIONS.r571={topic:'ship',quiz:'ship-3',voice:'bm_george',theme:'woodblock',audio:'r571',dur:[4.75, 7.13, 7.56, 6.12, 7.68, 6.29],scenes:[
+{"title": "Ship to shore", "say": "Tall cranes on the quayside lift containers between the ship and the shore.", "tpl": "card", "big": "Quayside cranes", "body": "They move boxes between ship and land.", "note": "The link"},
+{"title": "The spreader", "say": "A frame called a spreader hangs from the crane. It locks onto the top corners of the container, then the crane lifts it.", "tpl": "steps", "steps": [["Lower", "The spreader meets the box"], ["Lock", "Twistlocks turn in the corner fittings"], ["Lift", "The hoist raises the container"], ["Carry", "A trolley moves it along the boom"]], "caption": "One lift"},
+{"title": "Corner strength", "say": "The corner fittings are built to take the load, so a container is lifted by its four top corners, not by its sides.", "tpl": "card", "big": "Lift by the corners", "body": "The strong posts carry the weight.", "note": "Why it works"},
+{"title": "Bigger ships", "say": "Bigger ships are wider and stack boxes higher, so their cranes need a longer reach and a higher lift.", "tpl": "table", "cols": ["", "Bigger ship"], "rows": [["Width", "Wider"], ["Stack", "Higher"], ["Crane", "Longer reach, higher lift"]], "caption": "Cranes follow ships"},
+{"title": "In the yard", "say": "On land, other machines such as yard gantry cranes stack and move containers until a truck or train takes them.", "tpl": "table", "cols": ["Machine", "Job"], "rows": [["Quay crane", "Ship to quay"], ["Yard crane", "Stack and move boxes"]], "caption": "Two stages"},
+{"title": "Takeaway", "say": "Cranes grip a container at its corners, and their size is set by the size of the ships they serve.", "tpl": "card", "big": "Grip, lift, move", "body": "Corners carry the load.", "note": "In short"}
+]};
