@@ -511,3 +511,8 @@ Next: queue line 287 (r286).
 - r483 done: jwood|Dai block adjustment: 6 scenes, bf_emma, wood theme, 0 pictures, quiz jwood-7. check_reel + overlap check passed; audio not listened to.
 - r484 done: punjab|Canal colonies: 6 scenes, am_michael, nature theme, 0 pictures, quiz punjab-12. check_reel + overlap check passed; audio not listened to.
 - r485 done: hyd|Hydraulic motors: 6 scenes, af_heart, graph theme, 0 pictures, quiz hyd-12. check_reel + overlap check passed; audio not listened to.
+- r486 done: car|Depreciation: 6 scenes, am_michael, tin theme, 0 pictures, example labelled made-up, quiz car-9. check_reel + overlap check passed; audio not listened to.
+- r487 done: comm|Emails: 6 scenes, bf_emma, chalk theme, 0 pictures, quiz comm-2. check_reel + overlap check passed; audio not listened to.
+- r488 done: pol|Voting systems: 6 scenes, bm_george, news theme, 0 pictures, vote split labelled made-up, quiz pol-9. check_reel + overlap check passed; audio not listened to.
+- r489 done: emath|Impedance: 6 scenes, af_bella, blue theme, 0 pictures, worked examples, quiz emath-12. check_reel + overlap check passed; audio not listened to.
+- r490 done: groc|Loyalty cards: 6 scenes, af_heart, collage theme, 0 pictures, points scheme labelled made-up, quiz groc-8. check_reel + overlap check passed; audio not listened to.
