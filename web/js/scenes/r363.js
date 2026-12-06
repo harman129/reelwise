@@ -1,0 +1,9 @@
+/* ===== r363 · philo — templates only (ink) ===== */
+MOTIONS.r363={topic:'philo',quiz:'philo-5',voice:'bf_emma',theme:'ink',audio:'r363',dur:[6.34, 4.54, 6.15, 4.95, 6.17, 5.98],scenes:[
+{"title": "René Descartes", "say": "René Descartes, born in France in fifteen ninety six, wanted knowledge built on foundations that could not be shaken.", "tpl": "photo", "img": "r363-desc", "caption": "Portrait of Descartes", "sub": "Portrait after Frans Hals"},
+{"title": "Doubt on purpose", "say": "His method was to set aside any belief that could be doubted, and see what survived.", "tpl": "steps", "steps": [["The senses", "They sometimes mislead"], ["Dreaming", "A dream can feel like waking"], ["A deceiver", "Imagine a powerful trickster"]], "caption": "Doubt as a tool, not a way of life"},
+{"title": "What survives", "say": "Even if I am being deceived, there must be an I that is being deceived. The act of doubting shows that I exist.", "tpl": "card", "big": "I think, therefore I am", "body": "His best known conclusion."},
+{"title": "Mind and body", "say": "Descartes argued that mind and body are different kinds of thing. This view is called dualism.", "tpl": "table", "cols": ["", "Mind", "Body"], "rows": [["Its nature", "Thinking", "Taking up space"], ["Divisible?", "No", "Yes"]]},
+{"title": "A hard question", "say": "Princess Elisabeth of Bohemia pressed him in letters. If the mind takes up no space, how can it move the body?", "tpl": "card", "big": "How do they interact?", "body": "Philosophers still debate the mind and body problem."},
+{"title": "Mathematics too", "say": "He also linked algebra with geometry. The coordinates we use on graphs are named Cartesian after him.", "tpl": "table", "cols": ["Geometry", "Algebra"], "rows": [["A point", "A pair of numbers"], ["A straight line", "A first-degree equation"], ["A circle", "x² + y² = r²"]], "note": "Circle equation shown for a centre at the origin"}
+]};

@@ -896,3 +896,18 @@ Object.assign(PICS,{"r359-fork": {"ar": 0.4426, "credit": "Alain Le Rille · CC 
 
 /* photos for r360 */
 Object.assign(PICS,{"r360-sherman": {"ar": 1.1679, "credit": "Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:M4_Sherman_tank_at_the_Imperial_War_Museum.jpg"}});
+
+/* photos for r361 */
+Object.assign(PICS,{"r361-lot": {"ar": 1.5006, "credit": "Tyler A. McNeil · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Used_car_lot_in_Lansingburgh,_New_York.jpg"}});
+
+/* photos for r362 */
+Object.assign(PICS,{"r362-eind": {"ar": 1.4988, "credit": "Ronnie Macdonald from Chelmsford, United Kingdom · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Fokker_E.III_%22Eindecker%22_(42432210991).jpg"}});
+
+/* photos for r363 */
+Object.assign(PICS,{"r363-desc": {"ar": 0.817, "credit": "After Frans Hals · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg"}});
+
+/* photos for r364 */
+Object.assign(PICS,{"r364-relay": {"ar": 1.5006, "credit": "Vivan755 · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Ru-aviarelay-TKE5.jpg"}});
+
+/* photos for r365 */
+Object.assign(PICS,{"r365-dryice": {"ar": 1.7877, "credit": "Christopher from Salem, OR, USA · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Dry_Ice_Sublimation_1.jpg"}});
