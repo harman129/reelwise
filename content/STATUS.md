@@ -571,3 +571,8 @@ Next: queue line 287 (r286).
 - r543 done: plumb|Faucet cartridges: tin theme, bf_emma, quiz plumb-8; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
 - r544 done: psych|Social proof: collage theme, af_bella, quiz psych-10; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
 - r545 done: agri|Greenhouses: nature theme, am_michael, quiz agri-9; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r546 done: natp|Pattern breather 15 (hexagons): ink theme, bf_emma, quiz natp-16; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated a title); audio not listened to.
+- r547 done: punjab|1947 Partition: woodblock theme, bm_george, quiz punjab-13; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r548 done: econ|Markets: chart theme, am_michael, quiz econ-8; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated a title); audio not listened to.
+- r549 done: phys|Entropy: night theme, af_bella, quiz phys-8; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated a title); audio not listened to.
+- r550 done: car|Leasing: transit theme, af_heart, quiz car-8; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.

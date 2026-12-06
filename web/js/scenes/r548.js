@@ -1,0 +1,9 @@
+/* ===== r548 · econ — templates only (chart) ===== */
+MOTIONS.r548={topic:'econ',quiz:'econ-8',voice:'am_michael',theme:'chart',audio:'r548',dur:[7.44, 8.71, 6.1, 6.77, 9.27, 6.36],scenes:[
+{"title": "What a market is", "say": "A market is any place or system where buyers and sellers meet and trade. It can be a street stall or a website.", "tpl": "card", "big": "Buyers meet sellers", "body": "Stall or website.", "note": "Idea"},
+{"title": "Prices carry news", "say": "A price tells people something. A rising price signals that a good is scarce, so buyers may use less and sellers may supply more.", "tpl": "steps", "steps": [["Good becomes scarce", "Supply falls or demand rises"], ["Price rises", "A signal, not an order"], ["People adjust", "Buyers cut back, sellers add"]], "caption": "Price as a signal"},
+{"title": "Competition", "say": "When many sellers compete for buyers, each has a reason to lower prices or improve quality.", "tpl": "card", "big": "Rivals improve offers", "body": "Buyers gain from choice.", "note": "Rivals"},
+{"title": "No central planner", "say": "Nobody has to direct the whole system. Millions of separate choices are coordinated by prices.", "tpl": "card", "big": "Coordinated by prices", "body": "No one runs it all.", "note": "Order"},
+{"title": "When markets fail", "say": "Markets can work badly. A single seller with no rivals can overcharge, and costs like pollution can fall on people outside the trade.", "tpl": "table", "cols": ["Problem", "Why"], "rows": [["Monopoly", "No real rivals"], ["Pollution", "Others pay the cost"], ["Poor information", "Buyer cannot judge"]], "caption": "Common failures"},
+{"title": "In short", "say": "Markets match buyers and sellers through prices. They are powerful, but they sometimes need rules.", "tpl": "card", "big": "Powerful, not perfect", "body": "Rules fix some gaps.", "note": "Recap"}
+]};

@@ -1,0 +1,9 @@
+/* ===== r549 · phys — templates only (night) ===== */
+MOTIONS.r549={topic:'phys',quiz:'phys-8',voice:'af_bella',theme:'night',audio:'r549',dur:[7.13, 9.72, 6.48, 6.67, 7.9, 7.87],scenes:[
+{"title": "Spread-out energy", "say": "Entropy is a way to measure how spread out energy is, or how many ways a system can be arranged without looking different.", "tpl": "card", "big": "Count the arrangements", "body": "More ways, more entropy.", "note": "Idea"},
+{"title": "Tidy vs messy", "say": "There are very few ways for a deck of cards to be perfectly ordered, and an enormous number of ways to look shuffled. That is why shuffling rarely returns to order.", "tpl": "table", "cols": ["Deck", "Ways to arrange"], "rows": [["Fully ordered", "Very few"], ["Looks shuffled", "Enormous number"]], "caption": "Why mess wins"},
+{"title": "Heat flows one way", "say": "Heat flows from hot things to cold things on its own, never the other way without help. Energy spreads out.", "tpl": "steps", "steps": [["Hot cup", "Energy concentrated"], ["Touches cool air", "Heat flows out"], ["Same temperature", "Energy spread out"]], "caption": "A cooling cup"},
+{"title": "Second law", "say": "The second law of thermodynamics says that in an isolated system, total entropy tends not to decrease.", "tpl": "card", "big": "Entropy tends to rise", "body": "In an isolated system.", "note": "The law"},
+{"title": "Local order is fine", "say": "Entropy can fall in one place if more is produced elsewhere. A fridge cools its inside, but dumps extra heat into the room.", "tpl": "card", "big": "A fridge pays elsewhere", "body": "Heat goes out the back.", "note": "Loophole"},
+{"title": "In short", "say": "Entropy counts arrangements. Energy spreads and mixing is far likelier than unmixing, which gives time its one-way feel.", "tpl": "card", "big": "Spreading is likelier", "body": "Hence one-way processes.", "note": "Recap"}
+]};

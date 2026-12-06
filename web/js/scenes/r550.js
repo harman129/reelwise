@@ -1,0 +1,9 @@
+/* ===== r550 · car — templates only (transit) ===== */
+MOTIONS.r550={topic:'car',quiz:'car-8',voice:'af_heart',theme:'transit',audio:'r550',dur:[5.4, 6.36, 7.83, 5.21, 5.59, 6.87],scenes:[
+{"title": "Renting a car", "say": "Leasing a car means paying to use it for a fixed term, often a few years, then giving it back.", "tpl": "card", "big": "Use it, then return it", "body": "A long-term rental.", "note": "Idea"},
+{"title": "What you pay for", "say": "Monthly payments mostly cover the value the car loses during the lease, plus interest-like charges and fees.", "tpl": "card", "big": "You pay for the drop", "body": "Depreciation plus fees.", "note": "Cost"},
+{"title": "The rules", "say": "A lease usually sets a yearly mileage limit, and requires upkeep. Go over the limit or return damage, and you can be charged.", "tpl": "steps", "steps": [["Mileage cap", "Extra miles cost money"], ["Wear and tear", "Beyond normal use is billed"], ["Insurance and upkeep", "Often required"]], "caption": "Typical terms"},
+{"title": "Lease vs buy", "say": "Buying costs more each month on a loan, but at the end you own the car and can keep driving it.", "tpl": "table", "cols": ["", "Lease", "Buy"], "rows": [["End of term", "Return it", "You own it"], ["Mileage", "Limited", "Free"], ["Changes", "Restricted", "Your choice"]], "caption": "Compare"},
+{"title": "Who it suits", "say": "Leasing can suit people who want a newer car often and drive modest, predictable distances.", "tpl": "card", "big": "Low, steady mileage", "body": "And a taste for new cars.", "note": "Fit"},
+{"title": "Read the contract", "say": "Before signing, check the total cost over the term, the mileage cap, the end-of-lease fees, and the price to buy the car.", "tpl": "card", "big": "Check total cost", "body": "Plus caps and end fees.", "note": "Tip"}
+]};
