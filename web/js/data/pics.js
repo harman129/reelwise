@@ -677,3 +677,15 @@ Object.assign(PICS,{"r279-hoist": {"ar": 1.3209, "credit": "Wtshymanski · CC BY
 
 /* photos for r280 */
 Object.assign(PICS,{"r280-bose": {"ar": 0.7916, "credit": "w:Patrick Geddes · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:J._C._Bose_(1907).jpg"}, "r280-apparatus": {"ar": 1.6316, "credit": "Jagadish Chandra Bose · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Jagadish_Chandra_Bose_microwave_apparatus.png"}});
+
+/* photos for r281 */
+Object.assign(PICS,{"r281-valve": {"ar": 0.7485, "credit": "RomanM82 · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Pressure_relief_valve_DN25_on_cooling_water.jpg"}, "r281-section": {"ar": 0.6073, "credit": "Andy Dingley (scanner) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Deadweight_safety_valve_section_(Heat_Engines,_1913).jpg"}});
+
+/* photos for r283 */
+Object.assign(PICS,{"r283-painting": {"ar": 1.4286, "credit": "Unknown authorUnknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Painting_of_Guru_Nanak,_Mardana,_and_Bala.jpg"}, "r283-nankana": {"ar": 1.4988, "credit": "Shaguftakarim · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sarovar_at_Gurdwara_Nankana_Sahib_Janam_Asthan.jpg"}});
+
+/* photos for r285 */
+Object.assign(PICS,{"r285-plug": {"ar": 1.3629, "credit": " · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Spark_plug.jpg"}, "r285-engine": {"ar": 0.5624, "credit": "Renamed user 7955f0faa32aec0bb6a0e21d2d293348 · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Engine_spark_plugs.jpg"}});
+
+/* photos for r282 */
+Object.assign(PICS,{"r282-bar": {"ar": 0.6141, "credit": "Frank Eugene Austin - image had initials 'F.E.A.' in lower left corner. · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Magnetic_field_of_horseshoe_magnet.png"}, "r282-wire": {"ar": 1.0, "credit": "Maciej J. Mrowinski · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Magnetic_field_around_wire.jpg"}});

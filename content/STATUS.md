@@ -254,8 +254,13 @@ Queue line N is reel r(N-1).
 - r273 done: A|chem|Acids and bases: 7 scenes, am_michael, light theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
 - r274 done: A|ww1|The creeping barrage: 7 scenes, bf_emma, ink theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
 - r275 done: D|metal|Alloys: 6 scenes, bm_george, gold theme, 2 picture(s); check_reel + overlap check passed; audio not listened to.
+- r281 done: A|hyd|Pressure relief valves: 6 scenes, af_heart, blue theme, 2 pictures (CC BY-SA 4.0, public domain), sketch labelled, example numbers labelled made-up, quiz hyd-6; check_reel + overlap check passed; audio not listened to.
+- r282 done: A|elecf|Magnetism and current: 6 scenes, af_bella, graph theme, 2 pictures (public domain, CC BY-SA 4.0), quiz elecf-1; check_reel + overlap check passed; audio not listened to.
+- r283 done: A|punjab|Guru Nanak's birth: 6 scenes, am_michael, parch theme, 2 pictures (public domain, CC BY-SA 4.0), painting labelled as later, both birth-date traditions shown, quiz punjab-1; check_reel + overlap check passed; audio not listened to.
+- r284 done: A|emath|Phase angle: 6 scenes, bf_emma, neon theme, no pictures, computed sine-wave diagrams, example numbers labelled, quiz emath-6; check_reel + overlap check passed; audio not listened to.
+- r285 done: A|eng|Spark plugs: 6 scenes, bm_george, tin theme, 2 pictures (public domain, CC BY-SA 4.0), sketch labelled, quiz eng-1; check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 282 (r281).
+Next: queue line 287 (r286).
 
 ## Skipped
 (none yet)

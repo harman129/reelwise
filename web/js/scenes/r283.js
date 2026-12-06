@@ -1,0 +1,9 @@
+/* ===== r283 · punjab Guru Nanak's birth — templates only (parch) ===== */
+MOTIONS.r283={topic:'punjab',quiz:'punjab-1',voice:'am_michael',theme:'parch',audio:'r283',dur:[5.55, 6.84, 7.42, 6.36, 9.43, 6.48],scenes:[
+{"title": "Founder of Sikhi", "say": "Guru Nanak, the first Sikh Guru, was born in fourteen sixty nine, in Punjab.", "tpl": "photo", "img": "r283-painting", "caption": "Guru Nanak with companions", "sub": "A later painting, not a likeness from life"},
+{"title": "The village", "say": "His birthplace was Talwandi. The town is now called Nankana Sahib, in Pakistan's Punjab.", "tpl": "card", "big": "Talwandi", "body": "Today Nankana Sahib, west of Lahore"},
+{"title": "His family", "say": "His father was Mehta Kalu and his mother Mata Tripta. His elder sister, Bebe Nanaki, was devoted to him.", "tpl": "table", "cols": ["Relation", "Name"], "rows": [["Father", "Mehta Kalu"], ["Mother", "Mata Tripta"], ["Sister", "Bebe Nanaki"]]},
+{"title": "The birthplace today", "say": "Gurdwara Janam Asthan marks the place of his birth. Pilgrims travel there from many countries.", "tpl": "photo", "img": "r283-nankana", "caption": "Sarovar at Gurdwara Janam Asthan", "sub": "The sacred pool at Nankana Sahib"},
+{"title": "When it is celebrated", "say": "His Gurpurab is usually celebrated on the full moon of Katak, often in November. Some old accounts place the birth in Vaisakh, in spring.", "tpl": "beforeafter", "before": {"label": "Celebrated", "lines": ["Full moon of Katak", "Usually November"]}, "after": {"label": "Some old accounts", "lines": ["Born in the month of Vaisakh", "In spring"]}},
+{"title": "What he taught", "say": "He taught that there is one God and that all people are equal. Sikhs sum up the path in three practices.", "tpl": "steps", "steps": [["Naam japo", "Remember the divine name"], ["Kirat karo", "Earn an honest living"], ["Vand chhako", "Share with others"]]}
+]};
