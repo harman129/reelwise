@@ -971,3 +971,18 @@ Object.assign(PICS,{"r385-flag": {"ar": 1.398, "credit": "Darz Mol · CC BY-SA 2
 
 /* photos for r382 */
 Object.assign(PICS,{"r382-sand": {"ar": 1.3333, "credit": "M J Richardson · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Ripples_in_the_sand_(detail)_-_geograph.org.uk_-_4491180.jpg"}, "r382-water": {"ar": 1.4545, "credit": "Roger McLassus · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:2006-01-14_Surface_waves.jpg"}});
+
+/* photos for r386 */
+Object.assign(PICS,{"r386-lock": {"ar": 1.3333, "credit": "Davepark · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Container_Twistlock_Maersk.jpg"}});
+
+/* photos for r387 */
+Object.assign(PICS,{"r387-weld": {"ar": 1.5006, "credit": "Weldscientist · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Shielded_Metal_Arc_Welding.jpg"}});
+
+/* photos for r389 */
+Object.assign(PICS,{"r389-meter": {"ar": 0.4347, "credit": "Jin Zan · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sound_level_meter,_DVM85.jpg"}});
+
+/* photos for r390 */
+Object.assign(PICS,{"r390-artery": {"ar": 1.2769, "credit": "National Heart Lung and Blood Insitute (NIH) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Atherosclerosis_2011.jpg"}});
+
+/* photos for r388 */
+Object.assign(PICS,{"r388-foam": {"ar": 0.763, "credit": "André Karwath aka Aka · CC BY-SA 2.5 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Foam_-_big.jpg"}});

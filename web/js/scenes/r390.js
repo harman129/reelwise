@@ -1,0 +1,9 @@
+/* ===== r390 · long — templates only (chart) ===== */
+MOTIONS.r390={topic:'long',quiz:'long-4',voice:'af_bella',theme:'chart',audio:'r390',dur:[6.34, 5.02, 6.65, 5.59, 5.57, 5.71],scenes:[
+{"title": "Not all bad", "say": "Cholesterol is a waxy substance your body needs, for cell membranes and for making some hormones.", "tpl": "card", "big": "Needed", "body": "Your liver makes it; some comes from food.", "note": "The question is how much, and where"},
+{"title": "Carried in blood", "say": "It does not dissolve in blood, so it travels inside particles called lipoproteins.", "tpl": "table", "cols": ["", "LDL", "HDL"], "rows": [["Nickname", "'Bad'", "'Good'"], ["Role", "Delivers to tissues", "Carries some back to liver"]], "caption": "Two particles on a blood test"},
+{"title": "Plaque", "say": "Too much LDL cholesterol can help build fatty plaque in artery walls, which narrows the space for blood.", "tpl": "photo", "img": "r390-artery", "caption": "Normal and narrowed artery", "sub": "NIH illustration", "crop": [0.27, 0, 1, 1]},
+{"title": "No warning", "say": "High cholesterol usually causes no symptoms. A blood test is how people find out.", "tpl": "card", "big": "Get tested", "body": "Ask a health professional how often.", "note": "Feeling fine does not rule it out"},
+{"title": "What can help", "say": "Eating less saturated fat, more fibre, staying active and not smoking can all help.", "tpl": "steps", "steps": [["Food", "Less saturated fat, more fibre"], ["Movement", "Be active regularly"], ["Smoking", "Avoid it"]], "caption": "Everyday habits"},
+{"title": "Sometimes medicine", "say": "Some people also need medicine, such as a statin. That is a decision to make with a doctor.", "tpl": "card", "big": "Ask", "body": "Risk depends on more than one number.", "note": "General information, not medical advice"}
+]};

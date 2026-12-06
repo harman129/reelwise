@@ -1,0 +1,9 @@
+/* ===== r389 · emath — templates only (cipher) ===== */
+MOTIONS.r389={topic:'emath',quiz:'emath-9',voice:'bm_george',theme:'cipher',audio:'r389',dur:[6.63, 5.28, 7.47, 9.51, 8.11, 8.45],scenes:[
+{"title": "A ratio", "say": "A decibel is not a fixed amount like a volt. It describes how one quantity compares with another.", "tpl": "card", "big": "dB", "body": "A logarithmic way to state a ratio.", "note": "It always needs a reference"},
+{"title": "The power rule", "say": "For power, take the base ten logarithm of the ratio, then multiply by ten.", "tpl": "card", "big": "10 log(P₂ / P₁)", "body": "The result is the change in decibels.", "note": "Base 10 logarithm"},
+{"title": "Handy steps", "say": "Ten times the power is plus ten decibels. A hundred times is plus twenty. Doubling is about plus three.", "tpl": "table", "cols": ["Power ratio", "Change"], "rows": [["× 2", "about +3 dB"], ["× 10", "+10 dB"], ["× 100", "+20 dB"], ["× ½", "about −3 dB"]], "caption": "Power ratios"},
+{"title": "Gains add", "say": "Decibels turn multiplying into adding. A twenty decibel amplifier followed by a three decibel loss gives seventeen decibels overall.", "tpl": "steps", "steps": [["Amplifier", "+20 dB"], ["Cable loss", "−3 dB"], ["Total", "+17 dB"]], "caption": "Add the stages"},
+{"title": "Voltage is different", "say": "For voltages across equal resistances, multiply the logarithm by twenty, because power goes as voltage squared.", "tpl": "card", "big": "20 log(V₂ / V₁)", "body": "Ten times the voltage is +20 dB.", "note": "Equal resistances assumed"},
+{"title": "Sound levels", "say": "A sound level meter also reads in decibels, compared with a standard reference pressure close to the quietest sound people can hear.", "tpl": "photo", "img": "r389-meter", "caption": "A sound level meter", "sub": "Reads level against a fixed reference"}
+]};

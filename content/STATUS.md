@@ -411,3 +411,8 @@ Next: queue line 287 (r286).
 - r383 done: C|bio|Proteins: 6 scenes, af_heart, chalk theme, 1 picture (myoglobin model, public domain), added quiz bio-3, check_reel + overlap check passed; audio not listened to.
 - r384 done: A|ww1|U-boats and convoys: 6 scenes, bm_george, radar theme, 2 pictures (public domain), added quiz ww1-10, check_reel + overlap check passed; audio not listened to.
 - r385 done: C|sport|Offside: 6 scenes, af_bella, light theme, 1 picture (CC BY-SA 2.5 es), diagram labelled simplified, added quiz sport-3, check_reel + overlap check passed; audio not listened to.
+- r386 done: P|ship|Stacking: 6 scenes, bf_emma, woodblock theme, 1 picture (CC BY-SA 3.0), added quiz ship-3, check_reel + overlap check passed; audio not listened to.
+- r387 done: D|weld|Stick welding: 6 scenes, am_michael, tin theme, 1 picture (CC BY-SA 4.0), added quiz weld-3, check_reel + overlap check passed; audio not listened to.
+- r388 done: R|pattern|Pattern breather 11 (foam): 6 scenes, af_heart, nature theme, 1 picture (CC BY-SA 2.5), added quiz natp-12, check_reel + overlap check passed; audio not listened to.
+- r389 done: A|emath|Decibels: 6 scenes, bm_george, cipher theme, 1 picture (CC BY-SA 4.0), added quiz emath-9, check_reel + overlap check passed; audio not listened to.
+- r390 done: C|long|Cholesterol: 6 scenes, af_bella, chart theme, 1 picture (public domain), added quiz long-4, check_reel + overlap check passed; audio not listened to.

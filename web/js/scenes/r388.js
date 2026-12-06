@@ -1,0 +1,9 @@
+/* ===== r388 · natp — templates only (nature) ===== */
+MOTIONS.r388={topic:'natp',quiz:'natp-12',voice:'af_heart',theme:'nature',audio:'r388',dur:[4.39, 6.29, 6.75, 4.85, 5.21, 4.11],scenes:[
+{"title": "A quiet minute", "say": "Take a slow breath. This time, we look closely at something small. Soap foam.", "tpl": "card", "big": "Breathe", "body": "Let your eyes rest on the shapes.", "note": "Pattern breather"},
+{"title": "A net of walls", "say": "In a cluster of bubbles, round shapes press together, and flat or gently curved walls appear between them.", "tpl": "photo", "img": "r388-foam", "caption": "Soap foam up close", "sub": "Thin walls shared by neighbours", "crop": [0.08, 0.2, 0.92, 0.8]},
+{"title": "Three meet", "say": "In a settled foam, soap films meet in threes along an edge, at angles of about one hundred and twenty degrees.", "tpl": "diagram", "shapes": [{"line": [50, 50, 50, 14], "col": "acc"}, {"line": [50, 50, 19, 68], "col": "acc"}, {"line": [50, 50, 81, 68], "col": "acc"}], "labels": [[50, 50, "120° between films", 50, 82]], "caption": "Three films, equal angles", "note": "Cross-section, idealised"},
+{"title": "Why that shape", "say": "The films pull themselves tight, like stretched skin. They settle where those pulls balance.", "tpl": "card", "big": "Balance", "body": "Three equal pulls cancel at equal angles.", "note": "Surface tension at work"},
+{"title": "Always shifting", "say": "As bubbles pop or swap gas, their neighbours move, and the net quietly rearranges.", "tpl": "card", "big": "Change", "body": "The shapes shift, the meeting rule returns.", "note": "Watch the sink next time"},
+{"title": "Your turn", "say": "Next time you wash your hands, pause and find a spot where three walls meet.", "tpl": "card", "big": "Look", "body": "Find one meeting point.", "note": "One slow breath to finish"}
+]};
