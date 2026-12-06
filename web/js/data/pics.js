@@ -719,3 +719,18 @@ Object.assign(PICS,{"r292-meter": {"ar": 1.5006, "credit": "MinhVN123 · CC0 · 
 
 /* photos for r294 */
 Object.assign(PICS,{"r294-market": {"ar": 1.3333, "credit": "Syced · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Haggling_on_street_market_in_Hanoi,_July_2003.jpg"}});
+
+/* photos for r296 */
+Object.assign(PICS,{"r296-type": {"ar": 1.234, "credit": "James Arboghast (talk) · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sorts_on_composing_stick.jpg"}});
+
+/* photos for r297 */
+Object.assign(PICS,{"r297-delta": {"ar": 1.0, "credit": "none (Landsat) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Lena_River_Delta_-_Landsat_2000.jpg"}, "r297-trees": {"ar": 1.5006, "credit": "Wilfredo Rodríguez (Wilfredor) · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Bare_crowns_of_a_stand_of_trees_in_Quebec_City.jpg"}});
+
+/* photos for r299 */
+Object.assign(PICS,{"r299-snow": {"ar": 1.751, "credit": "PeterEastern · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Ecodan_outdoor_unit_in_the_snow.jpg"}});
+
+/* photos for r300 */
+Object.assign(PICS,{"r300-cells": {"ar": 1.1611, "credit": "Phrontis · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Li-Ion_batteries_for_mobile_phones.jpg"}, "r300-swollen": {"ar": 1.9248, "credit": "Mpt-matthew · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Expanded_lithium-ion_polymer_battery_from_an_Apple_iPhone_3GS.jpg"}});
+
+/* photos for r298 */
+Object.assign(PICS,{"r298-desk": {"ar": 1.5006, "credit": "www.Pixel.la Free Stock Photos · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg"}});

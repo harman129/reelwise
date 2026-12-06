@@ -4584,5 +4584,89 @@
   "key": "r294",
   "name": "r294-market",
   "file": "img/r294-market.jpg"
+ },
+ {
+  "title": "File:Sorts on composing stick.jpg",
+  "w": 638,
+  "h": 517,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "James Arboghast (talk)",
+  "page": "https://commons.wikimedia.org/wiki/File:Sorts_on_composing_stick.jpg",
+  "key": "r296",
+  "name": "r296-type",
+  "file": "img/r296-type.jpg"
+ },
+ {
+  "title": "File:Ecodan outdoor unit in the snow.jpg",
+  "w": 1280,
+  "h": 731,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "PeterEastern",
+  "page": "https://commons.wikimedia.org/wiki/File:Ecodan_outdoor_unit_in_the_snow.jpg",
+  "key": "r299",
+  "name": "r299-snow",
+  "file": "img/r299-snow.jpg"
+ },
+ {
+  "title": "File:Li-Ion batteries for mobile phones.jpg",
+  "w": 800,
+  "h": 689,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Phrontis",
+  "page": "https://commons.wikimedia.org/wiki/File:Li-Ion_batteries_for_mobile_phones.jpg",
+  "key": "r300",
+  "name": "r300-cells",
+  "file": "img/r300-cells.jpg"
+ },
+ {
+  "title": "File:Expanded lithium-ion polymer battery from an Apple iPhone 3GS.jpg",
+  "w": 1280,
+  "h": 665,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Mpt-matthew",
+  "page": "https://commons.wikimedia.org/wiki/File:Expanded_lithium-ion_polymer_battery_from_an_Apple_iPhone_3GS.jpg",
+  "key": "r300",
+  "name": "r300-swollen",
+  "file": "img/r300-swollen.jpg"
+ },
+ {
+  "title": "File:Desk-laptop-notebook-pen (23958719819).jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "www.Pixel.la Free Stock Photos",
+  "page": "https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg",
+  "key": "r298",
+  "name": "r298-desk",
+  "file": "img/r298-desk.jpg"
+ },
+ {
+  "title": "File:Lena River Delta - Landsat 2000.jpg",
+  "w": 1280,
+  "h": 1280,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "none (Landsat)",
+  "page": "https://commons.wikimedia.org/wiki/File:Lena_River_Delta_-_Landsat_2000.jpg",
+  "key": "r297",
+  "name": "r297-delta",
+  "file": "img/r297-delta.jpg"
+ },
+ {
+  "title": "File:Bare crowns of a stand of trees in Quebec City.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "page": "https://commons.wikimedia.org/wiki/File:Bare_crowns_of_a_stand_of_trees_in_Quebec_City.jpg",
+  "key": "r297",
+  "name": "r297-trees",
+  "file": "img/r297-trees.jpg"
  }
 ]

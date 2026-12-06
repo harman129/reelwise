@@ -279,3 +279,8 @@ Next: queue line 287 (r286).
 - r293 done: A|ww2|Proximity fuzes: Proximity fuzes, 6 scenes, am_michael, news theme, 2 picture(s); check_reel + overlap check passed; audio not listened to.
 - r294 done: B|nego|Concessions: Concessions, 6 scenes, bf_emma, collage theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
 - r295 done: B|math|Algebra intuition: Algebra intuition, 6 scenes, bm_george, chalk theme, 1 picture(s) (Wellcome credit shortened from a long URL block); check_reel + overlap check passed; audio not listened to.
+- r296 done: A|ai|Tokens and language models: 6 scenes, af_heart, neon theme, 1 picture (CC BY-SA 3.0), token IDs labelled made-up, added quiz ai-8; check_reel + overlap check passed; audio not listened to.
+- r297 done: R|pattern|Pattern breather 8: 6 scenes, af_bella, mosaic theme, 2 pictures (public domain, CC0), added quiz natp-9; check_reel + overlap check passed; audio not listened to.
+- r298 done: B|deep|Attention residue: 6 scenes, am_michael, ink theme, 1 picture (CC0), added quiz deep-5, one fix (card repeated the reel name); check_reel + overlap check passed; audio not listened to.
+- r299 done: B|hvac|Heat pumps: 6 scenes, bf_emma, blue theme, 1 picture (CC BY-SA 4.0), added quiz hvac-5; check_reel + overlap check passed; audio not listened to.
+- r300 done: B|phone|Batteries: 6 scenes, bm_george, tin theme, 2 pictures (CC BY-SA 3.0), added quiz phone-5; check_reel + overlap check passed; audio not listened to.
