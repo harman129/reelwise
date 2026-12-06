@@ -1,0 +1,9 @@
+/* ===== r694 · ocirc · Safe troubleshooting steps — templates only (blue) ===== */
+MOTIONS.r694={topic:'ocirc',quiz:'ocirc-8',voice:'am_michael',theme:'blue',audio:'r694',dur:[5.45, 6.91, 7.54, 5.59, 6.94, 8.14],scenes:[
+{"title": "Safety first", "say": "When a circuit does not work, start by making yourself safe. Fixing it comes second.", "tpl": "card", "big": "Safe first", "body": "Then find the fault.", "note": "Big idea"},
+{"title": "Prepare", "say": "Switch the power off and unplug the device or isolate the circuit before you open it or touch any part.", "tpl": "steps", "steps": [["Switch off", "Turn the power off"], ["Isolate", "Unplug or disconnect"], ["Check", "Confirm it is really off"]], "caption": "Make it dead"},
+{"title": "Look first", "say": "Many faults are visible. Look for loose wires, burn marks, damaged insulation and parts that have come out of place.", "tpl": "steps", "steps": [["Loose", "Wires and plugs"], ["Damaged", "Insulation and parts"], ["Burnt", "Marks or smell"]], "caption": "Use your eyes"},
+{"title": "One change at a time", "say": "Change one thing at a time and test after each change. Then you know which change fixed it.", "tpl": "beforeafter", "before": {"label": "Many changes", "lines": ["Unclear what worked"]}, "after": {"label": "One change", "lines": ["Cause is clear"]}, "caption": "Method"},
+{"title": "Never cheat", "say": "Do not bypass a fuse or fit a bigger one to stop it blowing. The fuse is telling you something is wrong.", "tpl": "card", "big": "Respect the fuse", "body": "It protects the wiring.", "note": "Warning"},
+{"title": "Remember", "say": "Power off, look, change one thing at a time, and never defeat a protective device. Ask a qualified person for mains work.", "tpl": "card", "big": "Slow and safe", "body": "Ask for help if unsure.", "note": "Takeaway"}
+]};

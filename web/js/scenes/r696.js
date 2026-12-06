@@ -1,0 +1,9 @@
+/* ===== r696 · chem · Lab safety — templates only (light) ===== */
+MOTIONS.r696={topic:'chem',quiz:'chem-9',voice:'af_heart',theme:'light',audio:'r696',dur:[4.83, 5.59, 6.17, 5.21, 8.5, 6.99],scenes:[
+{"title": "Safe before curious", "say": "Chemistry labs are safe places when you follow a few simple habits every time.", "tpl": "card", "big": "Safe habits", "body": "Habits that protect you.", "note": "Big idea"},
+{"title": "Wear protection", "say": "Wear safety goggles, a lab coat and suitable gloves, tie back long hair, and wear closed shoes.", "tpl": "table", "cols": ["Item", "Protects"], "rows": [["Goggles", "Your eyes"], ["Lab coat", "Skin and clothes"], ["Gloves", "Your hands"]], "caption": "Personal protection"},
+{"title": "Know what you use", "say": "Read the label and the safety information for each chemical before you open it, and follow your instructions.", "tpl": "steps", "steps": [["Read label", "Name and hazards"], ["Check sheet", "Safety information"], ["Follow steps", "Only what was set"]], "caption": "Before you start"},
+{"title": "Acid and water", "say": "When diluting acid, add the acid slowly to the water, never the water to the acid.", "tpl": "beforeafter", "before": {"label": "Right", "lines": ["Acid into water, slowly"]}, "after": {"label": "Wrong", "lines": ["Water into acid"]}, "caption": "Dilution rule"},
+{"title": "Never taste or sniff", "say": "Never taste chemicals, and do not eat or drink in the lab. To check a smell, gently waft the vapour toward you only if told it is safe.", "tpl": "card", "big": "No tasting", "body": "No food or drink.", "note": "Rule"},
+{"title": "Remember", "say": "Protect yourself, know your chemicals, follow instructions, and tell your teacher about any spill or accident at once.", "tpl": "card", "big": "Think, then do", "body": "Report any accident.", "note": "Takeaway"}
+]};

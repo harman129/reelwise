@@ -1,0 +1,9 @@
+/* ===== r695 · ai · Evaluating models — templates only (neon) ===== */
+MOTIONS.r695={topic:'ai',quiz:'ai-12',voice:'af_bella',theme:'neon',audio:'r695',dur:[4.25, 5.23, 5.02, 8.62, 5.45, 6.0],scenes:[
+{"title": "Is the model any good?", "say": "After training a model, you need a fair way to tell how well it really works.", "tpl": "card", "big": "Test it fairly", "body": "Do not trust a hunch.", "note": "Big idea"},
+{"title": "Hold data back", "say": "Split your data. Train on one part and keep another part hidden to test on afterwards.", "tpl": "steps", "steps": [["Train", "Model learns from this"], ["Test", "Kept hidden until the end"], ["Score", "Measure on the test part"]], "caption": "Train and test"},
+{"title": "Why hidden data", "say": "A model can memorise its training examples. Scoring it on those hides the problem.", "tpl": "beforeafter", "before": {"label": "Score on training", "lines": ["Looks great"]}, "after": {"label": "Score on new data", "lines": ["Shows the truth"]}, "caption": "Overfitting"},
+{"title": "Accuracy can mislead", "say": "Suppose 99 of 100 emails are normal. A model that always says normal scores 99 percent but catches nothing.", "tpl": "beforeafter", "before": {"label": "Always say normal", "lines": ["99% accurate (made-up example)"]}, "after": {"label": "What it misses", "lines": ["Every real problem"]}, "caption": "Imbalanced data"},
+{"title": "Better questions", "say": "So we also ask how many of the model's alarms were right, and how many real cases it caught.", "tpl": "table", "cols": ["Measure", "Question"], "rows": [["Precision", "Of its alarms, how many were right?"], ["Recall", "Of real cases, how many did it catch?"]], "caption": "Two useful measures"},
+{"title": "Remember", "say": "Test on data the model has not seen, and pick measures that fit the job, not just accuracy.", "tpl": "card", "big": "Test fairly", "body": "Fit the measure to the job.", "note": "Takeaway"}
+]};
