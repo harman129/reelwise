@@ -546,3 +546,8 @@ Next: queue line 287 (r286).
 - r518 done: mfg|CNC: 6 scenes, am_michael, radar theme, 0 pictures, quiz mfg-2; check_reel + overlap check passed (one fix: card note repeated a title where flagged); audio not listened to.
 - r519 done: mech|Center of gravity: 6 scenes, bf_emma, wood theme, 0 pictures, quiz mech-13; check_reel + overlap check passed (one fix: card note repeated a title where flagged); audio not listened to.
 - r520 done: deep|Quitting social media: 6 scenes, af_heart, ink theme, 0 pictures, quiz deep-8; check_reel + overlap check passed (one fix: card note repeated a title where flagged); audio not listened to.
+- r521 done: ww1|Field telephones and wireless: 6 scenes, bm_george, night theme, 0 pictures, quiz ww1-13; check_reel + overlap check passed (one fix: card note repeated a title); audio not listened to.
+- r522 done: fail|Comet airliner: 6 scenes, af_bella, parch theme, 0 pictures, quiz fail-2; check_reel + overlap check passed; audio not listened to.
+- r523 done: pelec|Fuses: 6 scenes, am_michael, tin theme, 0 pictures, quiz pelec-14; check_reel + overlap check passed; audio not listened to.
+- r524 done: house|Windows: 6 scenes, bf_emma, chalk theme, 0 pictures, quiz house-7; check_reel + overlap check passed (one fix: card note repeated a title); audio not listened to.
+- r525 done: dc|Fire suppression: 6 scenes, af_heart, neon theme, 0 pictures, quiz dc-13; check_reel + overlap check passed; audio not listened to.

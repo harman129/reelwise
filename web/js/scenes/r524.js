@@ -1,0 +1,9 @@
+/* ===== r524 · house — templates only (chalk) ===== */
+MOTIONS.r524={topic:'house',quiz:'house-7',voice:'bf_emma',theme:'chalk',audio:'r524',dur:[7.44, 7.27, 7.73, 9.72, 7.18, 5.98],scenes:[
+{"title": "A weak spot in the wall", "say": "Windows let in light and views, but they usually lose heat faster than the wall around them. So their design matters for comfort and bills.", "tpl": "card", "big": "Light in, heat out", "body": "Windows leak heat.", "note": "Heat loss"},
+{"title": "Double glazing", "say": "Many windows use two panes of glass with a sealed gap between them. The gap slows the flow of heat from the warm side to the cold side.", "tpl": "steps", "steps": [["Pane", "Inner glass"], ["Gap", "Sealed space"], ["Pane", "Outer glass"]], "caption": "Two panes"},
+{"title": "Coatings", "say": "Some glass has a thin low-emissivity coating. It reduces how much heat radiates through the glass, while still letting visible light pass.", "tpl": "card", "big": "Low-e coating", "body": "Less heat radiated.", "note": "Glass"},
+{"title": "Reading a label", "say": "Window labels give ratings. The U-factor shows how easily heat flows through, and lower is better. The solar heat gain coefficient shows how much sunshine heat gets in.", "tpl": "table", "cols": ["", "Shows", "Better"], "rows": [["U-factor", "Heat flow through", "Lower"], ["SHGC", "Sun heat let in", "Depends on climate"]], "caption": "Two common ratings"},
+{"title": "Installation", "say": "Even a good window leaks if it is badly fitted. Gaps around the frame need sealing, and water must be kept out with proper flashing.", "tpl": "card", "big": "Fit matters", "body": "Seal and flash.", "note": "Install"},
+{"title": "In short", "say": "Windows lose heat, so choose glazing and ratings that suit your climate, and make sure they are installed well.", "tpl": "card", "big": "Choose, then fit well", "body": "Check the label.", "note": "Recap"}
+]};

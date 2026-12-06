@@ -1,0 +1,9 @@
+/* ===== r525 · dc — templates only (neon) ===== */
+MOTIONS.r525={topic:'dc',quiz:'dc-13',voice:'af_heart',theme:'neon',audio:'r525',dur:[7.83, 8.09, 7.83, 8.81, 8.86, 6.29],scenes:[
+{"title": "Fire in a server room", "say": "A data center holds costly equipment and live data, so a fire system has to put out flames without wrecking everything around them.", "tpl": "card", "big": "Protect the machines", "body": "And the data.", "note": "Safety"},
+{"title": "Spot it early", "say": "Fire protection starts with detection. Smoke detectors can warn of trouble early, before flames appear, so people can respond.", "tpl": "steps", "steps": [["Smoke", "Detectors sense it"], ["Alarm", "Staff are alerted"], ["Respond", "Check and act"]], "caption": "Detect first"},
+{"title": "Water or gas", "say": "Sprinklers use water. Clean agent systems release a gas that stops a fire without leaving water behind on the equipment.", "tpl": "beforeafter", "before": {"label": "Sprinklers", "lines": ["Water on the fire", "Can damage gear"]}, "after": {"label": "Clean agent", "lines": ["Gas is released", "No water residue"]}, "caption": "Two kinds"},
+{"title": "Pre-action pipes", "say": "In a pre-action sprinkler, the pipes are kept dry. Water only enters them after a detector has signalled, which cuts the risk of a leak by accident.", "tpl": "card", "big": "Dry until needed", "body": "Two signals.", "note": "Sprinklers"},
+{"title": "Warn people first", "say": "Gas systems sound an alarm and often wait a short time before release, so people can leave. The room is kept sealed so the gas can do its job.", "tpl": "card", "big": "Alarm, then release", "body": "People first.", "note": "People"},
+{"title": "In short", "say": "Detect early, choose water or gas to suit the room, and always warn people before anything is released.", "tpl": "card", "big": "Detect, suppress, evacuate", "body": "Safety first.", "note": "Recap"}
+]};

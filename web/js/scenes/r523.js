@@ -1,0 +1,9 @@
+/* ===== r523 · pelec — templates only (tin) ===== */
+MOTIONS.r523={topic:'pelec',quiz:'pelec-14',voice:'am_michael',theme:'tin',audio:'r523',dur:[8.07, 9.96, 8.88, 9.0, 7.51, 7.97],scenes:[
+{"title": "A deliberate weak link", "say": "A fuse is a part made to fail on purpose. It contains a thin piece of metal that melts when too much current flows through it.", "tpl": "card", "big": "Fail on purpose", "body": "So wires don't.", "note": "Fuse"},
+{"title": "How it works", "say": "Normally the metal strip carries the current without trouble. If the current rises too high for too long, the strip heats up and melts, and the circuit opens.", "tpl": "steps", "steps": [["Normal", "Current flows through"], ["Too much", "Strip heats up"], ["Melts", "Circuit opens"], ["Safe", "Current stops"]], "caption": "Inside a fuse"},
+{"title": "The rating", "say": "Every fuse has a current rating in amps. It is chosen to protect the wire, so it must be lower than what the wire can safely carry.", "tpl": "card", "big": "Match the wire", "body": "Rated in amps.", "note": "Rating"},
+{"title": "Replacing one", "say": "Replace a blown fuse with one of the same rating. A bigger fuse lets more current through, and the wire may overheat before it ever blows.", "tpl": "beforeafter", "before": {"label": "Wrong", "lines": ["Higher rating", "Wire may overheat"]}, "after": {"label": "Right", "lines": ["Same rating", "Trips when it should"]}, "caption": "Swap with care"},
+{"title": "Why it blew", "say": "A blown fuse is a symptom. Look for the cause, such as an overloaded circuit or a fault, before you fit a new one.", "tpl": "card", "big": "Find the cause", "body": "Then replace it.", "note": "Check"},
+{"title": "In short", "say": "A fuse is a sacrificial link. It melts to stop dangerous current. Use the right rating, and find out why it blew.", "tpl": "card", "big": "One-time protection", "body": "Replace, don't upsize.", "note": "Recap"}
+]};
