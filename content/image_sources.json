@@ -5292,5 +5292,53 @@
   "key": "r350",
   "name": "r350-map",
   "file": "img/r350-map.jpg"
+ },
+ {
+  "title": "File:Pole mounted Transformer.jpg",
+  "w": 1280,
+  "h": 851,
+  "mime": "image/jpeg",
+  "lic": "CC BY 3.0",
+  "artist": "Bidgee",
+  "page": "https://commons.wikimedia.org/wiki/File:Pole_mounted_Transformer.jpg",
+  "key": "r351",
+  "name": "r351-pole",
+  "file": "img/r351-pole.jpg"
+ },
+ {
+  "title": "File:Jamrud Fort 01.jpg",
+  "w": 1280,
+  "h": 718,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Habib Ullah Afridi",
+  "page": "https://commons.wikimedia.org/wiki/File:Jamrud_Fort_01.jpg",
+  "key": "r353",
+  "name": "r353-jamrud",
+  "file": "img/r353-jamrud.jpg"
+ },
+ {
+  "title": "File:OxyCutCoilSpring.JPG",
+  "w": 1280,
+  "h": 1217,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Athol Mullen",
+  "page": "https://commons.wikimedia.org/wiki/File:OxyCutCoilSpring.JPG",
+  "key": "r355",
+  "name": "r355-coil",
+  "file": "img/r355-coil.jpg"
+ },
+ {
+  "title": "File:Parliament Buildings Ottawa (NBY 443541).jpg",
+  "w": 1280,
+  "h": 828,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Parliament_Buildings_Ottawa_(NBY_443541).jpg",
+  "key": "r352",
+  "name": "r352-parl",
+  "file": "img/r352-parl.jpg"
  }
 ]

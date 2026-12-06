@@ -869,3 +869,15 @@ Object.assign(PICS,{"r349-wallet": {"ar": 0.7499, "credit": "FlippyFlink · CC0 
 
 /* photos for r350 */
 Object.assign(PICS,{"r350-map": {"ar": 1.4154, "credit": "William Robert Shepherd · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Central_Asian_trade_routes.jpg"}});
+
+/* photos for r351 */
+Object.assign(PICS,{"r351-pole": {"ar": 1.5041, "credit": "Bidgee · CC BY 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Pole_mounted_Transformer.jpg"}});
+
+/* photos for r353 */
+Object.assign(PICS,{"r353-jamrud": {"ar": 1.7827, "credit": "Habib Ullah Afridi · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Jamrud_Fort_01.jpg"}});
+
+/* photos for r355 */
+Object.assign(PICS,{"r355-coil": {"ar": 1.0518, "credit": "Athol Mullen · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:OxyCutCoilSpring.JPG"}});
+
+/* photos for r352 */
+Object.assign(PICS,{"r352-parl": {"ar": 1.5459, "credit": "Unknown authorUnknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Parliament_Buildings_Ottawa_(NBY_443541).jpg"}});

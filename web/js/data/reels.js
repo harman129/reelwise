@@ -386,7 +386,12 @@ const RAW=[
 ["eng", "Besides reducing friction, what else does engine oil do?", "It carries heat away.", "It also moves dirt to the filter.", "Oil thins as it warms.", "What happens to engine oil as it warms?", ["It gets thinner", "It gets thicker", "It turns into coolant"]],
 ["hyd", "What does a hydraulic accumulator store?", "Fluid under pressure.", "Often by squeezing nitrogen gas.", "It can stay charged after switch off.", "Which gas is normally used to precharge it?", ["Nitrogen", "Oxygen", "Hydrogen"]],
 ["chain", "What does a crypto wallet really hold?", "Keys.", "The records stay on the blockchain.", "A signature proves control without revealing the key.", "Who should see your recovery phrase?", ["Nobody else", "Any support agent", "Whoever sends you money"]],
-["whist", "Was the Silk Road a single road?", "No, it was a network of routes.", "Goods often passed through many hands.", "Ideas such as Buddhism travelled too.", "Which skill spread westward from China?", ["Papermaking", "Glassblowing", "The alphabet"]]
+["whist", "Was the Silk Road a single road?", "No, it was a network of routes.", "Goods often passed through many hands.", "Ideas such as Buddhism travelled too.", "Which skill spread westward from China?", ["Papermaking", "Glassblowing", "The alphabet"]],
+["elecf", "What does a transformer need in order to work?", "A changing current.", "Such as alternating current.", "The turns ratio sets the voltage ratio.", "An ideal step-up transformer raises voltage. What happens to current?", ["It falls", "It rises too", "It stays the same"]],
+["pol", "What defines a federation?", "Power divided between central and regional governments.", "A constitution sets it out.", "Courts often settle disputes over it.", "Which of these is a unitary state?", ["Japan", "Canada", "Australia"]],
+["sikh", "Which pass did Jamrud Fort watch?", "The Khyber Pass.", "It stands near the eastern mouth.", "Hari Singh Nalwa had it built.", "In which year was the Battle of Jamrud?", ["1837", "1799", "1857"]],
+["deep", "What is the aim of digital minimalism?", "Use a few tools on purpose.", "Ones that serve what you value.", "A small benefit is not enough.", "How long is Newport's suggested declutter?", ["Thirty days", "One day", "One year"]],
+["mech", "What does Hooke's law say about a spring?", "Force is proportional to stretch.", "Within the elastic range.", "Past the limit it stays deformed.", "Which spring type resists twisting?", ["Torsion", "Compression", "Extension"]]
 ];
 const cnt={};
 const REELS=RAW.map(x=>{cnt[x[0]]=(cnt[x[0]]||0)+1;const r={id:x[0]+'-'+cnt[x[0]],t:x[0],h:x[1],b:x[2],k:x[3],d:x[4],q:x[5],o:x[6]};r.exp=Math.max(6,(r.h+' '+r.b+' '+r.k).split(/\s+/).length/3.3);return r});

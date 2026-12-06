@@ -376,3 +376,8 @@ Next: queue line 287 (r286).
 - r348 done: A|hyd|Accumulators: 6 scenes, bm_george, blue theme, 1 picture (accumulator, CC BY-SA 3.0), bladder diagram labelled simplified, added quiz hyd-8; check_reel + overlap check passed; screenshots and audio not reviewed.
 - r349 done: B|chain|Wallets and keys: 6 scenes, af_heart, mosaic theme, 1 picture (hardware wallet, CC0), added quiz chain-4; check_reel + overlap check passed; screenshots and audio not reviewed.
 - r350 done: B|whist|Silk Road: 6 scenes, am_michael, parch theme, 1 picture (old atlas map, public domain), added quiz whist-5; check_reel + overlap check passed; screenshots and audio not reviewed.
+- r351 done: A|elecf|Transformers: 6 scenes, bf_emma, chalk theme, 1 picture (pole transformer, CC BY 3.0), coil diagram labelled not to scale, added quiz elecf-8; check_reel + overlap check passed; screenshots and audio not reviewed.
+- r352 done: B|pol|Federalism: 6 scenes, bm_george, news theme, 1 picture (Parliament postcard, public domain), added quiz pol-5; check_reel + overlap check passed; screenshots and audio not reviewed.
+- r353 done: A|sikh|Forts of the Sikh frontier: 6 scenes, am_michael, wood theme, 1 picture (Jamrud Fort, CC BY-SA 4.0), route diagram labelled not a map, added quiz sikh-9; check_reel + overlap check passed; screenshots and audio not reviewed.
+- r354 done: B|deep|Digital minimalism: 6 scenes, af_bella, light theme, no pictures, added quiz deep-5, one fix (card text repeated the heading); check_reel + overlap check passed; screenshots and audio not reviewed.
+- r355 done: A|mech|Springs: 6 scenes, af_heart, tin theme, 1 picture (cut coil spring, CC BY-SA 3.0), added quiz mech-7; check_reel + overlap check passed; screenshots and audio not reviewed.
