@@ -561,3 +561,8 @@ Next: queue line 287 (r286).
 - r533 done: hyd|Pressure vs flow: tin theme, af_bella, quiz hyd-13; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
 - r534 done: ocirc|Half-split method: collage theme, am_michael, quiz ocirc-12 (one fix: caption repeated title); 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
 - r535 done: electr|Aluminum wiring: parch theme, af_heart, quiz electr-13; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r536 done: emath|Transformer ratio: chalk theme, bm_george, quiz emath-13; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r537 done: pinv|Early cash machines: ink theme, af_bella, quiz pinv-14; Punjabi-inventor claim NOT verified so reel says so; only 1967 Enfield Barclays fact stated; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r538 done: watch|Complications: gold theme, bf_emma, quiz watch-10; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r539 done: phone|Design cycles: neon theme, am_michael, quiz phone-9 (one fix: caption repeated title); 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r540 done: pol|Political parties: news theme, af_heart, quiz pol-10; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.

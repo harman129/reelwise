@@ -1,0 +1,9 @@
+/* ===== r536 · emath — templates only (chalk) ===== */
+MOTIONS.r536={topic:'emath',quiz:'emath-13',voice:'bm_george',theme:'chalk',audio:'r536',dur:[8.88, 10.32, 10.56, 6.89, 9.63, 6.27],scenes:[
+{"title": "The idea", "say": "A transformer has two coils of wire, the primary and the secondary, sharing one iron core. It works only with alternating current.", "tpl": "card", "big": "Two coils, one core", "body": "Alternating current only.", "note": "Basics"},
+{"title": "The turns ratio", "say": "The voltage ratio equals the turns ratio. Divide the secondary turns by the primary turns, and you get the secondary voltage over the primary voltage.", "tpl": "card", "big": "Vs / Vp = Ns / Np", "body": "Turns decide voltage.", "note": "Rule"},
+{"title": "Worked example", "say": "Take a made-up transformer with a primary of one hundred turns and a secondary of fifty. Fed with two hundred forty volts, it gives half: one hundred twenty volts.", "tpl": "table", "cols": ["", "Primary", "Secondary"], "rows": [["Turns", "100", "50"], ["Volts", "240", "120"]], "caption": "Made-up example, ideal transformer"},
+{"title": "Current goes the other way", "say": "In an ideal transformer, power in equals power out. So if the voltage is halved, the current can double.", "tpl": "steps", "steps": [["Volts halve", "Step down"], ["Power stays equal", "Ideal case"], ["Current doubles", "Inverse ratio"]], "caption": "Ideal transformer"},
+{"title": "Real life", "say": "Real transformers lose a little energy as heat, so the output power is slightly less than the input. The ideal rule is a close guide, not exact.", "tpl": "card", "big": "Close, not exact", "body": "Some loss as heat.", "note": "Reality"},
+{"title": "In short", "say": "More secondary turns step the voltage up. Fewer step it down. Current moves the opposite way.", "tpl": "card", "big": "Turns set voltage", "body": "Current moves inversely.", "note": "Recap"}
+]};

@@ -1,0 +1,9 @@
+/* ===== r538 · watch — templates only (gold) ===== */
+MOTIONS.r538={topic:'watch',quiz:'watch-10',voice:'bf_emma',theme:'gold',audio:'r538',dur:[5.02, 7.15, 6.0, 6.75, 6.48, 5.07],scenes:[
+{"title": "What is a complication", "say": "In watchmaking, a complication is any function beyond telling the hours, minutes and seconds.", "tpl": "card", "big": "Beyond the time", "body": "Any extra function.", "note": "Definition"},
+{"title": "Common ones", "say": "Familiar complications include a date window, a stopwatch called a chronograph, a moon phase display, and a second time zone.", "tpl": "table", "cols": ["", "Shows"], "rows": [["Date", "Day of the month"], ["Chronograph", "Stopwatch"], ["Moon phase", "Moon's cycle"], ["Second zone", "Another time"]], "caption": "Common types"},
+{"title": "Power reserve", "say": "A power reserve indicator shows how much energy is left in the mainspring of a mechanical watch before it stops.", "tpl": "card", "big": "Energy left", "body": "Mainspring reading.", "note": "Indicator"},
+{"title": "Perpetual calendar", "say": "A perpetual calendar mechanism is built to know the different month lengths and leap years, so the date needs little correction.", "tpl": "steps", "steps": [["Month lengths", "Thirty or thirty-one days"], ["February", "With leap years"], ["Date stays right", "For a very long time"]], "caption": "Idea"},
+{"title": "Why they are admired", "say": "Every added function means more tiny parts that must work together, which makes such watches harder to build and to repair.", "tpl": "card", "big": "More parts", "body": "More skill to build.", "note": "Craft"},
+{"title": "In short", "say": "A complication is an extra function. The more elaborate, the more craft inside the case.", "tpl": "card", "big": "Extra functions", "body": "Craft in the case.", "note": "Recap"}
+]};

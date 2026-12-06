@@ -1,0 +1,9 @@
+/* ===== r540 · pol — templates only (news) ===== */
+MOTIONS.r540={topic:'pol',quiz:'pol-10',voice:'af_heart',theme:'news',audio:'r540',dur:[7.32, 7.63, 6.67, 9.79, 5.59, 5.23],scenes:[
+{"title": "What a party is", "say": "A political party is an organised group of people with shared goals who work to win elections and shape government policy.", "tpl": "card", "big": "Shared goals", "body": "Organised to win votes.", "note": "Definition"},
+{"title": "What parties do", "say": "Parties choose candidates, set out their plans, and organise supporters. Those in government run it, and those out of it challenge it.", "tpl": "steps", "steps": [["Choose candidates", "Who stands"], ["Offer a platform", "Plans for voters"], ["Govern or oppose", "After the vote"]], "caption": "Main jobs"},
+{"title": "Few parties or many", "say": "Some countries are dominated by two big parties, while others have many parties that often must form coalitions.", "tpl": "table", "cols": ["", "Tendency"], "rows": [["Two-party", "Two large parties"], ["Multi-party", "Many, with coalitions"]], "caption": "Two patterns"},
+{"title": "Voting systems matter", "say": "Systems where the top candidate in each area wins tend to favour fewer parties. Proportional systems tend to allow more. These are tendencies, not laws.", "tpl": "card", "big": "Rules shape parties", "body": "Tendencies, not certainties.", "note": "Systems"},
+{"title": "A caution", "say": "Parties differ widely between countries. Judge each by its own record and published plans.", "tpl": "card", "big": "Read the plans", "body": "Check each party's record.", "note": "Care"},
+{"title": "In short", "say": "Parties connect voters to government. How many there are depends on history and election rules.", "tpl": "card", "big": "Link to government", "body": "History and rules.", "note": "Recap"}
+]};

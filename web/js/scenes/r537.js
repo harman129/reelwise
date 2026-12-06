@@ -1,0 +1,9 @@
+/* ===== r537 · pinv — templates only (ink) ===== */
+MOTIONS.r537={topic:'pinv',quiz:'pinv-14',voice:'af_bella',theme:'ink',audio:'r537',dur:[7.59, 9.1, 10.01, 7.59, 8.07, 4.03],scenes:[
+{"title": "A claim to check", "say": "Stories say a particular inventor created the first cash machine. Before repeating any such claim, check it against the record.", "tpl": "card", "big": "Check the claim", "body": "Credit is often disputed.", "note": "Method"},
+{"title": "What is well documented", "say": "A cash machine began working at a Barclays branch in Enfield, north London, in nineteen sixty-seven. It paid out cash against a special voucher.", "tpl": "timeline", "events": [["1967", "Cash machine opens in Enfield, London"]], "caption": "Documented"},
+{"title": "How it worked", "say": "The early idea was simple: insert a voucher, enter a secret number, and receive a fixed amount of cash. Later machines read cards and linked to bank accounts.", "tpl": "steps", "steps": [["Insert voucher", "Early machines"], ["Enter secret number", "Identity check"], ["Cash paid out", "Fixed amount"]], "caption": "Simplified"},
+{"title": "Many people contributed", "say": "Several inventors and companies in different countries worked on similar machines around the same time, so the first is debated.", "tpl": "card", "big": "Several teams", "body": "Around the same period.", "note": "History"},
+{"title": "Our honest note", "say": "This reel cannot confirm that a Punjabi inventor made the first cash machine. Without a reliable source, it is better not to claim it.", "tpl": "card", "big": "Not confirmed", "body": "No reliable source here.", "note": "Honesty"},
+{"title": "In short", "say": "Good history names its sources. When credit is disputed, say so.", "tpl": "card", "big": "Cite sources", "body": "Disputed means say so.", "note": "Recap"}
+]};
