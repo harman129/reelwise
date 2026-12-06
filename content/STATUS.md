@@ -676,3 +676,8 @@ r647 done: punjab|Bhangra origins, mosaic theme, af_heart, quiz punjab-9 (loose 
 r648 done: chem|Gases and pressure, chart theme, bm_george, quiz chem-9; 6 scenes, 0 pictures, Boyle example numbers labelled; overlap check passed; audio not listened to.
 r649 done: ocirc|Breaker trips, transit theme, bf_emma, quiz ocirc-11 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 r650 done: dc|Redundancy N+1, news theme, am_michael, quiz dc-10; 6 scenes, 0 pictures, example unit counts labelled; overlap check passed; audio not listened to.
+r651 done: sikh|Chillianwala 1849, wood theme, bm_george, quiz sikh-16 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r652 done: emath|Resonance frequency, neon theme, af_bella, quiz emath-11; 6 scenes, 0 pictures, example L/C values labelled; overlap check passed; audio not listened to.
+r653 done: electr|EV charger install, light theme, am_michael, quiz electr-7 (loose fit); 6 scenes, 0 pictures, 32 A example labelled; overlap check passed; audio not listened to.
+r654 done: mech|Governors, tin theme, bf_emma, quiz mech-16 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r655 done: ww1|Hydrophones, radar theme, bm_george, quiz ww1-7 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
