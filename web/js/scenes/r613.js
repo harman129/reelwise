@@ -1,0 +1,9 @@
+/* ===== r613 · agri — templates only (wood) ===== */
+MOTIONS.r613={topic:'agri',quiz:'agri-10',voice:'bm_george',theme:'wood',audio:'r613',dur:[7.63, 8.43, 7.71, 8.43, 8.98, 6.67],scenes:[
+{"title": "Why cows give milk", "say": "A dairy cow produces milk after she has had a calf. Farmers plan calving so that milk keeps coming through the year.", "tpl": "card", "big": "Milk follows a calf", "body": "Planned breeding sets the supply.", "note": "Overview"},
+{"title": "Feed matters", "say": "Milk comes from what the cow eats. Dairy cows are fed forage such as grass or silage, often with added grain and minerals.", "tpl": "table", "cols": ["Feed", "Role"], "rows": [["Grass or silage", "Main bulk of the diet"], ["Grain", "Extra energy"], ["Minerals", "Balanced nutrition"]], "caption": "The diet"},
+{"title": "Milking", "say": "Cows are milked a few times a day, by hand on very small farms or by milking machines on most commercial ones.", "tpl": "card", "big": "Machine milking", "body": "Clean, gentle and repeatable.", "note": "Several times a day"},
+{"title": "Cool it fast", "say": "Raw milk spoils quickly when warm, because bacteria multiply. It is chilled promptly and held in a cold tank on the farm.", "tpl": "card", "big": "Chill quickly", "body": "Cold slows bacteria.", "note": "Cold chain"},
+{"title": "To the dairy", "say": "A tanker collects the milk and takes it to a processor, where it is tested and pasteurised, which means heated to kill harmful bacteria.", "tpl": "steps", "steps": [["Farm tank", "Chilled raw milk"], ["Tanker", "Collected and tested"], ["Dairy", "Pasteurised and packed"]], "caption": "Farm to shop"},
+{"title": "Takeaway", "say": "Dairy farming links breeding, feeding, clean milking and a fast cold chain, all to deliver safe milk.", "tpl": "card", "big": "Cows, feed, cold", "body": "Each link protects quality.", "note": "In short"}
+]};

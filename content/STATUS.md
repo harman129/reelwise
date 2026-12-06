@@ -636,3 +636,8 @@ Next: queue line 287 (r286).
 - r608 done: food|Frozen foods: cartoon theme, am_michael, quiz food-9; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed in r606, r607); durations match audio; audio not listened to.
 - r609 done: pinv|Fibre in the internet: mosaic theme, bf_emma, quiz pinv-13; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed in r606, r607); durations match audio; audio not listened to.
 - r610 done: dc|GPU clusters: tile theme, bm_george, quiz dc-12; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed in r606, r607); durations match audio; audio not listened to.
+- r611 done: sport|Swimming drag: chalk theme, am_michael, quiz sport-4; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
+- r612 done: phone|Rare earths: parch theme, bf_emma, quiz phone-10; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
+- r613 done: agri|Dairy farming: wood theme, bm_george, quiz agri-10; 6 scenes, 0 pictures; overlap check passed (note renamed after title-repeat fix); durations match audio; audio not listened to.
+- r614 done: mgmt|Prioritising: neon theme, bm_george, quiz mgmt-8; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
+- r615 done: space|Black holes: transit theme, af_bella, quiz space-9; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.

@@ -1,0 +1,9 @@
+/* ===== r611 · sport — templates only (chalk) ===== */
+MOTIONS.r611={topic:'sport',quiz:'sport-4',voice:'am_michael',theme:'chalk',audio:'r611',dur:[9.07, 10.25, 8.47, 7.99, 8.09, 6.94],scenes:[
+{"title": "What drag is", "say": "Drag is the resistance water puts up against a swimmer moving through it. Water is far denser than air, so drag matters a lot in the pool.", "tpl": "card", "big": "Water pushes back", "body": "Drag slows every swimmer.", "note": "Overview"},
+{"title": "Three kinds", "say": "Swimming drag is usually split into three parts: the shape of the body pushing water aside, friction along the skin and suit, and waves made at the surface.", "tpl": "table", "cols": ["Type", "Cause"], "rows": [["Form drag", "Body shape"], ["Friction", "Water on skin or suit"], ["Wave drag", "Surface waves"]], "caption": "Types of drag"},
+{"title": "Stay long and flat", "say": "A flat, straight body line presents less frontal area, so less water has to be pushed aside. Hips that sink act like a brake.", "tpl": "card", "big": "Streamlined line", "body": "Head, hips and feet in one line.", "note": "Body position"},
+{"title": "Reduce the waves", "say": "Swimmers move through the surface, and that creates waves that cost energy. Smooth, controlled movements make smaller waves.", "tpl": "card", "big": "Calm surface", "body": "Smaller waves, less lost energy.", "note": "Wave drag"},
+{"title": "Push-offs", "say": "After a push off the wall, many swimmers stay streamlined with arms stretched out. Below the surface there is no wave drag.", "tpl": "steps", "steps": [["Push off", "Strong start from the wall"], ["Streamline", "Arms out, body narrow"], ["Stroke", "Begin swimming"]], "caption": "A clean start"},
+{"title": "Takeaway", "say": "Swim faster by cutting drag as well as adding power: a narrow shape, a flat line and smooth strokes.", "tpl": "card", "big": "Less drag, more speed", "body": "Technique beats effort alone.", "note": "In short"}
+]};

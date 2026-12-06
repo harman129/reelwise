@@ -1,0 +1,9 @@
+/* ===== r615 · space — templates only (transit) ===== */
+MOTIONS.r615={topic:'space',quiz:'space-9',voice:'af_bella',theme:'transit',audio:'r615',dur:[6.6, 6.36, 8.79, 9.46, 8.86, 8.91],scenes:[
+{"title": "What it is", "say": "A black hole is a region of space where gravity is so strong that nothing can escape from it, not even light.", "tpl": "card", "big": "No way out", "body": "Gravity wins over light.", "note": "Overview"},
+{"title": "How some form", "say": "When a very massive star runs out of fuel, its core can collapse under its own gravity and become a black hole.", "tpl": "steps", "steps": [["Massive star", "Burns its fuel"], ["Core collapses", "Gravity takes over"], ["Black hole", "Region of no escape"]], "caption": "One way to form"},
+{"title": "The event horizon", "say": "The event horizon is the boundary of no return. It is not a solid surface, but a line in space. Cross it and you cannot come back out.", "tpl": "card", "big": "Point of no return", "body": "A boundary, not a surface.", "note": "Event horizon"},
+{"title": "Size ranges", "say": "Black holes come in different sizes, from ones formed by single stars to supermassive ones at the centres of galaxies, including our own Milky Way.", "tpl": "table", "cols": ["Kind", "Where"], "rows": [["Stellar", "Left by a collapsed star"], ["Supermassive", "Centre of a galaxy"]], "caption": "Two main kinds"},
+{"title": "How we know", "say": "We cannot see a black hole directly. We notice it through its effects, such as stars orbiting something unseen and hot gas glowing as it falls in.", "tpl": "card", "big": "Seen by effects", "body": "Orbits, glowing gas, gravitational waves.", "note": "Evidence"},
+{"title": "Takeaway", "say": "A black hole is not a cosmic vacuum cleaner. It is a very strong gravity well, and far away it pulls just like any object of the same mass.", "tpl": "card", "big": "Strong gravity", "body": "Same pull as any mass, from far away.", "note": "In short"}
+]};

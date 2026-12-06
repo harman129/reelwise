@@ -1,0 +1,9 @@
+/* ===== r614 · mgmt — templates only (neon) ===== */
+MOTIONS.r614={topic:'mgmt',quiz:'mgmt-8',voice:'bm_george',theme:'neon',audio:'r614',dur:[7.54, 7.56, 5.55, 7.59, 6.89, 7.11],scenes:[
+{"title": "Too many tasks", "say": "Everything can feel urgent, yet time is limited. Prioritising means choosing what to do first and what to leave.", "tpl": "card", "big": "Choose, then do", "body": "You cannot do everything.", "note": "Overview"},
+{"title": "Urgent or important", "say": "Urgent tasks demand attention now. Important tasks move you toward your goals. They are not always the same thing.", "tpl": "card", "big": "Two questions", "body": "How soon? How much does it matter?", "note": "Two ideas"},
+{"title": "The four boxes", "say": "Combining both questions gives four boxes, often called the Eisenhower matrix.", "tpl": "table", "cols": ["Box", "Action"], "rows": [["Urgent and important", "Do now"], ["Important, not urgent", "Schedule it"], ["Urgent, not important", "Delegate if possible"], ["Neither", "Drop it"]], "caption": "Sorting tasks"},
+{"title": "Protect the important", "say": "The second box is easy to ignore, because nothing is shouting. Booking time for it stops it turning into a crisis later.", "tpl": "card", "big": "Plan important work", "body": "Block time before it becomes urgent.", "note": "Second box"},
+{"title": "Practical steps", "say": "List everything, sort it, then pick a small number of top items for the day. Finish them before starting more.", "tpl": "steps", "steps": [["List", "Write all tasks down"], ["Sort", "Use the four boxes"], ["Pick", "A few top items"]], "caption": "A simple routine"},
+{"title": "Takeaway", "say": "Prioritising is deciding what matters most and protecting time for it, not working faster on everything.", "tpl": "card", "big": "Matter most first", "body": "Say no to the rest.", "note": "In short"}
+]};
