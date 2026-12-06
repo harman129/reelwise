@@ -881,3 +881,18 @@ Object.assign(PICS,{"r355-coil": {"ar": 1.0518, "credit": "Athol Mullen · CC BY
 
 /* photos for r352 */
 Object.assign(PICS,{"r352-parl": {"ar": 1.5459, "credit": "Unknown authorUnknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Parliament_Buildings_Ottawa_(NBY_443541).jpg"}});
+
+/* photos for r356 */
+Object.assign(PICS,{"r356-therm": {"ar": 1.1073, "credit": "Rainer Z ... · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Bratenthermometer-1.jpg"}});
+
+/* photos for r357 */
+Object.assign(PICS,{"r357-reefer": {"ar": 1.3375, "credit": "TrainLearnGrow · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Reefer_on_container_chassis.jpg"}});
+
+/* photos for r358 */
+Object.assign(PICS,{"r358-coil": {"ar": 1.3333, "credit": "Shorenster · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Bobina_Bimet%C3%A1lica_termostato.jpg"}});
+
+/* photos for r359 */
+Object.assign(PICS,{"r359-fork": {"ar": 0.4426, "credit": "Alain Le Rille · CC BY-SA 2.5 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:QuartzDiapason.JPG"}});
+
+/* photos for r360 */
+Object.assign(PICS,{"r360-sherman": {"ar": 1.1679, "credit": "Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:M4_Sherman_tank_at_the_Imperial_War_Museum.jpg"}});

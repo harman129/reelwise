@@ -5340,5 +5340,65 @@
   "key": "r352",
   "name": "r352-parl",
   "file": "img/r352-parl.jpg"
+ },
+ {
+  "title": "File:Bratenthermometer-1.jpg",
+  "w": 1280,
+  "h": 1156,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Rainer Z ...",
+  "page": "https://commons.wikimedia.org/wiki/File:Bratenthermometer-1.jpg",
+  "key": "r356",
+  "name": "r356-therm",
+  "file": "img/r356-therm.jpg"
+ },
+ {
+  "title": "File:Bobina Bimetálica termostato.jpg",
+  "w": 800,
+  "h": 600,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Shorenster",
+  "page": "https://commons.wikimedia.org/wiki/File:Bobina_Bimet%C3%A1lica_termostato.jpg",
+  "key": "r358",
+  "name": "r358-coil",
+  "file": "img/r358-coil.jpg"
+ },
+ {
+  "title": "File:QuartzDiapason.JPG",
+  "w": 216,
+  "h": 488,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.5",
+  "artist": "Alain Le Rille",
+  "page": "https://commons.wikimedia.org/wiki/File:QuartzDiapason.JPG",
+  "key": "r359",
+  "name": "r359-fork",
+  "file": "img/r359-fork.jpg"
+ },
+ {
+  "title": "File:M4 Sherman tank at the Imperial War Museum.jpg",
+  "w": 1280,
+  "h": 1096,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "",
+  "page": "https://commons.wikimedia.org/wiki/File:M4_Sherman_tank_at_the_Imperial_War_Museum.jpg",
+  "key": "r360",
+  "name": "r360-sherman",
+  "file": "img/r360-sherman.jpg"
+ },
+ {
+  "title": "File:Reefer on container chassis.jpg",
+  "w": 1280,
+  "h": 957,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "TrainLearnGrow",
+  "page": "https://commons.wikimedia.org/wiki/File:Reefer_on_container_chassis.jpg",
+  "key": "r357",
+  "name": "r357-reefer",
+  "file": "img/r357-reefer.jpg"
  }
 ]

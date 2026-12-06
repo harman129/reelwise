@@ -391,7 +391,12 @@ const RAW=[
 ["pol", "What defines a federation?", "Power divided between central and regional governments.", "A constitution sets it out.", "Courts often settle disputes over it.", "Which of these is a unitary state?", ["Japan", "Canada", "Australia"]],
 ["sikh", "Which pass did Jamrud Fort watch?", "The Khyber Pass.", "It stands near the eastern mouth.", "Hari Singh Nalwa had it built.", "In which year was the Battle of Jamrud?", ["1837", "1799", "1857"]],
 ["deep", "What is the aim of digital minimalism?", "Use a few tools on purpose.", "Ones that serve what you value.", "A small benefit is not enough.", "How long is Newport's suggested declutter?", ["Thirty days", "One day", "One year"]],
-["mech", "What does Hooke's law say about a spring?", "Force is proportional to stretch.", "Within the elastic range.", "Past the limit it stays deformed.", "Which spring type resists twisting?", ["Torsion", "Compression", "Extension"]]
+["mech", "What does Hooke's law say about a spring?", "Force is proportional to stretch.", "Within the elastic range.", "Past the limit it stays deformed.", "Which spring type resists twisting?", ["Torsion", "Compression", "Extension"]],
+["food", "Can you tell by colour that meat is cooked?", "No, use a food thermometer.", "Check the thickest part.", "Bacteria grow fast between about 4 and 60 °C.", "What US minimum inside temperature is given for poultry?", ["74 °C", "54 °C", "63 °C"]],
+["groc", "What is a cold chain?", "Unbroken temperature control.", "From producer to final user.", "Handovers are common weak points.", "What is a refrigerated shipping container often called?", ["A reefer", "A silo", "A tanker"]],
+["hvac", "Why does a thermostat have a small switching gap?", "To stop rapid on and off cycling.", "It turns on and off at different points.", "Bimetal strips bend as temperature changes.", "Why does a bimetal strip bend when heated?", ["The two metals expand differently", "One metal melts", "The air pushes it"]],
+["watch", "What does a quartz watch count?", "Vibrations of a crystal.", "Usually 32,768 each second.", "Halving 15 times gives one pulse a second.", "What effect links voltage and shape change in quartz?", ["Piezoelectric", "Photoelectric", "Doppler"]],
+["ww2", "Where was the Sherman's 75 mm gun mounted?", "In a turning turret.", "The earlier M3 carried its 75 mm gun in the hull.", "Different versions used different engines.", "How many crew did a Sherman usually carry?", ["Five", "Three", "Seven"]]
 ];
 const cnt={};
 const REELS=RAW.map(x=>{cnt[x[0]]=(cnt[x[0]]||0)+1;const r={id:x[0]+'-'+cnt[x[0]],t:x[0],h:x[1],b:x[2],k:x[3],d:x[4],q:x[5],o:x[6]};r.exp=Math.max(6,(r.h+' '+r.b+' '+r.k).split(/\s+/).length/3.3);return r});
