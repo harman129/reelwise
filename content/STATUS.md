@@ -426,3 +426,8 @@ Next: queue line 287 (r286).
 - r398 done: A|pinv|The Jugaad mindset: 6 scenes, af_heart, collage theme, 1 picture(s), quiz pinv-10 (CC BY-SA 3.0). check_reel + overlap check passed; audio not listened to.
 - r399 done: B|space|The Sun: 6 scenes, bf_emma, night theme, 1 picture(s), quiz space-8 (public domain). check_reel + overlap check passed; audio not listened to.
 - r400 done: P|fermi|Atoms in a grain: 6 scenes, af_bella, blue theme, 0 picture(s), quiz fermi-3. check_reel + overlap check passed; audio not listened to.
+- r401 done: B|hvac|Ductwork: 6 scenes, am_michael, graph theme, 0 picture(s), quiz hvac-6. check_reel + overlap check passed; audio not listened to.
+- r402 done: B|philo|Hume: 6 scenes, bm_george, book theme, 0 picture(s), quiz philo-6. check_reel + overlap check passed; audio not listened to.
+- r403 done: A|sikh|Sikh swords and talwar steel: 6 scenes, af_heart, parch theme, 0 picture(s), quiz sikh-10. check_reel + overlap check passed; audio not listened to.
+- r404 done: A|dc|Tier ratings: 6 scenes, bf_emma, transit theme, 0 picture(s), quiz dc-10. check_reel + overlap check passed; audio not listened to.
+- r405 done: B|psych|Emotions: 6 scenes, af_bella, nature theme, 0 picture(s), quiz psych-6. check_reel + overlap check passed; audio not listened to.
