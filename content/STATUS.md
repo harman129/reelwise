@@ -621,3 +621,8 @@ Next: queue line 287 (r286).
 - r593 done: A|mech|Differential gear: chart theme, bm_george, quiz mech-17; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r591); audio not listened to.
 - r594 done: A|drone|Drone regulations: collage theme, af_bella, quiz drone-15; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r591); audio not listened to.
 - r595 done: A|ocirc|Open ground: cipher theme, af_heart, quiz ocirc-14; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r591); audio not listened to.
+- r596 done: A|ocirc|Open ground: news theme, bm_george, quiz ww1-15; 6 scenes, 0 pictures; overlap check passed (r596 title-repeat fixed); durations match audio; audio not listened to.
+- r597 done: A|ww1|Steel helmets: neon theme, am_michael, quiz eng-16; 6 scenes, 0 pictures; overlap check passed (r596 title-repeat fixed); durations match audio; audio not listened to.
+- r598 done: A|eng|Electric motor vs engine: woodblock theme, bf_emma, quiz electr-15; 6 scenes, 0 pictures; overlap check passed (r596 title-repeat fixed); durations match audio; audio not listened to.
+- r599 done: A|electr|Motor starters: ink theme, af_bella, quiz pol-11; 6 scenes, 0 pictures; overlap check passed (r596 title-repeat fixed); durations match audio; audio not listened to.
+- r600 done: B|pol|Lobbying: parch theme, bm_george, quiz whist-11; 6 scenes, 0 pictures; overlap check passed (r596 title-repeat fixed); durations match audio; audio not listened to.

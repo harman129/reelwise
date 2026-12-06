@@ -1,0 +1,9 @@
+/* ===== r600 · whist — templates only (parch) ===== */
+MOTIONS.r600={topic:'whist',quiz:'whist-11',voice:'bm_george',theme:'parch',audio:'r600',dur:[10.44, 9.15, 15.22, 10.01, 8.47, 9.63],scenes:[
+{"title":"The rise","say":"In 1206, Temüjin united the Mongol tribes and took the title Genghis Khan. From there the Mongols expanded across Asia.","tpl":"card","big":"1206","body":"Tribes united under Genghis Khan.","note":"Beginning"},
+{"title":"A huge empire","say":"At its height the Mongol Empire was the largest contiguous land empire in history, stretching from East Asia deep into Eastern Europe.","tpl":"card","big":"Largest land empire","body":"From East Asia to Eastern Europe.","note":"Scale"},
+{"title":"Key dates","say":"Genghis Khan died in 1227. In 1258 Mongol forces took Baghdad. In 1271 Kublai Khan proclaimed the Yuan dynasty in China.","tpl":"timeline","events":[["1227","Genghis Khan dies"],["1258","Mongols take Baghdad"],["1271","Yuan dynasty proclaimed"]],"caption":"Landmarks"},
+{"title":"Fast messages","say":"The Mongols ran a relay system with stations along major routes, where riders could change horses and carry messages across long distances.","tpl":"steps","steps":[["Rider","Carries the message"],["Station","Fresh horse"],["Next leg","Rides on"]],"caption":"The relay system"},
+{"title":"Trade routes","say":"With large areas under one rule, travel and trade along routes like the Silk Road became easier for many merchants and envoys.","tpl":"card","big":"Safer long routes","body":"Trade and travel grew.","note":"Trade"},
+{"title":"Splitting apart","say":"After a few generations, the empire divided into separate khanates, including the Golden Horde, the Ilkhanate and the Yuan dynasty in China.","tpl":"card","big":"Separate khanates","body":"Golden Horde, Ilkhanate, Yuan.","note":"Breakup"}
+]};

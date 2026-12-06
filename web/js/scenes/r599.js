@@ -1,0 +1,9 @@
+/* ===== r599 · pol — templates only (ink) ===== */
+MOTIONS.r599={topic:'pol',quiz:'pol-11',voice:'af_bella',theme:'ink',audio:'r599',dur:[7.51, 11.43, 8.67, 5.93, 6.75, 7.66],scenes:[
+{"title":"What lobbying is","say":"Lobbying means trying to influence the decisions of governments and lawmakers, for example on a new law or a regulation.","tpl":"card","big":"Influencing decisions","body":"Aimed at lawmakers and officials.","note":"Definition"},
+{"title":"Who does it","say":"Many kinds of groups lobby. These include businesses, trade associations, unions, charities and campaign groups, and ordinary citizens can contact their representatives too.","tpl":"card","big":"Not just business","body":"Unions, charities and citizens lobby too.","note":"Who"},
+{"title":"How it works","say":"Common methods include meeting officials, giving them information and research, commenting on draft laws, and mobilising public support.","tpl":"steps","steps":[["Meet","Officials and lawmakers"],["Inform","Share data and arguments"],["Comment","Respond to draft rules"]],"caption":"Common methods"},
+{"title":"The case for it","say":"Supporters say lobbying gives lawmakers expert information and lets affected people be heard.","tpl":"card","big":"A way to be heard","body":"Lawmakers get expert input.","note":"In favour"},
+{"title":"The concerns","say":"Critics worry that groups with more money get more access, and that decisions may favour those who can pay for influence.","tpl":"card","big":"Unequal access","body":"Money may buy more influence.","note":"Concerns"},
+{"title":"Transparency rules","say":"Many countries respond with rules. Lobbyists may have to register, and some must disclose who they meet or spend money on.","tpl":"beforeafter","before":{"label":"Hidden","lines":["Unknown meetings","Unclear influence"]},"after":{"label":"Disclosed","lines":["Registers of lobbyists","Reports on activity"]},"caption":"Why disclosure helps"}
+]};
