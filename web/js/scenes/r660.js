@@ -1,0 +1,9 @@
+/* ===== r660 · phone — templates only (graph) ===== */
+MOTIONS.r660={topic:'phone',quiz:'phone-3',voice:'bm_george',theme:'graph',audio:'r660',dur:[7.56, 4.83, 9.7, 9.6, 7.68, 8.33],scenes:[
+{"title": "Many parts, one device", "say": "A phone is made from many small parts that are made in different places and brought together in a factory for assembly.", "tpl": "card", "big": "Parts meet", "body": "Components arrive from many sources.", "note": "Overview"},
+{"title": "From board to box", "say": "Assembly follows a rough order. Exact steps vary by maker and model.", "tpl": "steps", "steps": [["Circuit boards", "Parts placed on boards"], ["Fit-out", "Board, battery, screen joined"], ["Test", "Checked before packing"], ["Pack", "Boxed and shipped"]], "caption": "A typical flow"},
+{"title": "Machines and hands", "say": "Machines place tiny parts quickly and accurately, while people still do tasks that need dexterity and judgement, such as fitting cables and inspecting.", "tpl": "table", "cols": ["Task type", "Who usually does it"], "rows": [["Placing tiny parts", "Machines"], ["Fitting and inspecting", "People, often with tools"]], "caption": "Division of work"},
+{"title": "Testing", "say": "Finished devices are tested, for example for power, screen, buttons and radios. A device that fails is sent back for repair or rejected.", "tpl": "card", "big": "Test every unit", "body": "Faults are caught before sale.", "note": "Quality"},
+{"title": "Repeating the work", "say": "The same steps are repeated on a line, so each station does one small job. That makes the work fast and consistent.", "tpl": "card", "big": "One job per station", "body": "Line work is repeatable.", "note": "Assembly line"},
+{"title": "Remember", "say": "Phone assembly is joining many parts in a fixed order, then testing. Speed and consistency come from dividing the work.", "tpl": "card", "big": "Join, then test", "body": "Divided work, repeated.", "note": "Takeaway"}
+]};

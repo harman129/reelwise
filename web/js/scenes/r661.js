@@ -1,0 +1,9 @@
+/* ===== r661 · punjab — templates only (woodblock) ===== */
+MOTIONS.r661={topic:'punjab',quiz:'punjab-5',voice:'af_bella',theme:'woodblock',audio:'r661',dur:[8.19, 8.59, 6.65, 9.99, 8.45, 5.74],scenes:[
+{"title": "A free community meal", "say": "Langar is the community kitchen of a gurdwara. Anyone, of any background, is welcome to sit and eat a free vegetarian meal.", "tpl": "card", "big": "Everyone eats", "body": "A free meal open to all.", "note": "Overview"},
+{"title": "Sitting together", "say": "Visitors sit in rows on the floor, side by side. This sangat and pangat custom treats everyone as equal, whatever their status.", "tpl": "card", "big": "Pangat", "body": "Sitting in line as equals.", "note": "Equality"},
+{"title": "Shared work", "say": "Langar is run by volunteers. People cook, serve, clean and wash up as sewa, or selfless service.", "tpl": "steps", "steps": [["Cook", "Volunteers prepare the food"], ["Serve", "Food is shared out"], ["Clean", "Everyone helps clear up"]], "caption": "Sewa"},
+{"title": "Vegetarian food", "say": "The meal is vegetarian so that people of different faiths and diets can all eat it. A typical meal often includes dal, roti and vegetables, though it varies.", "tpl": "table", "cols": ["Often served", "Why"], "rows": [["Dal, roti, vegetables", "Simple and filling"], ["Vegetarian only", "Everyone can eat"]], "caption": "The food"},
+{"title": "Old tradition", "say": "Sikh tradition links langar with the early Gurus, who stressed shared meals and equality. It continues in gurdwaras across the world.", "tpl": "card", "big": "Early Gurus", "body": "A long-standing practice.", "note": "History"},
+{"title": "Remember", "say": "Langar joins food, equality and service. Everyone sits together, and everyone can help.", "tpl": "card", "big": "Eat as equals", "body": "Food, equality, service.", "note": "Takeaway"}
+]};

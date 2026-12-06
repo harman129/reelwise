@@ -681,3 +681,9 @@ r652 done: emath|Resonance frequency, neon theme, af_bella, quiz emath-11; 6 sce
 r653 done: electr|EV charger install, light theme, am_michael, quiz electr-7 (loose fit); 6 scenes, 0 pictures, 32 A example labelled; overlap check passed; audio not listened to.
 r654 done: mech|Governors, tin theme, bf_emma, quiz mech-16 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 r655 done: ww1|Hydrophones, radar theme, bm_george, quiz ww1-7 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r656 done: groc|Produce handling, gold theme, af_heart, quiz groc-3 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r657 done: natp|Pattern breather 18 (symmetry), nature theme, bf_emma, quiz natp-18; 6 scenes, 0 pictures; overlap check passed after one fix; audio not listened to.
+r658 done: mech|Governors skipped: duplicate of r654; no reel built.
+r659 done: chain|Smart contracts, cipher theme, am_michael, quiz chain-3 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r660 done: phone|Assembly in factories, graph theme, bm_george, quiz phone-3 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r661 done: punjab|Langar tradition, woodblock theme, af_bella, quiz punjab-5 (loose fit); 6 scenes, 0 pictures; overlap check passed (scale 0.57, text small); audio not listened to.
