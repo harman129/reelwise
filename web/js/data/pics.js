@@ -1016,3 +1016,9 @@ Object.assign(PICS,{"r638-flamer": {"ar": 1.7223, "credit": "Bundesarchiv · CC 
 
 /* photos for r640 */
 Object.assign(PICS,{"r640-hais": {"ar": 1.3333, "credit": "Gaius Cornelius · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:PLUTO_pipeline_section_-_HAIS.jpg"}});
+
+/* photos for r646 */
+Object.assign(PICS,{"r646-allard": {"ar": 1.5077, "credit": "Unknown artist · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Painting_of_General_Jean-Fran%C3%A7ois_Allard_and_family_in_Lahore,_1836.jpg"}});
+
+/* photos for r647 */
+Object.assign(PICS,{"r647-bhangra": {"ar": 1.7021, "credit": "Jaipuneetsingh · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Bhangra-dance.jpg"}});

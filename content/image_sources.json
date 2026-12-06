@@ -5904,5 +5904,29 @@
   "key": "r640",
   "name": "r640-hais",
   "file": "img/r640-hais.jpg"
+ },
+ {
+  "title": "File:Painting of General Jean-François Allard and family in Lahore, 1836.jpg",
+  "w": 1280,
+  "h": 849,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown artistUnknown artist",
+  "page": "https://commons.wikimedia.org/wiki/File:Painting_of_General_Jean-Fran%C3%A7ois_Allard_and_family_in_Lahore,_1836.jpg",
+  "key": "r646",
+  "name": "r646-allard",
+  "file": "img/r646-allard.jpg"
+ },
+ {
+  "title": "File:Bhangra-dance.jpg",
+  "w": 400,
+  "h": 235,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Jaipuneetsingh",
+  "page": "https://commons.wikimedia.org/wiki/File:Bhangra-dance.jpg",
+  "key": "r647",
+  "name": "r647-bhangra",
+  "file": "img/r647-bhangra.jpg"
  }
 ]

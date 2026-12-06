@@ -671,3 +671,8 @@ r642 done: pelec|Op-amps, graph theme, af_heart, quiz pelec-13 (loose fit); 6 sc
 r643 done: hyd|Brakes with hydraulics, tin theme, bm_george, quiz hyd-3; 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 r644 done: eng|Exhaust and catalytic converter, radar theme, af_bella, quiz chem-14 (loose fit); 6 scenes, 0 pictures (none suitable found); overlap check passed; audio not listened to.
 r645 done: pinv|Innovation lessons ("Sundar-style" kept general, no claims about any person), collage theme, bf_emma, quiz pinv-14 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r646 done: sikh|Engineers from Europe, woodblock theme, am_michael, quiz sikh-15; 6 scenes, 1 picture (Allard family painting, public domain, labelled); overlap check passed; audio not listened to.
+r647 done: punjab|Bhangra origins, mosaic theme, af_heart, quiz punjab-9 (loose fit); 6 scenes, 1 picture (Bhangra performance, CC BY-SA 4.0); overlap check passed; audio not listened to.
+r648 done: chem|Gases and pressure, chart theme, bm_george, quiz chem-9; 6 scenes, 0 pictures, Boyle example numbers labelled; overlap check passed; audio not listened to.
+r649 done: ocirc|Breaker trips, transit theme, bf_emma, quiz ocirc-11 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r650 done: dc|Redundancy N+1, news theme, am_michael, quiz dc-10; 6 scenes, 0 pictures, example unit counts labelled; overlap check passed; audio not listened to.
