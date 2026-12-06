@@ -536,3 +536,8 @@ Next: queue line 287 (r286).
 - r508 done: math|Pi: 6 scenes, am_michael, chalk theme, 0 pictures, quiz math-9. check_reel + overlap check passed; audio not listened to.
 - r509 done: drone|Props and balance: 6 scenes, bf_emma, radar theme, 0 pictures, quiz drone-13. check_reel + overlap check passed; audio not listened to.
 - r510 done: watch|Gear trains: 6 scenes, af_heart, wood theme, 0 pictures, quiz watch-9. check_reel + overlap check passed; audio not listened to.
+- r511 done: B|comp|Routers: 6 scenes, am_michael, cipher theme, 0 pictures, quiz comp-7. check_reel + overlap check passed; audio not listened to.
+- r512 done: A|chem|Catalysts: 6 scenes, bm_george, tin theme, 0 pictures, quiz chem-13. check_reel + overlap check passed; audio not listened to.
+- r513 done: A|mech|Flywheels: 6 scenes, bf_emma, blue theme, 0 pictures, quiz mech-12. check_reel + overlap check passed; audio not listened to.
+- r514 done: A|sikh|Mint and coinage: 6 scenes, af_bella, gold theme, 0 pictures, quiz sikh-14. check_reel + overlap check passed; audio not listened to.
+- r515 done: A|ai|Fine-tuning: 6 scenes, af_heart, light theme, 0 pictures, quiz ai-14. check_reel + overlap check passed; audio not listened to.
