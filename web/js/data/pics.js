@@ -986,3 +986,18 @@ Object.assign(PICS,{"r390-artery": {"ar": 1.2769, "credit": "National Heart Lung
 
 /* photos for r388 */
 Object.assign(PICS,{"r388-foam": {"ar": 0.763, "credit": "André Karwath aka Aka · CC BY-SA 2.5 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Foam_-_big.jpg"}});
+
+/* photos for r391 */
+Object.assign(PICS,{"r391-produce": {"ar": 1.4988, "credit": "USDAgov · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Fruits_and_Vegetables_(20170526-AMS-LSC-0002).jpg"}});
+
+/* photos for r392 */
+Object.assign(PICS,{"r392-mnist": {"ar": 2.0154, "credit": "Suvanjanprasai · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:MNIST_dataset_example.png"}});
+
+/* photos for r393 */
+Object.assign(PICS,{"r393-fern": {"ar": 1.5006, "credit": "SusquehannaMan · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Close_up_of_fern_foliage,_in_Perry_County_PA.jpg"}});
+
+/* photos for r394 */
+Object.assign(PICS,{"r394-weld": {"ar": 1.2661, "credit": "Roger Smith, photographer · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Electric_welders_at_work_on_the_Liberty_ship_USS_Frederick_Douglass_(1943).jpg"}, "r394-launch": {"ar": 0.8073, "credit": "U.S. Office of War Information · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Liberty_ship_construction_11_prepared_for_launch.jpg"}});
+
+/* photos for r395 */
+Object.assign(PICS,{"r395-caps": {"ar": 1.7181, "credit": "Elcap · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors-P1090328.JPG"}});

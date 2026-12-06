@@ -426,7 +426,12 @@ const RAW=[
 ["weld", "What does the coating on a stick welding rod do?", "It gives off shielding gas and forms slag.", "The rod melts into the weld.", "Chip the slag off afterwards.", "What is the crust left on a stick weld called?", ["Slag", "Flux core", "Spatter shield"]],
 ["natp", "How do soap films meet in a settled foam?", "Three meet along an edge at about 120 degrees.", "Surface tension pulls films tight.", "The pulls balance.", "How many films meet along an edge in foam?", ["Three", "Four", "Six"]],
 ["emath", "What does a decibel describe?", "A ratio, on a logarithmic scale.", "Ten times the power is +10 dB.", "Doubling power is about +3 dB.", "A power ratio of 100 is how many decibels?", ["20 dB", "100 dB", "10 dB"]],
-["long", "How is high cholesterol usually found?", "With a blood test.", "It usually has no symptoms.", "LDL can help build plaque.", "Which particle carries some cholesterol back to the liver?", ["HDL", "LDL", "Plaque"]]
+["long", "How is high cholesterol usually found?", "With a blood test.", "It usually has no symptoms.", "LDL can help build plaque.", "Which particle carries some cholesterol back to the liver?", ["HDL", "LDL", "Plaque"]],
+["nutr", "Which vitamins dissolve in fat?", "A, D, E and K.", "C and the B group dissolve in water.", "Large supplement doses can harm.", "A long lack of vitamin C causes what?", ["Scurvy", "Sunburn", "A cold"]],
+["ai", "How does an image network learn?", "From many labelled examples.", "Errors nudge its weights.", "Test it on new pictures.", "What do early layers often respond to?", ["Edges", "Names", "Stories"]],
+["natp", "What does a fern show about self-similarity?", "Side branches can resemble the whole frond.", "Real ferns have only a few levels.", "Barnsley drew one with four rules.", "How many rules does the Barnsley fern use?", ["Four", "Two", "Ten"]],
+["ww2", "What helped Liberty ships get built quickly?", "A standard design, big sections and welding.", "About 2,700 were built.", "Some hulls cracked in cold water.", "What largely replaced riveting on Liberty ships?", ["Welding", "Glue", "Bolts"]],
+["elecf", "What is capacitance?", "Charge stored per volt.", "Its unit is the farad.", "A smaller plate gap raises it.", "What is the unit of capacitance?", ["Farad", "Ohm", "Henry"]]
 ];
 const cnt={};
 const REELS=RAW.map(x=>{cnt[x[0]]=(cnt[x[0]]||0)+1;const r={id:x[0]+'-'+cnt[x[0]],t:x[0],h:x[1],b:x[2],k:x[3],d:x[4],q:x[5],o:x[6]};r.exp=Math.max(6,(r.h+' '+r.b+' '+r.k).split(/\s+/).length/3.3);return r});

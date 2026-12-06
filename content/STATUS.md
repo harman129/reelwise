@@ -416,3 +416,8 @@ Next: queue line 287 (r286).
 - r388 done: R|pattern|Pattern breather 11 (foam): 6 scenes, af_heart, nature theme, 1 picture (CC BY-SA 2.5), added quiz natp-12, check_reel + overlap check passed; audio not listened to.
 - r389 done: A|emath|Decibels: 6 scenes, bm_george, cipher theme, 1 picture (CC BY-SA 4.0), added quiz emath-9, check_reel + overlap check passed; audio not listened to.
 - r390 done: C|long|Cholesterol: 6 scenes, af_bella, chart theme, 1 picture (public domain), added quiz long-4, check_reel + overlap check passed; audio not listened to.
+- r391 done: C|nutr|Vitamins: 6 scenes, am_michael, gold theme, 1 picture (public domain), quiz nutr-3. check_reel + overlap check passed; audio not listened to.
+- r392 done: A|ai|Image recognition: 6 scenes, bf_emma, radar theme, 1 picture (CC BY-SA 4.0), diagram labelled simplified, quiz ai-11. check_reel + overlap check passed; audio not listened to.
+- r393 done: P|natp|Fractals in ferns: 6 scenes, af_heart, ink theme, 1 picture (CC BY-SA 4.0), drawing labelled as the idea only, quiz natp-13. check_reel + overlap check passed; audio not listened to.
+- r394 done: A|ww2|Liberty ship mass production: 6 scenes, bm_george, news theme, 2 pictures (public domain, one credit shortened), quiz ww2-10. check_reel + overlap check passed; audio not listened to.
+- r395 done: A|elecf|Capacitance: 6 scenes, af_bella, neon theme, 1 picture (CC0), quiz elecf-10, one fix (table heading repeated the title). check_reel + overlap check passed; audio not listened to.

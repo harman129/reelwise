@@ -5784,5 +5784,77 @@
   "key": "r388",
   "name": "r388-foam",
   "file": "img/r388-foam.jpg"
+ },
+ {
+  "title": "File:Fruits and Vegetables (20170526-AMS-LSC-0002).jpg",
+  "w": 1280,
+  "h": 854,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "USDAgov",
+  "page": "https://commons.wikimedia.org/wiki/File:Fruits_and_Vegetables_(20170526-AMS-LSC-0002).jpg",
+  "key": "r391",
+  "name": "r391-produce",
+  "file": "img/r391-produce.jpg"
+ },
+ {
+  "title": "File:MNIST dataset example.png",
+  "w": 655,
+  "h": 325,
+  "mime": "image/png",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Suvanjanprasai",
+  "page": "https://commons.wikimedia.org/wiki/File:MNIST_dataset_example.png",
+  "key": "r392",
+  "name": "r392-mnist",
+  "file": "img/r392-mnist.jpg"
+ },
+ {
+  "title": "File:Close up of fern foliage, in Perry County PA.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "SusquehannaMan",
+  "page": "https://commons.wikimedia.org/wiki/File:Close_up_of_fern_foliage,_in_Perry_County_PA.jpg",
+  "key": "r393",
+  "name": "r393-fern",
+  "file": "img/r393-fern.jpg"
+ },
+ {
+  "title": "File:Electric welders at work on the Liberty ship USS Frederick Douglass (1943).jpg",
+  "w": 1280,
+  "h": 1011,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Roger Smith, photographer",
+  "page": "https://commons.wikimedia.org/wiki/File:Electric_welders_at_work_on_the_Liberty_ship_USS_Frederick_Douglass_(1943).jpg",
+  "key": "r394",
+  "name": "r394-weld",
+  "file": "img/r394-weld.jpg"
+ },
+ {
+  "title": "File:Liberty ship construction 11 prepared for launch.jpg",
+  "w": 645,
+  "h": 799,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "United States. Office of War Information. Overseas Picture Division. Washington Division; 1944",
+  "page": "https://commons.wikimedia.org/wiki/File:Liberty_ship_construction_11_prepared_for_launch.jpg",
+  "key": "r394",
+  "name": "r394-launch",
+  "file": "img/r394-launch.jpg"
+ },
+ {
+  "title": "File:Electrolytic capacitors-P1090328.JPG",
+  "w": 1158,
+  "h": 674,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Elcap",
+  "page": "https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors-P1090328.JPG",
+  "key": "r395",
+  "name": "r395-caps",
+  "file": "img/r395-caps.jpg"
  }
 ]
