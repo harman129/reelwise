@@ -1,5 +1,5 @@
 /* ===== r602 · jwood — templates only (wood) ===== */
-MOTIONS.r602={topic:'jwood',quiz:'jwood-8',voice:'bf_emma',theme:'wood',audio:'r602',dur:[6.24, 6.17, 6.55, 7.51, 7.59, 5.55],scenes:[
+MOTIONS.r602={topic:'jwood',quiz:'jwood-9',voice:'bf_emma',theme:'wood',audio:'r602',dur:[6.24, 6.17, 6.55, 7.51, 7.59, 5.55],scenes:[
 {"title": "What it is", "say": "Kumiko is a Japanese woodworking craft where thin wooden strips are fitted together into decorative lattice patterns.", "tpl": "card", "big": "Wood strips, fitted", "body": "Patterns made of tiny parts.", "note": "Kumiko"},
 {"title": "No nails", "say": "Traditionally the strips are joined by precisely cut notches and slots that hold the pieces together, without nails.", "tpl": "steps", "steps": [["Cut strips", "Thin and very uniform"], ["Cut joints", "Notches and slots"], ["Fit", "Pieces lock together"]], "caption": "How the parts join"},
 {"title": "Where you see it", "say": "Kumiko panels are used in sliding doors, screens, and transom panels above doorways, where light can pass through the pattern.", "tpl": "card", "big": "Light through lattice", "body": "Doors, screens and transoms.", "note": "Use"},

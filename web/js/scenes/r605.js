@@ -1,5 +1,5 @@
 /* ===== r605 · elecf — templates only (neon) ===== */
-MOTIONS.r605={topic:'elecf',quiz:'elecf-14',voice:'af_bella',theme:'neon',audio:'r605',dur:[8.43, 7.44, 8.47, 8.67, 10.08, 7.13],scenes:[
+MOTIONS.r605={topic:'elecf',quiz:'elecf-15',voice:'af_bella',theme:'neon',audio:'r605',dur:[8.43, 7.44, 8.47, 8.67, 10.08, 7.13],scenes:[
 {"title": "Two rules", "say": "Kirchhoff's laws are two rules for analysing circuits. One is about current at junctions. The other is about voltage around loops.", "tpl": "card", "big": "Current law, voltage law", "body": "Two tools for circuits.", "note": "Overview"},
 {"title": "Current law", "say": "At any junction, the current flowing in equals the current flowing out. Charge does not pile up or vanish at the junction.", "tpl": "beforeafter", "before": {"label": "Into junction", "lines": ["3 A + 2 A"]}, "after": {"label": "Out of junction", "lines": ["5 A total"]}, "caption": "Currents in equal currents out"},
 {"title": "Voltage law", "say": "Going once around any closed loop in a circuit, the voltage rises and drops add up to zero. This reflects conservation of energy.", "tpl": "card", "big": "Loop sum is zero", "body": "Rises equal drops.", "note": "Loop rule"},

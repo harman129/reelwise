@@ -1,5 +1,5 @@
 /* ===== r603 · chem — templates only (chalk) ===== */
-MOTIONS.r603={topic:'chem',quiz:'chem-15',voice:'af_heart',theme:'chalk',audio:'r603',dur:[8.19, 11.11, 8.47, 8.02, 9.24, 7.51],scenes:[
+MOTIONS.r603={topic:'chem',quiz:'chem-16',voice:'af_heart',theme:'chalk',audio:'r603',dur:[8.19, 11.11, 8.47, 8.02, 9.24, 7.51],scenes:[
 {"title": "What a polymer is", "say": "A polymer is a very large molecule made of many small repeating units joined in a chain. The small units are called monomers.", "tpl": "steps", "steps": [["Monomer", "A small molecule"], ["Join", "Many link together"], ["Polymer", "A long chain"]], "caption": "Monomers to polymer"},
 {"title": "Familiar examples", "say": "Polyethylene, used in many plastic bags and bottles, is a polymer made from ethylene. Polystyrene is made from styrene, and PVC is another common plastic.", "tpl": "table", "cols": ["", "Starts as", "Becomes"], "rows": [["Bags", "Ethylene", "Polyethylene"], ["Foam", "Styrene", "Polystyrene"]], "caption": "Plastics are polymers"},
 {"title": "Natural polymers", "say": "Polymers also exist in nature. Cellulose in plants, proteins, and DNA are all long chains of repeating or linked units.", "tpl": "card", "big": "Nature makes them too", "body": "Cellulose, proteins and DNA.", "note": "Natural"},
