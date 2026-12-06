@@ -586,3 +586,8 @@ Next: queue line 287 (r286).
 - r558 done: hvac|Filters: tin theme, bf_emma, quiz hvac-9; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
 - r559 done: natp|Spiral shells: mosaic theme, bm_george, quiz natp-18; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated a title); audio not listened to.
 - r560 done: nego|Deadlines: book theme, am_michael, quiz nego-9; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card notes repeated titles); audio not listened to.
+- r561 done: groc|Private label: light theme, af_bella, quiz groc-8; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated a title); audio not listened to.
+- r562 done: punjab|Green Revolution: gold theme, bf_emma, quiz punjab-14; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r563 done: hyd|Heat in hydraulics: blue theme, am_michael, quiz hyd-14; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r564 done: dc|Location choices: cipher theme, bm_george, quiz dc-14; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated a title); audio not listened to.
+- r565 done: mech|Hooke's joint: chart theme, af_heart, quiz mech-14; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.

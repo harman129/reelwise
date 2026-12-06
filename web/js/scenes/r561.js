@@ -1,0 +1,9 @@
+/* ===== r561 · groc — templates only (light) ===== */
+MOTIONS.r561={topic:'groc',quiz:'groc-8',voice:'af_bella',theme:'light',audio:'r561',dur:[6.58, 7.32, 6.15, 6.36, 5.83, 5.91],scenes:[
+{"title": "What it is", "say": "A private label product is made for a retailer and sold under the store's own name, not a national brand.", "tpl": "card", "big": "Store-brand goods", "body": "Sold under the retailer's name.", "note": "Retail"},
+{"title": "Who makes it", "say": "Often an outside manufacturer produces it to the store's specification, and the store handles the packaging and sale.", "tpl": "steps", "steps": [["Retailer sets the spec", "What the product should be"], ["A manufacturer makes it", "Under contract"], ["Store sells it", "Under its own name"]], "caption": "How it reaches the shelf"},
+{"title": "Why shoppers buy it", "say": "Store brands are usually priced below national brands, which appeals to shoppers watching their budget.", "tpl": "table", "cols": ["", "Usually"], "rows": [["National brand", "Higher price"], ["Store brand", "Lower price"]], "caption": "Typical price gap"},
+{"title": "Why stores like it", "say": "The retailer controls the product and the brand, so it can often earn a better margin than on a national brand.", "tpl": "card", "big": "Control and margin", "body": "The store sets spec and price.", "note": "Retail view"},
+{"title": "On the shelf", "say": "Store brands are often placed beside national brands, so shoppers can compare them side by side.", "tpl": "card", "big": "Side by side", "body": "Easy to compare on the shelf.", "note": "Placement"},
+{"title": "Takeaway", "say": "Private label gives shoppers a cheaper choice and gives retailers more control over what they sell.", "tpl": "card", "big": "Cheaper and controlled", "body": "Both sides gain something.", "note": "In short"}
+]};
