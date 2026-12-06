@@ -1,0 +1,9 @@
+/* ===== r688 · nego · Information gathering — templates only (news) ===== */
+MOTIONS.r688={topic:'nego',quiz:'nego-6',voice:'af_bella',theme:'news',audio:'r688',dur:[5.57, 6.53, 6.36, 5.19, 5.91, 6.65],scenes:[
+{"title": "Learn before you talk", "say": "Before a negotiation, find out as much as you can about the other side and the situation.", "tpl": "card", "big": "Prepare first", "body": "Facts beat guesses.", "note": "Big idea"},
+{"title": "What to find out", "say": "Useful questions cover what they want, what they need, what alternatives they have and what limits they face.", "tpl": "steps", "steps": [["Wants", "What do they ask for?"], ["Needs", "Why do they ask?"], ["Options", "What else could they do?"], ["Limits", "What can't they change?"]], "caption": "Four questions"},
+{"title": "Ask open questions", "say": "Open questions, such as what matters most to you, invite longer answers than yes or no questions.", "tpl": "beforeafter", "before": {"label": "Closed", "lines": ["Is that your best price?"]}, "after": {"label": "Open", "lines": ["What matters most to you?"]}, "caption": "Question style"},
+{"title": "Listen closely", "say": "Listening carefully often reveals priorities the other person never states outright.", "tpl": "card", "big": "Listen more", "body": "Clues hide in answers.", "note": "Skill"},
+{"title": "Check what you heard", "say": "Repeat back what you understood and ask if it is right. This avoids mistakes and shows respect.", "tpl": "steps", "steps": [["Hear", "Listen to the answer"], ["Repeat", "Say it in your words"], ["Confirm", "Ask if it's right"]], "caption": "Confirm it"},
+{"title": "Remember", "say": "Gather information before and during the talk. Ask open questions, listen, and check your understanding.", "tpl": "card", "big": "Ask, listen, check", "body": "Then decide.", "note": "Takeaway"}
+]};

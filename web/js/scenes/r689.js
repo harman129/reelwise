@@ -1,0 +1,9 @@
+/* ===== r689 · ww1 · Logistics of the Western Front — templates only (tin) ===== */
+MOTIONS.r689={topic:'ww1',quiz:'ww1-9',voice:'bm_george',theme:'tin',audio:'r689',dur:[8.69, 8.86, 6.94, 6.31, 5.76, 6.82],scenes:[
+{"title": "An army must be fed", "say": "Fighting on the Western Front depended on a steady flow of supplies behind the lines: food, ammunition, water and medical care.", "tpl": "card", "big": "Supplies first", "body": "Front line needs a lifeline.", "note": "Logistics"},
+{"title": "From port to trench", "say": "Supplies came by ship to ports, then moved by rail inland, and finally closer to the front by road, light railway and on foot.", "tpl": "steps", "steps": [["Ships", "Arrive at ports"], ["Railways", "Carry bulk inland"], ["Roads and light rail", "Get closer"], ["Carrying parties", "Final stretch"]], "caption": "The chain"},
+{"title": "Horses and motors", "say": "Both horses and motor lorries were used. Horses needed fodder as well, which added to what had to be hauled.", "tpl": "table", "cols": ["Transport", "Note"], "rows": [["Horses", "Need fodder"], ["Lorries", "Need fuel and roads"]], "caption": "Two systems"},
+{"title": "Mud and shellfire", "say": "Mud and shelling wrecked roads and tracks, so engineers constantly repaired them and built new ones.", "tpl": "card", "big": "Roads wore out", "body": "Repair never stopped.", "note": "Obstacle"},
+{"title": "The last stretch", "say": "The last stretch to the front was often the hardest, because it was exposed to enemy fire.", "tpl": "card", "big": "Hardest mile", "body": "Closest to danger.", "note": "Front"},
+{"title": "Remember", "say": "The Western Front was held up by supply chains: ships, railways, roads and carriers working together.", "tpl": "card", "big": "Supply chains win", "body": "Every link matters.", "note": "Takeaway"}
+]};

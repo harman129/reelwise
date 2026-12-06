@@ -1,0 +1,9 @@
+/* ===== r687 · sikh · Legacy of Sikh military engineering — templates only (parch) ===== */
+MOTIONS.r687={topic:'sikh',quiz:'sikh-7',voice:'bf_emma',theme:'parch',audio:'r687',dur:[6.96, 6.72, 7.2, 5.79, 6.36, 6.84],scenes:[
+{"title": "Beyond the battlefield", "say": "Sikh soldiers are remembered as fighters, but many served as engineers, building the things an army needs to move and survive.", "tpl": "card", "big": "Builders too", "body": "Not only fighters.", "note": "Big idea"},
+{"title": "Forts", "say": "Under the Sikh Empire, forts were built and improved with thick walls and defended gates, such as Gobindgarh in Amritsar.", "tpl": "card", "big": "Strong forts", "body": "Example: Gobindgarh, Amritsar.", "note": "Defence"},
+{"title": "Pioneer regiments", "say": "Later, the British Indian Army raised Sikh Pioneer regiments, soldiers trained both to fight and to do engineering work.", "tpl": "table", "cols": ["Role", "Task"], "rows": [["Soldier", "Fight when needed"], ["Pioneer", "Build and repair"]], "caption": "Two jobs in one"},
+{"title": "What pioneers built", "say": "Pioneers made and mended roads and bridges, dug trenches and cleared the way so other troops could advance.", "tpl": "steps", "steps": [["Roads", "Open a route"], ["Bridges", "Cross rivers"], ["Trenches", "Dig in for cover"]], "caption": "Field engineering"},
+{"title": "Why it mattered", "say": "An army without engineers is stuck at the first river or ridge. Engineering skill turned plans into movement.", "tpl": "beforeafter", "before": {"label": "No engineers", "lines": ["Stuck at obstacles"]}, "after": {"label": "With engineers", "lines": ["Routes opened"]}, "caption": "Mobility"},
+{"title": "Remember", "say": "The legacy of Sikh military engineering is practical skill: forts, roads, bridges and trenches that supported armies.", "tpl": "card", "big": "Skill that moves armies", "body": "Build, repair, defend.", "note": "Takeaway"}
+]};

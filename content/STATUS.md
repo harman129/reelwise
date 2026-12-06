@@ -712,3 +712,8 @@ r661 done: punjab|Langar tradition, woodblock theme, af_bella, quiz punjab-5 (lo
 - r684 done: deep|Flow, light theme, bm_george, quiz deep-4 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 - r685 done: ai|Diffusion image models, night theme, af_heart, quiz ai-6 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 - r686 done: hvac|Ventilation, graph theme, am_michael, quiz hvac-4 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r687 done: sikh, parch theme, bf_emma, quiz sikh-7 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r688 done: nego, news theme, af_bella, quiz nego-6 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r689 done: ww1, tin theme, bm_george, quiz ww1-9 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r690 done: elecf, transit theme, am_michael, quiz elecf-9 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r691 done: math, chalk theme, af_heart, quiz math-7 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.

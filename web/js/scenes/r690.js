@@ -1,0 +1,9 @@
+/* ===== r690 · elecf · Electrical safety — templates only (transit) ===== */
+MOTIONS.r690={topic:'elecf',quiz:'elecf-9',voice:'am_michael',theme:'transit',audio:'r690',dur:[8.59, 7.13, 6.75, 5.35, 6.67, 6.55],scenes:[
+{"title": "Electricity can hurt", "say": "Electric current passing through the body can cause burns, shock and serious injury. Treat all electrical equipment with respect.", "tpl": "card", "big": "Respect it", "body": "Current can injure.", "note": "Big idea"},
+{"title": "Water and electricity", "say": "Water can help current flow, so keep electrical devices away from water and never touch them with wet hands.", "tpl": "beforeafter", "before": {"label": "Unsafe", "lines": ["Wet hands", "Device near water"]}, "after": {"label": "Safer", "lines": ["Dry hands", "Device kept away"]}, "caption": "Keep dry"},
+{"title": "Damaged equipment", "say": "Do not use cables with cracked insulation or exposed wires. Replace them or have them repaired.", "tpl": "card", "big": "Check cables", "body": "Cracked? Don't use.", "note": "Inspection"},
+{"title": "Do not overload", "say": "Plugging too many devices into one socket can overheat the wiring and start a fire.", "tpl": "card", "big": "One socket, limits", "body": "Avoid overloading.", "note": "Fire risk"},
+{"title": "Switch off first", "say": "Before working on a circuit, switch it off and make sure it is really dead. Leave repairs to qualified people.", "tpl": "steps", "steps": [["Switch off", "Cut the power"], ["Check", "Confirm it's dead"], ["Call a professional", "For repairs"]], "caption": "Before any work"},
+{"title": "Remember", "say": "Keep electricity away from water, check your cables, avoid overloading, and switch off before any work.", "tpl": "card", "big": "Dry, checked, off", "body": "Stay safe.", "note": "Takeaway"}
+]};
