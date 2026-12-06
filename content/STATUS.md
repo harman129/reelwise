@@ -521,3 +521,8 @@ Next: queue line 287 (r286).
 - r493 done: bias|Availability: 6 scenes, bf_emma, transit theme, 0 pictures, quiz bias-2. check_reel + overlap check passed; audio not listened to.
 - r494 done: elecf|Static electricity: 6 scenes, am_michael, graph theme, 0 pictures, quiz elecf-13. check_reel + overlap check passed; audio not listened to.
 - r495 done: ww2|Penicillin mass production: 6 scenes, af_heart, tin theme, 0 pictures, quiz ww2-13. check_reel + overlap check passed; audio not listened to.
+- r496 done: pelec|Batteries: 6 scenes, am_michael, chalk theme, 0 pictures, quiz pelec-13. check_reel + overlap check passed; audio not listened to.
+- r497 done: eng|Transmission basics: 6 scenes, bf_emma, blue theme, 0 pictures, quiz eng-12. check_reel + overlap check passed; audio not listened to.
+- r498 done: bio|Mitosis: 6 scenes, af_bella, nature theme, 0 pictures, quiz bio-3. check_reel + overlap check passed; audio not listened to.
+- r499 done: pinv|Green Revolution machinery: 6 scenes, bm_george, news theme, 0 pictures, quiz pinv-12. check_reel + overlap check passed; audio not listened to.
+- r500 done: nutr|Minerals: 6 scenes, af_heart, collage theme, 0 pictures, quiz nutr-3. check_reel + overlap check passed; audio not listened to.
