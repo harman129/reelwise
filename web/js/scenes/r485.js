@@ -1,0 +1,9 @@
+/* ===== r485 · hyd — templates only (graph) ===== */
+MOTIONS.r485={topic:'hyd',quiz:'hyd-12',voice:'af_heart',theme:'graph',audio:'r485',dur:[5.64, 7.2, 7.71, 7.87, 7.47, 7.44],scenes:[
+{"title": "Flow into rotation", "say": "A hydraulic motor does the reverse of a pump. Pressurised oil goes in, and a shaft turns.", "tpl": "card", "big": "Oil in, shaft turns", "body": "The reverse of a pump.", "note": "Hydraulic motor"},
+{"title": "Two simple rules", "say": "Speed depends on how much oil flows in. Torque depends on pressure. Displacement is the oil volume needed per turn.", "tpl": "table", "cols": ["Quantity", "Set by"], "rows": [["Speed", "Flow ÷ displacement"], ["Torque", "Pressure × displacement"]], "caption": "Ideal values, losses ignored"},
+{"title": "A worked example", "say": "With twenty litres per minute and a displacement of forty cubic centimetres per turn, the ideal speed is five hundred turns a minute.", "tpl": "table", "cols": ["Input", "Value"], "rows": [["Flow", "20 L/min"], ["Displacement", "40 cc/rev"], ["Ideal speed", "500 rpm"]], "caption": "20,000 cc ÷ 40 cc"},
+{"title": "Types", "say": "Common types are gear, vane and piston motors. Piston designs handle high pressure and are used where high torque is needed.", "tpl": "table", "cols": ["Type", "Typical use"], "rows": [["Gear", "Simple, lower cost"], ["Vane", "Smoother running"], ["Piston", "High pressure and torque"]], "caption": "General guide"},
+{"title": "Real motors lose some", "say": "Leakage inside the motor and friction mean the real speed is a little lower and the real torque is a little lower than the ideal.", "tpl": "card", "big": "Real is below ideal", "body": "Leakage and friction.", "note": "Efficiency"},
+{"title": "In short", "say": "A hydraulic motor turns oil flow into rotation. Flow sets speed, pressure sets torque, and losses trim both.", "tpl": "card", "big": "Flow speed, pressure torque", "body": "Check displacement first.", "note": "Recap"}
+]};

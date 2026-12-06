@@ -1,0 +1,9 @@
+/* ===== r483 · jwood — templates only (wood) ===== */
+MOTIONS.r483={topic:'jwood',quiz:'jwood-7',voice:'bf_emma',theme:'wood',audio:'r483',dur:[8.02, 6.77, 6.31, 7.32, 4.9, 5.69],scenes:[
+{"title": "A plane with no screw", "say": "A Japanese plane has no adjustment screw. The blade is held in the wooden body, called the dai, and you set its depth by tapping with a small hammer.", "tpl": "card", "big": "Set it by tapping", "body": "Blade held in a wooden dai.", "note": "Japanese plane"},
+{"title": "Advance the blade", "say": "To make the cut deeper, tap the head of the blade lightly. The edge moves forward through the mouth. Make small taps and check often.", "tpl": "steps", "steps": [["Tap", "Head of the blade"], ["Edge", "Moves further out"], ["Check", "Sight along the sole"]], "caption": "More depth"},
+{"title": "Retract the blade", "say": "To make the cut shallower, tap the back end of the dai. The body moves and the blade edge sits further back in the mouth.", "tpl": "steps", "steps": [["Tap", "Rear of the dai"], ["Edge", "Sits further back"], ["Test", "Try a cut"]], "caption": "Less depth"},
+{"title": "Fix a slant", "say": "If the shaving is thicker on one side, tap the side of the blade head very lightly. The edge shifts sideways a little. Then test again.", "tpl": "card", "big": "Tiny side taps", "body": "Correct one side at a time.", "note": "Lateral setting"},
+{"title": "Hammer habits", "say": "Light taps are easier to control than hard hits, and a hard hit can overshoot the setting.", "tpl": "table", "cols": ["Habit", "Reason"], "rows": [["Small taps", "Fine control"], ["Test cut", "Confirm the result"], ["Stop when even", "Avoid overshoot"]], "caption": "Patience pays"},
+{"title": "In short", "say": "Tap the blade head to go deeper, tap the back of the dai to back off, and use small taps to correct a slant.", "tpl": "card", "big": "Tap, test, repeat", "body": "Small steps give fine shavings.", "note": "Recap"}
+]};
