@@ -1,0 +1,9 @@
+/* ===== r325 · mech Friction and bearings — templates only (wood) ===== */
+MOTIONS.r325={topic:'mech',quiz:'mech-8',voice:'bm_george',theme:'wood',audio:'r325',dur:[7.15, 4.85, 5.71, 7.51, 7.15, 6.12],scenes:[
+{"title": "Friction", "say": "Friction resists sliding between surfaces. It lets shoes grip, but in machines it wastes energy as heat.", "tpl": "beforeafter", "before": {"label": "Helpful", "lines": ["Shoes grip", "Brakes slow wheels"]}, "after": {"label": "Costly", "lines": ["Heat", "Wear"]}},
+{"title": "Starting and sliding", "say": "It usually takes more force to start an object sliding than to keep it moving.", "tpl": "bars", "items": [["To start", 10, "more"], ["To keep sliding", 7, "less"]], "note": "Illustration, not measured"},
+{"title": "Roll, don't slide", "say": "A ball bearing puts balls between two rings, so rolling replaces most of the sliding.", "tpl": "photo", "img": "r325-bearing", "caption": "Cutaway drawing of a ball bearing"},
+{"title": "Types", "say": "Ball bearings suit lighter, fast work. Rollers spread heavier loads. Plain bearings ride on a sleeve and lubricant.", "tpl": "table", "cols": ["Type", "Contact"], "rows": [["Ball", "Small points"], ["Roller", "Lines"], ["Plain", "Sliding surface"]]},
+{"title": "Lubrication", "say": "Oil or grease forms a film that separates surfaces, reducing wear and carrying away or limiting heat.", "tpl": "diagram", "shapes": [{"box": [10, 22, 80, 18], "label": "Moving surface", "fill": true}, {"box": [10, 44, 80, 10], "label": "Oil film", "col": "acc"}, {"box": [10, 58, 80, 18], "label": "Fixed surface", "fill": true}], "note": "Simplified sketch"},
+{"title": "Warning signs", "say": "Noise, heat or roughness can mean dirt, poor lubrication or damage. Stop and inspect.", "tpl": "card", "big": "Noise or heat?", "body": "Check lubrication, dirt and damage"}
+]};

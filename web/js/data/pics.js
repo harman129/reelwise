@@ -782,3 +782,15 @@ Object.assign(PICS,{"r319-panel": {"ar": 0.7499, "credit": "Kevin Kiefuik · CC 
 
 /* photos for r320 */
 Object.assign(PICS,{"r320-pilot": {"ar": 0.6656, "credit": "Mr.Oizo FPV · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Fpv_Pilot.jpg"}});
+
+/* photos for r321 */
+Object.assign(PICS,{"r321-temple": {"ar": 1.522, "credit": "Dey.sandip · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Harmandir_Sahib,_Amritsar,_India.jpg"}});
+
+/* photos for r323 */
+Object.assign(PICS,{"r323-hall": {"ar": 1.5025, "credit": "Andrey Korzun · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sayano-Shushenskaya_HPS_-_generator_hall.jpg"}});
+
+/* photos for r325 */
+Object.assign(PICS,{"r325-bearing": {"ar": 1.6667, "credit": "Pearson Scott Foresman · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Ball_Bearing_-_open_(PSF).png"}});
+
+/* photos for r324 */
+Object.assign(PICS,{"r324-tubes": {"ar": 0.7499, "credit": "Danny William Wilson · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:PH_Indicator_Collection.jpg"}});

@@ -356,7 +356,12 @@ const RAW=[
 ["pelec", "What happens to a divider's output when a load is connected?", "It falls.", "The load is in parallel with R2.", "Dividers are for signals, not power.", "12 V, R1 = 2 kΩ, R2 = 1 kΩ, no load. Output?", ["4 V", "8 V", "6 V"]],
 ["emath", "What is power factor?", "Real power divided by apparent power.", "PF = P / S.", "Lower PF means more current for the same work.", "8 kW real and 10 kVA apparent gives what power factor?", ["0.8", "1.25", "0.6"]],
 ["electr", "How do you find the current of a resistive load?", "Divide watts by volts.", "I = P / V.", "Codes allow demand factors.", "1500 W on 120 V draws about", ["12.5 A", "8 A", "180 A"]],
-["drone", "Why does video delay matter in FPV?", "The drone keeps moving before the pilot sees it.", "The view is slightly old.", "Control and video are separate links.", "How does weak analog video usually look?", ["Static", "A frozen menu", "Sharper"]]
+["drone", "Why does video delay matter in FPV?", "The drone keeps moving before the pilot sees it.", "The view is slightly old.", "Control and video are separate links.", "How does weak analog video usually look?", ["Static", "A frozen menu", "Sharper"]],
+["punjab", "What did Guru Gobind Singh name as the lasting Guru?", "The Guru Granth Sahib.", "The scripture itself.", "The Khalsa was formed in 1699.", "Who was the first Sikh Guru?", ["Guru Nanak", "Guru Arjan", "Guru Angad"]],
+["ai", "What is an embedding?", "A list of numbers representing an item.", "Related items sit close.", "Similarity is not truth.", "Embedding search can match text that", ["Uses different words for the same idea", "Only repeats the exact words", "Is always correct"]],
+["elecf", "What induces voltage in a generator coil?", "A changing magnetic field through it.", "Motion keeps it changing.", "The driver supplies the energy.", "Drawing more power makes the shaft", ["Harder to turn", "Easier to turn", "Spin on its own"]],
+["chem", "What does one pH step down mean?", "About ten times more hydrogen ions.", "The scale is logarithmic.", "Seven is neutral at 25 °C.", "Compared with pH 5, pH 3 has how many times the hydrogen ions?", ["About 100", "About 2", "About 20"]],
+["mech", "How does a ball bearing reduce friction?", "It replaces most sliding with rolling.", "Balls sit between two rings.", "Lubricant separates surfaces.", "Which usually takes more force?", ["Starting an object sliding", "Keeping it sliding", "Both are always equal"]]
 ];
 const cnt={};
 const REELS=RAW.map(x=>{cnt[x[0]]=(cnt[x[0]]||0)+1;const r={id:x[0]+'-'+cnt[x[0]],t:x[0],h:x[1],b:x[2],k:x[3],d:x[4],q:x[5],o:x[6]};r.exp=Math.max(6,(r.h+' '+r.b+' '+r.k).split(/\s+/).length/3.3);return r});

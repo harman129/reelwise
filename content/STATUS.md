@@ -304,3 +304,8 @@ Next: queue line 287 (r286).
 - r318 done: A|emath|Power factor: Power factor: 6 scenes, af_heart, neon theme, no pictures, example values, one fix (column label repeated the title); added quiz emath-7; check_reel + overlap check passed; audio not listened to.
 - r319 done: A|electr|Load calculations: Load calculations: 6 scenes, bm_george, tin theme, 1 picture (CC BY-SA 3.0), added quiz electr-8; check_reel + overlap check passed; audio not listened to.
 - r320 done: A|drone|FPV video: FPV video: 6 scenes, af_bella, radar theme, 1 picture (CC BY-SA 4.0), added quiz drone-8; check_reel + overlap check passed; audio not listened to.
+- r321 done: A|punjab|The ten Gurus: The ten Gurus: 6 scenes, bm_george, parch theme, 1 picture (CC BY-SA 4.0, no images of the Gurus), added quiz punjab-8; check_reel + overlap check passed; audio not listened to.
+- r322 done: A|ai|Embeddings: Embeddings: 6 scenes, af_heart, cipher theme, no pictures, vectors and scores labelled made-up, added quiz ai-9; check_reel + overlap check passed; audio not listened to.
+- r323 done: A|elecf|Generators: Generators: 6 scenes, am_michael, blue theme, 1 picture (CC BY-SA 3.0), sketches labelled, added quiz elecf-8; check_reel + overlap check passed; audio not listened to.
+- r324 done: A|chem|pH: pH: 6 scenes, bf_emma, light theme, 1 picture (CC BY-SA 4.0), one fix (column label repeated the title), added quiz chem-8; check_reel + overlap check passed; audio not listened to.
+- r325 done: A|mech|Friction and bearings: Friction and bearings: 6 scenes, bm_george, wood theme, 1 picture (public domain drawing), force bars labelled illustration, added quiz mech-8; check_reel + overlap check passed; audio not listened to.

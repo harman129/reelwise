@@ -4896,5 +4896,53 @@
   "key": "r320",
   "name": "r320-pilot",
   "file": "img/r320-pilot.jpg"
+ },
+ {
+  "title": "File:Harmandir Sahib, Amritsar, India.jpg",
+  "w": 1280,
+  "h": 841,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Dey.sandip",
+  "page": "https://commons.wikimedia.org/wiki/File:Harmandir_Sahib,_Amritsar,_India.jpg",
+  "key": "r321",
+  "name": "r321-temple",
+  "file": "img/r321-temple.jpg"
+ },
+ {
+  "title": "File:Sayano-Shushenskaya HPS - generator hall.jpg",
+  "w": 1202,
+  "h": 800,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Andrey Korzun",
+  "page": "https://commons.wikimedia.org/wiki/File:Sayano-Shushenskaya_HPS_-_generator_hall.jpg",
+  "key": "r323",
+  "name": "r323-hall",
+  "file": "img/r323-hall.jpg"
+ },
+ {
+  "title": "File:Ball Bearing - open (PSF).png",
+  "w": 1280,
+  "h": 768,
+  "mime": "image/png",
+  "lic": "Public domain",
+  "artist": "Pearson Scott Foresman",
+  "page": "https://commons.wikimedia.org/wiki/File:Ball_Bearing_-_open_(PSF).png",
+  "key": "r325",
+  "name": "r325-bearing",
+  "file": "img/r325-bearing.jpg"
+ },
+ {
+  "title": "File:PH Indicator Collection.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Danny William Wilson",
+  "page": "https://commons.wikimedia.org/wiki/File:PH_Indicator_Collection.jpg",
+  "key": "r324",
+  "name": "r324-tubes",
+  "file": "img/r324-tubes.jpg"
  }
 ]
