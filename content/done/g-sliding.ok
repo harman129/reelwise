@@ -1,0 +1,1 @@
+sliding: 2 levels (5x5, numbered tiles), engine web/js/games/sliding.js; both solved by search and played by touch; touch, layout and feed checks passed; not tried on a real iPhone.

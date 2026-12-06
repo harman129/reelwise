@@ -53,3 +53,8 @@
 .disc{position:relative;z-index:1;flex:none;height:26px;border-radius:9px;background:var(--c);box-shadow:inset 0 0 0 2px #ffffffb0;pointer-events:none}
 .peg.sel .disc:last-child{transform:translateY(-22px);box-shadow:0 0 0 3px #fff,0 0 22px var(--c)}
 .disc.drag{z-index:3}
+/* sliding puzzle: tiles can be swiped, so the feed is swiped from outside the board */
+.slide{position:relative;flex:none;width:min(100%,350px);aspect-ratio:1;box-sizing:content-box;border-radius:14px;background:#0006;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.game .tile{position:absolute;left:0;top:0;width:20%;height:20%;min-width:0;min-height:0;padding:3px;border:0;background:none;touch-action:none;transition:transform .12s}
+.tile span{display:grid;place-items:center;width:100%;height:100%;border-radius:10px;background:#f3efe4;color:#16130a;font-size:24px;font-weight:800;pointer-events:none}
+.game.won .tile span{background:#5ee6a8}

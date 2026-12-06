@@ -357,3 +357,5 @@ Next: queue line 287 (r286).
 - hanoi-2 done: M|hanoi|Tower of Hanoi: 4 discs: solvable in 15 moves; touch test to win + layout check passed; not tried on a real iPhone.
 - hanoi-3 done: M|hanoi|Tower of Hanoi: 5 discs: solvable in 31 moves; touch test to win + layout check passed; not tried on a real iPhone.
 - hanoi-4 done: M|hanoi|Tower of Hanoi: 6 discs: solvable in 63 moves; touch test to win + layout check passed; not tried on a real iPhone.
+- sliding-1 done: M|sliding|Sliding puzzle 5x5: first: solvable (42-move solution found by search); touch test to win + layout check passed; not tried on a real iPhone.
+- sliding-2 done: M|sliding|Sliding puzzle 5x5: second: solvable (102-move solution found by search); touch test to win + layout check passed; not tried on a real iPhone.
