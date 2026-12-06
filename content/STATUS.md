@@ -666,3 +666,8 @@ r637 elecf|Batteries:tile af_bella elecf-5 done: elecf|Batteries, tile theme, af
 r638 ww1|Flamethrowers:night am_michael ww1-8 done: ww1|Flamethrowers, night theme, am_michael, quiz ww1-8; 6 scenes, 1 picture (Bundesarchiv exercise photo, CC BY-SA 3.0 de, labelled as exercise); overlap check passed; audio not listened to.
 r639 pinv|Medical fibre scopes:blue af_heart pinv-2 done: pinv|Medical fibre scopes, blue theme, af_heart, quiz pinv-2; 6 scenes, 0 pictures (none found); overlap check passed; audio not listened to.
 r640 ww2|PLUTO fuel pipeline:parch bf_emma ww2-5 done: ww2|PLUTO fuel pipeline, parch theme, bf_emma, quiz ww2-5; 6 scenes, 1 picture (HAIS pipe section, CC BY-SA 4.0); overlap check passed; audio not listened to.
+r641 done: chem|Electrolysis, chalk theme, am_michael, quiz chem-9 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r642 done: pelec|Op-amps, graph theme, af_heart, quiz pelec-13 (loose fit); 6 scenes, 0 pictures, example gains labelled; overlap check passed; audio not listened to.
+r643 done: hyd|Brakes with hydraulics, tin theme, bm_george, quiz hyd-3; 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r644 done: eng|Exhaust and catalytic converter, radar theme, af_bella, quiz chem-14 (loose fit); 6 scenes, 0 pictures (none suitable found); overlap check passed; audio not listened to.
+r645 done: pinv|Innovation lessons ("Sundar-style" kept general, no claims about any person), collage theme, bf_emma, quiz pinv-14 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
