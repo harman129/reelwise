@@ -1,0 +1,9 @@
+/* ===== r681 · plumb · Leaks — templates only (tin) ===== */
+MOTIONS.r681={topic:'plumb',quiz:'plumb-2',voice:'am_michael',theme:'tin',audio:'r681',dur:[6.17, 10.97, 6.43, 7.13, 6.1, 4.8],scenes:[
+{"title": "Small leaks add up", "say": "A small leak can waste water over time, and a hidden one can slowly damage walls and floors.", "tpl": "card", "big": "Fix leaks early", "body": "Waste and hidden damage.", "note": "Why it matters"},
+{"title": "Common sources", "say": "Some leaks are common. A dripping tap often has a worn washer or cartridge, a running toilet may have a worn flapper, and pipe joints can leak when a seal fails.", "tpl": "table", "cols": ["Where", "Likely cause"], "rows": [["Dripping tap", "Worn washer or cartridge"], ["Running toilet", "Worn flapper"], ["Pipe joint", "Failed seal"]], "caption": "Typical causes"},
+{"title": "Find a hidden leak", "say": "Turn off every tap and appliance, then check the water meter. If it still moves, water is going somewhere.", "tpl": "steps", "steps": [["Stop all use", "Taps and appliances off"], ["Read the meter", "Note the dial"], ["Check it again", "Movement means a leak"]], "caption": "Meter test"},
+{"title": "Look for signs", "say": "Stains, damp patches, peeling paint and a musty smell can point to a leak behind a wall or under a floor.", "tpl": "card", "big": "Watch for signs", "body": "Stains, damp, musty smell.", "note": "Clues"},
+{"title": "Know your shut-off", "say": "Find your main shut-off valve before you need it. Closing it stops the water and limits the damage.", "tpl": "card", "big": "Main shut-off", "body": "Know where it is.", "note": "Preparation"},
+{"title": "Remember", "say": "Fix simple leaks early, and call a licensed plumber for hidden or pipe leaks.", "tpl": "card", "big": "Act early", "body": "Call a plumber for hidden leaks.", "note": "Takeaway"}
+]};

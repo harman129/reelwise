@@ -702,3 +702,8 @@ r661 done: punjab|Langar tradition, woodblock theme, af_bella, quiz punjab-5 (lo
 - r674 done: econ|Externalities, chart theme, bf_emma, quiz econ-4 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 - r675 done: philo|Mind and body, ink theme, bm_george, quiz philo-5 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 - r676 done: food|Processing levels, collage theme, af_heart, quiz food-5 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r677 done: psych|Learning styles myth, chalk theme, af_bella, quiz psych-2 (loose fit); 6 scenes, 0 pictures; overlap check passed (one title fix on r679); audio not listened to.
+- r678 done: space|Galaxies, night theme, bf_emma, quiz space-2 (loose fit); 6 scenes, 0 pictures; overlap check passed (one title fix on r679); audio not listened to.
+- r679 done: pol|Courts, news theme, bm_george, quiz pol-2 (loose fit); 6 scenes, 0 pictures; overlap check passed (one title fix on r679); audio not listened to.
+- r680 done: jwood|Tools of the miyadaiku, woodblock theme, af_heart, quiz jwood-2 (loose fit); 6 scenes, 0 pictures; overlap check passed (one title fix on r679); audio not listened to.
+- r681 done: plumb|Leaks, tin theme, am_michael, quiz plumb-2 (loose fit); 6 scenes, 0 pictures; overlap check passed (one title fix on r679); audio not listened to.

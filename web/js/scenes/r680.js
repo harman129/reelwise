@@ -1,0 +1,9 @@
+/* ===== r680 · jwood · Tools of the miyadaiku — templates only (woodblock) ===== */
+MOTIONS.r680={topic:'jwood',quiz:'jwood-2',voice:'af_heart',theme:'woodblock',audio:'r680',dur:[7.13, 9.05, 7.13, 6.65, 6.55, 5.93],scenes:[
+{"title": "The temple carpenters", "say": "Miyadaiku are Japanese carpenters who build and repair temples and shrines. Much of their work is done with hand tools.", "tpl": "card", "big": "Miyadaiku", "body": "Temple and shrine carpenters.", "note": "Who they are"},
+{"title": "Core tools", "say": "Four tools show the craft. The nomi is a chisel, the kanna is a plane, the nokogiri is a saw, and the sumitsubo is an ink line for marking.", "tpl": "table", "cols": ["Tool", "Job"], "rows": [["Nomi", "Chisel for joints"], ["Kanna", "Plane for surfaces"], ["Nokogiri", "Saw"], ["Sumitsubo", "Ink line for marking"]], "caption": "Japanese carpentry tools"},
+{"title": "Marking a line", "say": "The sumitsubo holds an ink-soaked cord. The carpenter pulls it taut and snaps it against the timber to leave a straight line.", "tpl": "steps", "steps": [["Hook the end", "Cord anchored on the wood"], ["Pull taut", "Along the line wanted"], ["Snap it", "Ink leaves a line"]], "caption": "Using a sumitsubo"},
+{"title": "Pull saw", "say": "Many Japanese saws cut on the pull stroke instead of the push stroke. That allows a thinner blade and a narrow cut.", "tpl": "card", "big": "Cuts on the pull", "body": "Thin blade, narrow kerf.", "note": "Nokogiri"},
+{"title": "Pulled plane", "say": "The kanna is also usually pulled toward the body. A well-set blade can shave very thin, even curls.", "tpl": "card", "big": "Kanna", "body": "Pulled toward the carpenter.", "note": "Plane"},
+{"title": "Remember", "say": "Sharp edges matter most. Japanese tools are traditionally sharpened on water stones before work.", "tpl": "card", "big": "Keep edges sharp", "body": "Whetstones before work.", "note": "Takeaway"}
+]};

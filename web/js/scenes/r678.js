@@ -1,0 +1,9 @@
+/* ===== r678 · space · Galaxies — templates only (night) ===== */
+MOTIONS.r678={topic:'space',quiz:'space-2',voice:'bf_emma',theme:'night',audio:'r678',dur:[5.91, 8.28, 6.94, 6.53, 6.65, 6.05],scenes:[
+{"title": "What is a galaxy", "say": "A galaxy is a huge collection of stars, gas, dust and dark matter, all held together by gravity.", "tpl": "card", "big": "Held by gravity", "body": "Stars, gas, dust, dark matter.", "note": "Definition"},
+{"title": "Three main shapes", "say": "Astronomers often sort galaxies by shape. Spirals have arms, ellipticals are smooth ovals, and irregular galaxies have no clear shape.", "tpl": "table", "cols": ["Type", "Look"], "rows": [["Spiral", "Disc with arms"], ["Elliptical", "Smooth oval"], ["Irregular", "No clear shape"]], "caption": "Common galaxy types"},
+{"title": "Our home", "say": "We live in the Milky Way, a spiral galaxy with a bar of stars across its centre. It holds hundreds of billions of stars.", "tpl": "card", "big": "Milky Way", "body": "A barred spiral galaxy.", "note": "Our galaxy"},
+{"title": "Nearest big neighbour", "say": "The Andromeda Galaxy is the nearest large spiral galaxy to us, about two and a half million light years away.", "tpl": "card", "big": "Andromeda", "body": "About 2.5 million light years.", "note": "Neighbour"},
+{"title": "At the centre", "say": "Most large galaxies are thought to have a supermassive black hole at their centre. Ours is called Sagittarius A star.", "tpl": "card", "big": "Central black hole", "body": "Ours: Sagittarius A*.", "note": "Core"},
+{"title": "Remember", "say": "The universe contains billions of galaxies, each one a vast system of stars bound together by gravity.", "tpl": "card", "big": "Billions of galaxies", "body": "Each one a gravity-bound system.", "note": "Takeaway"}
+]};
