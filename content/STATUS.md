@@ -367,3 +367,7 @@ Next: queue line 287 (r286).
 - picture-3 done: M|picture|Picture puzzle 6x6: bridge: 6x6, 36 pieces, each with one correct square; touch test to win + layout check passed; not tried on a real iPhone.
 - picture-4 done: M|picture|Picture puzzle 7x7: city: 7x7, 49 pieces, each with one correct square; touch test to win + layout check passed; not tried on a real iPhone.
 - picture-5 done: M|picture|Picture puzzle 7x7: engine: 7x7, 49 pieces, each with one correct square; touch test to win + layout check passed; not tried on a real iPhone.
+- schulte-1 done: M|schulte|Schulte table 3x3: grid is a fresh shuffle of 1..n² each round, checked by code; touch test to win + layout check passed; not tried on a real iPhone.
+- schulte-2 done: M|schulte|Schulte table 4x4: grid is a fresh shuffle of 1..n² each round, checked by code; touch test to win + layout check passed; not tried on a real iPhone.
+- schulte-3 done: M|schulte|Schulte table 5x5: grid is a fresh shuffle of 1..n² each round, checked by code; touch test to win + layout check passed; not tried on a real iPhone.
+- schulte-4 done: M|schulte|Schulte table 5x5 timed: grid is a fresh shuffle of 1..n² each round, checked by code; touch test to win + layout check passed; not tried on a real iPhone.

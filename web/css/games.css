@@ -74,3 +74,16 @@
 .jp.drag{position:relative;z-index:3;box-shadow:0 0 0 1px #fff,0 6px 18px #000a}
 .jcredit{flex:none;margin:0;max-width:350px;text-align:center;font-size:11px;line-height:1.3;color:#fffb}
 .game.picture .gbtn{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+/* schulte: tap only, so swiping the grid still scrolls the feed */
+.sch{width:100%;height:100%;container-type:size;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.schg{flex:none;width:min(100cqw,350px,100cqh - 24px);aspect-ratio:1;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));grid-template-rows:repeat(var(--n),minmax(0,1fr));gap:6px}
+.game .schc{min-width:0;min-height:0;padding:0;border:0;border-radius:12px;background:#ffffff26;color:#fff;font-size:30px;font-weight:700;touch-action:pan-y}
+.game .schc.hit{animation:schit .3s}
+.game .schc.miss{animation:schmiss .4s}
+.game.won .schc{background:#1f6b45}
+@keyframes schit{0%{background:#5ee6a8}}
+@keyframes schmiss{0%{background:#b3303a}}
+.stime{flex:none;width:min(100%,350px);height:8px;border-radius:4px;background:#0006;overflow:hidden}
+.stime i{display:block;height:100%;background:var(--acc);transform-origin:left}
+.sch.run .stime i{animation-name:sdrain;animation-timing-function:linear;animation-fill-mode:forwards}
+@keyframes sdrain{to{transform:scaleX(0)}}
