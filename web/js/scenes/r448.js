@@ -1,0 +1,9 @@
+/* ===== r448 · natp — templates only (mosaic) ===== */
+MOTIONS.r448={topic:'natp',quiz:'natp-13',voice:'af_bella',theme:'mosaic',audio:'r448',dur:[5.07, 7.59, 8.02, 8.69, 8.28, 5.79],scenes:[
+{"title":"A quiet minute","say":"Take a slow breath. This time, we think about a snowflake, and why it has six arms.","tpl":"card","big":"Breathe","body":"Let your eyes rest on the shape.","note":"Pattern breather"},
+{"title":"Six arms","say":"A typical snowflake has six arms, set sixty degrees apart. Turn it by a sixth of a full circle and it looks the same.","tpl":"diagram","shapes":[{"line":[50,14,50,86],"col":"acc"},{"line":[18.8,32,81.2,68],"col":"acc"},{"line":[18.8,68,81.2,32],"col":"acc"}],"labels":[[50,50,"60° apart",50,95]],"caption":"Six arms, equal angles","note":"Simplified sketch"},
+{"title":"Why six","say":"Ice crystals are built from water molecules that link up in a six-sided pattern. The flake's shape grows out of that hidden structure.","tpl":"card","big":"Hexagon","body":"Ice crystals have six-sided order.","note":"Inside, not just outside"},
+{"title":"No two alike","say":"Each flake follows its own path through the air, with its own temperature and humidity along the way. So the arms grow in slightly different ways.","tpl":"card","big":"Own path","body":"Each flake grows through different air.","note":"Same rule, different history"},
+{"title":"One flake, one story","say":"The six arms of one flake grow in the same air at the same time, so they often look alike. The pattern records the journey of the whole flake.","tpl":"card","big":"Matching arms","body":"Arms of one flake feel the same air.","note":"Often alike, not always"},
+{"title":"Your turn","say":"Next snowy day, look at a flake on a dark sleeve. Count the arms, and take one more slow breath.","tpl":"card","big":"Count","body":"Count the arms of one flake.","note":"One slow breath to finish"}
+]};

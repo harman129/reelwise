@@ -471,3 +471,8 @@ Next: queue line 287 (r286).
 - r443 done: sikh|Armour and Sikh warriors: 6 scenes, bf_emma, collage theme, 0 picture(s), quiz sikh-12. check_reel + overlap check passed (one title-duplicate fix on r442/r443); audio not listened to.
 - r444 done: eng|Flywheel and clutch: 6 scenes, af_heart, ink theme, 0 picture(s), quiz eng-11. check_reel + overlap check passed (one title-duplicate fix on r442/r443); audio not listened to.
 - r445 done: pelec|Power supplies: 6 scenes, bm_george, night theme, 0 picture(s), quiz pelec-12. check_reel + overlap check passed (one title-duplicate fix on r442/r443); audio not listened to.
+- r446 done: mech|Ratchets and pawls: 6 scenes, bf_emma, tile theme, 0 picture(s), quiz mech-10|0. check_reel + overlap check passed; audio not listened to.
+- r447 done: hyd|Pilot controls: 6 scenes, am_michael, chalk theme, 0 picture(s), quiz hyd-11. check_reel + overlap check passed; audio not listened to.
+- r448 done: natp|Pattern breather 12 (snowflakes): 6 scenes, af_bella, mosaic theme, 0 picture(s), quiz natp-13. check_reel + overlap check passed; audio not listened to.
+- r449 done: ocirc|Thermal fuses: 6 scenes, bm_george, neon theme, 0 picture(s), quiz ocirc-11. check_reel + overlap check passed; audio not listened to.
+- r450 done: electr|Troubleshooting a dead outlet: 6 scenes, af_heart, transit theme, 0 picture(s), quiz electr-11. check_reel + overlap check passed; audio not listened to.
