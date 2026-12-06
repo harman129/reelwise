@@ -732,3 +732,4 @@ r661 done: punjab|Langar tradition, woodblock theme, af_bella, quiz punjab-5 (lo
 - r704 done: pelec, chart theme, bm_george, quiz pelec-14 (loose fit), 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 - r705 done: natp (Pattern breather 19, honeycomb), collage theme, af_heart, quiz natp-15, 6 scenes, 0 pictures; overlap check passed after one fix (title repeated); audio not listened to.
 - r706 done: mech, tin theme, am_michael, quiz mech-17 (loose fit), 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r707 done: emath|Complex numbers for AC, ink theme, bf_emma, quiz emath-8 (loose fit), 6 scenes, 0 pictures; overlap check passed; audio not listened to. Queue exhausted.
