@@ -1,0 +1,9 @@
+/* ===== r378 · drone — templates only (transit) ===== */
+MOTIONS.r378={topic:'drone',quiz:'drone-10',voice:'bf_emma',theme:'transit',audio:'r378',dur:[4.15, 5.28, 6.99, 5.81, 6.17, 5.62],scenes:[
+{"title": "Can it climb?", "say": "A drone only climbs if its propellers can push harder than gravity pulls it down.", "tpl": "photo", "img": "r378-quad", "caption": "A camera quadcopter in flight", "sub": "Four rotors share the lifting"},
+{"title": "The ratio", "say": "Thrust to weight is the most thrust all the motors can make, divided by the weight of the whole drone.", "tpl": "card", "big": "Thrust ÷ weight", "body": "Use the same units for both."},
+{"title": "Work one out", "say": "Say four motors each give five hundred grams of thrust, and the drone weighs one kilogram. The ratio is two to one.", "tpl": "table", "cols": ["Item", "Value"], "rows": [["4 motors × 500 g", "2000 g"], ["All-up weight", "1000 g"], ["Ratio", "2 : 1"]], "note": "Example values, thrust in grams-force"},
+{"title": "Hovering", "say": "In a steady hover, total thrust equals weight. At two to one, that is about half the maximum thrust.", "tpl": "diagram", "shapes": [{"box": [33, 38, 34, 16], "label": "Drone", "fill": true}, {"arrow": [50, 36, 50, 10]}, {"text": [50, 6, "Thrust", 40]}, {"arrow": [50, 56, 50, 80]}, {"text": [50, 87, "Weight", 40]}], "note": "Steady hover in still air"},
+{"title": "Add a battery", "say": "A bigger battery or camera adds weight, so the ratio falls. There is less thrust left for climbing and correcting.", "tpl": "card", "big": "More weight, less margin", "body": "3000 g thrust ÷ 1500 g is still 2 : 1."},
+{"title": "How much is enough?", "say": "A common rule of thumb is at least two to one. Racing drones go much higher for sharp acceleration.", "tpl": "card", "big": "About 2 : 1 or more", "body": "A guide, not a guarantee of safe flight."}
+]};

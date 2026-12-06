@@ -941,3 +941,18 @@ Object.assign(PICS,{"r374-switch": {"ar": 1.0997, "credit": "AYL · CC BY-SA 3.0
 
 /* photos for r375 */
 Object.assign(PICS,{"r375-wrench": {"ar": 2.0063, "credit": "No machine-readable author provided. Heron2 assumed (based on copyright claims). · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Click-torque-wrench.jpg"}});
+
+/* photos for r377 */
+Object.assign(PICS,{"r377-uno": {"ar": 1.0, "credit": "SparkFun Electronics from Boulder, USA · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Arduino_Uno_-_R3.jpg"}});
+
+/* photos for r378 */
+Object.assign(PICS,{"r378-quad": {"ar": 1.5006, "credit": "Josh Sorenson · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg"}});
+
+/* photos for r379 */
+Object.assign(PICS,{"r379-assembly": {"ar": 0.7499, "credit": "Purkhu of Kangra · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:%27Assembly_of_Sikhs_and_Sansar_Chand_of_Kangra%27,_attributed_to_Purkhu_of_Kangra,_ca.1780.jpg"}});
+
+/* photos for r380 */
+Object.assign(PICS,{"r380-banana": {"ar": 1.5059, "credit": "Wilfredo Rodríguez (Wilfredor) · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Bunch_of_bananas_on_sale.jpg"}});
+
+/* photos for r376 */
+Object.assign(PICS,{"r376-exam": {"ar": 1.5006, "credit": "dcJohn from Live in DC, Work in Baltimore · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Final_exam_-_Flickr_-_dcJohn.jpg"}});

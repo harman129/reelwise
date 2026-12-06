@@ -5580,5 +5580,65 @@
   "key": "r375",
   "name": "r375-wrench",
   "file": "img/r375-wrench.jpg"
+ },
+ {
+  "title": "File:Arduino Uno - R3.jpg",
+  "w": 600,
+  "h": 600,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "SparkFun Electronics from Boulder, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Arduino_Uno_-_R3.jpg",
+  "key": "r377",
+  "name": "r377-uno",
+  "file": "img/r377-uno.jpg"
+ },
+ {
+  "title": "File:Quadcopter camera drone in flight.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Josh Sorenson",
+  "page": "https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg",
+  "key": "r378",
+  "name": "r378-quad",
+  "file": "img/r378-quad.jpg"
+ },
+ {
+  "title": "File:'Assembly of Sikhs and Sansar Chand of Kangra', attributed to Purkhu of Kangra, ca.1780.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Purkhu of Kangra",
+  "page": "https://commons.wikimedia.org/wiki/File:%27Assembly_of_Sikhs_and_Sansar_Chand_of_Kangra%27,_attributed_to_Purkhu_of_Kangra,_ca.1780.jpg",
+  "key": "r379",
+  "name": "r379-assembly",
+  "file": "img/r379-assembly.jpg"
+ },
+ {
+  "title": "File:Bunch of bananas on sale.jpg",
+  "w": 1280,
+  "h": 850,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "page": "https://commons.wikimedia.org/wiki/File:Bunch_of_bananas_on_sale.jpg",
+  "key": "r380",
+  "name": "r380-banana",
+  "file": "img/r380-banana.jpg"
+ },
+ {
+  "title": "File:Final exam - Flickr - dcJohn.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "dcJohn from Live in DC, Work in Baltimore",
+  "page": "https://commons.wikimedia.org/wiki/File:Final_exam_-_Flickr_-_dcJohn.jpg",
+  "key": "r376",
+  "name": "r376-exam",
+  "file": "img/r376-exam.jpg"
  }
 ]

@@ -401,3 +401,8 @@ Next: queue line 287 (r286).
 - r373 done: P|gps|Atomic clocks: 6 scenes, am_michael, night theme, 1 picture (NIST-F1 clock, public domain), added quiz gps-2; check_reel + overlap check passed; screenshots and audio not reviewed.
 - r374 done: A|ocirc|Voltage across an open: 6 scenes, bf_emma, blue theme, 1 picture (knife switch, CC BY-SA 3.0), circuit diagram labelled simplified, added quiz ocirc-9; check_reel + overlap check passed; screenshots and audio not reviewed.
 - r375 done: A|mech|Torque: 6 scenes, af_heart, tin theme, 1 picture (torque wrench, CC BY-SA 3.0), one layout fix (table heading), added quiz mech-8; check_reel + overlap check passed; screenshots and audio not reviewed.
+- r376 done: B|psych|Stress: 6 scenes, bm_george, ink theme, 1 picture (exam room, CC BY 2.0), diagram labelled simplified, added quiz psych-7; check_reel + overlap check passed; audio not reviewed.
+- r377 done: A|pelec|Arduino basics: 6 scenes, am_michael, graph theme, 1 picture (Arduino Uno R3, CC BY 2.0), sketch-order diagram, added quiz pelec-11; check_reel + overlap check passed; audio not reviewed.
+- r378 done: A|drone|Thrust-to-weight: 6 scenes, bf_emma, transit theme, 1 picture (quadcopter, CC0), numbers labelled as examples, added quiz drone-10; check_reel + overlap check passed; audio not reviewed.
+- r379 done: A|punjab|Misls and confederacies: 6 scenes, bm_george, parch theme, 1 picture (c.1780 painting, public domain), misl list labelled partial, added quiz punjab-10; check_reel + overlap check passed; audio not reviewed.
+- r380 done: C|wild|Bananas radioactive: 6 scenes, af_bella, collage theme, 1 picture (bananas, CC0), dose figures labelled rough, added quiz wild-5; check_reel + overlap check passed; audio not reviewed.

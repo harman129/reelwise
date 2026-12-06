@@ -1,0 +1,9 @@
+/* ===== r377 · pelec — templates only (graph) ===== */
+MOTIONS.r377={topic:'pelec',quiz:'pelec-11',voice:'am_michael',theme:'graph',audio:'r377',dur:[7.71, 6.43, 6.27, 6.03, 8.19, 7.49],scenes:[
+{"title": "A small computer for circuits", "say": "This is an Arduino Uno. It is a board with a small microcontroller that reads inputs and controls outputs.", "tpl": "photo", "img": "r377-uno", "caption": "Arduino Uno R3", "sub": "Built around an ATmega328P family chip"},
+{"title": "The pins", "say": "The Uno has fourteen digital pins and six analog inputs. Its logic works at five volts.", "tpl": "table", "cols": ["Pins", "Count", "Use"], "rows": [["Digital", "14", "On or off"], ["Analog in", "6", "Read voltage"]], "note": "Arduino Uno R3"},
+{"title": "Two parts of a sketch", "say": "A program is called a sketch. Setup runs once at the start. Loop then runs again and again.", "tpl": "diagram", "shapes": [{"box": [20, 8, 60, 18], "label": "setup(): once"}, {"arrow": [50, 27, 50, 42]}, {"box": [20, 44, 60, 18], "label": "loop(): repeats", "fill": true}, {"line": [80, 53, 92, 53, 92, 76, 50, 76]}, {"arrow": [50, 76, 50, 63]}], "note": "Order of a sketch"},
+{"title": "Blink a light", "say": "To blink the built in light, set the pin as an output, turn it on, wait, turn it off, and wait.", "tpl": "table", "cols": ["Code", "Job"], "rows": [["pinMode", "Set as output"], ["digitalWrite", "On or off"], ["delay(1000)", "Wait 1 second"]]},
+{"title": "Reading a sensor", "say": "Analog read turns zero to five volts into a number from zero to one thousand and twenty three, using the default reference.", "tpl": "card", "big": "0 to 1023", "body": "analogRead with the default 5 V reference."},
+{"title": "Protect the board", "say": "Give an external LED a series resistor, and never drive a motor straight from a pin. Use a suitable driver.", "tpl": "card", "big": "Pins are for signals", "body": "Motors need their own driver circuit."}
+]};

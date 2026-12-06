@@ -1,0 +1,9 @@
+/* ===== r379 · punjab — templates only (parch) ===== */
+MOTIONS.r379={topic:'punjab',quiz:'punjab-10',voice:'bm_george',theme:'parch',audio:'r379',dur:[5.26, 5.38, 6.67, 7.39, 6.63, 7.44],scenes:[
+{"title": "Many bands, one cause", "say": "In eighteenth century Punjab, Sikh fighting bands grew into groups called misls.", "tpl": "photo", "img": "r379-assembly", "caption": "Sikhs with Sansar Chand of Kangra", "sub": "Attributed to Purkhu, around 1780"},
+{"title": "A hard century", "say": "They rose as Mughal power weakened and Afghan invasions swept through the region.", "tpl": "card", "big": "1700s Punjab", "body": "Mughal decline and Afghan invasions."},
+{"title": "Some of the misls", "say": "Twelve are usually counted. Among them were the Ahluwalia, Ramgarhia, Kanhaiya, Bhangi and Sukerchakia.", "tpl": "table", "cols": ["Misl", "A known leader"], "rows": [["Ahluwalia", "Jassa Singh"], ["Ramgarhia", "Jassa Singh"], ["Kanhaiya", "Jai Singh"], ["Sukerchakia", "Ranjit Singh"]], "note": "A selection, not the full list"},
+{"title": "A confederacy", "say": "Each misl had its own chief and lands. For shared matters, leaders met at Amritsar and passed joint resolutions.", "tpl": "diagram", "shapes": [{"box": [18, 6, 64, 17], "label": "Separate misls"}, {"arrow": [50, 24, 50, 35]}, {"box": [18, 36, 64, 17], "label": "Meet at Amritsar", "fill": true}, {"arrow": [50, 54, 50, 65]}, {"box": [18, 66, 64, 17], "label": "Joint resolution"}], "note": "Simplified; cooperation varied"},
+{"title": "Friends and rivals", "say": "They could unite against outside threats, yet they also fought one another over land and influence.", "tpl": "card", "big": "Unity had limits", "body": "Alliances shifted over time."},
+{"title": "From many to one", "say": "Ranjit Singh of the Sukerchakia misl took Lahore in seventeen ninety nine and went on to build a Sikh kingdom.", "tpl": "card", "big": "Lahore, 1799", "body": "A step from confederacy to kingdom."}
+]};

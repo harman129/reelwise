@@ -1,0 +1,9 @@
+/* ===== r376 · psych — templates only (ink) ===== */
+MOTIONS.r376={topic:'psych',quiz:'psych-7',voice:'bm_george',theme:'ink',audio:'r376',dur:[6.17, 7.37, 6.05, 6.51, 5.74, 6.31],scenes:[
+{"title": "A body on alert", "say": "An exam, a deadline, a near miss. Stress is your body and mind responding to a demand.", "tpl": "photo", "img": "r376-exam", "caption": "An empty exam room", "sub": "Pressure can start before the test does"},
+{"title": "The alarm", "say": "When your brain senses a threat, adrenaline acts within seconds. Cortisol follows more slowly, over minutes.", "tpl": "diagram", "shapes": [{"box": [18, 6, 64, 17], "label": "Brain senses threat", "fill": true}, {"arrow": [50, 24, 50, 35]}, {"box": [18, 36, 64, 17], "label": "Adrenaline: seconds"}, {"arrow": [50, 54, 50, 65]}, {"box": [18, 66, 64, 17], "label": "Cortisol: minutes"}], "note": "Simplified stress response"},
+{"title": "What you may notice", "say": "The heart beats faster, breathing quickens and muscles tense. Energy is made ready for action.", "tpl": "table", "cols": ["Change", "Helps with"], "rows": [["Faster heart", "Moving blood"], ["Quicker breathing", "Taking in oxygen"], ["Released glucose", "Fuel for action"]]},
+{"title": "Short bursts help", "say": "A short burst can sharpen your focus and get you moving. The trouble is stress that stays switched on.", "tpl": "card", "big": "On, then off", "body": "Recovery matters as much as the alarm."},
+{"title": "When it lingers", "say": "Long lasting stress is linked with poor sleep, trouble concentrating and health problems.", "tpl": "card", "big": "Chronic stress", "body": "If it keeps disrupting life, talk to a health professional."},
+{"title": "Turning it down", "say": "Slow breathing with a long exhale, movement, sleep and talking to someone can all help you settle.", "tpl": "card", "big": "Breathe out slowly", "body": "Small steps, not a cure-all."}
+]};
