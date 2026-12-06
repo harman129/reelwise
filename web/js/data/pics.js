@@ -749,3 +749,15 @@ Object.assign(PICS,{"r304-stall": {"ar": 1.3333, "credit": "David Wright · CC B
 
 /* photos for r305 */
 Object.assign(PICS,{"r305-eb": {"ar": 2.3803, "credit": "AnonymousUnknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:EB1911_Joinery_-_Fig._3.%E2%80%94Dovetails.jpg"}, "r305-done": {"ar": 1.3333, "credit": " · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Finished_dovetail.jpg"}});
+
+/* photos for r306 */
+Object.assign(PICS,{"r306-line": {"ar": 1.5006, "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio · CC BY 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg"}});
+
+/* photos for r307 */
+Object.assign(PICS,{"r307-label": {"ar": 3.208, "credit": "Sokolikmawwer0 · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Ingredients_and_tartrazine_warning_on_confectionery_label.jpg"}});
+
+/* photos for r308 */
+Object.assign(PICS,{"r308-move": {"ar": 0.6667, "credit": "Guy Sie from Utrecht, Netherlands · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Stowa_Antea_ETA_2824_macro_(3389998183).jpg"}});
+
+/* photos for r310 */
+Object.assign(PICS,{"r310-appia": {"ar": 1.5041, "credit": "Livioandronico2013 · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Appian_Way.jpg"}, "r310-map": {"ar": 0.9167, "credit": "Javierfv1212 · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Roman_conquest_of_Italy.PNG"}});

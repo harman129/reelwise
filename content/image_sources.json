@@ -4752,5 +4752,65 @@
   "key": "r305",
   "name": "r305-done",
   "file": "img/r305-done.jpg"
+ },
+ {
+  "title": "File:001 Car factory assembly line - Opel factory in Gliwice, Poland.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY 3.0",
+  "artist": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+  "page": "https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg",
+  "key": "r306",
+  "name": "r306-line",
+  "file": "img/r306-line.jpg"
+ },
+ {
+  "title": "File:Ingredients and tartrazine warning on confectionery label.jpg",
+  "w": 1280,
+  "h": 399,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Sokolikmawwer0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ingredients_and_tartrazine_warning_on_confectionery_label.jpg",
+  "key": "r307",
+  "name": "r307-label",
+  "file": "img/r307-label.jpg"
+ },
+ {
+  "title": "File:Stowa Antea ETA 2824 macro (3389998183).jpg",
+  "w": 1280,
+  "h": 1920,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Guy Sie from Utrecht, Netherlands",
+  "page": "https://commons.wikimedia.org/wiki/File:Stowa_Antea_ETA_2824_macro_(3389998183).jpg",
+  "key": "r308",
+  "name": "r308-move",
+  "file": "img/r308-move.jpg"
+ },
+ {
+  "title": "File:Appian Way.jpg",
+  "w": 1280,
+  "h": 851,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Livioandronico2013",
+  "page": "https://commons.wikimedia.org/wiki/File:Appian_Way.jpg",
+  "key": "r310",
+  "name": "r310-appia",
+  "file": "img/r310-appia.jpg"
+ },
+ {
+  "title": "File:Roman conquest of Italy.PNG",
+  "w": 1100,
+  "h": 1200,
+  "mime": "image/png",
+  "lic": "Public domain",
+  "artist": "Javierfv1212",
+  "page": "https://commons.wikimedia.org/wiki/File:Roman_conquest_of_Italy.PNG",
+  "key": "r310",
+  "name": "r310-map",
+  "file": "img/r310-map.jpg"
  }
 ]
