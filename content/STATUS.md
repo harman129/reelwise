@@ -616,3 +616,8 @@ Next: queue line 287 (r286).
 - r588 done: A|ww1|Tunnelling and mine warfare: ink theme, bm_george, quiz ww1-4; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r586, r588); audio not listened to.
 - r589 done: A|ww2|Radio jamming: radar theme, af_bella, quiz ww2-2; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r586, r588); audio not listened to.
 - r590 done: A|sikh|Gunpowder supply: gold theme, af_heart, quiz sikh-5; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r586, r588); audio not listened to.
+- r591 done: A|hvac|Humidity: blue theme, am_michael, quiz hvac-10; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r591); audio not listened to.
+- r592 done: A|hyd|Contamination and filters: tin theme, bf_emma, quiz hyd-16; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r591); audio not listened to.
+- r593 done: A|mech|Differential gear: chart theme, bm_george, quiz mech-17; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r591); audio not listened to.
+- r594 done: A|drone|Drone regulations: collage theme, af_bella, quiz drone-15; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r591); audio not listened to.
+- r595 done: A|ocirc|Open ground: cipher theme, af_heart, quiz ocirc-14; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r591); audio not listened to.

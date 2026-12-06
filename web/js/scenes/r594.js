@@ -1,0 +1,9 @@
+/* ===== r594 · drone — templates only (collage) ===== */
+MOTIONS.r594={topic:'drone',quiz:'drone-15',voice:'af_bella',theme:'collage',audio:'r594',dur:[7.66, 7.35, 9.48, 8.98, 6.96, 5.98],scenes:[
+{"title": "Rules vary", "say": "Drone rules differ from country to country and change over time. Always check your own aviation authority before you fly.", "tpl": "card", "big": "Check local rules", "body": "They differ by country.", "note": "First step"},
+{"title": "Common themes", "say": "Many places share a few themes. Keep the drone in sight, stay below a set height, and keep away from airports and crowds.", "tpl": "steps", "steps": [["In sight", "Keep visual contact"], ["Stay low", "Below a height limit"], ["Keep clear", "Airports and crowds"]], "caption": "Typical rules"},
+{"title": "Registration", "say": "Some countries require drones above a certain weight to be registered, and some need a licence or test for certain flights. The details are set locally.", "tpl": "card", "big": "Register if required", "body": "Weight and use decide.", "note": "Paperwork"},
+{"title": "No-fly zones", "say": "Airports, prisons and some government sites are often restricted. Many drones and apps show restricted areas, but you remain responsible.", "tpl": "card", "big": "Restricted areas", "body": "You stay responsible.", "note": "Airspace"},
+{"title": "Privacy", "say": "Filming people or private property can break privacy laws. A camera in the air does not remove those rules.", "tpl": "beforeafter", "before": {"label": "Public view", "lines": ["Scenery", "Your own property"]}, "after": {"label": "Take care", "lines": ["Private gardens", "People without consent"]}, "caption": "Cameras"},
+{"title": "Takeaway", "say": "Know the rules, plan the flight, and respect people and airspace. The responsibility is yours.", "tpl": "card", "big": "Know before you go", "body": "Rules, people, airspace.", "note": "In short"}
+]};

@@ -1,0 +1,9 @@
+/* ===== r592 · hyd — templates only (tin) ===== */
+MOTIONS.r592={topic:'hyd',quiz:'hyd-16',voice:'bf_emma',theme:'tin',audio:'r592',dur:[7.44, 7.06, 6.53, 6.79, 5.43, 5.5],scenes:[
+{"title": "Tight clearances", "say": "Hydraulic pumps and valves have very small gaps between moving parts. Even tiny particles in the oil can scratch and wear them.", "tpl": "card", "big": "Small gaps, small particles", "body": "Dirt wears precise parts.", "note": "Why it matters"},
+{"title": "Where dirt comes from", "say": "Contamination can be built in during assembly, worn off the components, or let in through seals, breathers and open fittings.", "tpl": "steps", "steps": [["Built in", "Left from assembly"], ["Worn off", "From moving parts"], ["Let in", "Seals and fittings"]], "caption": "Sources"},
+{"title": "Filters", "say": "Filters trap particles as oil flows through. Systems often place them on the return line, the pressure line, or both.", "tpl": "table", "cols": ["", "Return line", "Pressure line"], "rows": [["Job", "Cleans oil going back", "Protects sensitive valves"]], "caption": "Placement"},
+{"title": "Breathers", "say": "As the oil level changes, the tank breathes air in and out. A breather filters that air so dust does not enter with it.", "tpl": "card", "big": "Clean air in", "body": "Filter the tank breathing.", "note": "Tank"},
+{"title": "Water and air", "say": "Water and air in the oil are contamination too. They can cause foaming, rust and poor performance.", "tpl": "beforeafter", "before": {"label": "Clean oil", "lines": ["Steady response", "Smooth pressure"]}, "after": {"label": "Water or air", "lines": ["Foam and rust", "Spongy action"]}, "caption": "Not only dirt"},
+{"title": "Takeaway", "say": "Many hydraulic failures start with dirty oil. Good filters and clean handling are cheap protection.", "tpl": "card", "big": "Keep the oil clean", "body": "Filters and careful handling.", "note": "In short"}
+]};

@@ -1,0 +1,9 @@
+/* ===== r595 · ocirc — templates only (cipher) ===== */
+MOTIONS.r595={topic:'ocirc',quiz:'ocirc-14',voice:'af_heart',theme:'cipher',audio:'r595',dur:[6.17, 6.99, 7.99, 6.39, 5.33, 8.59],scenes:[
+{"title": "What the ground does", "say": "In a three-pin outlet, the ground wire gives fault current a safe, low-resistance path back to the supply.", "tpl": "steps", "steps": [["Fault", "Live wire touches the case"], ["Ground wire", "Carries the fault current"], ["Breaker trips", "Power is cut"]], "caption": "Safety path"},
+{"title": "When it is open", "say": "An open ground means that wire is broken or missing. The appliance still works normally, so nothing seems wrong.", "tpl": "card", "big": "Works, but unsafe", "body": "The fault path is missing.", "note": "Hidden fault"},
+{"title": "The danger", "say": "If a fault then energises the metal case, there is no ground path to trip the breaker. The case stays live until someone touches it.", "tpl": "beforeafter", "before": {"label": "Ground intact", "lines": ["Breaker trips", "Case made safe"]}, "after": {"label": "Ground open", "lines": ["Breaker may not trip", "Case stays live"]}, "caption": "After a fault"},
+{"title": "Finding it", "say": "A simple plug-in outlet tester can show an open ground. A meter can also check for a ground connection.", "tpl": "card", "big": "Test the outlet", "body": "A cheap tester shows it.", "note": "Checking"},
+{"title": "Bad shortcuts", "say": "A plug adapter that skips the third pin does not create a ground. It only lets the plug fit.", "tpl": "card", "big": "Adapters do not ground", "body": "The path is still missing.", "note": "Avoid"},
+{"title": "Real fixes", "say": "The proper fix is to restore the ground wire. Where that is not possible, a GFCI adds shock protection, though it does not create a ground.", "tpl": "card", "big": "Restore the ground", "body": "Or add a GFCI.", "note": "Repair"}
+]};
