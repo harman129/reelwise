@@ -501,3 +501,8 @@ Next: queue line 287 (r286).
 - r473 done: ww1|Mark I tank mechanics: 6 scenes, bm_george, parch theme, 0 picture(s), quiz ww1-13. check_reel + overlap check passed; audio not listened to.
 - r474 done: philo|Kant: 6 scenes, af_heart, book theme, 0 picture(s), quiz philo-9. check_reel + overlap check passed; audio not listened to.
 - r475 done: nego|Good cop bad cop: 5 scenes, am_michael, news theme, 0 picture(s), quiz nego-7. check_reel + overlap check passed; audio not listened to.
+- r476 done: math|Pi: 6 scenes, bf_emma, ink theme, 0 pictures, quiz math-6. check_reel + overlap check passed; audio not listened to.
+- r477 done: watch|Gear trains: 6 scenes, bm_george, tin theme, 0 pictures, quiz watch-7. check_reel + overlap check passed; audio not listened to.
+- r478 done: comp|Routers: 6 scenes, af_bella, blue theme, 0 pictures, quiz comp-6. check_reel + overlap check passed; audio not listened to.
+- r479 done: chem|Catalysts: 6 scenes, am_michael, chalk theme, 0 pictures, quiz chem-12. check_reel + overlap check passed; audio not listened to.
+- r480 done: mech|Flywheels: 6 scenes, af_heart, gold theme, 0 pictures, quiz mech-11. check_reel + overlap check passed; audio not listened to.

@@ -1,0 +1,9 @@
+/* ===== r476 · math — templates only (ink) ===== */
+MOTIONS.r476={topic:'math',quiz:'math-6',voice:'bf_emma',theme:'ink',audio:'r476',dur:[6.43, 6.63, 7.39, 6.82, 5.33, 7.49],scenes:[
+{"title": "What pi is", "say": "Pi is the ratio of a circle's circumference to its diameter. It is about three point one four one five nine.", "tpl": "card", "big": "π ≈ 3.14159", "body": "Circumference divided by diameter.", "note": "Same for every circle"},
+{"title": "Measure it yourself", "say": "Take any round object. Measure around it, then across it, and divide. You get a number close to pi, whatever the size.", "tpl": "steps", "steps": [["Around", "Measure the circumference"], ["Across", "Measure the diameter"], ["Divide", "Around ÷ across ≈ 3.14"]], "caption": "A kitchen experiment"},
+{"title": "A number that never ends", "say": "Pi is irrational. Its decimal digits never end and never fall into a repeating pattern, so no fraction equals it exactly.", "tpl": "card", "big": "Irrational", "body": "No end, no repeating block.", "note": "Fractions only approximate it"},
+{"title": "Archimedes and fractions", "say": "Archimedes trapped pi between polygons drawn inside and outside a circle. Simple fractions give handy estimates.", "tpl": "table", "cols": ["Fraction", "Quality"], "rows": [["22/7", "About 3.1429, a little high"], ["355/113", "About 3.1415929, very close"]], "caption": "Classic approximations"},
+{"title": "Where you use it", "say": "Pi turns up wherever circles and waves do. The two most common formulas use it directly.", "tpl": "table", "cols": ["Quantity", "Formula"], "rows": [["Circumference", "π × diameter"], ["Area", "π × radius²"]], "caption": "Circle formulas"},
+{"title": "In short", "say": "Pi is the fixed ratio of a circle's edge to its width. Its digits go on forever, and a few of them are plenty for everyday work.", "tpl": "card", "big": "One ratio, every circle", "body": "Irrational, constant, useful.", "note": "Recap"}
+]};
