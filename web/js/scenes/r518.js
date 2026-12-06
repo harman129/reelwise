@@ -1,0 +1,9 @@
+/* ===== r518 · mfg — templates only (radar) ===== */
+MOTIONS.r518={topic:'mfg',quiz:'mfg-2',voice:'am_michael',theme:'radar',audio:'r518',dur:[9.17, 7.71, 10.08, 7.9, 9.72, 8.95],scenes:[
+{"title":"Computer control","say":"CNC stands for computer numerical control. A computer follows written instructions to move a cutting tool with great repeatability.","tpl":"card","big":"Numbers move the tool","body":"Computer numerical control.","note":"Definition"},
+{"title":"From idea to part","say":"A part starts as a digital design. Software turns it into tool paths, and then into a program the machine reads.","tpl":"steps","steps":[["CAD","Design the part"],["CAM","Plan the tool paths"],["G-code","Write the machine program"],["Machine","Cut the part"]],"caption":"Design to metal"},
+{"title":"Axes","say":"A basic mill moves along three directions, called X, Y, and Z. Five-axis machines can also tilt, reaching more faces in one setup.","tpl":"table","cols":["Axis","Movement"],"rows":[["X","Left and right"],["Y","Forward and back"],["Z","Up and down"]],"caption":"Three basic axes"},
+{"title":"G-code","say":"G-code is a list of simple commands, such as move to a position, at a given speed. The machine runs them in order.","tpl":"card","big":"Commands in order","body":"Move here, at this speed.","note":"Commands"},
+{"title":"Taking material away","say":"A CNC mill is a subtractive process. It starts with a block and cuts material away, usually with coolant to carry away heat and chips.","tpl":"beforeafter","before":{"label":"Block","lines":["Raw material"]},"after":{"label":"Part","lines":["Material cut away"]},"caption":"Subtractive machining"},
+{"title":"In short","say":"CNC combines a design, a program, and a moving tool. Once the program is proven, the machine can repeat it part after part.","tpl":"card","big":"Same part, again","body":"Once the program is proven.","note":"Recap"}
+]};

@@ -1,0 +1,9 @@
+/* ===== r519 · mech — templates only (wood) ===== */
+MOTIONS.r519={topic:'mech',quiz:'mech-13',voice:'bf_emma',theme:'wood',audio:'r519',dur:[6.77, 8.4, 6.77, 6.65, 7.51, 4.25],scenes:[
+{"title":"Where weight acts","say":"The center of gravity is the point where an object's weight can be treated as acting. For a uniform ruler, it sits at the middle.","tpl":"card","big":"One point for weight","body":"Balance a ruler on a finger.","note":"Definition"},
+{"title":"The tipping rule","say":"An object stays upright while a vertical line down from its center of gravity falls inside its base. Once that line passes the edge, it tips over.","tpl":"steps","steps":[["Tilt","Lean the object"],["Line","Drop a vertical line from the center"],["Inside the base?","It rights itself"],["Past the edge?","It tips over"]],"caption":"Check the line"},
+{"title":"Low is stable","say":"Lower the center of gravity and an object must be tilted further before the line leaves the base. That makes it harder to tip.","tpl":"beforeafter","before":{"label":"High center","lines":["Tips after a small lean"]},"after":{"label":"Low center","lines":["Needs a bigger lean"]},"caption":"Height matters"},
+{"title":"Wide base","say":"A wider base also helps, because the edge is farther from the center line. Race cars are low and wide for this reason.","tpl":"card","big":"Low and wide","body":"Harder to tip.","note":"Stability"},
+{"title":"Loaded vehicles","say":"A tall load raises a truck's center of gravity, so it rolls over more easily on a sharp turn. Loads are packed low where possible.","tpl":"card","big":"Pack heavy things low","body":"A tall load tips sooner.","note":"Vehicles"},
+{"title":"In short","say":"Find the center of gravity, check the line against the base, and keep the weight low.","tpl":"card","big":"Low and wide wins","body":"Check the line.","note":"Recap"}
+]};

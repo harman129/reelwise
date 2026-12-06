@@ -541,3 +541,8 @@ Next: queue line 287 (r286).
 - r513 done: A|mech|Flywheels: 6 scenes, bf_emma, blue theme, 0 pictures, quiz mech-12. check_reel + overlap check passed; audio not listened to.
 - r514 done: A|sikh|Mint and coinage: 6 scenes, af_bella, gold theme, 0 pictures, quiz sikh-14. check_reel + overlap check passed; audio not listened to.
 - r515 done: A|ai|Fine-tuning: 6 scenes, af_heart, light theme, 0 pictures, quiz ai-14. check_reel + overlap check passed; audio not listened to.
+- r516 done: electr|Tools of the trade: 6 scenes, bm_george, graph theme, 0 pictures, quiz electr-12; check_reel + overlap check passed (one fix: card note repeated a title where flagged); audio not listened to.
+- r517 done: pattern|Pattern breather 19: 6 scenes, af_bella, collage theme, 0 pictures, quiz natp-15; check_reel + overlap check passed (one fix: card note repeated a title where flagged); audio not listened to.
+- r518 done: mfg|CNC: 6 scenes, am_michael, radar theme, 0 pictures, quiz mfg-2; check_reel + overlap check passed (one fix: card note repeated a title where flagged); audio not listened to.
+- r519 done: mech|Center of gravity: 6 scenes, bf_emma, wood theme, 0 pictures, quiz mech-13; check_reel + overlap check passed (one fix: card note repeated a title where flagged); audio not listened to.
+- r520 done: deep|Quitting social media: 6 scenes, af_heart, ink theme, 0 pictures, quiz deep-8; check_reel + overlap check passed (one fix: card note repeated a title where flagged); audio not listened to.
