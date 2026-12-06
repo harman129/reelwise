@@ -1,0 +1,9 @@
+/* ===== r542 · ww2 — templates only (radar) ===== */
+MOTIONS.r542={topic:'ww2',quiz:'ww2-14',voice:'am_michael',theme:'radar',audio:'r542',dur:[8.31, 8.64, 8.76, 8.31, 9.89, 7.97],scenes:[
+{"title": "Hunting what you cannot see", "say": "Submarines hide underwater, where radio waves do not travel far. Sound does, so navies turned to sound to find them.", "tpl": "card", "big": "Use sound", "body": "Sound travels well in water.", "note": "The problem"},
+{"title": "Ping and echo", "say": "A British system called ASDIC sent out a pulse of sound and listened for the echo. Later the general term sonar became common.", "tpl": "steps", "steps": [["Send a pulse", "From the ship's hull"], ["Pulse hits a solid object", "Part bounces back"], ["Listen for the echo", "Time gives distance"]], "caption": "How it works"},
+{"title": "Time to distance", "say": "Sound in seawater travels about fifteen hundred metres each second. Halve the round-trip time, then multiply, to get the distance.", "tpl": "number", "value": 1500, "dec": 0, "label": "≈ m per second", "note": "Sound in seawater, approximate"},
+{"title": "A made-up example", "say": "Say an echo returns after two seconds. Sound went out and back, so one way is one second, about fifteen hundred metres.", "tpl": "table", "cols": ["Step", "Value"], "rows": [["Round trip", "2 s (example)"], ["One way", "1 s"], ["Distance", "≈ 1,500 m"]], "caption": "Illustrative numbers"},
+{"title": "Limits", "say": "Water layers of different temperature can bend sound and hide targets. Ships also had trouble holding contact on a submarine just beneath them.", "tpl": "card", "big": "Not perfect", "body": "Water layers bend sound.", "note": "Drawbacks"},
+{"title": "In short", "say": "Active sonar turns echoes into distance. It helped escorts search for submarines, but ocean conditions limited it.", "tpl": "card", "big": "Echo = distance", "body": "Useful, but limited.", "note": "Recap"}
+]};

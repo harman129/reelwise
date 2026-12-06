@@ -1,0 +1,9 @@
+/* ===== r544 · psych — templates only (collage) ===== */
+MOTIONS.r544={topic:'psych',quiz:'psych-10',voice:'af_bella',theme:'collage',audio:'r544',dur:[7.25, 8.28, 6.84, 8.98, 7.08, 5.28],scenes:[
+{"title": "Following the crowd", "say": "Social proof is the habit of using other people's behaviour as a guide for what is right, especially when we feel unsure.", "tpl": "card", "big": "Others as a guide", "body": "Strongest when unsure.", "note": "Definition"},
+{"title": "Where the term comes from", "say": "The psychologist Robert Cialdini popularised the term social proof in his book Influence, first published in nineteen eighty-four.", "tpl": "timeline", "events": [["1984", "Cialdini's book Influence"], ["Today", "Reviews, ratings, bestseller labels"]]},
+{"title": "Everyday examples", "say": "A busy restaurant seems better than an empty one. Star ratings and bestseller labels work in the same way.", "tpl": "steps", "steps": [["See what others choose", "Queue, ratings, counts"], ["Assume it is a good sign", "A mental shortcut"], ["Copy the choice", ""]], "caption": "The shortcut"},
+{"title": "Does it work", "say": "Hotel studies found guests were more likely to reuse towels when told that most other guests did. Messages about the group's behaviour can matter.", "tpl": "card", "big": "Group messages", "body": "Can shift choices.", "note": "Evidence"},
+{"title": "Be careful", "say": "The crowd can be wrong, and numbers can be faked. Ask whether the ratings are real and whether the choice fits your own needs.", "tpl": "card", "big": "Check the crowd", "body": "Popular is not proof.", "note": "Caution"},
+{"title": "In short", "say": "We watch others to decide. It is a useful shortcut, but check the evidence behind it.", "tpl": "card", "big": "Useful shortcut", "body": "Verify before following.", "note": "Recap"}
+]};

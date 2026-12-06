@@ -566,3 +566,8 @@ Next: queue line 287 (r286).
 - r538 done: watch|Complications: gold theme, bf_emma, quiz watch-10; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
 - r539 done: phone|Design cycles: neon theme, am_michael, quiz phone-9 (one fix: caption repeated title); 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
 - r540 done: pol|Political parties: news theme, af_heart, quiz pol-10; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r541 done: chem|Energy in reactions: chalk theme, bm_george, quiz chem-15; 5 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r542 done: ww2|Sonar and ASDIC: radar theme, am_michael, quiz ww2-14; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r543 done: plumb|Faucet cartridges: tin theme, bf_emma, quiz plumb-8; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r544 done: psych|Social proof: collage theme, af_bella, quiz psych-10; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r545 done: agri|Greenhouses: nature theme, am_michael, quiz agri-9; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.

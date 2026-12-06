@@ -1,0 +1,9 @@
+/* ===== r545 · agri — templates only (nature) ===== */
+MOTIONS.r545={topic:'agri',quiz:'agri-9',voice:'am_michael',theme:'nature',audio:'r545',dur:[6.87, 10.01, 7.32, 7.23, 5.98, 6.94],scenes:[
+{"title": "A shelter for plants", "say": "A greenhouse is a building with a clear roof and walls that lets in light while giving crops protection from weather.", "tpl": "card", "big": "Light in, weather out", "body": "A controlled space.", "note": "Idea"},
+{"title": "Why it stays warm", "say": "Sunlight passes through the glass or plastic and warms the soil and plants. The covering mostly stops that warm air mixing with cold air outside.", "tpl": "steps", "steps": [["Sunlight enters", "Through clear cover"], ["Surfaces warm up", "Soil, plants, benches"], ["Warm air stays inside", "The cover blocks mixing"]], "caption": "Trapped warmth"},
+{"title": "What growers control", "say": "Growers adjust vents, shade cloth, heating, and watering. This keeps plants from getting too hot or too dry.", "tpl": "table", "cols": ["Tool", "Purpose"], "rows": [["Vents", "Release hot air"], ["Shade cloth", "Cut strong sun"], ["Heating", "Guard against cold"], ["Watering", "Keep roots moist"]], "caption": "Climate control"},
+{"title": "Benefits", "say": "A greenhouse can start seedlings early, extend the growing season, and shield crops from frost and some pests.", "tpl": "card", "big": "Longer season", "body": "Early starts, less frost.", "note": "Benefit"},
+{"title": "Watch the humidity", "say": "Warm, damp, still air can encourage plant diseases. Good airflow helps reduce that risk.", "tpl": "card", "big": "Keep air moving", "body": "Damp air invites disease.", "note": "Risk"},
+{"title": "In short", "say": "A greenhouse holds warmth and gives growers control. Vents, shade and watering keep conditions right.", "tpl": "card", "big": "Held warmth", "body": "Plus careful control.", "note": "Recap"}
+]};
