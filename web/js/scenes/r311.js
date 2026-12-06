@@ -1,0 +1,9 @@
+/* ===== r311 · philo Epicurus — templates only (mosaic) ===== */
+MOTIONS.r311={topic:'philo',quiz:'philo-6',voice:'af_heart',theme:'mosaic',audio:'r311',dur:[7.44, 6.75, 6.75, 5.57, 5.59, 4.87],scenes:[
+{"title": "A garden in Athens", "say": "Epicurus was a Greek philosopher, born in 341 BC. In Athens he taught in a school called the Garden.", "tpl": "photo", "img": "r311-bust", "caption": "Epicurus, a marble portrait"},
+{"title": "What pleasure means", "say": "For him the aim of life was pleasure. He meant mostly freedom from bodily pain and a calm, untroubled mind.", "tpl": "beforeafter", "before": {"label": "A common guess", "lines": ["Feasts", "Luxury", "Always more"]}, "after": {"label": "His meaning", "lines": ["No pain in the body", "No turmoil in the mind"]}},
+{"title": "Sort your desires", "say": "He sorted desires into kinds. Some are natural and needed, some natural but not needed, and some empty.", "tpl": "table", "cols": ["Desire", "Example"], "rows": [["Natural, needed", "Food when hungry"], ["Natural, not needed", "Fancy dishes"], ["Empty", "Endless fame"]], "caption": "Examples are illustrations"},
+{"title": "Friends", "say": "He valued friendship highly. Trusted friends give a sense of safety that wealth cannot promise.", "tpl": "card", "big": "Friendship", "body": "a main source of a secure, happy life"},
+{"title": "On death", "say": "He argued that death is nothing to us. Where we are, death is not, and where death is, we are not.", "tpl": "steps", "steps": [["Good and bad", "Need someone to feel them"], ["Death", "Ends all feeling"], ["So", "Being dead cannot hurt us"]]},
+{"title": "Try it", "say": "Next time you want something, ask what happens if you get it, and what happens if you do not.", "tpl": "card", "big": "Ask first", "body": "Do I need this, or only want more?"}
+]};

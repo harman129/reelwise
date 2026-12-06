@@ -294,3 +294,8 @@ Next: queue line 287 (r286).
 - r308 done: B|watch|Jewels in watches: 6 scenes, bf_emma, gold theme, 1 picture (CC BY-SA 2.0), added quiz watch-5; check_reel + overlap check passed; audio not listened to.
 - r309 done: A|ocirc|Series circuit failures: 6 scenes, af_bella, chalk theme, no pictures, added quiz ocirc-8; check_reel + overlap check passed; audio not listened to.
 - r310 done: B|whist|Rise of Rome: 6 scenes, bm_george, parch theme, 2 pictures (CC BY-SA 4.0, public domain), added quiz whist-6; check_reel + overlap check passed; audio not listened to.
+- r311 done: B|philo|Epicurus: 6 scenes, af_heart, mosaic theme, 1 picture (bust, public domain), added quiz philo-6; check_reel + overlap check passed; audio not listened to.
+- r312 done: B|psych|Sleep: 6 scenes, am_michael, night theme, 1 picture (hypnogram, CC BY-SA 3.0), added quiz psych-6, one fix (step label repeated the reel name); check_reel + overlap check passed; audio not listened to.
+- r313 done: A|eng|Engine cooling: 6 scenes, bf_emma, tin theme, 1 picture (thermostat, CC BY-SA 4.0), loop labelled simplified sketch, added quiz eng-9; check_reel + overlap check passed; audio not listened to.
+- r314 done: A|hyd|Hydraulic fluid: 6 scenes, bm_george, blue theme, 1 picture (power unit, CC BY-SA 4.0), added quiz hyd-8; check_reel + overlap check passed; audio not listened to.
+- r315 done: B|groc|Supply chain: 6 scenes, af_bella, news theme, no pictures, bullwhip numbers labelled made-up, added quiz groc-5; check_reel + overlap check passed; audio not listened to.

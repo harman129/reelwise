@@ -4812,5 +4812,53 @@
   "key": "r310",
   "name": "r310-map",
   "file": "img/r310-map.jpg"
+ },
+ {
+  "title": "File:Epicurus bust2.jpg",
+  "w": 590,
+  "h": 1000,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Interstate295revisited at English Wikipedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Epicurus_bust2.jpg",
+  "key": "r311",
+  "name": "r311-bust",
+  "file": "img/r311-bust.jpg"
+ },
+ {
+  "title": "File:Sleep Hypnogram.svg",
+  "w": 1280,
+  "h": 645,
+  "mime": "image/svg+xml",
+  "lic": "CC BY-SA 3.0",
+  "artist": "RazerM",
+  "page": "https://commons.wikimedia.org/wiki/File:Sleep_Hypnogram.svg",
+  "key": "r312",
+  "name": "r312-hyp",
+  "file": "img/r312-hyp.jpg"
+ },
+ {
+  "title": "File:1-1111 Automobile Thermostat 20180929 1730.jpg",
+  "w": 1280,
+  "h": 1171,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "1-1111",
+  "page": "https://commons.wikimedia.org/wiki/File:1-1111_Automobile_Thermostat_20180929_1730.jpg",
+  "key": "r313",
+  "name": "r313-stat",
+  "file": "img/r313-stat.jpg"
+ },
+ {
+  "title": "File:Hydraulic power pack with desiccant breather.png",
+  "w": 325,
+  "h": 250,
+  "mime": "image/png",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Giebel Group",
+  "page": "https://commons.wikimedia.org/wiki/File:Hydraulic_power_pack_with_desiccant_breather.png",
+  "key": "r314",
+  "name": "r314-pack",
+  "file": "img/r314-pack.jpg"
  }
 ]

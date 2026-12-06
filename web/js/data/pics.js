@@ -761,3 +761,15 @@ Object.assign(PICS,{"r308-move": {"ar": 0.6667, "credit": "Guy Sie from Utrecht,
 
 /* photos for r310 */
 Object.assign(PICS,{"r310-appia": {"ar": 1.5041, "credit": "Livioandronico2013 · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Appian_Way.jpg"}, "r310-map": {"ar": 0.9167, "credit": "Javierfv1212 · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Roman_conquest_of_Italy.PNG"}});
+
+/* photos for r311 */
+Object.assign(PICS,{"r311-bust": {"ar": 0.59, "credit": "Interstate295revisited at English Wikipedia · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Epicurus_bust2.jpg"}});
+
+/* photos for r312 */
+Object.assign(PICS,{"r312-hyp": {"ar": 1.9845, "credit": "RazerM · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Sleep_Hypnogram.svg"}});
+
+/* photos for r313 */
+Object.assign(PICS,{"r313-stat": {"ar": 1.0931, "credit": "1-1111 · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:1-1111_Automobile_Thermostat_20180929_1730.jpg"}});
+
+/* photos for r314 */
+Object.assign(PICS,{"r314-pack": {"ar": 1.3, "credit": "Giebel Group · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Hydraulic_power_pack_with_desiccant_breather.png"}});

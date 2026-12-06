@@ -1,0 +1,9 @@
+/* ===== r312 · psych Sleep — templates only (night) ===== */
+MOTIONS.r312={topic:'psych',quiz:'psych-6',voice:'am_michael',theme:'night',audio:'r312',dur:[7.08, 8.07, 8.43, 8.11, 6.0, 6.0],scenes:[
+{"title": "Not switched off", "say": "Sleep is not the brain switching off. It moves through different stages, each with its own pattern of activity.", "tpl": "card", "big": "Busy nights", "body": "the sleeping brain stays active"},
+{"title": "The stages", "say": "There are three stages of non-REM sleep, from light to deep, and then REM sleep, where vivid dreams are common.", "tpl": "table", "cols": ["Stage", "What it is like"], "rows": [["N1", "Drifting off"], ["N2", "Light sleep"], ["N3", "Deep sleep"], ["REM", "Vivid dreams common"]]},
+{"title": "A night in cycles", "say": "Stages repeat in cycles of roughly ninety minutes. Deep sleep is mostly early, and REM grows longer toward morning.", "tpl": "photo", "img": "r312-hyp", "caption": "An example night", "sub": "Every night differs"},
+{"title": "Two forces", "say": "Sleepiness builds the longer you are awake. A daily body clock, set largely by light, also shapes when you feel alert.", "tpl": "beforeafter", "before": {"label": "Sleep pressure", "lines": ["Builds while awake", "Eases during sleep"]}, "after": {"label": "Body clock", "lines": ["Roughly 24 hours", "Set largely by light"]}},
+{"title": "Memory", "say": "Sleep helps the brain strengthen new memories. Staying up all night to study can work against you.", "tpl": "steps", "steps": [["Learn", "Take in something new"], ["Rest", "Memories are strengthened"], ["Recall", "Easier to bring back"]]},
+{"title": "How much", "say": "Most adults need at least seven hours. A regular wake time and a dark, quiet room can help.", "tpl": "number", "value": 7, "suffix": "+", "label": "hours for most adults", "sub": "Regular times help"}
+]};
