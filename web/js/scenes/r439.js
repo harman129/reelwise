@@ -1,0 +1,9 @@
+/* ===== r439 · eng — templates only (radar) ===== */
+MOTIONS.r439={topic:'eng',quiz:'eng-10',voice:'bf_emma',theme:'radar',audio:'r439',dur:[7.11, 8.67, 7.44, 8.95, 5.47, 4.06],scenes:[
+{"title":"Why engines shake","say":"Pistons and rods move up and down, and each firing stroke gives a push. If these forces do not cancel, the engine vibrates.","tpl":"card","big":"Vibration","body":"Moving parts and firing pushes.","note":"Balance is about cancelling forces"},
+{"title":"Spreading the pushes","say":"A four-stroke engine fires once every two crankshaft turns per cylinder. More cylinders share the work, so the pushes come closer together and feel smoother.","tpl":"steps","steps":[["4 cylinders","A push every half turn"],["6 cylinders","A push every third of a turn"],["More cylinders","Smoother running"]],"caption":"Per crankshaft turn"},
+{"title":"Firing order","say":"Firing order is the sequence in which the cylinders fire. It is chosen to spread the load along the crankshaft and keep the engine smooth.","tpl":"card","big":"Order","body":"The sequence the cylinders fire in.","note":"Not simply 1, 2, 3, 4"},
+{"title":"A common example","say":"A common firing order for an inline four is 1-3-4-2. Other orders exist, so always check the manual for a specific engine.","tpl":"steps","steps":[["1","Fires first"],["3","Then cylinder three"],["4","Then four"],["2","Then two"]],"caption":"Common inline-four order"},
+{"title":"Extra help","say":"Crankshaft counterweights and balance shafts add opposing forces. They cancel part of the shaking.","tpl":"card","big":"Counterweights","body":"Opposing masses cancel vibration.","note":"Some engines add balance shafts"},
+{"title":"In one picture","say":"Even pushes, a smart firing order, and counterweights give a smooth engine.","tpl":"steps","steps":[["Even pushes","More cylinders help"],["Order","Spreads the load"],["Weights","Cancel shaking"]],"caption":"Smoothness in short"}
+]};

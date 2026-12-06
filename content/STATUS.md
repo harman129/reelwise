@@ -461,3 +461,8 @@ Next: queue line 287 (r286).
 - r433 done: house|Roof trusses: 6 scenes, bm_george, wood theme, 0 picture(s), quiz house-7. check_reel + overlap check passed; audio not listened to.
 - r434 done: pinv|Sikh turban helmet research: 6 scenes, af_heart, night theme, 0 picture(s), no research results claimed (stated on screen), quiz pinv-11. check_reel + overlap check passed; audio not listened to.
 - r435 done: car|Recalls: 6 scenes, af_bella, news theme, 0 picture(s), quiz car-8. check_reel + overlap check passed; audio not listened to.
+- r436 done: agri|Pests: 6 scenes, bm_george, nature theme, 0 picture(s), quiz agri-5. check_reel + overlap check passed; audio not listened to.
+- r437 done: mech|Belts and chains: 6 scenes, af_heart, tin theme, 0 picture(s), quiz mech-9. check_reel + overlap check passed; audio not listened to.
+- r438 done: ocirc|Corroded terminals: 6 scenes, am_michael, graph theme, 0 picture(s), quiz ocirc-10. check_reel + overlap check passed; audio not listened to.
+- r439 done: eng|Engine balance and firing order: 6 scenes, bf_emma, radar theme, 0 picture(s), quiz eng-10. check_reel + overlap check passed; audio not listened to.
+- r440 done: punjab|Anglo-Sikh wars: 6 scenes, bm_george, parch theme, 0 picture(s), quiz punjab-11. check_reel + overlap check passed; audio not listened to.

@@ -1,0 +1,9 @@
+/* ===== r438 · ocirc — templates only (graph) ===== */
+MOTIONS.r438={topic:'ocirc',quiz:'ocirc-10',voice:'am_michael',theme:'graph',audio:'r438',dur:[7.13, 8.52, 6.82, 8.23, 8.33, 6.36],scenes:[
+{"title":"The white crust","say":"Battery terminals often grow a white, blue, or green crust. This is corrosion. It can hold current back.","tpl":"card","big":"Crust","body":"Corrosion on the terminals.","note":"It adds resistance to the circuit"},
+{"title":"Why it hurts","say":"The crust is a poor conductor. Current has to push through it, so the car may start slowly or not at all, even with a good battery.","tpl":"steps","steps":[["Corrosion","Poor conductor"],["Resistance","Current is held back"],["Symptoms","Slow or no start"]],"caption":"A good battery can look dead"},
+{"title":"Safety first","say":"Wear eye protection and gloves. Switch everything off. Battery corrosion can irritate skin and eyes.","tpl":"card","big":"Protect","body":"Glasses and gloves on.","note":"Keep sparks and flames away"},
+{"title":"Cleaning steps","say":"Disconnect the negative cable first. Scrub with baking soda mixed in water and a brush, then rinse and dry the terminals.","tpl":"steps","steps":[["Negative off","Disconnect it first"],["Scrub","Baking soda and water"],["Rinse and dry","Remove all residue"]],"caption":"Clean carefully"},
+{"title":"Reconnect and protect","say":"Reconnect the positive cable, then the negative last. Tighten firmly. A thin coat of terminal grease slows new corrosion.","tpl":"steps","steps":[["Positive on","Tighten"],["Negative last","Tighten"],["Grease","Thin protective coat"]],"caption":"Reverse order on the way back"},
+{"title":"In one picture","say":"Corrosion adds resistance. Clean it safely, reconnect negative last, and protect the terminals.","tpl":"steps","steps":[["Spot it","Crust on terminals"],["Clean it","Safely"],["Protect it","Thin grease"]],"caption":"Terminals in short"}
+]};
