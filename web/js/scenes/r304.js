@@ -1,0 +1,9 @@
+/* ===== r304 · econ GDP — templates only (chart) ===== */
+MOTIONS.r304={topic:'econ',quiz:'econ-5',voice:'af_bella',theme:'chart',audio:'r304',dur:[7.99, 10.78, 7.71, 8.23, 8.28, 8.21],scenes:[
+{"title": "Adding up an economy", "say": "Gross domestic product is the market value of final goods and services produced within a country over a period of time.", "tpl": "photo", "img": "r304-stall", "caption": "Goods for sale at a market stall"},
+{"title": "Count it once", "say": "Suppose wheat sells for one dollar, becomes flour sold for two, then bread sold for four. Only the final four counts, because it already includes the earlier steps.", "tpl": "bars", "items": [["Wheat", 1, "$1"], ["Flour", 2, "$2"], ["Bread (final)", 4, "$4"]], "caption": "GDP counts $4, not $7", "note": "Made-up prices"},
+{"title": "Who is buying", "say": "One way to total it is by spending: households, investment, government purchases, and exports minus imports.", "tpl": "card", "big": "C + I + G + (X − M)", "body": "Consumption, investment, government, net exports"},
+{"title": "Prices can fool you", "say": "If prices rise, GDP in money terms can grow even when no more is made. Real GDP strips out price changes.", "tpl": "table", "cols": ["", "Loaves", "Price", "Total"], "rows": [["Year 1", "100", "$4", "$400"], ["Year 2", "100", "$5", "$500"]], "caption": "Same bread, bigger number", "note": "Made-up economy"},
+{"title": "Share it out", "say": "Dividing by population gives GDP per person. It is an average, so it says nothing about who actually receives the income.", "tpl": "card", "big": "GDP ÷ people", "body": "An average hides the spread"},
+{"title": "What it leaves out", "say": "Unpaid care at home is largely missing, and so is much of the harm from pollution. GDP measures production, not wellbeing.", "tpl": "card", "big": "Not a happiness score", "body": "Read it alongside other measures"}
+]};

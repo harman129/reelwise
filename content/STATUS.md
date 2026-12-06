@@ -284,3 +284,8 @@ Next: queue line 287 (r286).
 - r298 done: B|deep|Attention residue: 6 scenes, am_michael, ink theme, 1 picture (CC0), added quiz deep-5, one fix (card repeated the reel name); check_reel + overlap check passed; audio not listened to.
 - r299 done: B|hvac|Heat pumps: 6 scenes, bf_emma, blue theme, 1 picture (CC BY-SA 4.0), added quiz hvac-5; check_reel + overlap check passed; audio not listened to.
 - r300 done: B|phone|Batteries: 6 scenes, bm_george, tin theme, 2 pictures (CC BY-SA 3.0), added quiz phone-5; check_reel + overlap check passed; audio not listened to.
+- r301 done: B|phys|Waves: 6 scenes, af_heart, radar theme, 1 picture (public domain), added quiz phys-5; check_reel + overlap check passed; audio not listened to.
+- r302 done: B|space|Tides: 6 scenes, am_michael, night theme, 2 pictures (CC BY 2.0), added quiz space-6, one fix (bulge drawn as an ellipse); check_reel + overlap check passed; audio not listened to.
+- r303 done: B|pol|Constitutions: 6 scenes, bf_emma, parch theme, 1 picture (public domain), added quiz pol-6; check_reel + overlap check passed; audio not listened to.
+- r304 done: B|econ|GDP: 6 scenes, af_bella, chart theme, 1 picture (CC BY-SA 2.0), prices labelled made-up, added quiz econ-5; check_reel + overlap check passed; audio not listened to.
+- r305 done: B|jwood|Dovetail variations: 6 scenes, bm_george, wood theme, 2 pictures (public domain, CC BY-SA 3.0), added quiz jwood-5, one fix (pull arrow direction); check_reel + overlap check passed; audio not listened to.

@@ -734,3 +734,18 @@ Object.assign(PICS,{"r300-cells": {"ar": 1.1611, "credit": "Phrontis · CC BY-SA
 
 /* photos for r298 */
 Object.assign(PICS,{"r298-desk": {"ar": 1.5006, "credit": "www.Pixel.la Free Stock Photos · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg"}});
+
+/* photos for r301 */
+Object.assign(PICS,{"r301-swell": {"ar": 1.1885, "credit": "Frank Wells / NOAA Weather in Focus Photo Contest 2015 · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Ocean_swell_from_a_winter_storm_far_to_the_north_thunders_ashore_as_hazardous_surf_(con0004172745).jpg"}});
+
+/* photos for r302 */
+Object.assign(PICS,{"r302-in": {"ar": 1.3333, "credit": "Dylan Kereluk from White Rock, Canada · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_-_Tide_In.jpg"}, "r302-out": {"ar": 1.3333, "credit": "Dylan Kereluk from White Rock, Canada · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_-_Tide_Out.jpg"}});
+
+/* photos for r303 */
+Object.assign(PICS,{"r303-us": {"ar": 0.8265, "credit": "Constitutional Convention, United States · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States_WDL2708.jpg"}});
+
+/* photos for r304 */
+Object.assign(PICS,{"r304-stall": {"ar": 1.3333, "credit": "David Wright · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Vegetable_Stall,_Brigg_Market_-_geograph.org.uk_-_1725905.jpg"}});
+
+/* photos for r305 */
+Object.assign(PICS,{"r305-eb": {"ar": 2.3803, "credit": "AnonymousUnknown author · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:EB1911_Joinery_-_Fig._3.%E2%80%94Dovetails.jpg"}, "r305-done": {"ar": 1.3333, "credit": " · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Finished_dovetail.jpg"}});
