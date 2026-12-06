@@ -1,0 +1,9 @@
+/* ===== r588 · ww1 — templates only (ink) ===== */
+MOTIONS.r588={topic:'ww1',quiz:'ww1-4',voice:'bm_george',theme:'ink',audio:'r588',dur:[8.31, 6.63, 9.53, 7.25, 9.87, 6.36],scenes:[
+{"title": "Under no man’s land", "say": "On the Western Front, armies dug tunnels beneath no man’s land. The aim was to place explosives under enemy trenches.", "tpl": "card", "big": "War underground", "body": "Explosives under trenches.", "note": "Mines"},
+{"title": "How a mine was made", "say": "Tunnellers sank a shaft, dug forward quietly, packed an explosive chamber at the end, and then fired it.", "tpl": "steps", "steps": [["Shaft", "Go down from the trench"], ["Tunnel", "Dig forward, quietly"], ["Chamber", "Pack the explosive"], ["Fire", "Detonate it"]], "caption": "Simplified sequence"},
+{"title": "Listening", "say": "Both sides listened for the sound of enemy digging. If they heard it, they could dig toward it and set off a small charge to collapse the enemy tunnel.", "tpl": "card", "big": "Listen, then strike", "body": "A small charge could collapse a tunnel.", "note": "Counter-mining"},
+{"title": "Skilled miners", "say": "Britain recruited experienced miners to dig these tunnels. Their skills in digging and timbering suited the work.", "tpl": "card", "big": "Miners at war", "body": "Digging skills were needed.", "note": "Tunnellers"},
+{"title": "Messines", "say": "On 7 June 1917, the British fired a large group of mines under German positions at the start of the Battle of Messines.", "tpl": "timeline", "events": [["7 June 1917", "Mines fired under German lines"], ["Then", "The battle begins"]], "caption": "One famous example"},
+{"title": "Takeaway", "say": "Mine warfare was a hidden contest of digging and listening. It took patience, skill, and silence.", "tpl": "card", "big": "Digging and listening", "body": "A hidden contest.", "note": "In short"}
+]};

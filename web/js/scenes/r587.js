@@ -1,0 +1,9 @@
+/* ===== r587 · ai — templates only (neon) ===== */
+MOTIONS.r587={topic:'ai',quiz:'ai-12',voice:'am_michael',theme:'neon',audio:'r587',dur:[8.11, 7.87, 9.91, 8.83, 6.91, 6.24],scenes:[
+{"title": "Learning from examples", "say": "A machine learning model learns from examples. The more varied examples it sees, the more patterns it has a chance to pick up.", "tpl": "card", "big": "Examples teach", "body": "Variety helps.", "note": "Data"},
+{"title": "Data pipeline", "say": "Teams collect data, clean it, set some aside for testing, and then train. Each step affects how good the result can be.", "tpl": "steps", "steps": [["Collect", "Gather examples"], ["Clean", "Fix or drop bad ones"], ["Split", "Keep some for testing"], ["Train", "Learn from the rest"]], "caption": "A typical order"},
+{"title": "Few and many", "say": "With very few examples, a model can simply memorise them. With many varied examples, memorising gets hard, so it must find general patterns.", "tpl": "beforeafter", "before": {"label": "Few examples", "lines": ["Easy to memorise"]}, "after": {"label": "Many examples", "lines": ["Must find patterns"]}, "caption": "Why scale helps"},
+{"title": "Quality counts", "say": "More data is not always better. Mistakes and bias in the data can be learned by the model, so quality matters as much as quantity.", "tpl": "card", "big": "Quality over bulk", "body": "Bias can be learned.", "note": "Careful"},
+{"title": "Held-out test", "say": "Part of the data is kept out of training. Testing on it shows how the model handles examples it has never seen.", "tpl": "card", "big": "Keep a test set", "body": "Unseen examples.", "note": "Testing"},
+{"title": "Takeaway", "say": "Scale helps when the data is varied and clean. Always check the model on data it has not seen.", "tpl": "card", "big": "Varied, clean, tested", "body": "That is good data.", "note": "In short"}
+]};

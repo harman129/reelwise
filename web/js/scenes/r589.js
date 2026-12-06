@@ -1,0 +1,9 @@
+/* ===== r589 · ww2 — templates only (radar) ===== */
+MOTIONS.r589={topic:'ww2',quiz:'ww2-2',voice:'af_bella',theme:'radar',audio:'r589',dur:[7.71, 6.29, 8.09, 10.59, 8.47, 5.14],scenes:[
+{"title": "What jamming is", "say": "Jamming means sending noise or false signals on the same frequency as a real signal, so the receiver cannot make sense of it.", "tpl": "card", "big": "Drown the signal", "body": "Same frequency, more noise.", "note": "Jamming"},
+{"title": "Clear and jammed", "say": "A clear signal lets the receiver hear the message. With strong jamming, the message is buried in noise.", "tpl": "beforeafter", "before": {"label": "Clear", "lines": ["Message heard"]}, "after": {"label": "Jammed", "lines": ["Noise swamps it"]}, "caption": "Idea only"},
+{"title": "Bending the beams", "say": "Germany used radio beams to guide bombers to targets. Britain learned how they worked and sent interfering signals to disturb them.", "tpl": "card", "big": "Disturb the guide", "body": "Interfering signals.", "note": "Navigation beams"},
+{"title": "Window", "say": "Aircraft dropped strips of metal foil that returned many false radar echoes. Britain called it Window. It was used in the 1943 raids on Hamburg.", "tpl": "card", "big": "Foil strips", "body": "Many false echoes.", "note": "Window, 1943"},
+{"title": "Move and adapt", "say": "Defenders could change frequencies to escape jamming. Then the other side would search for the new frequency. Each move invited a reply.", "tpl": "steps", "steps": [["Jam", "Block a frequency"], ["Switch", "Move to another"], ["Search", "Find the new one"]], "caption": "A running contest"},
+{"title": "Takeaway", "say": "Jamming did not destroy anything. It made enemy sensors and radios less useful.", "tpl": "card", "big": "Blind the sensors", "body": "A contest of adapting.", "note": "In short"}
+]};

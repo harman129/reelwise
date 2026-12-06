@@ -611,3 +611,8 @@ Next: queue line 287 (r286).
 - r583 done: sikh|Bridges of boats over rivers: woodblock theme, bm_george, quiz sikh-12; 6 scenes, 0 pictures (overlap check scaled text to 0.69 but passed); check_reel + overlap check passed; audio not listened to.
 - r584 done: natp|Pattern breather 16 (self-similar shapes): chalk theme, af_bella, quiz natp-16; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
 - r585 done: elecf|Wire gauge: graph theme, af_heart, quiz elecf-11; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r586 done: A|punjab|Punjabi language and Gurmukhi: tile theme, bf_emma, quiz punjab-1; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r586, r588); audio not listened to.
+- r587 done: A|ai|Training data scale: neon theme, am_michael, quiz ai-12; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r586, r588); audio not listened to.
+- r588 done: A|ww1|Tunnelling and mine warfare: ink theme, bm_george, quiz ww1-4; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r586, r588); audio not listened to.
+- r589 done: A|ww2|Radio jamming: radar theme, af_bella, quiz ww2-2; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r586, r588); audio not listened to.
+- r590 done: A|sikh|Gunpowder supply: gold theme, af_heart, quiz sikh-5; 6 scenes, 0 pictures; check_reel + overlap check passed (one title-repeat fix in r586, r588); audio not listened to.

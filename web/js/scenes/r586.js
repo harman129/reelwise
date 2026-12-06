@@ -1,0 +1,9 @@
+/* ===== r586 · punjab — templates only (tile) ===== */
+MOTIONS.r586={topic:'punjab',quiz:'punjab-1',voice:'bf_emma',theme:'tile',audio:'r586',dur:[7.23, 8.11, 6.53, 8.52, 7.13, 5.4],scenes:[
+{"title": "Punjabi", "say": "Punjabi is an Indo-Aryan language of the Punjab region. It is also spoken by Punjabi communities around the world.", "tpl": "card", "big": "A language of Punjab", "body": "Spoken at home and abroad.", "note": "Language"},
+{"title": "Two scripts", "say": "Punjabi is written in two main scripts. Gurmukhi is used mainly in Indian Punjab, and Shahmukhi is used mainly in Pakistani Punjab.", "tpl": "table", "cols": ["Script", "Mainly used in"], "rows": [["Gurmukhi", "Indian Punjab"], ["Shahmukhi", "Pakistani Punjab"]], "caption": "Same language, two scripts"},
+{"title": "Direction", "say": "Gurmukhi is written from left to right. Shahmukhi is based on the Perso-Arabic script, so it runs from right to left.", "tpl": "beforeafter", "before": {"label": "Gurmukhi", "lines": ["Left to right"]}, "after": {"label": "Shahmukhi", "lines": ["Right to left"]}, "caption": "Reading direction"},
+{"title": "The name", "say": "The word Gurmukhi is usually explained as from the mouth of the Guru. Sikh tradition credits the second Guru, Guru Angad, with standardising the script.", "tpl": "card", "big": "From the Guru’s mouth", "body": "Tradition: Guru Angad.", "note": "Gurmukhi"},
+{"title": "Sacred text", "say": "The Guru Granth Sahib, the Sikh scripture, is written in Gurmukhi. That is a big reason the script is closely tied to Sikh life.", "tpl": "card", "big": "Scripture in Gurmukhi", "body": "Guru Granth Sahib.", "note": "Sikh life"},
+{"title": "Takeaway", "say": "One language can use more than one script. Gurmukhi and Shahmukhi write Punjabi in different ways.", "tpl": "card", "big": "One language, two scripts", "body": "Gurmukhi and Shahmukhi.", "note": "In short"}
+]};
