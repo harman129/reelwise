@@ -1001,3 +1001,9 @@ Object.assign(PICS,{"r394-weld": {"ar": 1.2661, "credit": "Roger Smith, photogra
 
 /* photos for r395 */
 Object.assign(PICS,{"r395-caps": {"ar": 1.7181, "credit": "Elcap · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors-P1090328.JPG"}});
+
+/* photos for r399 */
+Object.assign(PICS,{"r399-sun": {"ar": 1.0475, "credit": "NASA/SDO (AIA) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg"}});
+
+/* photos for r398 */
+Object.assign(PICS,{"r398-jugaad": {"ar": 1.3333, "credit": "Etan Doronne · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Market_porter_pedals_jugaad_goods_carrier_tricycle_in_Thoothukudi,_Tamil_Nadu,_India.jpg"}});

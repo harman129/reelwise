@@ -5856,5 +5856,29 @@
   "key": "r395",
   "name": "r395-caps",
   "file": "img/r395-caps.jpg"
+ },
+ {
+  "title": "File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg",
+  "w": 1280,
+  "h": 1222,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "NASA/SDO (AIA)",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg",
+  "key": "r399",
+  "name": "r399-sun",
+  "file": "img/r399-sun.jpg"
+ },
+ {
+  "title": "File:Market porter pedals jugaad goods carrier tricycle in Thoothukudi, Tamil Nadu, India.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Etan Doronne",
+  "page": "https://commons.wikimedia.org/wiki/File:Market_porter_pedals_jugaad_goods_carrier_tricycle_in_Thoothukudi,_Tamil_Nadu,_India.jpg",
+  "key": "r398",
+  "name": "r398-jugaad",
+  "file": "img/r398-jugaad.jpg"
  }
 ]

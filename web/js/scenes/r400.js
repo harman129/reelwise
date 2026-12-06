@@ -1,0 +1,9 @@
+/* ===== r400 · fermi — templates only (blue) ===== */
+MOTIONS.r400={topic:'fermi',quiz:'fermi-3',voice:'af_bella',theme:'blue',audio:'r400',dur:[4.75, 6.12, 8.67, 7.11, 4.51, 6.75],scenes:[
+{"title": "A Fermi question", "say": "How many atoms are in one grain of sand? We cannot count, but we can estimate.", "tpl": "card", "big": "Estimate", "body": "Rough numbers, simple steps.", "note": "Aim for the right power of ten"},
+{"title": "Size and mass", "say": "Take a grain about one millimetre across, made of quartz. Its mass is a few thousandths of a gram.", "tpl": "table", "cols": ["Step", "Estimate"], "rows": [["Grain size", "About 1 mm"], ["Volume", "About 0.001 cm³"], ["Mass", "About 0.003 g"]], "caption": "Quartz is about 2.65 g per cm³"},
+{"title": "Count the formulas", "say": "Quartz is silicon dioxide. One mole of it has a mass of about sixty grams, and holds about six times ten to the twenty three units.", "tpl": "steps", "steps": [["Mass per mole", "About 60 g of SiO₂"], ["Units per mole", "About 6 × 10²³"], ["In the grain", "About 3 × 10¹⁹ units"]], "caption": "Dividing it out"},
+{"title": "Three atoms each", "say": "Each silicon dioxide unit has three atoms: one silicon and two oxygen. So multiply by three.", "tpl": "card", "big": "× 3", "body": "One silicon and two oxygen per unit.", "note": "3 × 10¹⁹ is about 10²⁰"},
+{"title": "The answer", "say": "That is roughly a hundred billion billion atoms in a single grain of sand.", "tpl": "card", "big": "~10²⁰", "body": "Atoms in a grain, give or take.", "note": "A rough estimate, not a measurement"},
+{"title": "Why bother", "say": "A Fermi estimate gives the scale quickly. If a grain changes size, the answer shifts, but the method stays.", "tpl": "card", "big": "Right scale", "body": "Right power of ten beats exact.", "note": "Smaller or larger grains change the result"}
+]};

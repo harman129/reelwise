@@ -1,0 +1,9 @@
+/* ===== r399 · space — templates only (night) ===== */
+MOTIONS.r399={topic:'space',quiz:'space-8',voice:'bf_emma',theme:'night',audio:'r399',dur:[6.19, 3.36, 3.58, 5.98, 6.39, 6.41],scenes:[
+{"title": "Our star", "say": "The Sun is a star, a huge ball of hot gas. This is how NASA's Solar Dynamics Observatory saw it.", "tpl": "photo", "img": "r399-sun", "caption": "The Sun", "sub": "Seen in ultraviolet light"},
+{"title": "How big", "say": "The Sun is about one hundred and nine times as wide as Earth.", "tpl": "number", "value": 109, "suffix": " ×", "label": "Earth widths across", "sub": "Roughly, across its diameter"},
+{"title": "Almost everything", "say": "It holds more than ninety nine percent of all the mass in the solar system.", "tpl": "card", "big": "99%+", "body": "Of the mass of the solar system.", "note": "The planets share the rest"},
+{"title": "The engine", "say": "In the core, hydrogen nuclei fuse into helium. That fusion releases the energy that powers the Sun.", "tpl": "steps", "steps": [["Hydrogen", "Squeezed and very hot"], ["Fusion", "Becomes helium"], ["Energy", "Released as light and heat"]], "caption": "In the core"},
+{"title": "Layers", "say": "From the inside out: the core, the radiative zone, the convective zone, and the visible surface called the photosphere.", "tpl": "steps", "steps": [["Core", "Where fusion happens"], ["Radiative zone", "Energy passes outward"], ["Convective zone", "Hot gas churns"], ["Photosphere", "The visible surface"]], "caption": "Inside to outside"},
+{"title": "Eyes safe", "say": "Sunlight takes about eight minutes to reach us. Never look straight at the Sun, even briefly. It can damage your eyes.", "tpl": "card", "big": "Never stare", "body": "Use proper solar filters or a projection.", "note": "Ordinary sunglasses are not enough"}
+]};

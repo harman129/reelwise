@@ -421,3 +421,8 @@ Next: queue line 287 (r286).
 - r393 done: P|natp|Fractals in ferns: 6 scenes, af_heart, ink theme, 1 picture (CC BY-SA 4.0), drawing labelled as the idea only, quiz natp-13. check_reel + overlap check passed; audio not listened to.
 - r394 done: A|ww2|Liberty ship mass production: 6 scenes, bm_george, news theme, 2 pictures (public domain, one credit shortened), quiz ww2-10. check_reel + overlap check passed; audio not listened to.
 - r395 done: A|elecf|Capacitance: 6 scenes, af_bella, neon theme, 1 picture (CC0), quiz elecf-10, one fix (table heading repeated the title). check_reel + overlap check passed; audio not listened to.
+- r396 done: A|eng|Compression ratio: 6 scenes, bm_george, chalk theme, 0 picture(s), quiz eng-11. check_reel + overlap check passed; audio not listened to.
+- r397 done: A|hyd|Hydraulic hose rules: 6 scenes, am_michael, tin theme, 0 picture(s), quiz hyd-10. check_reel + overlap check passed; audio not listened to.
+- r398 done: A|pinv|The Jugaad mindset: 6 scenes, af_heart, collage theme, 1 picture(s), quiz pinv-10 (CC BY-SA 3.0). check_reel + overlap check passed; audio not listened to.
+- r399 done: B|space|The Sun: 6 scenes, bf_emma, night theme, 1 picture(s), quiz space-8 (public domain). check_reel + overlap check passed; audio not listened to.
+- r400 done: P|fermi|Atoms in a grain: 6 scenes, af_bella, blue theme, 0 picture(s), quiz fermi-3. check_reel + overlap check passed; audio not listened to.

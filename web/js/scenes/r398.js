@@ -1,0 +1,9 @@
+/* ===== r398 · pinv — templates only (collage) ===== */
+MOTIONS.r398={topic:'pinv',quiz:'pinv-10',voice:'af_heart',theme:'collage',audio:'r398',dur:[4.83, 5.33, 4.78, 5.59, 7.11, 6.84],scenes:[
+{"title": "A quick fix", "say": "Jugaad is an Indian word for a quick, inventive fix made with whatever you have.", "tpl": "card", "big": "Jugaad", "body": "A clever workaround with limited means.", "note": "Used in everyday Indian English"},
+{"title": "In the street", "say": "Here a tricycle has been turned into a goods carrier. People adapt cheap parts to a real need.", "tpl": "photo", "img": "r398-jugaad", "caption": "Jugaad goods carrier", "sub": "Tamil Nadu, India"},
+{"title": "How it works", "say": "The pattern is simple. Start with a limit, improvise with what is at hand, and try it.", "tpl": "steps", "steps": [["A limit", "Little money or no part"], ["Improvise", "Use what is at hand"], ["Try it", "Does it do the job?"]], "caption": "The mindset"},
+{"title": "Strengths and limits", "say": "It is fast, cheap, and creative. But it can also be unsafe, hard to repeat, and short lived.", "tpl": "table", "cols": ["Strengths", "Limits"], "rows": [["Fast", "Not standard"], ["Cheap", "May not last"], ["Creative", "Can be unsafe"]], "caption": "Both sides"},
+{"title": "Thinking bigger", "say": "Some people describe the helpful side as frugal innovation: doing more with less, then making it properly reliable.", "tpl": "card", "big": "Do more with less", "body": "Then test it and make it dependable.", "note": "A way of describing the idea"},
+{"title": "Know the line", "say": "For anything where a failure could hurt someone, use proper tested parts. Improvise for convenience, never for safety.", "tpl": "card", "big": "Safety first", "body": "Brakes, wiring, and loads need tested parts.", "note": "Improvising is not a licence to cut corners"}
+]};

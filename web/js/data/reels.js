@@ -431,7 +431,12 @@ const RAW=[
 ["ai", "How does an image network learn?", "From many labelled examples.", "Errors nudge its weights.", "Test it on new pictures.", "What do early layers often respond to?", ["Edges", "Names", "Stories"]],
 ["natp", "What does a fern show about self-similarity?", "Side branches can resemble the whole frond.", "Real ferns have only a few levels.", "Barnsley drew one with four rules.", "How many rules does the Barnsley fern use?", ["Four", "Two", "Ten"]],
 ["ww2", "What helped Liberty ships get built quickly?", "A standard design, big sections and welding.", "About 2,700 were built.", "Some hulls cracked in cold water.", "What largely replaced riveting on Liberty ships?", ["Welding", "Glue", "Bolts"]],
-["elecf", "What is capacitance?", "Charge stored per volt.", "Its unit is the farad.", "A smaller plate gap raises it.", "What is the unit of capacitance?", ["Farad", "Ohm", "Henry"]]
+["elecf", "What is capacitance?", "Charge stored per volt.", "Its unit is the farad.", "A smaller plate gap raises it.", "What is the unit of capacitance?", ["Farad", "Ohm", "Henry"]],
+["eng", "What does compression ratio compare?", "Volume at the bottom of the stroke to volume at the top.", "Diesels run higher ratios than petrol engines.", "Too high in petrol can cause knock.", "A 10 to 1 ratio means the volume shrinks by what factor?", ["Ten", "Two", "One hundred"]],
+["hyd", "How should you look for a hydraulic hose leak?", "Use cardboard or wood, never your hand.", "Release pressure before disconnecting.", "Replace damaged hoses.", "What can a pinhole leak do to skin?", ["Inject fluid", "Nothing", "Cool it"]],
+["pinv", "What is jugaad?", "A quick, inventive fix with what is at hand.", "It can be cheap and fast.", "Safety critical jobs need tested parts.", "Which job should never rely on a makeshift part?", ["Brakes", "A shelf", "A doorstop"]],
+["space", "What powers the Sun?", "Fusion of hydrogen into helium in its core.", "It holds over 99 percent of solar system mass.", "Never look straight at it.", "What is the Sun's visible surface called?", ["Photosphere", "Core", "Corona"]],
+["fermi", "How do you estimate atoms in a grain?", "Estimate its mass, then moles, then units.", "Each quartz unit has 3 atoms.", "The result is about 10 to the 20.", "How many atoms are in one silicon dioxide unit?", ["Three", "Two", "Six"]]
 ];
 const cnt={};
 const REELS=RAW.map(x=>{cnt[x[0]]=(cnt[x[0]]||0)+1;const r={id:x[0]+'-'+cnt[x[0]],t:x[0],h:x[1],b:x[2],k:x[3],d:x[4],q:x[5],o:x[6]};r.exp=Math.max(6,(r.h+' '+r.b+' '+r.k).split(/\s+/).length/3.3);return r});
