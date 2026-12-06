@@ -441,3 +441,8 @@ Next: queue line 287 (r286).
 - r413 done: B|food|Supply chain: 6 scenes, af_heart, collage theme, 0 picture(s), quiz food-6. check_reel + overlap check passed; audio not listened to.
 - r414 done: B|comp|HTTP: 6 scenes, am_michael, radar theme, 0 picture(s), quiz comp-5. check_reel + overlap check passed; audio not listened to.
 - r415 done: A|pelec|Pull-up resistors: 6 scenes, bf_emma, ink theme, 0 picture(s), quiz pelec-11. check_reel + overlap check passed; audio not listened to.
+- r416 done: whist|Han China: 6 scenes, am_michael, gold theme, 0 picture(s), quiz whist-6. check_reel + overlap check passed; audio not listened to.
+- r417 done: chain|Digital signatures: 6 scenes, bm_george, tile theme, 0 picture(s), quiz chain-5. check_reel + overlap check passed; audio not listened to.
+- r418 done: nego|Silence: 6 scenes, af_bella, chalk theme, 0 picture(s), quiz nego-5. check_reel + overlap check passed; audio not listened to.
+- r419 done: electr|Residential service entry: 6 scenes, bf_emma, blue theme, 0 picture(s), quiz electr-10. check_reel + overlap check passed; audio not listened to.
+- r420 done: mgmt|Meetings: 6 scenes, af_heart, light theme, 0 picture(s), quiz mgmt-5. check_reel + overlap check passed; audio not listened to.

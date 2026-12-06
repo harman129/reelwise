@@ -1,0 +1,9 @@
+/* ===== r420 · mgmt — templates only (light) ===== */
+MOTIONS.r420={topic:'mgmt',quiz:'mgmt-5',voice:'af_heart',theme:'light',audio:'r420',dur:[8.62, 6.63, 6.34, 7.3, 7.71, 6.19],scenes:[
+{"title": "Start with the purpose", "say": "Before you invite anyone, ask what the meeting is for. If you cannot name a decision to make or a problem to solve, an email may do the job.", "tpl": "card", "big": "Why?", "body": "Name the purpose before you book the room.", "note": "No purpose, no meeting"},
+{"title": "A short agenda", "say": "Send an agenda ahead of time. It tells people what to prepare and keeps the discussion on the topics that matter.", "tpl": "steps", "steps": [["Topics", "What will be covered"], ["Goal", "A decision or an update"], ["Prep", "What to read first"]], "caption": "A useful agenda"},
+{"title": "The right people", "say": "Invite those who must decide or who hold key information. Everyone else can read the notes afterwards.", "tpl": "card", "big": "Fewer", "body": "Invite those who decide or know.", "note": "Share notes with the rest"},
+{"title": "Run it well", "say": "Start on time, follow the agenda, and park side topics for later. Stop when the goal is done, even if time remains.", "tpl": "steps", "steps": [["Start", "On time"], ["Focus", "Park side topics"], ["Finish", "End when done"]], "caption": "During the meeting"},
+{"title": "Close with actions", "say": "End by writing down each action, who owns it, and the due date. Without that, a meeting can feel useful and still change nothing.", "tpl": "table", "cols": ["Action", "Owner", "Due"], "rows": [["Example task", "A name", "A date"]], "caption": "Action list shape"},
+{"title": "Follow up", "say": "Send the notes soon afterwards while memories are fresh. Then check progress on the actions at the next meeting.", "tpl": "card", "big": "Notes", "body": "Send a brief summary with owners and dates.", "note": "Then check progress"}
+]};
