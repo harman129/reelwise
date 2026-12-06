@@ -371,3 +371,8 @@ Next: queue line 287 (r286).
 - schulte-2 done: M|schulte|Schulte table 4x4: grid is a fresh shuffle of 1..n² each round, checked by code; touch test to win + layout check passed; not tried on a real iPhone.
 - schulte-3 done: M|schulte|Schulte table 5x5: grid is a fresh shuffle of 1..n² each round, checked by code; touch test to win + layout check passed; not tried on a real iPhone.
 - schulte-4 done: M|schulte|Schulte table 5x5 timed: grid is a fresh shuffle of 1..n² each round, checked by code; touch test to win + layout check passed; not tried on a real iPhone.
+- r346 done: A|ai|Reinforcement learning: 6 scenes, am_michael, graph theme, no pictures, added quiz ai-9; check_reel + overlap check passed; screenshots and audio not reviewed.
+- r347 done: A|eng|Lubrication: 6 scenes, bf_emma, tin theme, 1 picture (engine oil, CC BY-SA 4.0), bearing diagram labelled not to scale, added quiz eng-8; check_reel + overlap check passed; screenshots and audio not reviewed.
+- r348 done: A|hyd|Accumulators: 6 scenes, bm_george, blue theme, 1 picture (accumulator, CC BY-SA 3.0), bladder diagram labelled simplified, added quiz hyd-8; check_reel + overlap check passed; screenshots and audio not reviewed.
+- r349 done: B|chain|Wallets and keys: 6 scenes, af_heart, mosaic theme, 1 picture (hardware wallet, CC0), added quiz chain-4; check_reel + overlap check passed; screenshots and audio not reviewed.
+- r350 done: B|whist|Silk Road: 6 scenes, am_michael, parch theme, 1 picture (old atlas map, public domain), added quiz whist-5; check_reel + overlap check passed; screenshots and audio not reviewed.

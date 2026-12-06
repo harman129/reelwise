@@ -5244,5 +5244,53 @@
   "key": "picture",
   "name": "picture-engine",
   "file": "img/picture-engine.jpg"
+ },
+ {
+  "title": "File:Pouring engine oil to motor.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Santeri Viinamäki",
+  "page": "https://commons.wikimedia.org/wiki/File:Pouring_engine_oil_to_motor.jpg",
+  "key": "r347",
+  "name": "r347-oil",
+  "file": "img/r347-oil.jpg"
+ },
+ {
+  "title": "File:Hydraulic accumulator 11 2012.JPG",
+  "w": 1010,
+  "h": 2009,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Andy king50",
+  "page": "https://commons.wikimedia.org/wiki/File:Hydraulic_accumulator_11_2012.JPG",
+  "key": "r348",
+  "name": "r348-acc",
+  "file": "img/r348-acc.jpg"
+ },
+ {
+  "title": "File:Trezor Safe 7.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "FlippyFlink",
+  "page": "https://commons.wikimedia.org/wiki/File:Trezor_Safe_7.jpg",
+  "key": "r349",
+  "name": "r349-wallet",
+  "file": "img/r349-wallet.jpg"
+ },
+ {
+  "title": "File:Central Asian trade routes.jpg",
+  "w": 954,
+  "h": 674,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "William Robert Shepherd",
+  "page": "https://commons.wikimedia.org/wiki/File:Central_Asian_trade_routes.jpg",
+  "key": "r350",
+  "name": "r350-map",
+  "file": "img/r350-map.jpg"
  }
 ]

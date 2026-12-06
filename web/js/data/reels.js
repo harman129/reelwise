@@ -381,7 +381,12 @@ const RAW=[
 ["chem", "What does ordinary rusting of iron need?", "Oxygen and water.", "Salt speeds it up.", "Rust is porous, so it does not seal the metal.", "In chemistry, what does oxidation mean?", ["Losing electrons", "Gaining electrons", "Losing protons"]],
 ["drone", "What does a flight controller's gyroscope measure?", "How fast the craft is rotating.", "Around roll, pitch and yaw.", "PID turns the error into motor changes.", "Which PID term reacts to the present error?", ["P", "I", "D"]],
 ["natp", "Why do many snow crystals have six arms?", "Ice has a hexagonal molecular arrangement.", "Growth conditions shape the details.", "Dry foam films meet in threes.", "At what angle do three films meet in an ideal dry foam?", ["120 degrees", "90 degrees", "60 degrees"]],
-["comp", "What does DNS do?", "It looks up records for a domain name.", "Such as its IP address.", "Answers are cached for a set time.", "Which record holds an IPv4 address?", ["A", "AAAA", "MX"]]
+["comp", "What does DNS do?", "It looks up records for a domain name.", "Such as its IP address.", "Answers are cached for a set time.", "Which record holds an IPv4 address?", ["A", "AAAA", "MX"]],
+["ai", "In reinforcement learning, what guides the learner?", "A reward signal.", "It scores what the agent does.", "The agent balances exploring and exploiting.", "What does exploring mean for an agent?", ["Trying actions it is less sure of", "Always picking the best known action", "Deleting its rewards"]],
+["eng", "Besides reducing friction, what else does engine oil do?", "It carries heat away.", "It also moves dirt to the filter.", "Oil thins as it warms.", "What happens to engine oil as it warms?", ["It gets thinner", "It gets thicker", "It turns into coolant"]],
+["hyd", "What does a hydraulic accumulator store?", "Fluid under pressure.", "Often by squeezing nitrogen gas.", "It can stay charged after switch off.", "Which gas is normally used to precharge it?", ["Nitrogen", "Oxygen", "Hydrogen"]],
+["chain", "What does a crypto wallet really hold?", "Keys.", "The records stay on the blockchain.", "A signature proves control without revealing the key.", "Who should see your recovery phrase?", ["Nobody else", "Any support agent", "Whoever sends you money"]],
+["whist", "Was the Silk Road a single road?", "No, it was a network of routes.", "Goods often passed through many hands.", "Ideas such as Buddhism travelled too.", "Which skill spread westward from China?", ["Papermaking", "Glassblowing", "The alphabet"]]
 ];
 const cnt={};
 const REELS=RAW.map(x=>{cnt[x[0]]=(cnt[x[0]]||0)+1;const r={id:x[0]+'-'+cnt[x[0]],t:x[0],h:x[1],b:x[2],k:x[3],d:x[4],q:x[5],o:x[6]};r.exp=Math.max(6,(r.h+' '+r.b+' '+r.k).split(/\s+/).length/3.3);return r});

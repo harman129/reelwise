@@ -857,3 +857,15 @@ Object.assign(PICS,{"r344-snow": {"ar": 1.3333, "credit": "Alexey Kljatov · CC 
 
 /* photos for picture */
 Object.assign(PICS,{"picture-harbour": {"ar": 1, "credit": "Roland zh · CC BY-SA 3.0 · cropped · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Rapperswil_-_Hafen_IMG_0963.JPG"}, "picture-mountain": {"ar": 1, "credit": "Vyacheslav Argenberg · CC BY 4.0 · cropped · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Zagedan_Lakes,_Mountain_cirque,_Caucasus_Mountains.jpg"}, "picture-bridge": {"ar": 1, "credit": "kallerna · CC BY-SA 4.0 · cropped · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Belcastel_4.jpg"}, "picture-city": {"ar": 1, "credit": "Chensiyuan · CC BY-SA 4.0 · cropped · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:1_aerial_yangshuo_panorama_2017.jpg"}, "picture-engine": {"ar": 1, "credit": "Petar Milošević · CC BY-SA 4.0 · cropped · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Steam_locomotive_gear_(J%C5%BD_06-018;_Slovenia).jpg"}});
+
+/* photos for r347 */
+Object.assign(PICS,{"r347-oil": {"ar": 1.3333, "credit": "Santeri Viinamäki · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Pouring_engine_oil_to_motor.jpg"}});
+
+/* photos for r348 */
+Object.assign(PICS,{"r348-acc": {"ar": 0.5027, "credit": "Andy king50 · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Hydraulic_accumulator_11_2012.JPG"}});
+
+/* photos for r349 */
+Object.assign(PICS,{"r349-wallet": {"ar": 0.7499, "credit": "FlippyFlink · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Trezor_Safe_7.jpg"}});
+
+/* photos for r350 */
+Object.assign(PICS,{"r350-map": {"ar": 1.4154, "credit": "William Robert Shepherd · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Central_Asian_trade_routes.jpg"}});
