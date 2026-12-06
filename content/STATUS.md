@@ -436,3 +436,8 @@ Next: queue line 287 (r286).
 - r408 done: B|math|Pythagoras: 6 scenes, bf_emma, chalk theme, 0 picture(s), quiz math-5. check_reel + overlap check passed; audio not listened to.
 - r409 done: B|deep|Boredom: 6 scenes, af_heart, night theme, 0 picture(s), quiz deep-6. check_reel + overlap check passed; audio not listened to.
 - r410 done: B|groc|Barcodes: 6 scenes, am_michael, tin theme, 0 picture(s), quiz groc-6. check_reel + overlap check passed; audio not listened to.
+- r411 done: B|pol|Elections: 6 scenes, bf_emma, news theme, 0 picture(s), quiz pol-6. check_reel + overlap check passed; audio not listened to.
+- r412 done: A|emath|Time constants RC: 6 scenes, bm_george, neon theme, 0 picture(s), quiz emath-9. check_reel + overlap check passed; audio not listened to.
+- r413 done: B|food|Supply chain: 6 scenes, af_heart, collage theme, 0 picture(s), quiz food-6. check_reel + overlap check passed; audio not listened to.
+- r414 done: B|comp|HTTP: 6 scenes, am_michael, radar theme, 0 picture(s), quiz comp-5. check_reel + overlap check passed; audio not listened to.
+- r415 done: A|pelec|Pull-up resistors: 6 scenes, bf_emma, ink theme, 0 picture(s), quiz pelec-11. check_reel + overlap check passed; audio not listened to.

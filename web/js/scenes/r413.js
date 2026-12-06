@@ -1,0 +1,9 @@
+/* ===== r413 · food — templates only (collage) ===== */
+MOTIONS.r413={topic:'food',quiz:'food-6',voice:'af_heart',theme:'collage',audio:'r413',dur:[6.07, 7.18, 5.98, 8.67, 8.16, 6.51],scenes:[
+{"title": "Farm to plate", "say": "Most food travels through several steps before you eat it. Each step adds time, handling, and cost.", "tpl": "card", "big": "Many steps", "body": "Food rarely goes straight to you.", "note": "Each step adds cost"},
+{"title": "The usual path", "say": "A typical path runs from the farm to processing, then storage and transport, then a shop, and finally your kitchen.", "tpl": "steps", "steps": [["Farm", "Grown or raised"], ["Processing", "Cleaned, cut, or cooked"], ["Transport", "Moved, often chilled"], ["Shop", "Sold to you"]], "caption": "A typical route"},
+{"title": "Keeping it fresh", "say": "Fresh food spoils over time, so many items are kept cool or packed to last longer while they travel.", "tpl": "card", "big": "Cool", "body": "Cooling slows spoilage.", "note": "Packaging also helps"},
+{"title": "Loss along the way", "say": "Some food is lost at every step, from damage in the field to waste at home. Reducing that loss is one of the easier ways to improve the system.", "tpl": "card", "big": "Waste", "body": "Loss happens at every stage.", "note": "Even small cuts add up"},
+{"title": "When links break", "say": "Bad weather, fuel costs, or labour shortages at one step can ripple along the chain and show up as empty shelves or higher prices.", "tpl": "card", "big": "Ripple", "body": "One break affects the rest.", "note": "Chains are connected"},
+{"title": "Tracing food", "say": "Batch codes let companies trace a product back along the chain. That makes recalls faster when a problem is found.", "tpl": "card", "big": "Trace", "body": "Codes link back to the source.", "note": "Helps recalls work"}
+]};

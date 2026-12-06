@@ -1,0 +1,9 @@
+/* ===== r415 · pelec — templates only (ink) ===== */
+MOTIONS.r415={topic:'pelec',quiz:'pelec-11',voice:'bf_emma',theme:'ink',audio:'r415',dur:[7.25, 5.86, 7.51, 7.18, 7.85, 6.58],scenes:[
+{"title": "The floating input", "say": "A microcontroller input pin connected to nothing is said to float. It can read high or low at random, picking up stray noise.", "tpl": "card", "big": "Float", "body": "An unconnected pin is unreliable.", "note": "It can flicker between 0 and 1"},
+{"title": "The pull-up fix", "say": "A pull-up resistor connects the pin to the supply voltage. With nothing else connected, the pin reads high.", "tpl": "steps", "steps": [["Resistor", "Pin to supply"], ["Idle", "Pin reads high"], ["Result", "Stable, not floating"]], "caption": "Pull-up idea"},
+{"title": "Adding a button", "say": "Now wire a button from the pin to ground. When it is pressed, the pin is pulled to ground and reads low. The resistor limits the current.", "tpl": "steps", "steps": [["Released", "Pin reads high"], ["Pressed", "Pin goes to ground, reads low"], ["Resistor", "Limits current to ground"]], "caption": "Button with pull-up"},
+{"title": "A common size", "say": "A value around ten kilo-ohms is a common choice. It holds the pin high yet lets only a small current flow when the button is pressed.", "tpl": "card", "big": "10 kΩ", "body": "A typical pull-up value.", "note": "Small current when pressed"},
+{"title": "Built-in pull-ups", "say": "Many boards, including the Arduino, have internal pull-ups you can switch on in software. With input pull-up mode, a pressed button reads low.", "tpl": "card", "big": "Internal", "body": "Often no outside resistor needed.", "note": "Pressed reads LOW"},
+{"title": "The opposite", "say": "A pull-down does the opposite. It ties the pin to ground, so the pin reads low until a button connects it to the supply.", "tpl": "card", "big": "Pull-down", "body": "Idle low, pressed high.", "note": "The mirror of a pull-up"}
+]};
