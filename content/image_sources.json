@@ -4404,5 +4404,101 @@
   "key": "r282",
   "name": "r282-wire",
   "file": "img/r282-wire.jpg"
+ },
+ {
+  "title": "File:ImmersionRC Ghost transmitter.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "SokilFPV",
+  "page": "https://commons.wikimedia.org/wiki/File:ImmersionRC_Ghost_transmitter.jpg",
+  "key": "r286",
+  "name": "r286-tx",
+  "file": "img/r286-tx.jpg"
+ },
+ {
+  "title": "File:177th St 73rd Av td (2021-05-29) 01.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Tdorante10",
+  "page": "https://commons.wikimedia.org/wiki/File:177th_St_73rd_Av_td_(2021-05-29)_01.jpg",
+  "key": "r287",
+  "name": "r287-frame",
+  "file": "img/r287-frame.jpg"
+ },
+ {
+  "title": "File:Plowing paused for lunch.jpg",
+  "w": 1280,
+  "h": 720,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "W.carter",
+  "page": "https://commons.wikimedia.org/wiki/File:Plowing_paused_for_lunch.jpg",
+  "key": "r288",
+  "name": "r288-plow",
+  "file": "img/r288-plow.jpg"
+ },
+ {
+  "title": "File:TractorPTOshaftMay04.jpg",
+  "w": 480,
+  "h": 331,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Jesster79",
+  "page": "https://commons.wikimedia.org/wiki/File:TractorPTOshaftMay04.jpg",
+  "key": "r288",
+  "name": "r288-pto",
+  "file": "img/r288-pto.jpg"
+ },
+ {
+  "title": "File:PEX piping in basement ceiling.jpg",
+  "w": 1008,
+  "h": 825,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Tomwsulcer",
+  "page": "https://commons.wikimedia.org/wiki/File:PEX_piping_in_basement_ceiling.jpg",
+  "key": "r289",
+  "name": "r289-pex",
+  "file": "img/r289-pex.jpg"
+ },
+ {
+  "title": "File:Tube cutter cutting three fourths inch copper pipe.jpg",
+  "w": 673,
+  "h": 525,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Tomwsulcer",
+  "page": "https://commons.wikimedia.org/wiki/File:Tube_cutter_cutting_three_fourths_inch_copper_pipe.jpg",
+  "key": "r289",
+  "name": "r289-cu",
+  "file": "img/r289-cu.jpg"
+ },
+ {
+  "title": "File:Antminer ASIC Miner.jpeg",
+  "w": 1280,
+  "h": 1280,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Steve Rainwater from Irving, US",
+  "page": "https://commons.wikimedia.org/wiki/File:Antminer_ASIC_Miner.jpeg",
+  "key": "r290",
+  "name": "r290-asic",
+  "file": "img/r290-asic.jpg"
+ },
+ {
+  "title": "File:Mining-Rig.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Jasper Reichardt",
+  "page": "https://commons.wikimedia.org/wiki/File:Mining-Rig.jpg",
+  "key": "r290",
+  "name": "r290-rig",
+  "file": "img/r290-rig.jpg"
  }
 ]

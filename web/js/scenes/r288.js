@@ -1,0 +1,9 @@
+/* ===== r288 · agri Tractors — templates only (nature) ===== */
+MOTIONS.r288={topic:'agri',quiz:'agri-2',voice:'am_michael',theme:'nature',audio:'r288',dur:[6.94, 6.17, 10.18, 7.63, 6.29, 7.23],scenes:[
+{"title": "Built to pull", "say": "A tractor is built less for speed than for pulling and powering tools, often on soft or uneven ground.", "tpl": "photo", "img": "r288-plow", "caption": "Ploughing a field in winter"},
+{"title": "Big rear tyres", "say": "Large, deeply treaded rear tyres grip the soil and spread weight over a wider patch of ground.", "tpl": "card", "big": "Grip and flotation", "body": "Lugs bite into soil. A bigger contact patch helps limit sinking."},
+{"title": "Power take-off", "say": "The power take off is a spinning shaft that drives machines such as mowers and pumps. Common speeds are 540 and 1000 turns a minute.", "tpl": "photo", "img": "r288-pto", "caption": "A guarded PTO shaft", "sub": "Common speeds: 540 and 1000 rpm"},
+{"title": "Three-point hitch", "say": "The three point hitch, developed by Harry Ferguson, links a tool at three points and lets hydraulics raise or lower it.", "tpl": "steps", "steps": [["Two lower arms", "Carry and lift the tool"], ["Top link", "Steadies it"], ["Hydraulics", "Raise and lower"], ["Rear wheels", "Gain grip from the load"]]},
+{"title": "One machine, many jobs", "say": "Swap the attached tool and the same tractor can prepare soil, plant, cut hay or haul a trailer.", "tpl": "table", "cols": ["Job", "Typical tool"], "rows": [["Prepare soil", "Plough or harrow"], ["Plant", "Seed drill"], ["Hay", "Mower and baler"], ["Haul", "Trailer"]], "caption": "Examples"},
+{"title": "Stay safe", "say": "Rollover protection and a seatbelt save lives. Keep shaft guards fitted, and never step over a spinning shaft.", "tpl": "steps", "steps": [["Rollover bar", "Use it with the seatbelt"], ["Guards", "Keep the PTO covered"], ["Engine off", "Before clearing a jam"]]}
+]};

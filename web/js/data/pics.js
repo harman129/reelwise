@@ -689,3 +689,18 @@ Object.assign(PICS,{"r285-plug": {"ar": 1.3629, "credit": " · Public domain · 
 
 /* photos for r282 */
 Object.assign(PICS,{"r282-bar": {"ar": 0.6141, "credit": "Frank Eugene Austin - image had initials 'F.E.A.' in lower left corner. · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Magnetic_field_of_horseshoe_magnet.png"}, "r282-wire": {"ar": 1.0, "credit": "Maciej J. Mrowinski · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Magnetic_field_around_wire.jpg"}});
+
+/* photos for r286 */
+Object.assign(PICS,{"r286-tx": {"ar": 0.7499, "credit": "SokilFPV · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:ImmersionRC_Ghost_transmitter.jpg"}});
+
+/* photos for r287 */
+Object.assign(PICS,{"r287-frame": {"ar": 1.5006, "credit": "Tdorante10 · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:177th_St_73rd_Av_td_(2021-05-29)_01.jpg"}});
+
+/* photos for r288 */
+Object.assign(PICS,{"r288-plow": {"ar": 1.7778, "credit": "W.carter · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Plowing_paused_for_lunch.jpg"}, "r288-pto": {"ar": 1.4502, "credit": "Jesster79 · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:TractorPTOshaftMay04.jpg"}});
+
+/* photos for r289 */
+Object.assign(PICS,{"r289-pex": {"ar": 1.2218, "credit": "Tomwsulcer · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:PEX_piping_in_basement_ceiling.jpg"}, "r289-cu": {"ar": 1.2819, "credit": "Tomwsulcer · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Tube_cutter_cutting_three_fourths_inch_copper_pipe.jpg"}});
+
+/* photos for r290 */
+Object.assign(PICS,{"r290-asic": {"ar": 1.0, "credit": "Steve Rainwater from Irving, US · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Antminer_ASIC_Miner.jpeg"}, "r290-rig": {"ar": 1.3333, "credit": "Jasper Reichardt · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mining-Rig.jpg"}});

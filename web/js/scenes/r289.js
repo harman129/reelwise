@@ -1,0 +1,9 @@
+/* ===== r289 · plumb Copper vs PEX — templates only (tile) ===== */
+MOTIONS.r289={topic:'plumb',quiz:'plumb-4',voice:'bf_emma',theme:'tile',audio:'r289',dur:[6.07, 4.63, 5.98, 6.6, 6.72, 7.13],scenes:[
+{"title": "Two ways to carry water", "say": "Two common choices for water supply pipes in homes are copper, a metal, and PEX, a flexible plastic.", "tpl": "photo", "img": "r289-pex", "caption": "PEX lines and valves"},
+{"title": "Copper", "say": "Copper is rigid. Its joints are usually soldered, or squeezed on with press fittings.", "tpl": "photo", "img": "r289-cu", "caption": "Cutting a copper pipe"},
+{"title": "What PEX is", "say": "PEX means cross linked polyethylene. Links between its long molecules help it cope with heat and pressure.", "tpl": "card", "big": "PE-X", "body": "Cross-linked polyethylene. Red and blue usually just mark hot and cold."},
+{"title": "Joining and routing", "say": "PEX bends around corners, so it often needs fewer fittings. It is joined with crimp, clamp or expansion fittings.", "tpl": "table", "cols": ["", "Copper", "PEX"], "rows": [["Shape", "Rigid", "Flexible"], ["Joints", "Solder or press", "Crimp, clamp, expansion"], ["Sunlight", "Tolerates it", "Degrades"]], "caption": "General comparison"},
+{"title": "Weak spots", "say": "Copper can corrode in some water. PEX is damaged by sunlight and heat sources, and can be chewed by rodents.", "tpl": "beforeafter", "before": {"label": "Copper watch", "lines": ["Corrosive water", "Burst if frozen"]}, "after": {"label": "PEX watch", "lines": ["Sunlight and high heat", "Rodent damage"]}},
+{"title": "Which one?", "say": "Choose by local code, water chemistry, budget and location. PEX tolerates freezing better, but it can still fail.", "tpl": "card", "big": "It depends", "body": "Check local rules and the maker's instructions before you buy."}
+]};

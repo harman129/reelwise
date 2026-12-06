@@ -1,0 +1,9 @@
+/* ===== r290 · chain Mining — templates only (cipher) ===== */
+MOTIONS.r290={topic:'chain',quiz:'chain-4',voice:'bm_george',theme:'cipher',audio:'r290',dur:[7.23, 7.51, 7.51, 7.51, 6.79, 7.83],scenes:[
+{"title": "Not digging", "say": "Bitcoin mining is not digging. It is computers competing to add the next block of transactions to the chain.", "tpl": "photo", "img": "r290-asic", "caption": "A Bitcoin mining machine"},
+{"title": "A miner's loop", "say": "A miner gathers waiting transactions, builds a block, guesses until the fingerprint qualifies, then broadcasts it.", "tpl": "steps", "steps": [["Gather", "Waiting transactions"], ["Build", "A candidate block"], ["Guess", "Try numbers until one works"], ["Broadcast", "Others check it"]]},
+{"title": "The reward", "say": "The winner collects transaction fees plus newly created coins. The new coin part halves about every four years.", "tpl": "table", "cols": ["Period", "New coins per block"], "rows": [["2009", "50"], ["2012", "25"], ["2016", "12.5"], ["2020", "6.25"], ["2024", "3.125"]], "caption": "Bitcoin block subsidy"},
+{"title": "Keeping the pace", "say": "Every 2016 blocks, Bitcoin retunes the difficulty, aiming for one block about every ten minutes.", "tpl": "card", "big": "About 10 minutes", "body": "More computing power leads to a harder puzzle at the next adjustment."},
+{"title": "Changing hardware", "say": "Mining began on ordinary processors, moved to graphics cards, then to chips built only for this job.", "tpl": "photo", "img": "r290-rig", "caption": "A rig of graphics cards", "sub": "Bitcoin now relies on specialised chips"},
+{"title": "Pools and costs", "say": "Many miners join pools to share rewards more steadily. Electricity and equipment costs can outweigh earnings.", "tpl": "beforeafter", "before": {"label": "Alone", "lines": ["Rare, large wins", "Long dry spells"]}, "after": {"label": "In a pool", "lines": ["Smaller, steadier shares", "Pool takes a fee"]}}
+]};

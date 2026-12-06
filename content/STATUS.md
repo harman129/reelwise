@@ -269,3 +269,8 @@ Next: queue line 287 (r286).
 - r278 done: A|dc|Fibre between buildings: 7 scenes, am_michael, cipher theme, 2 picture(s), diagrams labelled schematic or illustrative; check_reel + overlap check passed; audio not listened to.
 - r279 done: D|safe|Lockout tagout: 6 scenes, bf_emma, tile theme, 2 picture(s), angle is all energy sources, to differ from r271; check_reel + overlap check passed; audio not listened to.
 - r280 done: A|pinv|Jagadish Chandra Bose's radio work: 6 scenes, bm_george, night theme, 2 picture(s), portrait and apparatus drawing; check_reel + overlap check passed; audio not listened to.
+- r286 done: A|drone|Radio links, 6 scenes, af_heart, radar theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
+- r287 done: B|house|Framing basics, 6 scenes, af_bella, wood theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
+- r288 done: B|agri|Tractors, 6 scenes, am_michael, nature theme, 2 picture(s); check_reel + overlap check passed; audio not listened to.
+- r289 done: B|plumb|Copper vs PEX, 6 scenes, bf_emma, tile theme, 2 picture(s); check_reel + overlap check passed; audio not listened to.
+- r290 done: B|chain|Mining, 6 scenes, bm_george, cipher theme, 2 picture(s); check_reel + overlap check passed; audio not listened to.
