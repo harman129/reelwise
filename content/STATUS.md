@@ -319,3 +319,8 @@ Next: queue line 287 (r286).
 - r333 done: A|electr|Code basics: Code basics: 6 scenes, af_heart, blue theme, 1 picture (CC BY 2.0), added quiz electr-9; check_reel + overlap check passed; audio not listened to.
 - r334 done: B|jwood|Mortise and tenon: Mortise and tenon: 6 scenes, bf_emma, wood theme, 1 picture (public domain drawing), added quiz jwood-6; check_reel + overlap check passed; audio not listened to.
 - r335 done: A|pinv|Punjabi tractor innovation: Punjabi tractor innovation: 6 scenes, am_michael, transit theme, 1 picture (CC BY 2.0), added quiz pinv-9; check_reel + overlap check passed; audio not listened to.
+- r336 done: A|ocirc|Christmas lights puzzle: 6 scenes, bm_george, night theme, 1 picture (mini bulb, public domain), series diagram labelled simplified, voltage example arithmetic, added quiz ocirc-8; check_reel + overlap check passed; audio not listened to.
+- r337 done: A|dc|Water use: 6 scenes, af_heart, tile theme, 1 picture (data center cooling equipment, CC0), added quiz dc-8, 1 label fix; check_reel + overlap check passed; audio not listened to.
+- r338 done: B|phys|Light and colour: 6 scenes, bf_emma, light theme, 1 picture (spectrum, CC0), sketch labelled simplified, added quiz phys-5, 1 label fix; check_reel + overlap check passed; audio not listened to.
+- r339 done: B|agri|Seeds: 6 scenes, am_michael, nature theme, 1 picture (bean sprouting, CC BY-SA 4.0), germination numbers labelled made-up, added quiz agri-4; check_reel + overlap check passed; audio not listened to.
+- r340 done: A|emath|Three-phase maths: 6 scenes, af_bella, graph theme, 1 picture (power line towers, CC BY-SA 4.0), phasor diagram, example values labelled, added quiz emath-7; check_reel + overlap check passed; audio not listened to.

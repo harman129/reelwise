@@ -824,3 +824,18 @@ Object.assign(PICS,{"r334-joint": {"ar": 1.5077, "credit": "Pearson Scott Foresm
 
 /* photos for r335 */
 Object.assign(PICS,{"r335-swaraj": {"ar": 1.2403, "credit": "Rupal Vaidya · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Swaraj_735_FE.jpg"}});
+
+/* photos for r336 */
+Object.assign(PICS,{"r336-bulb": {"ar": 1.4936, "credit": "Juliancolton · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Closeup_of_mini-light.JPG"}});
+
+/* photos for r337 */
+Object.assign(PICS,{"r337-tower": {"ar": 1.3333, "credit": "Rsparks3 · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Data_center_cooling_tower.jpg"}});
+
+/* photos for r338 */
+Object.assign(PICS,{"r338-prism": {"ar": 1.039, "credit": "Aligatorigiganti · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Dispersion_of_White_Light_Through_a_Prism.jpg"}});
+
+/* photos for r339 */
+Object.assign(PICS,{"r339-bean": {"ar": 1.4004, "credit": "B. Domangue · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Navy_Bean_Seed_to_Seedling_Germination.jpg"}});
+
+/* photos for r340 */
+Object.assign(PICS,{"r340-pylon": {"ar": 1.5366, "credit": "Jacek Rużyczka · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:H-shaped_transmission_tower_in_Groningen.JPG"}});

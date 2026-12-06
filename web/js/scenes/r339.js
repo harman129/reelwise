@@ -1,0 +1,9 @@
+/* ===== r339 · agri Seeds — templates only (nature) ===== */
+MOTIONS.r339={topic:'agri',quiz:'agri-4',voice:'am_michael',theme:'nature',audio:'r339',dur:[5.74, 5.02, 8.23, 9.94, 8.81, 7.54],scenes:[
+{"title": "A plant in waiting", "say": "A seed is a young plant packed with a food supply, ready to grow when conditions are right.", "tpl": "photo", "img": "r339-bean", "caption": "Stages of a bean seed sprouting"},
+{"title": "Three parts", "say": "Think of three parts: the embryo, stored food, and a seed coat for protection.", "tpl": "steps", "steps": [["Embryo", "The young plant"], ["Food store", "Fuel for early growth"], ["Seed coat", "Protective cover"]]},
+{"title": "Where the food sits", "say": "In a bean, much of the food is in two thick seed leaves. In wheat or maize, most is in a separate tissue called endosperm.", "tpl": "table", "cols": ["Seed", "Main food store"], "rows": [["Bean", "Seed leaves"], ["Wheat", "Endosperm"], ["Maize", "Endosperm"]]},
+{"title": "Waking up", "say": "To germinate, a seed needs water, oxygen and a suitable temperature. Some kinds also respond to light. Usually the root comes out first.", "tpl": "steps", "steps": [["Takes in water", "The seed swells"], ["Root emerges", "It anchors and drinks"], ["Shoot rises", "Leaves start making food"]]},
+{"title": "Test before sowing", "say": "Farmers can test a seed lot by sprouting a counted sample. If eighty four of a hundred sprout, germination is eighty four percent.", "tpl": "number", "value": 84, "suffix": "%", "label": "germination", "sub": "84 sprouted out of 100", "note": "Made-up example"},
+{"title": "Choosing seed", "say": "Keep seed cool and dry. And note that seed saved from hybrid crops often grows into plants unlike the parent.", "tpl": "card", "big": "Cool and dry", "body": "Saved hybrid seed often does not grow true to type"}
+]};
