@@ -362,3 +362,8 @@ Next: queue line 287 (r286).
 - riddle-1 done: M|riddle|Riddle: the river crossing: original riddle, river crossing: shortest plan is 5 crossings, found by search; touch test to answer + layout check passed; not tried on a real iPhone.
 - riddle-2 done: M|riddle|Riddle: the two doors: original riddle, the two doors: only one door satisfies the signs; touch test to answer + layout check passed; not tried on a real iPhone.
 - riddle-3 done: M|riddle|Riddle: the missing dollar: original riddle, the missing dollar: the money checked by arithmetic; touch test to answer + layout check passed; not tried on a real iPhone.
+- picture-1 done: M|picture|Picture puzzle 6x6: harbour: 6x6, 36 pieces, each with one correct square; touch test to win + layout check passed; not tried on a real iPhone.
+- picture-2 done: M|picture|Picture puzzle 6x6: mountain: 6x6, 36 pieces, each with one correct square; touch test to win + layout check passed; not tried on a real iPhone.
+- picture-3 done: M|picture|Picture puzzle 6x6: bridge: 6x6, 36 pieces, each with one correct square; touch test to win + layout check passed; not tried on a real iPhone.
+- picture-4 done: M|picture|Picture puzzle 7x7: city: 7x7, 49 pieces, each with one correct square; touch test to win + layout check passed; not tried on a real iPhone.
+- picture-5 done: M|picture|Picture puzzle 7x7: engine: 7x7, 49 pieces, each with one correct square; touch test to win + layout check passed; not tried on a real iPhone.

@@ -5184,5 +5184,65 @@
   "key": "r344",
   "name": "r344-snow",
   "file": "img/r344-snow.jpg"
+ },
+ {
+  "title": "File:Rapperswil - Hafen IMG 0963.JPG",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Roland zh",
+  "page": "https://commons.wikimedia.org/wiki/File:Rapperswil_-_Hafen_IMG_0963.JPG",
+  "key": "picture",
+  "name": "picture-harbour",
+  "file": "img/picture-harbour.jpg"
+ },
+ {
+  "title": "File:Zagedan Lakes, Mountain cirque, Caucasus Mountains.jpg",
+  "w": 1280,
+  "h": 851,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "Vyacheslav Argenberg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zagedan_Lakes,_Mountain_cirque,_Caucasus_Mountains.jpg",
+  "key": "picture",
+  "name": "picture-mountain",
+  "file": "img/picture-mountain.jpg"
+ },
+ {
+  "title": "File:Belcastel 4.jpg",
+  "w": 1280,
+  "h": 862,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "kallerna",
+  "page": "https://commons.wikimedia.org/wiki/File:Belcastel_4.jpg",
+  "key": "picture",
+  "name": "picture-bridge",
+  "file": "img/picture-bridge.jpg"
+ },
+ {
+  "title": "File:1 aerial yangshuo panorama 2017.jpg",
+  "w": 1280,
+  "h": 585,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Chensiyuan",
+  "page": "https://commons.wikimedia.org/wiki/File:1_aerial_yangshuo_panorama_2017.jpg",
+  "key": "picture",
+  "name": "picture-city",
+  "file": "img/picture-city.jpg"
+ },
+ {
+  "title": "File:Steam locomotive gear (JŽ 06-018; Slovenia).jpg",
+  "w": 1280,
+  "h": 874,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Petar Milošević",
+  "page": "https://commons.wikimedia.org/wiki/File:Steam_locomotive_gear_(J%C5%BD_06-018;_Slovenia).jpg",
+  "key": "picture",
+  "name": "picture-engine",
+  "file": "img/picture-engine.jpg"
  }
 ]

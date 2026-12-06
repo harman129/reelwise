@@ -854,3 +854,6 @@ Object.assign(PICS,{"r343-board": {"ar": 1.0147, "credit": "Unknownlfcg · CC BY
 
 /* photos for r344 */
 Object.assign(PICS,{"r344-snow": {"ar": 1.3333, "credit": "Alexey Kljatov · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Real_snowflake_macro_photo_2021-02-11_1.jpg"}});
+
+/* photos for picture */
+Object.assign(PICS,{"picture-harbour": {"ar": 1, "credit": "Roland zh · CC BY-SA 3.0 · cropped · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Rapperswil_-_Hafen_IMG_0963.JPG"}, "picture-mountain": {"ar": 1, "credit": "Vyacheslav Argenberg · CC BY 4.0 · cropped · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Zagedan_Lakes,_Mountain_cirque,_Caucasus_Mountains.jpg"}, "picture-bridge": {"ar": 1, "credit": "kallerna · CC BY-SA 4.0 · cropped · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Belcastel_4.jpg"}, "picture-city": {"ar": 1, "credit": "Chensiyuan · CC BY-SA 4.0 · cropped · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:1_aerial_yangshuo_panorama_2017.jpg"}, "picture-engine": {"ar": 1, "credit": "Petar Milošević · CC BY-SA 4.0 · cropped · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Steam_locomotive_gear_(J%C5%BD_06-018;_Slovenia).jpg"}});
