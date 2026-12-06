@@ -329,3 +329,7 @@ Next: queue line 287 (r286).
 - r343 done: A|drone|Gyro and PID: 6 scenes, am_michael, radar theme, 1 picture (flight controller board, CC BY-SA 4.0), loop diagram labelled simplified, added quiz drone-9; check_reel + overlap check passed; audio not listened to.
 - r344 done: R|pattern|Pattern breather 9: 6 scenes, bf_emma, ink theme, 1 picture (snow crystal, CC BY-SA 4.0), six arms and foam junction drawn as data, added quiz natp-10, topic tag fix; check_reel + overlap check passed; audio not listened to.
 - r345 done: B|comp|DNS: 6 scenes, af_bella, cipher theme, 1 picture (server racks, CC BY 4.0), added quiz comp-5; check_reel + overlap check passed; audio not listened to.
+- colormem-1 done: M|colormem|Color memory: 4 steps: 4 pads; touch test to win + layout check passed; sound not listened to; not tried on a real iPhone.
+- colormem-2 done: M|colormem|Color memory: 6 steps: 4 pads; touch test to win + layout check passed; sound not listened to; not tried on a real iPhone.
+- colormem-3 done: M|colormem|Color memory: 8 steps: 6 pads; touch test to win + layout check passed; sound not listened to; not tried on a real iPhone.
+- colormem-4 done: M|colormem|Color memory: 10 steps: 6 pads; touch test to win + layout check passed; sound not listened to; not tried on a real iPhone.

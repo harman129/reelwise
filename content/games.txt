@@ -1,0 +1,42 @@
+M|colormem|Color memory: 4 steps
+M|maze|Maze: warm-up
+M|chess|Mate in one: back-rank
+M|sudoku|Mini sudoku 6x6: easy
+M|hanoi|Tower of Hanoi: 3 discs
+M|sliding|Sliding puzzle 5x5: first
+M|riddle|Riddle: the river crossing
+M|picture|Picture puzzle 6x6: harbour
+M|schulte|Schulte table 3x3
+M|chess|Mate in two: smothered hint
+M|picture|Picture puzzle 6x6: mountain
+M|maze|Maze: the long way
+M|sudoku|Mini sudoku 6x6: steady
+M|hanoi|Tower of Hanoi: 4 discs
+M|chess|Fork the king and queen
+M|colormem|Color memory: 6 steps
+M|schulte|Schulte table 4x4
+M|chess|Pin and win the piece
+M|riddle|Riddle: the two doors
+M|maze|Maze: dead-end trap
+M|sudoku|Mini sudoku 6x6: tricky
+M|picture|Picture puzzle 6x6: bridge
+M|chess|Skewer the rook
+M|chess|Discovered attack
+M|sliding|Sliding puzzle 5x5: second
+M|hanoi|Tower of Hanoi: 5 discs
+M|colormem|Color memory: 8 steps
+M|schulte|Schulte table 5x5
+M|maze|Maze: spiral
+M|chess|Deflect the defender
+M|picture|Picture puzzle 7x7: city
+M|sudoku|Mini sudoku 6x6: harder
+M|riddle|Riddle: the missing dollar
+M|chess|Mate in two: queen sacrifice
+M|hanoi|Tower of Hanoi: 6 discs
+M|schulte|Schulte table 5x5 timed
+M|colormem|Color memory: 10 steps
+M|sudoku|Mini sudoku 6x6: tough
+M|picture|Picture puzzle 7x7: engine
+M|chess|Remove the guard
+M|maze|Maze: big grid
+M|chess|Endgame: opposition

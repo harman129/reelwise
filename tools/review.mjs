@@ -54,6 +54,7 @@ await page.evaluate(() => {
 });
 const all = await page.evaluate(() => Object.keys(__rw.MOTIONS).map(k => [k, __rw.MOTIONS[k].scenes.length, __rw.MOTIONS[k].dur]));
 const list = keys.length ? all.filter(a => keys.includes(a[0])) : all;
+const games = (await page.evaluate(() => Object.keys(__rw.GAMES))).filter(k => !keys.length || keys.includes(k));
 
 // scenes checked by eye where a flag is a false positive (moving camera, words merging, labels that are content); listed in the report
 const ALLOW = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/review-allow.json'), 'utf8'));
@@ -127,6 +128,35 @@ for (const [key, n, dur] of list) {
   }
   const bad = report[key].filter(s => s.issues.length);
   console.log(`${key}: ${bad.length ? 'FAIL ' + bad.map(s => 's' + s.scene + ': ' + s.issues.join(' | ')).join('\n    ') : 'ok'}  (scale ${report[key].map(s => s.k).join(',')})`);
+}
+// Mind games are DOM, not canvas: check text boxes against each other and against the heading, stage and control zones.
+for (const key of games) {
+  fs.mkdirSync(path.join(OUT, key), { recursive: true });
+  report[key] = [];
+  for (const [i, state] of ['idle', 'play'].entries()) {
+    const issues = await page.evaluate(async ({ key, state }) => {
+      const feed = document.getElementById('feed'); feed.innerHTML = '';
+      const it = { type: 'game', key }; it.el = __rw.gameEl(it); feed.appendChild(it.el); await document.fonts.ready;
+      it.api.preview(state);
+      const el = it.el, q = s => el.querySelector(s), box = e => e.getBoundingClientRect(), out = [];
+      const head = box(q('.mhead')), stage = box(q('.gstage')), bar = box(q('.gbar')), hint = box(q('.hint'));
+      const ov = (a, b) => Math.min(a.right, b.right) - Math.max(a.left, b.left) > 1 && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 1;
+      if (head.bottom > stage.top + 1) out.push('heading overlaps the stage');
+      if (stage.bottom > bar.top + 1) out.push('stage overlaps the controls');
+      if (bar.bottom > innerHeight - 34 || head.top < 47) out.push('outside the safe area');
+      if (ov(bar, hint)) out.push('swipe hint under the controls');
+      el.querySelectorAll('.gstage *').forEach(e => { const b = box(e); if (b.width && (b.top < stage.top - 1 || b.bottom > stage.bottom + 1 || b.left < 0 || b.right > innerWidth)) out.push('outside the stage: ' + (e.className || e.tagName)) });
+      const texts = [...el.querySelectorAll('*')].filter(e => [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()) && !e.closest('.whyi')).map(e => {
+        const r = document.createRange(); r.selectNodeContents(e); return { t: e.textContent.trim(), b: r.getBoundingClientRect(), clip: e.scrollWidth > e.clientWidth + 1 && e.clientWidth > 0 } });
+      texts.forEach((a, n) => { if (a.clip) out.push('text clipped: ' + a.t); texts.slice(n + 1).forEach(b => { if (ov(a.b, b.b)) out.push(`text overlaps text: "${a.t}" / "${b.t}"`) }) });
+      return [...new Set(out)];
+    }, { key, state });
+    if (!noShots) await page.screenshot({ path: path.join(OUT, key, `s${i + 1}.jpg`), type: 'jpeg', quality: 72, scale: 'css' });
+    report[key].push({ scene: i + 1, state, issues });
+    if (issues.length) fails++;
+  }
+  const bad = report[key].filter(s => s.issues.length);
+  console.log(`${key}: ${bad.length ? 'FAIL ' + bad.map(s => s.state + ': ' + s.issues.join(' | ')).join('\n    ') : 'ok'}`);
 }
 if (errs.length) { console.log('PAGE ERRORS:\n' + [...new Set(errs)].join('\n')); fails++ }
 fs.writeFileSync(path.join(OUT, keys.length ? `report-${keys.join('-').slice(0, 60)}.json` : 'report.json'), JSON.stringify(report, null, 1));

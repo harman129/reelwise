@@ -1,0 +1,1 @@
+colormem: 4 levels (4/6/8/10 steps), shared helpers in web/js/games/common.js; touch test, feed test and layout review passed; not tried on a real iPhone, sound not listened to.

@@ -34,6 +34,10 @@ New reel: plan in `content/plans/rNNN.md` → pictures with `python3 tools/addpi
 ## Layout review
 `node tools/review.mjs [keys…]` renders every scene in Playwright WebKit at iPhone 13 size (390×844, 3×, safe areas 47/34 px), saves screenshots to `content/review/iphone/<key>/` and checks: text vs text, text vs photo, text under the heading, text clipped by the stage, photo/credit in the control zone, credit truncated, titles drawn on the canvas. Scenes checked by eye where a flag is a false positive are listed in `tools/review-allow.json` (shown as `accepted` in the report). `node tools/sheet.mjs out.jpg imgs…` makes a contact sheet.
 
+## Mind Games
+One file per game type in `web/js/games/` (levels via `addGames`, engine in `GAME_TYPES`), shared helpers in `common.js` (screen zones, `onTap`, feed pick and signals); add its `<script>` tag before `js/main.js`. Styles in `css/games.css`. A game appears every 8–10 videos.
+Checks: `node tools/test_<type>.mjs` (touch play to the win state, helpers in `tools/gametest.mjs`), `node tools/test_games_feed.mjs`, `node tools/review.mjs <type>-1 …`.
+
 ## Narration and voices
 - `tools/narrate.py` reads every scene's `say` text, makes the MP3s with Kokoro TTS and writes the clip lengths back into the video's `dur:[…]`.
 - Setup once: `python3 -m venv venv && venv/bin/pip install kokoro-onnx soundfile`, `brew install lame`, and the model files `kokoro-v1.0.onnx` + `voices-v1.0.bin` from github.com/thewh1teagle/kokoro-onnx releases.
