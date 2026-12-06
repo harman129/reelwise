@@ -1,0 +1,9 @@
+/* ===== r332 · punjab Formation of the Khalsa — templates only (parch) ===== */
+MOTIONS.r332={topic:'punjab',quiz:'punjab-9',voice:'bm_george',theme:'parch',audio:'r332',dur:[8.02, 8.26, 8.23, 10.01, 6.07, 4.9],scenes:[
+{"title": "Anandpur Sahib", "say": "At Vaisakhi in 1699, at Anandpur Sahib, Guru Gobind Singh founded the Khalsa.", "tpl": "photo", "img": "r332-kesgarh", "caption": "Takht Sri Kesgarh Sahib, Anandpur Sahib"},
+{"title": "A hard call", "say": "Sikh tradition tells that the Guru asked the gathering for someone willing to give their head. One by one, five came forward.", "tpl": "card", "big": "Five came forward", "body": "As told in Sikh tradition"},
+{"title": "The Panj Pyare", "say": "They are honoured as the Panj Pyare, the five beloved ones: Daya Singh, Dharam Singh, Himmat Singh, Mohkam Singh and Sahib Singh.", "tpl": "table", "cols": ["The five beloved"], "rows": [["Daya Singh"], ["Dharam Singh"], ["Himmat Singh"], ["Mohkam Singh"], ["Sahib Singh"]]},
+{"title": "Amrit", "say": "They were initiated with amrit, sweetened water stirred with a double-edged sword while prayers were recited. The Guru then asked the five to initiate him.", "tpl": "steps", "steps": [["Prepare", "Water and sugar in an iron bowl"], ["Stir", "With a khanda, during prayers"], ["Initiate", "The five receive amrit"], ["Return", "The Guru receives it from them"]]},
+{"title": "One family", "say": "Initiated men took the name Singh and women Kaur, setting aside names that marked caste.", "tpl": "card", "big": "Singh and Kaur", "body": "A shared identity beyond caste"},
+{"title": "Five Ks", "say": "Khalsa Sikhs keep five articles of faith, known as the five Ks.", "tpl": "table", "cols": ["Article", "Meaning"], "rows": [["Kesh", "Uncut hair"], ["Kangha", "Wooden comb"], ["Kara", "Steel bracelet"], ["Kachera", "Cotton undergarment"], ["Kirpan", "Small sword"]]}
+]};

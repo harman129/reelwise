@@ -1,0 +1,9 @@
+/* ===== r333 · electr Code basics — templates only (blue) ===== */
+MOTIONS.r333={topic:'electr',quiz:'electr-9',voice:'af_heart',theme:'blue',audio:'r333',dur:[7.18, 6.6, 7.83, 6.41, 7.06, 5.88],scenes:[
+{"title": "Why codes exist", "say": "An electrical code is a set of rules for installing wiring safely. Its main aim is preventing shock and fire.", "tpl": "photo", "img": "r333-panel", "caption": "A residential electrical panel, cover open"},
+{"title": "Which code?", "say": "In the United States, the model is the National Electrical Code. Canada has the Canadian Electrical Code.", "tpl": "table", "cols": ["Country", "Model code"], "rows": [["United States", "NEC (NFPA 70)"], ["Canada", "CEC (CSA C22.1)"]]},
+{"title": "Local adoption", "say": "A model code becomes law when a state, province or city adopts it, sometimes with changes. Editions in force can differ.", "tpl": "card", "big": "Check locally", "body": "Your area decides edition and amendments"},
+{"title": "Permit and inspect", "say": "Much electrical work needs a permit, and an inspector checks it. Rules on who may do the work vary by place.", "tpl": "steps", "steps": [["Permit", "Apply before work"], ["Install", "Follow the adopted code"], ["Inspect", "Before covering it up"], ["Approve", "Sign-off by the authority"]]},
+{"title": "Common protections", "say": "Codes call for protection such as overcurrent devices, grounding and bonding, and ground fault protection near water.", "tpl": "table", "cols": ["Protection", "Guards against"], "rows": [["Breaker or fuse", "Overheated wires"], ["GFCI", "Shock from leakage"], ["AFCI", "Fires from arcing"], ["Bonding", "Live metal parts"]]},
+{"title": "A minimum", "say": "Code is a minimum standard, not a how-to course. If you are unsure, hire a qualified electrician.", "tpl": "card", "big": "Minimum, not ideal", "body": "When unsure, get a qualified electrician"}
+]};

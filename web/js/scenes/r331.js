@@ -1,0 +1,9 @@
+/* ===== r331 · nego Principled negotiation — templates only (chart) ===== */
+MOTIONS.r331={topic:'nego',quiz:'nego-5',voice:'am_michael',theme:'chart',audio:'r331',dur:[9.46, 5.04, 8.67, 6.99, 7.56, 7.23],scenes:[
+{"title": "A method", "say": "Principled negotiation comes from the book Getting to Yes, by Roger Fisher and William Ury. It aims for fair deals without a battle of wills.", "tpl": "photo", "img": "r331-talks", "caption": "Diplomats at nuclear talks with Iran"},
+{"title": "Four ideas", "say": "The method rests on four ideas: people, interests, options and standards.", "tpl": "steps", "steps": [["People", "Separate them from the problem"], ["Interests", "Look behind positions"], ["Options", "Create choices before deciding"], ["Standards", "Use fair, objective criteria"]]},
+{"title": "Positions and interests", "say": "Picture two people wanting one orange. One wants juice, the other wants peel for baking. Asking why lets both get what they need.", "tpl": "beforeafter", "before": {"label": "Positions", "lines": ["I want the orange", "So do I"]}, "after": {"label": "Interests", "lines": ["Juice to drink", "Peel for baking"]}},
+{"title": "Invent options", "say": "Brainstorm several options before judging any. A wider set makes it easier to find gains for both sides.", "tpl": "card", "big": "Create first", "body": "Judge and choose afterwards"},
+{"title": "Fair standards", "say": "When interests clash, lean on something outside either side's will, such as market prices or expert opinion.", "tpl": "card", "big": "Why is that fair?", "body": "Market price, expert view, agreed procedure"},
+{"title": "Know your fallback", "say": "Also know your BATNA, the best alternative to a negotiated agreement. Accept a deal only if it beats that.", "tpl": "card", "big": "BATNA", "body": "Your best option if there is no deal"}
+]};

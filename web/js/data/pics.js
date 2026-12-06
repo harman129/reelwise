@@ -809,3 +809,18 @@ Object.assign(PICS,{"r329-racks": {"ar": 1.5006, "credit": "Hugovanmeijeren · C
 
 /* photos for r330 */
 Object.assign(PICS,{"r330-torch": {"ar": 1.5006, "credit": "neffk (talk) · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Propane_torch_soldering_copper_pipe.jpg"}});
+
+/* photos for r331 */
+Object.assign(PICS,{"r331-talks": {"ar": 1.5006, "credit": "U.S. Department of State · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:U.S._Nuclear_Negotiations_With_Iran.jpg"}});
+
+/* photos for r332 */
+Object.assign(PICS,{"r332-kesgarh": {"ar": 1.3333, "credit": "Ms Sarah Welch · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:1_Sri_Kesgarh_Takhat_Anandpur_Sahib_Khalsa_birthplace_Punjab_India.jpg"}});
+
+/* photos for r333 */
+Object.assign(PICS,{"r333-panel": {"ar": 1.4971, "credit": "Shixart1985 · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Electrical_panel_with_exposed_wiring_in_a_residential_setting.jpg"}});
+
+/* photos for r334 */
+Object.assign(PICS,{"r334-joint": {"ar": 1.5077, "credit": "Pearson Scott Foresman · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mortise_and_Tenon_(PSF).png"}});
+
+/* photos for r335 */
+Object.assign(PICS,{"r335-swaraj": {"ar": 1.2403, "credit": "Rupal Vaidya · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Swaraj_735_FE.jpg"}});
