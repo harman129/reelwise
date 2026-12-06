@@ -727,3 +727,8 @@ r661 done: punjab|Langar tradition, woodblock theme, af_bella, quiz punjab-5 (lo
 - r699 done: eng, news theme, bm_george, quiz eng-8 (loose fit), 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 - r700 done: ww2, parch theme, bf_emma, quiz ww2-5 (loose fit), 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 - r701 done: hyd, tile theme, am_michael, quiz hyd-14, 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r702 done: punjab, gold theme, bf_emma, quiz punjab-14 (loose fit), 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r703 done: electr, neon theme, af_bella, quiz electr-15 (loose fit), 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r704 done: pelec, chart theme, bm_george, quiz pelec-14 (loose fit), 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r705 done: natp (Pattern breather 19, honeycomb), collage theme, af_heart, quiz natp-15, 6 scenes, 0 pictures; overlap check passed after one fix (title repeated); audio not listened to.
+- r706 done: mech, tin theme, am_michael, quiz mech-17 (loose fit), 6 scenes, 0 pictures; overlap check passed; audio not listened to.

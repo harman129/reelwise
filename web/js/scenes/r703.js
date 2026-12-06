@@ -1,0 +1,9 @@
+/* ===== r703 · electr · A day on the job — templates only (neon) ===== */
+MOTIONS.r703={topic:'electr',quiz:'electr-15',voice:'af_bella',theme:'neon',audio:'r703',dur:[5.26, 9.29, 6.79, 9.05, 6.7, 3.91],scenes:[
+{title:"Safe first",say:"An electrician's day is built around one habit: make the work safe before touching anything.",tpl:"card",big:"Safe before work",body:"Habit comes first.",note:"Big idea"},
+{title:"The job routine",say:"A typical job starts with understanding the task. Then the circuit is switched off and locked, proved dead with a tester, and only then is the work done.",tpl:"steps",steps:[["Plan","Understand the task"],["Isolate","Switch off and lock"],["Prove dead","Test with a tester"],["Work","Only now"]],caption:"Order matters"},
+{title:"Prove the tester",say:"A good habit is to check that the tester works on a known live source, test the circuit, then check the tester again.",tpl:"steps",steps:[["Check tester","On a known source"],["Test circuit","Expect dead"],["Check again","Tester still works"]],caption:"Test the test"},
+{title:"Tools and checks",say:"Insulated tools and a clear view of the wiring plan help. After the work, the circuit is inspected and tested before it is switched back on.",tpl:"table",cols:["Before","After"],rows:[["Isolate and lock","Inspect the work"],["Prove dead","Test the circuit"],["Insulated tools","Then switch on"]],caption:"Both ends"},
+{title:"Leave it clear",say:"The job ends with tidying up and telling the owner what was done, so the next person knows the state of the system.",tpl:"card",big:"Tell and tidy",body:"Leave clear notes.",note:"Finish"},
+{title:"Remember",say:"The steady routine, not speed, is what keeps electricians safe.",tpl:"card",big:"Routine keeps safe",body:"Never skip the order.",note:"Takeaway"}
+]};

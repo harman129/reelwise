@@ -1,0 +1,9 @@
+/* ===== r706 · mech · Gearbox in a drill — templates only (tin) ===== */
+MOTIONS.r706={topic:'mech',quiz:'mech-17',voice:'am_michael',theme:'tin',audio:'r706',dur:[8.45, 7.87, 10.18, 8.95, 8.86, 6.03],scenes:[
+{title:"Fast motor, strong turn",say:"A drill's motor spins fast but with little turning force. The gearbox trades some of that speed for more turning force, called torque.",tpl:"beforeafter",before:{label:"Motor",lines:["Fast","Low torque"]},after:{label:"Chuck",lines:["Slower","More torque"]},caption:"What the gearbox does"},
+{title:"Reduction gears",say:"The gearbox uses gears where a small gear drives a larger one. The output turns more slowly, but with more torque.",tpl:"steps",steps:[["Small gear","Driven by motor"],["Large gear","Turns slower"],["Output","More torque"]],caption:"Gear reduction"},
+{title:"Planetary design",say:"Many drills use a planetary gearbox. A central sun gear drives several planet gears inside a ring, which fits a lot of reduction in a small space.",tpl:"table",cols:["Part","Role"],rows:[["Sun gear","Driven by motor"],["Planet gears","Orbit the sun gear"],["Ring gear","Outer toothed ring"]],caption:"Planetary parts"},
+{title:"Speed selector",say:"Many drills have a speed switch. It changes the gearing, so you can choose low speed with high torque, or high speed with lower torque.",tpl:"table",cols:["Setting","Good for"],rows:[["Low speed","Screws, big holes"],["High speed","Small drill bits"]],caption:"Two ranges"},
+{title:"Clutch ring",say:"The numbered ring behind the chuck is a clutch. It slips when the torque reaches the set level, which helps stop screws from being driven too far.",tpl:"card",big:"Clutch slips",body:"Limits the torque.",note:"Protection"},
+{title:"Remember",say:"The gearbox gives up speed to get torque, and the speed switch and clutch let you choose the right balance.",tpl:"card",big:"Speed for torque",body:"Choose with switch and clutch.",note:"Takeaway"}
+]};
