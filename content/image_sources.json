@@ -5520,5 +5520,65 @@
   "key": "r370",
   "name": "r370-byrne",
   "file": "img/r370-byrne.jpg"
+ },
+ {
+  "title": "File:OnePlus Nord smartphone displaying Android home screen.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Gannu03",
+  "page": "https://commons.wikimedia.org/wiki/File:OnePlus_Nord_smartphone_displaying_Android_home_screen.jpg",
+  "key": "r371",
+  "name": "r371-phone",
+  "file": "img/r371-phone.jpg"
+ },
+ {
+  "title": "File:Vigenere.jpg",
+  "w": 428,
+  "h": 553,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Thomas de Leu",
+  "page": "https://commons.wikimedia.org/wiki/File:Vigenere.jpg",
+  "key": "r372",
+  "name": "r372-square",
+  "file": "img/r372-square.jpg"
+ },
+ {
+  "title": "File:Nist-f1.jpg",
+  "w": 382,
+  "h": 550,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "National Institute of Standards and Technology - Physics Laboratory: Time and Frequency Division",
+  "page": "https://commons.wikimedia.org/wiki/File:Nist-f1.jpg",
+  "key": "r373",
+  "name": "r373-clock",
+  "file": "img/r373-clock.jpg"
+ },
+ {
+  "title": "File:Open knife switch.jpg",
+  "w": 1280,
+  "h": 1164,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "AYL",
+  "page": "https://commons.wikimedia.org/wiki/File:Open_knife_switch.jpg",
+  "key": "r374",
+  "name": "r374-switch",
+  "file": "img/r374-switch.jpg"
+ },
+ {
+  "title": "File:Click-torque-wrench.jpg",
+  "w": 1280,
+  "h": 638,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "No machine-readable author provided. Heron2 assumed (based on copyright claims).",
+  "page": "https://commons.wikimedia.org/wiki/File:Click-torque-wrench.jpg",
+  "key": "r375",
+  "name": "r375-wrench",
+  "file": "img/r375-wrench.jpg"
  }
 ]

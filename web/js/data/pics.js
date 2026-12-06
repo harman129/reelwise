@@ -926,3 +926,18 @@ Object.assign(PICS,{"r369-frame": {"ar": 1.9835, "credit": "Jaksmata · CC BY-SA
 
 /* photos for r370 */
 Object.assign(PICS,{"r370-byrne": {"ar": 1.4747, "credit": "Dr Mirko Junge · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Byrne_1847_Pythagoras_Querformat.jpg"}});
+
+/* photos for r371 */
+Object.assign(PICS,{"r371-phone": {"ar": 0.7499, "credit": "Gannu03 · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:OnePlus_Nord_smartphone_displaying_Android_home_screen.jpg"}});
+
+/* photos for r372 */
+Object.assign(PICS,{"r372-square": {"ar": 0.774, "credit": "Thomas de Leu · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Vigenere.jpg"}});
+
+/* photos for r373 */
+Object.assign(PICS,{"r373-clock": {"ar": 0.6945, "credit": "National Institute of Standards and Technology - Physics Laboratory: Time and Frequency Division · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Nist-f1.jpg"}});
+
+/* photos for r374 */
+Object.assign(PICS,{"r374-switch": {"ar": 1.0997, "credit": "AYL · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Open_knife_switch.jpg"}});
+
+/* photos for r375 */
+Object.assign(PICS,{"r375-wrench": {"ar": 2.0063, "credit": "No machine-readable author provided. Heron2 assumed (based on copyright claims). · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Click-torque-wrench.jpg"}});

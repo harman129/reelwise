@@ -1,0 +1,9 @@
+/* ===== r373 · gps — templates only (night) ===== */
+MOTIONS.r373={topic:'gps',quiz:'gps-2',voice:'am_michael',theme:'night',audio:'r373',dur:[7.37, 11.23, 8.28, 8.74, 9.19, 6.53],scenes:[
+{"title": "Timing with atoms", "say": "An atomic clock keeps time by checking a signal against atoms, which respond at very particular frequencies.", "tpl": "photo", "img": "r373-clock", "caption": "NIST-F1 caesium fountain clock", "sub": "A United States time standard"},
+{"title": "Defining the second", "say": "Since 1967, the second has been defined using caesium atoms. It is a little over nine billion cycles of a particular microwave radiation.", "tpl": "number", "value": 9192631770, "note": "Cycles per second for the caesium-133 transition"},
+{"title": "Tune, test, count", "say": "Electronics make microwaves and send them to the atoms. The response shows whether the frequency is right, and the clock corrects it.", "tpl": "steps", "steps": [["Make", "Generate a microwave signal"], ["Test", "Expose caesium atoms to it"], ["Correct", "Tune for the strongest response"], ["Count", "Count cycles to mark seconds"]]},
+{"title": "A fountain of atoms", "say": "In a fountain clock, lasers cool a cloud of atoms and toss it upward. It rises and falls, giving a longer time to measure.", "tpl": "card", "big": "Slow atoms", "body": "Longer looks give finer measurements."},
+{"title": "Why GPS cares", "say": "GPS satellites carry atomic clocks. Your receiver compares signal travel times, so timing errors turn into distance errors.", "tpl": "card", "big": "1 µs ≈ 300 m", "body": "Light travels about that far in a millionth of a second."},
+{"title": "Kept in step", "say": "Ground stations watch the satellite clocks and send up corrections. Even very good clocks drift a little.", "tpl": "card", "big": "Checked often", "body": "Good timing needs upkeep."}
+]};

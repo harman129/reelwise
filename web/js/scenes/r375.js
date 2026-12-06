@@ -1,0 +1,9 @@
+/* ===== r375 · mech — templates only (tin) ===== */
+MOTIONS.r375={topic:'mech',quiz:'mech-8',voice:'af_heart',theme:'tin',audio:'r375',dur:[5.4, 5.38, 6.7, 6.75, 8.62, 6.58],scenes:[
+{"title": "Turning effect", "say": "Torque is the turning effect of a force. Tightening a bolt with a wrench is a familiar example.", "tpl": "photo", "img": "r375-wrench", "caption": "A click-type torque wrench", "sub": "Made to tighten to a set torque"},
+{"title": "Force and distance", "say": "Push at a right angle to the handle. Torque equals the force times the distance from the pivot.", "tpl": "diagram", "shapes": [{"circle": [15, 45, 7], "label": "", "fill": true}, {"line": [22, 45, 85, 45], "lw": 8}, {"arrow": [85, 12, 85, 41]}, {"text": [85, 10, "Force", 28]}, {"arrow": [50, 62, 15, 62]}, {"arrow": [50, 62, 85, 62]}, {"text": [50, 74, "Distance from pivot", 70]}], "note": "Force at a right angle to the handle"},
+{"title": "Try the numbers", "say": "Twenty newtons at thirty centimetres gives six newton metres. Double the distance and the same push gives twelve.", "tpl": "table", "cols": ["Force", "Distance", "Result"], "rows": [["20 N", "0.3 m", "6 N·m"], ["20 N", "0.6 m", "12 N·m"]]},
+{"title": "Angle matters", "say": "A push at a right angle gives the most torque for a given force and point. Pull straight along the handle and you get none.", "tpl": "card", "big": "τ = r F sin θ", "body": "θ is the angle between handle and force."},
+{"title": "Balance", "say": "A seesaw balances when opposite torques match. A thirty kilogram child one metre out balances twenty kilograms at one and a half metres.", "tpl": "card", "big": "30 × 1 = 20 × 1.5", "body": "Ignoring the board's own weight."},
+{"title": "Set and click", "say": "A click-type wrench signals when the set torque is reached. Stop pulling then, because more force still tightens further.", "tpl": "card", "big": "Click means stop", "body": "Use the value given for the job."}
+]};

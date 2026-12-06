@@ -396,3 +396,8 @@ Next: queue line 287 (r286).
 - r368 done: B|space|The Moon: 6 scenes, am_michael, radar theme, 1 picture (full Moon, CC BY-SA 3.0), added quiz space-7; check_reel + overlap check passed; screenshots and audio not reviewed.
 - r369 done: B|house|Load paths: 6 scenes, af_heart, nature theme (woodblock shrank the stage), 1 picture (house frame, CC BY-SA 3.0), diagrams labelled simplified, added quiz house-6; check_reel + overlap check passed; screenshots and audio not reviewed.
 - r370 done: B|math|Geometry proofs: 6 scenes, bm_george, chalk theme, 1 picture (Byrne's Euclid, public domain), added quiz math-6; check_reel + overlap check passed; screenshots and audio not reviewed.
+- r371 done: B|phone|Apps stores: 6 scenes, af_bella, news theme, 1 picture (phone home screen, CC BY-SA 4.0), added quiz phone-5; check_reel + overlap check passed; screenshots and audio not reviewed.
+- r372 done: P|codes|Vigenere: 6 scenes, bm_george, parch theme, 1 picture (portrait of Vigenère, public domain), added quiz codes-2; check_reel + overlap check passed; screenshots and audio not reviewed.
+- r373 done: P|gps|Atomic clocks: 6 scenes, am_michael, night theme, 1 picture (NIST-F1 clock, public domain), added quiz gps-2; check_reel + overlap check passed; screenshots and audio not reviewed.
+- r374 done: A|ocirc|Voltage across an open: 6 scenes, bf_emma, blue theme, 1 picture (knife switch, CC BY-SA 3.0), circuit diagram labelled simplified, added quiz ocirc-9; check_reel + overlap check passed; screenshots and audio not reviewed.
+- r375 done: A|mech|Torque: 6 scenes, af_heart, tin theme, 1 picture (torque wrench, CC BY-SA 3.0), one layout fix (table heading), added quiz mech-8; check_reel + overlap check passed; screenshots and audio not reviewed.

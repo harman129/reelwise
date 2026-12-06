@@ -1,0 +1,9 @@
+/* ===== r371 · phone — templates only (news) ===== */
+MOTIONS.r371={topic:'phone',quiz:'phone-5',voice:'af_bella',theme:'news',audio:'r371',dur:[7.01, 6.53, 6.91, 6.77, 8.88, 6.19],scenes:[
+{"title": "What is an app?", "say": "An app is a program packaged to run on your phone's operating system. An app store is the usual way to get one.", "tpl": "photo", "img": "r371-phone", "caption": "Apps on a phone's home screen", "sub": "Each icon opens a program"},
+{"title": "From maker to you", "say": "A developer builds the app and sends it to the store. The store checks it, lists it, and your phone downloads it.", "tpl": "steps", "steps": [["Build", "A developer writes the app"], ["Submit", "It goes to the store"], ["Review", "The store checks it against its rules"], ["Install", "Your phone downloads it"]]},
+{"title": "A digital seal", "say": "Apps carry a digital signature. The phone checks it, which helps show the package has not been altered since it was signed.", "tpl": "card", "big": "Signed", "body": "A changed package fails the check."},
+{"title": "Its own space", "say": "Phones generally run each app in a sandbox. That limits how far one app can reach into another app's data.", "tpl": "card", "big": "Sandbox", "body": "A fence around each app."},
+{"title": "Asking permission", "say": "To use sensitive things like the camera, microphone or location, an app has to ask. You can often change your answer later in settings.", "tpl": "table", "cols": ["App wants", "Ask yourself"], "rows": [["Camera", "Do I need to take photos here?"], ["Microphone", "Should it hear me?"], ["Location", "Does it need to know where I am?"]]},
+{"title": "Stay sensible", "say": "Review lowers risk but cannot remove it. Check who made the app, read what it asks for, and keep it updated.", "tpl": "card", "big": "Check first", "body": "Updates often fix security problems."}
+]};
