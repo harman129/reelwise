@@ -1,0 +1,8 @@
+/* ===== r475 · nego — templates only (news) ===== */
+MOTIONS.r475={topic:'nego',quiz:'nego-7',voice:'am_michael',theme:'news',audio:'r475',dur:[7.2, 7.92, 5.69, 8.38, 8.67],scenes:[
+{"title":"The classic routine","say":"Good cop, bad cop is a tactic. One person plays tough and demanding, the other plays friendly and reasonable.","tpl":"table","cols":["Role","Behaviour"],"rows":[["Bad cop","Hard, demanding"],["Good cop","Warm, reasonable"]],"caption":"Two roles, one team"},
+{"title":"Why it can work","say":"By contrast, the reasonable offer feels like a relief. The other side may agree more quickly just to escape the pressure.","tpl":"card","big":"Contrast effect","body":"A moderate offer looks better beside a harsh one.","note":"Same team, planned roles"},
+{"title":"Why it can backfire","say":"Many people know the trick. If they spot it, trust drops, and they may walk away or dig in.","tpl":"steps","steps":[["Spotted","They see the act"],["Trust drops","You look manipulative"],["They resist","Or leave"]],"caption":"The risk"},
+{"title":"What to do if it's used on you","say":"Stay calm. Name the pattern politely, speak to both people as one team, and focus on interests and facts rather than the pressure.","tpl":"steps","steps":[["Stay calm","Do not react"],["Name it","Politely"],["Return to interests","Facts, not pressure"]],"caption":"Your response"},
+{"title":"In short","say":"The routine uses contrast to push a deal. It is risky for trust, so use it with care, and keep your own walk-away option clear.","tpl":"card","big":"Know the play","body":"Use contrast carefully; protect trust.","note":"Recap"}
+]};

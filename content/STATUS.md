@@ -496,3 +496,8 @@ Next: queue line 287 (r286).
 - r468 done: phone|Subsidies: 5 scenes, bm_george, transit theme, 0 picture(s), quiz phone-7. check_reel + overlap check passed; audio not listened to.
 - r469 done: econ|Central banks: 5 scenes, af_bella, gold theme, 0 picture(s), quiz econ-7. check_reel + overlap check passed; audio not listened to.
 - r470 done: mgmt|Motivation at work: 5 scenes, af_heart, light theme, 0 picture(s), quiz mgmt-6. check_reel + overlap check passed; audio not listened to. 1 title fix.
+- r471 done: house|Sheathing and wrap: 6 scenes, af_bella, wood theme, 0 picture(s), quiz house-8. check_reel + overlap check passed; audio not listened to.
+- r472 done: natp|Pattern breather 13 (cracks): 6 scenes, bf_emma, tile theme, 0 picture(s), quiz natp-15. check_reel + overlap check passed; audio not listened to.
+- r473 done: ww1|Mark I tank mechanics: 6 scenes, bm_george, parch theme, 0 picture(s), quiz ww1-13. check_reel + overlap check passed; audio not listened to.
+- r474 done: philo|Kant: 6 scenes, af_heart, book theme, 0 picture(s), quiz philo-9. check_reel + overlap check passed; audio not listened to.
+- r475 done: nego|Good cop bad cop: 5 scenes, am_michael, news theme, 0 picture(s), quiz nego-7. check_reel + overlap check passed; audio not listened to.
