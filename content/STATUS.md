@@ -661,3 +661,8 @@ r632 done: natp|Pattern breather 17, light theme, af_bella, quiz natp-17; 6 scen
 r633 done: dc|CDNs, radar theme, bm_george, quiz dc-6; 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 r634 done: electr|Arc faults, night theme, bf_emma, quiz electr-2; 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 r635 done: nutr|Water, collage theme, af_heart, quiz nutr-1; 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+r636 emath|Efficiency:gold bm_george emath-13 done: emath|Efficiency, gold theme, bm_george, quiz emath-13; 6 scenes, 0 pictures, example numbers labelled; overlap check passed; audio not listened to.
+r637 elecf|Batteries:tile af_bella elecf-5 done: elecf|Batteries, tile theme, af_bella, quiz elecf-5; 6 scenes, 0 pictures, example numbers labelled; overlap check passed; audio not listened to.
+r638 ww1|Flamethrowers:night am_michael ww1-8 done: ww1|Flamethrowers, night theme, am_michael, quiz ww1-8; 6 scenes, 1 picture (Bundesarchiv exercise photo, CC BY-SA 3.0 de, labelled as exercise); overlap check passed; audio not listened to.
+r639 pinv|Medical fibre scopes:blue af_heart pinv-2 done: pinv|Medical fibre scopes, blue theme, af_heart, quiz pinv-2; 6 scenes, 0 pictures (none found); overlap check passed; audio not listened to.
+r640 ww2|PLUTO fuel pipeline:parch bf_emma ww2-5 done: ww2|PLUTO fuel pipeline, parch theme, bf_emma, quiz ww2-5; 6 scenes, 1 picture (HAIS pipe section, CC BY-SA 4.0); overlap check passed; audio not listened to.

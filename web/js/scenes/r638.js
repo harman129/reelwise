@@ -1,0 +1,9 @@
+/* ===== r638 · ww1 — templates only (night) ===== */
+MOTIONS.r638={topic:'ww1',quiz:'ww1-8',voice:'am_michael',theme:'night',audio:'r638',dur:[8.04, 8.02, 7.71, 7.8, 7.18, 7.87],scenes:[
+{"title": "Fire on the trench", "say": "Flamethrowers were used in the First World War, notably by Germany, to attack trenches and strongpoints at short range.", "tpl": "photo", "img": "r638-flamer", "caption": "German flamethrower exercise"},
+{"title": "How one worked", "say": "The basic idea was simple. A tank held flammable liquid under pressure, and the operator released it through a hose and nozzle.", "tpl": "steps", "steps": [["Tank", "Flammable liquid under pressure"], ["Hose", "Carries it to the nozzle"], ["Igniter", "Lights the stream"]], "caption": "Basic design"},
+{"title": "Pushing the liquid", "say": "Compressed gas inside the equipment is what forced the liquid out, which is why the pressure had to be built up before use.", "tpl": "card", "big": "Gas pressure", "body": "Forces the liquid out.", "note": "The mechanism"},
+{"title": "Terror weapon", "say": "Its effect was as much psychological as physical. Soldiers feared being burned, and defenders could be driven from cover.", "tpl": "card", "big": "Fear as a weapon", "body": "Strong psychological effect.", "note": "Effect"},
+{"title": "The weakness", "say": "But it had serious limits. The range was short, the equipment heavy, and the operator was an obvious target.", "tpl": "table", "cols": ["Limit", "Result"], "rows": [["Short range", "Had to get close"], ["Heavy load", "Slow to carry"], ["Easily seen", "Drew enemy fire"]], "caption": "Drawbacks"},
+{"title": "Takeaway", "say": "Flamethrowers show how small, specialised weapons were tried to break the trench stalemate, and also how risky they were to use.", "tpl": "card", "big": "Dangerous to both sides", "body": "A niche trench weapon.", "note": "In short"}
+]};

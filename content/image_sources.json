@@ -5880,5 +5880,29 @@
   "key": "r398",
   "name": "r398-jugaad",
   "file": "img/r398-jugaad.jpg"
+ },
+ {
+  "title": "File:Bundesarchiv Bild 104-0669, Übung deutscher Soldaten mit Flammenwerfer.jpg",
+  "w": 794,
+  "h": 461,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0 de",
+  "artist": "Unknown authorUnknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_104-0669,_%C3%9Cbung_deutscher_Soldaten_mit_Flammenwerfer.jpg",
+  "key": "r638",
+  "name": "r638-flamer",
+  "file": "img/r638-flamer.jpg"
+ },
+ {
+  "title": "File:PLUTO pipeline section - HAIS.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Gaius Cornelius",
+  "page": "https://commons.wikimedia.org/wiki/File:PLUTO_pipeline_section_-_HAIS.jpg",
+  "key": "r640",
+  "name": "r640-hais",
+  "file": "img/r640-hais.jpg"
  }
 ]

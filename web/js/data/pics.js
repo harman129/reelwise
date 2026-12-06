@@ -1010,3 +1010,9 @@ Object.assign(PICS,{"r398-jugaad": {"ar": 1.3333, "credit": "Etan Doronne · CC 
 
 /* photos for -h */
 Object.assign(PICS,{});
+
+/* photos for r638 */
+Object.assign(PICS,{"r638-flamer": {"ar": 1.7223, "credit": "Bundesarchiv · CC BY-SA 3.0 de · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_104-0669,_%C3%9Cbung_deutscher_Soldaten_mit_Flammenwerfer.jpg"}});
+
+/* photos for r640 */
+Object.assign(PICS,{"r640-hais": {"ar": 1.3333, "credit": "Gaius Cornelius · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:PLUTO_pipeline_section_-_HAIS.jpg"}});
