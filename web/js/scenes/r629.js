@@ -1,0 +1,9 @@
+/* ===== r629 · econ — templates only (news) ===== */
+MOTIONS.r629={topic:'econ',quiz:'econ-9',voice:'bf_emma',theme:'news',audio:'r629',dur:[4.95, 7.03, 7.8, 4.59, 5.71, 4.15],scenes:[
+{"title": "One seller", "say": "A monopoly is a market where a single firm supplies a good that has no close substitutes.", "tpl": "card", "big": "A single supplier", "body": "No close substitutes.", "note": "Overview"},
+{"title": "Compare markets", "say": "In a competitive market many sellers compete, which pushes prices toward cost. A monopolist faces no such pressure.", "tpl": "beforeafter", "before": {"label": "Competitive", "lines": ["Many sellers", "Rivals limit prices"]}, "after": {"label": "Monopoly", "lines": ["One seller", "Can price higher"]}, "caption": "Two markets"},
+{"title": "How they arise", "say": "Monopolies can arise from control of a key resource, legal protection such as patents, or high fixed costs that make one firm cheapest.", "tpl": "steps", "steps": [["Key resource", "One firm controls it"], ["Legal protection", "Such as patents"], ["High fixed costs", "Natural monopoly"]], "caption": "Where they come from"},
+{"title": "Price and output", "say": "A monopolist typically charges more and sells less than a competitive market would.", "tpl": "card", "big": "Higher price, less output", "body": "Usually the result.", "note": "The cost to buyers"},
+{"title": "Responses", "say": "Governments respond in different ways, including competition law, price regulation and public ownership.", "tpl": "steps", "steps": [["Competition law", "Limits abuse and mergers"], ["Price regulation", "Common for utilities"], ["Public ownership", "Another option"]], "caption": "Policy tools"},
+{"title": "Takeaway", "say": "Competition keeps prices in check. Without it, buyers may pay more.", "tpl": "card", "big": "Competition matters", "body": "It disciplines prices.", "note": "In short"}
+]};

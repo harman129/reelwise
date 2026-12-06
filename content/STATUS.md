@@ -651,3 +651,8 @@ Next: queue line 287 (r286).
 - r623 done: car|EV transition: transit theme, bf_emma, quiz car-7; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
 - r624 done: deep|Shutdown routines: night theme, bm_george, quiz deep-9; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
 - r625 done: house|Insulation: chalk theme, af_heart, quiz house-9; 6 scenes, 0 pictures; overlap check passed; durations match audio; audio not listened to.
+- r626 done: long|Social ties: wood theme, af_bella, quiz long-1 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r627 done: bio|Evolution: nature theme, bm_george, quiz bio-3 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r628 done: drone|Telemetry: radar theme, am_michael, quiz drone-11; 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r629 done: econ|Monopolies: news theme, bf_emma, quiz econ-9; 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r630 done: chain|Proof of stake: cipher theme, af_heart, quiz chain-4; 6 scenes, 0 pictures; overlap check passed; audio not listened to.

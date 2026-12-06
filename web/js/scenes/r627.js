@@ -1,0 +1,9 @@
+/* ===== r627 · bio — templates only (nature) ===== */
+MOTIONS.r627={topic:'bio',quiz:'bio-3',voice:'bm_george',theme:'nature',audio:'r627',dur:[5.98, 9.94, 7.9, 8.47, 6.53, 6.79],scenes:[
+{"title": "Change over time", "say": "Evolution is change in the inherited traits of a population over generations.", "tpl": "card", "big": "Populations change", "body": "Across generations.", "note": "Overview"},
+{"title": "Three ingredients", "say": "Natural selection needs three things. Individuals vary, traits can be inherited through genes, and some traits help individuals leave more offspring.", "tpl": "steps", "steps": [["Variation", "Individuals differ"], ["Inheritance", "Traits pass on through genes"], ["Selection", "Some traits help more offspring survive"]], "caption": "What it needs"},
+{"title": "Not a plan", "say": "Natural selection has no goal. Helpful traits simply become more common because those who carry them leave more offspring.", "tpl": "card", "big": "No goal, no foresight", "body": "Helpful traits spread.", "note": "Natural selection"},
+{"title": "Common mix-ups", "say": "Two common mix-ups: individuals do not evolve during their lives, populations do; and evolution has no goal or foresight.", "tpl": "table", "cols": ["Mix-up", "Better view"], "rows": [["An individual evolves", "A population changes"], ["Evolution aims at a goal", "No goal or foresight"]], "caption": "Correcting ideas"},
+{"title": "New variation", "say": "The ultimate source of new variation is mutation, which means random changes in DNA.", "tpl": "card", "big": "Mutation", "body": "Random changes in DNA.", "note": "Source of variety"},
+{"title": "Takeaway", "say": "Variation, inheritance and selection, repeated over many generations, can change a population.", "tpl": "card", "big": "Change adds up", "body": "Over many generations.", "note": "In short"}
+]};

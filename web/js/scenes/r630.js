@@ -1,0 +1,9 @@
+/* ===== r630 · chain — templates only (cipher) ===== */
+MOTIONS.r630={topic:'chain',quiz:'chain-4',voice:'af_heart',theme:'cipher',audio:'r630',dur:[4.83, 7.47, 6.15, 6.19, 6.05, 5.21],scenes:[
+{"title": "Choosing a block creator", "say": "Proof of stake is a way for a blockchain network to decide who adds the next block.", "tpl": "card", "big": "Who adds the block?", "body": "Proof of stake answers.", "note": "Overview"},
+{"title": "Two approaches", "say": "In proof of work, miners compete by solving puzzles. In proof of stake, validators lock up coins as a stake instead.", "tpl": "beforeafter", "before": {"label": "Proof of work", "lines": ["Compete with computing", "Puzzles take energy"]}, "after": {"label": "Staking", "lines": ["Lock up coins", "Stake is at risk"]}, "caption": "Compared"},
+{"title": "The idea", "say": "Validators lock up coins, the protocol picks some to propose blocks, and others check and vouch for them.", "tpl": "steps", "steps": [["Stake", "Lock up coins"], ["Selection", "Protocol picks proposers"], ["Checking", "Others vouch for the block"]], "caption": "How it works"},
+{"title": "Penalties", "say": "In many designs, validators who cheat can lose part of their stake. That gives them a reason to be honest.", "tpl": "card", "big": "Skin in the game", "body": "Cheating can cost coins.", "note": "Incentive"},
+{"title": "Energy use", "say": "Because no one races to solve puzzles, proof of stake uses far less electricity than proof of work.", "tpl": "card", "big": "Far less energy", "body": "No puzzle race.", "note": "A benefit"},
+{"title": "Takeaway", "say": "Proof of stake replaces computing power with locked-up coins as the thing that backs honesty.", "tpl": "card", "big": "Stake, not hash power", "body": "Same goal, different method.", "note": "In short"}
+]};
