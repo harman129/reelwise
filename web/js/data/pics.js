@@ -662,3 +662,18 @@ Object.assign(PICS,{"r274-gun": {"ar": 1.2202, "credit": "Maker: Unknown · Publ
 
 /* photos for r275 */
 Object.assign(PICS,{"r275-bronze": {"ar": 1.072, "credit": "Unknown author (Scanned and edited by 雪野滾滾, the uploader.) · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Fragment_of_dotaku_(a_bronze_bell)_handle_(Toukannonji_Temple).jpg"}, "r275-gears": {"ar": 1.0, "credit": "VladimirZhV · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Gears-th.JPG"}});
+
+/* photos for r276 */
+Object.assign(PICS,{"r276-sale": {"ar": 1.3943, "credit": "Steve  F · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Annual%5E_closing_down_sale_-_geograph.org.uk_-_1096071.jpg"}});
+
+/* photos for r277 */
+Object.assign(PICS,{"r277-grove": {"ar": 1.4595, "credit": "Intel Free Press · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Andy_Grove_in_His_Office.jpg"}});
+
+/* photos for r278 */
+Object.assign(PICS,{"r278-reel": {"ar": 1.203, "credit": "Tessa Bury · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Cable_From_Pilot_Reel.jpg"}, "r278-rod": {"ar": 0.7499, "credit": "Tessa Bury · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Technician_with_Duct_Rod.jpg"}});
+
+/* photos for r279 */
+Object.assign(PICS,{"r279-hoist": {"ar": 1.3209, "credit": "Wtshymanski · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Lockout_on_hoist_brake.JPG"}, "r279-station": {"ar": 1.5006, "credit": "Henrysz · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Lockout_Station_at_National_Synchrotron_Light_Source_II.jpg"}});
+
+/* photos for r280 */
+Object.assign(PICS,{"r280-bose": {"ar": 0.7916, "credit": "w:Patrick Geddes · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:J._C._Bose_(1907).jpg"}, "r280-apparatus": {"ar": 1.6316, "credit": "Jagadish Chandra Bose · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Jagadish_Chandra_Bose_microwave_apparatus.png"}});

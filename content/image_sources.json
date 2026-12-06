@@ -4212,5 +4212,101 @@
   "key": "r275",
   "name": "r275-gears",
   "file": "img/r275-gears.jpg"
+ },
+ {
+  "title": "File:Annual^ closing down sale - geograph.org.uk - 1096071.jpg",
+  "w": 640,
+  "h": 459,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Steve  F",
+  "page": "https://commons.wikimedia.org/wiki/File:Annual%5E_closing_down_sale_-_geograph.org.uk_-_1096071.jpg",
+  "key": "r276",
+  "name": "r276-sale",
+  "file": "img/r276-sale.jpg"
+ },
+ {
+  "title": "File:Andy Grove in His Office.jpg",
+  "w": 1280,
+  "h": 877,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "Intel Free Press",
+  "page": "https://commons.wikimedia.org/wiki/File:Andy_Grove_in_His_Office.jpg",
+  "key": "r277",
+  "name": "r277-grove",
+  "file": "img/r277-grove.jpg"
+ },
+ {
+  "title": "File:Cable From Pilot Reel.jpg",
+  "w": 1280,
+  "h": 1064,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "Tessa Bury",
+  "page": "https://commons.wikimedia.org/wiki/File:Cable_From_Pilot_Reel.jpg",
+  "key": "r278",
+  "name": "r278-reel",
+  "file": "img/r278-reel.jpg"
+ },
+ {
+  "title": "File:Technician with Duct Rod.jpg",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "Tessa Bury",
+  "page": "https://commons.wikimedia.org/wiki/File:Technician_with_Duct_Rod.jpg",
+  "key": "r278",
+  "name": "r278-rod",
+  "file": "img/r278-rod.jpg"
+ },
+ {
+  "title": "File:Lockout on hoist brake.JPG",
+  "w": 1280,
+  "h": 969,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Wtshymanski",
+  "page": "https://commons.wikimedia.org/wiki/File:Lockout_on_hoist_brake.JPG",
+  "key": "r279",
+  "name": "r279-hoist",
+  "file": "img/r279-hoist.jpg"
+ },
+ {
+  "title": "File:Lockout Station at National Synchrotron Light Source II.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "Henrysz",
+  "page": "https://commons.wikimedia.org/wiki/File:Lockout_Station_at_National_Synchrotron_Light_Source_II.jpg",
+  "key": "r279",
+  "name": "r279-station",
+  "file": "img/r279-station.jpg"
+ },
+ {
+  "title": "File:J. C. Bose (1907).jpg",
+  "w": 1200,
+  "h": 1516,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "w:Patrick Geddes",
+  "page": "https://commons.wikimedia.org/wiki/File:J._C._Bose_(1907).jpg",
+  "key": "r280",
+  "name": "r280-bose",
+  "file": "img/r280-bose.jpg"
+ },
+ {
+  "title": "File:Jagadish Chandra Bose microwave apparatus.png",
+  "w": 837,
+  "h": 513,
+  "mime": "image/png",
+  "lic": "Public domain",
+  "artist": "Jagadish Chandra Bose",
+  "page": "https://commons.wikimedia.org/wiki/File:Jagadish_Chandra_Bose_microwave_apparatus.png",
+  "key": "r280",
+  "name": "r280-apparatus",
+  "file": "img/r280-apparatus.jpg"
  }
 ]

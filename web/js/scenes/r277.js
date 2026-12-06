@@ -1,0 +1,10 @@
+/* ===== r277 · mgmt Goals and OKRs — templates only (chart) ===== */
+MOTIONS.r277={topic:'mgmt',quiz:'mgmt-1',voice:'af_bella',theme:'chart',audio:'r277',dur:[4.68, 5.5, 5.98, 5.04, 7.27, 3.84, 6.19],scenes:[
+{"title": "Busy is not done", "say": "A team can be busy all quarter and still not move what matters. Clear goals help.", "tpl": "card", "big": "OKRs", "body": "Objectives and Key Results"},
+{"title": "Two parts", "say": "The objective says where you want to go. Key results are measurable signs that you got there.", "tpl": "table", "cols": ["Part", "Question"], "rows": [["Objective", "Where are we going?"], ["Key results", "How will we know?"]]},
+{"title": "Where it came from", "say": "Andy Grove developed the approach at Intel, building on Peter Drucker's management by objectives.", "tpl": "photo", "img": "r277-grove", "caption": "Andy Grove in his office", "sub": "A leader of Intel"},
+{"title": "Spreading out", "say": "John Doerr, who learned it at Intel, introduced it to Google in nineteen ninety nine.", "tpl": "timeline", "events": [["1954", "Drucker describes management by objectives"], ["1970s", "Grove uses OKRs at Intel"], ["1999", "Doerr brings them to Google"]]},
+{"title": "An example", "say": "Say the objective is to make repairs feel dependable. Key results could track on time visits and repeat call backs.", "tpl": "table", "cols": ["Key result", "From → to"], "rows": [["On-time visits", "70% → 90%"], ["Repeat call-backs", "12% → 5%"]], "caption": "Objective: dependable repairs", "note": "Made-up numbers"},
+{"title": "Outcomes, not chores", "say": "A task says what you will do. A key result says what should change.", "tpl": "beforeafter", "before": {"label": "Task", "lines": ["Send a survey"]}, "after": {"label": "Key result", "lines": ["Raise the", "satisfaction score"]}},
+{"title": "Review often", "say": "Keep the list short, check progress regularly, and watch for people chasing the number instead of the purpose.", "tpl": "steps", "steps": [["Few goals", "Choose what matters"], ["Check in", "Look at progress often"], ["Stay honest", "The number is not the purpose"]]}
+]};

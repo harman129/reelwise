@@ -255,7 +255,12 @@ Queue line N is reel r(N-1).
 - r274 done: A|ww1|The creeping barrage: 7 scenes, bf_emma, ink theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
 - r275 done: D|metal|Alloys: 6 scenes, bm_george, gold theme, 2 picture(s); check_reel + overlap check passed; audio not listened to.
 
-Next: queue line 277 (r276).
+Next: queue line 282 (r281).
 
 ## Skipped
 (none yet)
+- r276 done: D|bias|Anchoring: 6 scenes, af_heart, collage theme, 1 picture(s), different angle from r152; "was/now" prices labelled made-up; check_reel + overlap check passed; audio not listened to.
+- r277 done: B|mgmt|Goals and OKRs: 7 scenes, af_bella, chart theme, 1 picture(s), example numbers labelled made-up; check_reel + overlap check passed; audio not listened to.
+- r278 done: A|dc|Fibre between buildings: 7 scenes, am_michael, cipher theme, 2 picture(s), diagrams labelled schematic or illustrative; check_reel + overlap check passed; audio not listened to.
+- r279 done: D|safe|Lockout tagout: 6 scenes, bf_emma, tile theme, 2 picture(s), angle is all energy sources, to differ from r271; check_reel + overlap check passed; audio not listened to.
+- r280 done: A|pinv|Jagadish Chandra Bose's radio work: 6 scenes, bm_george, night theme, 2 picture(s), portrait and apparatus drawing; check_reel + overlap check passed; audio not listened to.
