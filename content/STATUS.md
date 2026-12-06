@@ -431,3 +431,8 @@ Next: queue line 287 (r286).
 - r403 done: A|sikh|Sikh swords and talwar steel: 6 scenes, af_heart, parch theme, 0 picture(s), quiz sikh-10. check_reel + overlap check passed; audio not listened to.
 - r404 done: A|dc|Tier ratings: 6 scenes, bf_emma, transit theme, 0 picture(s), quiz dc-10. check_reel + overlap check passed; audio not listened to.
 - r405 done: B|psych|Emotions: 6 scenes, af_bella, nature theme, 0 picture(s), quiz psych-6. check_reel + overlap check passed; audio not listened to.
+- r406 done: B|econ|Money creation: 6 scenes, am_michael, chart theme, 0 picture(s), quiz econ-6. check_reel + overlap check passed; audio not listened to.
+- r407 done: C|lift|Rest days: 6 scenes, bm_george, wood theme, 0 picture(s), quiz lift-2. check_reel + overlap check passed; audio not listened to.
+- r408 done: B|math|Pythagoras: 6 scenes, bf_emma, chalk theme, 0 picture(s), quiz math-5. check_reel + overlap check passed; audio not listened to.
+- r409 done: B|deep|Boredom: 6 scenes, af_heart, night theme, 0 picture(s), quiz deep-6. check_reel + overlap check passed; audio not listened to.
+- r410 done: B|groc|Barcodes: 6 scenes, am_michael, tin theme, 0 picture(s), quiz groc-6. check_reel + overlap check passed; audio not listened to.
