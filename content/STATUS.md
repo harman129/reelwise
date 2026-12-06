@@ -274,3 +274,8 @@ Next: queue line 287 (r286).
 - r288 done: B|agri|Tractors, 6 scenes, am_michael, nature theme, 2 picture(s); check_reel + overlap check passed; audio not listened to.
 - r289 done: B|plumb|Copper vs PEX, 6 scenes, bf_emma, tile theme, 2 picture(s); check_reel + overlap check passed; audio not listened to.
 - r290 done: B|chain|Mining, 6 scenes, bm_george, cipher theme, 2 picture(s); check_reel + overlap check passed; audio not listened to.
+- r291 done: B|comp|IP addresses: IP addresses, 6 scenes, af_heart, blue theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
+- r292 done: A|ocirc|Open vs short: Open vs short, 6 scenes, af_bella, graph theme, 2 picture(s); check_reel + overlap check passed; audio not listened to.
+- r293 done: A|ww2|Proximity fuzes: Proximity fuzes, 6 scenes, am_michael, news theme, 2 picture(s); check_reel + overlap check passed; audio not listened to.
+- r294 done: B|nego|Concessions: Concessions, 6 scenes, bf_emma, collage theme, 1 picture(s); check_reel + overlap check passed; audio not listened to.
+- r295 done: B|math|Algebra intuition: Algebra intuition, 6 scenes, bm_george, chalk theme, 1 picture(s) (Wellcome credit shortened from a long URL block); check_reel + overlap check passed; audio not listened to.

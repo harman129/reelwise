@@ -704,3 +704,18 @@ Object.assign(PICS,{"r289-pex": {"ar": 1.2218, "credit": "Tomwsulcer · CC0 · W
 
 /* photos for r290 */
 Object.assign(PICS,{"r290-asic": {"ar": 1.0, "credit": "Steve Rainwater from Irving, US · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Antminer_ASIC_Miner.jpeg"}, "r290-rig": {"ar": 1.3333, "credit": "Jasper Reichardt · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Mining-Rig.jpg"}});
+
+/* photos for r291 */
+Object.assign(PICS,{"r291-port": {"ar": 1.3333, "credit": "Didier Misson · CC BY-SA 2.5 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:La_Fonera_20_rear_ethernet_rj45_port.JPG"}});
+
+/* photos for r293 */
+Object.assign(PICS,{"r293-cut": {"ar": 0.4451, "credit": "U.S. Navy photo NH 91346 · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Cutaway_drawing_of_a_proximity_fuze,_circa_in_the_1940s_(NH_91346).jpg"}, "r293-mk53": {"ar": 0.7057, "credit": "United States Navy · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:MK53_fuze.jpg"}});
+
+/* photos for r295 */
+Object.assign(PICS,{"r295-bal": {"ar": 1.5023, "credit": "Wellcome Collection · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Apothecary%27s_balance_with_steel_beam_and_brass_pans_in_woode_Wellcome_L0058880.jpg"}});
+
+/* photos for r292 */
+Object.assign(PICS,{"r292-meter": {"ar": 1.5006, "credit": "MinhVN123 · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Continuity_Test.jpg"}, "r292-fuse": {"ar": 1.3333, "credit": "TheresNothingOutThere · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Blown_10A_250V_fuse.jpg"}});
+
+/* photos for r294 */
+Object.assign(PICS,{"r294-market": {"ar": 1.3333, "credit": "Syced · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Haggling_on_street_market_in_Hanoi,_July_2003.jpg"}});

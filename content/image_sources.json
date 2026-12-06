@@ -4500,5 +4500,89 @@
   "key": "r290",
   "name": "r290-rig",
   "file": "img/r290-rig.jpg"
+ },
+ {
+  "title": "File:La Fonera 20 rear ethernet rj45 port.JPG",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 2.5",
+  "artist": "Didier Misson",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Fonera_20_rear_ethernet_rj45_port.JPG",
+  "key": "r291",
+  "name": "r291-port",
+  "file": "img/r291-port.jpg"
+ },
+ {
+  "title": "File:Cutaway drawing of a proximity fuze, circa in the 1940s (NH 91346).jpg",
+  "w": 1280,
+  "h": 2876,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "U.S. Navy photo NH 91346",
+  "page": "https://commons.wikimedia.org/wiki/File:Cutaway_drawing_of_a_proximity_fuze,_circa_in_the_1940s_(NH_91346).jpg",
+  "key": "r293",
+  "name": "r293-cut",
+  "file": "img/r293-cut.jpg"
+ },
+ {
+  "title": "File:MK53 fuze.jpg",
+  "w": 506,
+  "h": 717,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "United States Navy",
+  "page": "https://commons.wikimedia.org/wiki/File:MK53_fuze.jpg",
+  "key": "r293",
+  "name": "r293-mk53",
+  "file": "img/r293-mk53.jpg"
+ },
+ {
+  "title": "File:Apothecary's balance with steel beam and brass pans in woode Wellcome L0058880.jpg",
+  "w": 1280,
+  "h": 852,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "https://wellcomeimages.org/indexplus/obf_images/67/20/3731082355ff6795a0b678873930.jpg\n\nGallery: https://wellcomeimages.org/indexplus/image/L0058880.html\nWellcome Collection gallery (2018-03-23): https://wellcomecollection.org/works/gxg32q2w CC-BY-4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Apothecary%27s_balance_with_steel_beam_and_brass_pans_in_woode_Wellcome_L0058880.jpg",
+  "key": "r295",
+  "name": "r295-bal",
+  "file": "img/r295-bal.jpg"
+ },
+ {
+  "title": "File:Continuity Test.jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "MinhVN123",
+  "page": "https://commons.wikimedia.org/wiki/File:Continuity_Test.jpg",
+  "key": "r292",
+  "name": "r292-meter",
+  "file": "img/r292-meter.jpg"
+ },
+ {
+  "title": "File:Blown 10A 250V fuse.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "TheresNothingOutThere",
+  "page": "https://commons.wikimedia.org/wiki/File:Blown_10A_250V_fuse.jpg",
+  "key": "r292",
+  "name": "r292-fuse",
+  "file": "img/r292-fuse.jpg"
+ },
+ {
+  "title": "File:Haggling on street market in Hanoi, July 2003.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "Syced",
+  "page": "https://commons.wikimedia.org/wiki/File:Haggling_on_street_market_in_Hanoi,_July_2003.jpg",
+  "key": "r294",
+  "name": "r294-market",
+  "file": "img/r294-market.jpg"
  }
 ]

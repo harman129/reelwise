@@ -1,0 +1,9 @@
+/* ===== r294 · nego Concessions — templates only (collage) ===== */
+MOTIONS.r294={topic:'nego',quiz:'nego-4',voice:'bf_emma',theme:'collage',audio:'r294',dur:[4.11, 5.04, 5.57, 4.51, 6.36, 5.21],scenes:[
+{"title": "Giving ground", "say": "A concession is something you give up, or offer, to move a deal toward agreement.", "tpl": "photo", "img": "r294-market", "caption": "A street market in Hanoi"},
+{"title": "Prepare first", "say": "Before giving anything, know your goal, your walk away point, and what you will do if there is no deal.", "tpl": "steps", "steps": [["Goal", "What you hope to get"], ["Limit", "Where you walk away"], ["Fallback", "Your best option without a deal"]]},
+{"title": "Trade, do not donate", "say": "Try to attach a condition. Instead of just cutting the price, offer a lower price if they pay upfront.", "tpl": "beforeafter", "before": {"label": "A gift", "lines": ["I will lower the price."]}, "after": {"label": "A trade", "lines": ["If you pay upfront, I can lower the price."]}},
+{"title": "Different values", "say": "Look for things that cost you little but matter to them, and ask for the reverse in return.", "tpl": "table", "cols": ["You might offer", "If they care about"], "rows": [["Flexible delivery date", "Timing"], ["Staged payments", "Cash flow"], ["Longer warranty", "Risk"]], "caption": "Illustrative examples"},
+{"title": "Watch the size", "say": "Steadily smaller concessions often suggest you are getting close to your limit. Large easy ones suggest there is more.", "tpl": "card", "big": "10, 5, 2", "body": "Illustrative: shrinking steps often signal a limit is near."},
+{"title": "Keep the whole deal", "say": "Check the full package, not one item. If it is worse than your fallback, it is fine to say no.", "tpl": "card", "big": "Judge the package", "body": "A deal worse than your fallback is not worth taking."}
+]};
