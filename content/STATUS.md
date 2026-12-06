@@ -556,3 +556,8 @@ Next: queue line 287 (r286).
 - r528 done: mgmt|Conflict: 6 scenes, af_bella, blue theme, 0 pictures, quiz mgmt-7; check_reel + overlap check passed; audio not listened to.
 - r529 done: eng|Driveshaft and differential: 6 scenes, af_heart, radar theme, 0 pictures, quiz eng-13; check_reel + overlap check passed; audio not listened to.
 - r530 done: math|Trigonometry: 6 scenes, am_michael, graph theme, 0 pictures, quiz math-8; check_reel + overlap check passed (one fix: card note repeated title); audio not listened to.
+- r531 done: elecf|Conductors and insulators: wood theme, bf_emma, quiz elecf-13; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r532 done: drone|Motor KV rating: night theme, bm_george, quiz drone-13; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r533 done: hyd|Pressure vs flow: tin theme, af_bella, quiz hyd-13; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r534 done: ocirc|Half-split method: collage theme, am_michael, quiz ocirc-12 (one fix: caption repeated title); 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r535 done: electr|Aluminum wiring: parch theme, af_heart, quiz electr-13; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.

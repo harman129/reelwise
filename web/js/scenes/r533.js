@@ -1,0 +1,9 @@
+/* ===== r533 · hyd — templates only (tin) ===== */
+MOTIONS.r533={topic:'hyd',quiz:'hyd-13',voice:'af_bella',theme:'tin',audio:'r533',dur:[10.13, 7.63, 7.63, 7.47, 7.51, 4.23],scenes:[
+{"title": "Two ideas", "say": "Pressure and flow are different things, and mixing them up is the most common hydraulic mistake. Flow is how much oil moves each second. Pressure is how hard it pushes.", "tpl": "card", "big": "How much, how hard", "body": "Flow versus pressure.", "note": "Basics"},
+{"title": "What each does", "say": "Flow decides how fast a cylinder moves. Pressure, acting over the piston area, decides how much force it can deliver.", "tpl": "table", "cols": ["", "Flow", "Pressure"], "rows": [["Measures", "Volume per time", "Force per area"], ["Sets", "Speed", "Force"]], "caption": "Speed or force"},
+{"title": "Force sum", "say": "Force equals pressure times area. Two megapascals acting on five hundred square millimetres gives one thousand newtons.", "tpl": "number", "value": 1000, "from": 0, "dec": 0, "suffix": " N", "label": "2 MPa × 500 mm²", "sub": "force = pressure × area", "note": "Worked example"},
+{"title": "Where pressure comes from", "say": "A pump makes flow, not pressure. Pressure builds only when something resists that flow, such as a load on the cylinder.", "tpl": "card", "big": "Resistance builds it", "body": "Pumps push flow.", "note": "Key idea"},
+{"title": "Protecting the system", "say": "Because pressure keeps rising while flow is blocked, a relief valve opens at a set pressure and lets oil return to the tank.", "tpl": "steps", "steps": [["Load resists", "Pressure rises"], ["Limit reached", "Relief valve opens"], ["Oil returns", "To the tank"]], "caption": "Safety"},
+{"title": "In short", "say": "Flow gives speed, pressure gives force, and the load decides the pressure.", "tpl": "card", "big": "Flow speed, pressure force", "body": "Load sets pressure.", "note": "Recap"}
+]};

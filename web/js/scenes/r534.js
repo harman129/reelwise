@@ -1,0 +1,9 @@
+/* ===== r534 · ocirc — templates only (collage) ===== */
+MOTIONS.r534={topic:'ocirc',quiz:'ocirc-12',voice:'am_michael',theme:'collage',audio:'r534',dur:[8.33, 6.67, 6.36, 9.41, 8.59, 2.95],scenes:[
+{"title": "Finding a fault", "say": "When a circuit does not work, testing every part in order is slow. The half-split method finds the fault in far fewer steps.", "tpl": "card", "big": "Search smarter", "body": "Halve the problem.", "note": "Method"},
+{"title": "The idea", "say": "Pick the point in the middle of the suspect section and test there. The result tells you which half holds the fault.", "tpl": "steps", "steps": [["Split", "Test the midpoint"], ["Decide", "Good signal: fault is after it"], ["Decide", "No signal: fault is before it"]], "caption": "One test, half gone"},
+{"title": "Repeat", "say": "Now treat the faulty half as the new section, split it again, and keep going until one part is left.", "tpl": "steps", "steps": [["Split again", "New midpoint"], ["Narrow", "Smaller section"], ["Done", "One part left"]], "caption": "Repeat"},
+{"title": "How many tests", "say": "With sixteen parts in a line, halving takes at most four tests, since two to the power four is sixteen. Testing one by one could take sixteen.", "tpl": "beforeafter", "before": {"label": "One by one", "lines": ["Up to 16 tests"]}, "after": {"label": "Half-split", "lines": ["At most 4 tests"]}, "caption": "16 parts in a line"},
+{"title": "Best used when", "say": "It works best on a series chain, where one break stops everything after it. Always isolate power safely before you touch the circuit.", "tpl": "card", "big": "Series chains", "body": "Power off for safety.", "note": "Tip"},
+{"title": "In short", "say": "Test the middle, discard the good half, and repeat.", "tpl": "card", "big": "Test, discard, repeat", "body": "Faster fault finding.", "note": "Recap"}
+]};
