@@ -516,3 +516,8 @@ Next: queue line 287 (r286).
 - r488 done: pol|Voting systems: 6 scenes, bm_george, news theme, 0 pictures, vote split labelled made-up, quiz pol-9. check_reel + overlap check passed; audio not listened to.
 - r489 done: emath|Impedance: 6 scenes, af_bella, blue theme, 0 pictures, worked examples, quiz emath-12. check_reel + overlap check passed; audio not listened to.
 - r490 done: groc|Loyalty cards: 6 scenes, af_heart, collage theme, 0 pictures, points scheme labelled made-up, quiz groc-8. check_reel + overlap check passed; audio not listened to.
+- r491 done: dc|Liquid cooling: 6 scenes, bm_george, night theme, 0 pictures, quiz dc-13. check_reel + overlap check passed; audio not listened to.
+- r492 done: phys|Heat and temperature: 6 scenes, af_bella, light theme, 0 pictures, quiz phys-8. check_reel + overlap check passed; audio not listened to.
+- r493 done: bias|Availability: 6 scenes, bf_emma, transit theme, 0 pictures, quiz bias-2. check_reel + overlap check passed; audio not listened to.
+- r494 done: elecf|Static electricity: 6 scenes, am_michael, graph theme, 0 pictures, quiz elecf-13. check_reel + overlap check passed; audio not listened to.
+- r495 done: ww2|Penicillin mass production: 6 scenes, af_heart, tin theme, 0 pictures, quiz ww2-13. check_reel + overlap check passed; audio not listened to.
