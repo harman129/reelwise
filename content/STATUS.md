@@ -348,3 +348,8 @@ Next: queue line 287 (r286).
 - chess-8 done: M|chess|Mate in two: queen sacrifice: Lichess 1oTA3 (rating 1600), forced mate in 2; touch test to win + layout check passed; not tried on a real iPhone.
 - chess-9 done: M|chess|Remove the guard: Lichess 2Mw7b (rating 1700), wins 3 points, no other move does as well; touch test to win + layout check passed; not tried on a real iPhone.
 - chess-10 done: M|chess|Endgame: opposition: Lichess 3iHng (rating 1752), every answer is the only drawing move (K+P v K solved completely); touch test to win + layout check passed; not tried on a real iPhone.
+- sudoku-1 done: M|sudoku|Mini sudoku 6x6: easy: 22 givens, one solution; touch test to win + layout check passed; not tried on a real iPhone.
+- sudoku-2 done: M|sudoku|Mini sudoku 6x6: steady: 18 givens, one solution; touch test to win + layout check passed; not tried on a real iPhone.
+- sudoku-3 done: M|sudoku|Mini sudoku 6x6: tricky: 14 givens, one solution; touch test to win + layout check passed; not tried on a real iPhone.
+- sudoku-4 done: M|sudoku|Mini sudoku 6x6: harder: 12 givens, one solution; touch test to win + layout check passed; not tried on a real iPhone.
+- sudoku-5 done: M|sudoku|Mini sudoku 6x6: tough: 10 givens, one solution; touch test to win + layout check passed; not tried on a real iPhone.

@@ -1,0 +1,1 @@
+sudoku: 5 levels (22/18/14/12/10 givens, each with one solution), engine web/js/games/sudoku.js; touch, layout and feed checks passed; not tried on a real iPhone.
