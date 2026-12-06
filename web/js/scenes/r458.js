@@ -1,0 +1,9 @@
+/* ===== r458 · space — templates only (neon) ===== */
+MOTIONS.r458={topic:'space',quiz:'space-7',voice:'bf_emma',theme:'neon',audio:'r458',dur:[6.75, 5.62, 5.28, 6.94, 8.64, 4.32],scenes:[
+{"title": "Eight planets", "say": "The Solar System has eight planets orbiting the Sun. Pluto was reclassified as a dwarf planet in 2006.", "tpl": "card", "big": "Eight", "body": "Planets orbiting the Sun.", "note": "Pluto is a dwarf planet now"},
+{"title": "In order from the Sun", "say": "In order from the Sun: Mercury, Venus, Earth and Mars, then Jupiter, Saturn, Uranus and Neptune.", "tpl": "steps", "steps": [["Inner four", "Mercury, Venus, Earth, Mars"], ["Outer four", "Jupiter, Saturn, Uranus, Neptune"]], "caption": "Order from the Sun"},
+{"title": "Rocky inner planets", "say": "The four inner planets are small and rocky, with solid surfaces. Earth is the one we live on.", "tpl": "card", "big": "Rocky four", "body": "Mercury, Venus, Earth, Mars.", "note": "Solid surfaces"},
+{"title": "The outer giants", "say": "Jupiter and Saturn are gas giants, made mostly of hydrogen and helium. Uranus and Neptune are called ice giants.", "tpl": "table", "cols": ["Type", "Which ones"], "rows": [["Gas giants", "Jupiter, Saturn"], ["Ice giants", "Uranus, Neptune"]], "caption": "Outer planets"},
+{"title": "Two records", "say": "Jupiter is the largest planet. Venus is the hottest, even though Mercury is closer to the Sun, because Venus has a thick atmosphere that traps heat.", "tpl": "table", "cols": ["Record", "Planet"], "rows": [["Largest", "Jupiter"], ["Hottest", "Venus"]], "caption": "Two facts"},
+{"title": "In short", "say": "Eight planets: four small rocky ones near the Sun, then four giants farther out.", "tpl": "steps", "steps": [["Near the Sun", "Four rocky planets"], ["Far out", "Two gas, two ice giants"], ["Total", "Eight planets"]], "caption": "Recap"}
+]};

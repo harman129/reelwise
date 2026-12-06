@@ -481,3 +481,8 @@ Next: queue line 287 (r286).
 - r453 done: elecf|Grounding: 6 scenes, am_michael, woodblock theme, 0 picture(s), quiz elecf-11. check_reel + overlap check passed; audio not listened to.
 - r454 done: ww1|The Big Bertha howitzer: 6 scenes, af_bella, ink theme, 0 picture(s), quiz ww1-11. check_reel + overlap check passed; audio not listened to.
 - r455 done: ai|Hallucinations: 6 scenes, af_heart, collage theme, 0 picture(s), quiz ai-12. check_reel + overlap check passed; audio not listened to.
+- r456 done: chem|Reaction rates: 6 scenes, bm_george, night theme, 0 picture(s), quiz chem-11. check_reel + overlap check passed; audio not listened to.
+- r457 done: psych|Conditioning: 6 scenes, am_michael, gold theme, 0 picture(s), quiz psych-11. check_reel + overlap check passed; audio not listened to.
+- r458 done: space|Planets: 6 scenes, bf_emma, neon theme, 0 picture(s), quiz space-7. check_reel + overlap check passed; audio not listened to.
+- r459 done: plumb|How a toilet works: 6 scenes, af_heart, blue theme, 0 picture(s), quiz plumb-7. check_reel + overlap check passed; audio not listened to.
+- r460 done: drone|Drone battery safety: 6 scenes, am_michael, tin theme, 0 picture(s), quiz drone-6. check_reel + overlap check passed; audio not listened to.

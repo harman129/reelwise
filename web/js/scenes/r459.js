@@ -1,0 +1,9 @@
+/* ===== r459 · plumb — templates only (blue) ===== */
+MOTIONS.r459={topic:'plumb',quiz:'plumb-6',voice:'af_heart',theme:'blue',audio:'r459',dur:[6.84, 5.59, 7.51, 7.11, 8.79, 6.29],scenes:[
+{"title": "Two parts", "say": "A toilet has a tank that stores water and a bowl that holds the waste. A flush moves water from one to the other.", "tpl": "card", "big": "Tank and bowl", "body": "Stored water drives the flush.", "note": "It uses gravity, not a pump"},
+{"title": "The flush", "say": "Pressing the handle lifts a flapper at the bottom of the tank. Water rushes from the tank into the bowl.", "tpl": "steps", "steps": [["Handle", "Lifts the flapper"], ["Tank", "Water drops into the bowl"], ["Bowl", "Water level rises quickly"]], "caption": "Flush"},
+{"title": "Siphon action", "say": "The sudden rush of water fills the curved outlet, and the bowl contents are pulled through by siphon action. The bowl empties.", "tpl": "card", "big": "Siphon", "body": "Water pulls the contents out.", "note": "Gravity does the work"},
+{"title": "The trap", "say": "The curve after the bowl always keeps some water in it. That water seals the pipe and blocks sewer gas from entering the room.", "tpl": "card", "big": "Water seal", "body": "Blocks sewer gas.", "note": "It stays full after a flush"},
+{"title": "Refilling", "say": "As the tank empties, the flapper drops back. The fill valve then refills the tank, and a float shuts the valve off when the water reaches the right level.", "tpl": "steps", "steps": [["Flapper", "Drops back and seals"], ["Fill valve", "Refills the tank"], ["Float", "Shuts the water off"]], "caption": "Refill"},
+{"title": "In short", "say": "A flush releases tank water, siphon action clears the bowl, and the fill valve gets the tank ready again.", "tpl": "steps", "steps": [["Release", "Tank water into bowl"], ["Clear", "Siphon empties it"], ["Reset", "Fill valve refills"]], "caption": "Recap"}
+]};

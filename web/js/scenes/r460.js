@@ -1,0 +1,9 @@
+/* ===== r460 · drone — templates only (tin) ===== */
+MOTIONS.r460={topic:'drone',quiz:'drone-11',voice:'am_michael',theme:'tin',audio:'r460',dur:[8.02, 7.37, 6.15, 7.03, 9.27, 5.19],scenes:[
+{"title": "Why care matters", "say": "Many drone batteries are lithium polymer packs. They store a lot of energy, and a damaged one can overheat and burn.", "tpl": "card", "big": "Handle with care", "body": "Damaged cells can catch fire.", "note": "Follow the maker's rules"},
+{"title": "Charging", "say": "Use the charger made for that battery type, and stay nearby while it charges. Put it on a non-flammable surface.", "tpl": "steps", "steps": [["Charger", "The correct one for the pack"], ["Watch", "Stay close while charging"], ["Place", "Non-flammable surface"]], "caption": "Safe charging"},
+{"title": "Warning signs", "say": "A puffy pack, a dent, a cut or a burning smell are all warnings. Stop using the battery.", "tpl": "table", "cols": ["Sign", "Action"], "rows": [["Swollen pack", "Stop using it"], ["Dent or cut", "Stop using it"], ["Hot after flight", "Let it cool first"]], "caption": "Check every time"},
+{"title": "Do not fly it flat", "say": "Landing early when the low battery warning appears protects the cells. Draining them too far can damage them.", "tpl": "card", "big": "Land early", "body": "Heed low battery warnings.", "note": "Never drain a pack fully"},
+{"title": "Storage and carrying", "say": "For longer storage, keep packs partly charged, cool and dry, away from things that burn. A fire-resistant bag is a good carrier.", "tpl": "card", "big": "Store safely", "body": "Partly charged, cool, dry.", "note": "Use a fire-resistant bag"},
+{"title": "In short", "say": "Charge with the right charger, watch for damage, land early, and store safely.", "tpl": "steps", "steps": [["Charge", "Right charger, watched"], ["Check", "No swelling or dents"], ["Store", "Partly charged, in safe place"]], "caption": "Recap"}
+]};
