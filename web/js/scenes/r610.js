@@ -1,0 +1,9 @@
+/* ===== r610 · dc — templates only (tile) ===== */
+MOTIONS.r610={topic:'dc',quiz:'dc-12',voice:'bm_george',theme:'tile',audio:'r610',dur:[9.17, 9.67, 8.76, 8.16, 9.0, 7.61],scenes:[
+{"title": "What a GPU is", "say": "A GPU is a processor with a very large number of small cores. It is designed to do many similar calculations at the same time.", "tpl": "card", "big": "Many cores at once", "body": "Built for parallel work.", "note": "Overview"},
+{"title": "Why AI uses them", "say": "Training an AI model means doing huge amounts of matrix arithmetic, and that kind of work splits well across many cores. GPUs suit it.", "tpl": "card", "big": "Parallel maths", "body": "Matches the workload.", "note": "AI training"},
+{"title": "From chip to cluster", "say": "One GPU is rarely enough. Several GPUs sit in a server, and many servers are joined by a fast network to form a cluster.", "tpl": "steps", "steps": [["GPU", "One processor"], ["Server", "Several GPUs"], ["Cluster", "Many servers linked"]], "caption": "Scaling up"},
+{"title": "The network matters", "say": "During training the GPUs must keep sharing their results with each other. A slow network leaves expensive chips waiting.", "tpl": "card", "big": "Fast links", "body": "Waiting wastes GPUs.", "note": "Interconnect"},
+{"title": "The facility load", "say": "Dense racks of GPUs draw a lot of power and turn nearly all of it into heat. The data center must supply power and remove that heat.", "tpl": "table", "cols": ["Need", "Why"], "rows": [["Power", "Dense racks draw heavily"], ["Cooling", "Heat must leave"], ["Liquid cooling", "Often used at high density"]], "caption": "Facility side"},
+{"title": "Takeaway", "say": "A GPU cluster is many parallel chips, tied by fast networks, and supported by heavy power and cooling.", "tpl": "card", "big": "Chips, network, cooling", "body": "All three set the limit.", "note": "In short"}
+]};

@@ -631,3 +631,8 @@ Next: queue line 287 (r286).
 - r603 done: chem|Polymers: chalk theme, af_heart, quiz chem-16; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed); durations match audio; audio not listened to.
 - r604 done: math|Exponents: transit theme, bm_george, quiz math-11; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed); durations match audio; audio not listened to.
 - r605 done: elecf|Kirchhoff's laws: neon theme, af_bella, quiz elecf-15; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed); durations match audio; audio not listened to.
+- r606 done: phys|Pressure: light theme, bm_george, quiz phys-9; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed in r606, r607); durations match audio; audio not listened to.
+- r607 done: groc|Shrinkage: book theme, af_heart, quiz groc-7; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed in r606, r607); durations match audio; audio not listened to.
+- r608 done: food|Frozen foods: cartoon theme, am_michael, quiz food-9; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed in r606, r607); durations match audio; audio not listened to.
+- r609 done: pinv|Fibre in the internet: mosaic theme, bf_emma, quiz pinv-13; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed in r606, r607); durations match audio; audio not listened to.
+- r610 done: dc|GPU clusters: tile theme, bm_george, quiz dc-12; 6 scenes, 0 pictures; overlap check passed (title-repeat fixed in r606, r607); durations match audio; audio not listened to.
