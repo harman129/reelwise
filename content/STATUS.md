@@ -581,3 +581,8 @@ Next: queue line 287 (r286).
 - r553 done: food|Flavour science: nature theme, bf_emma, quiz food-8; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: table header repeated a title); audio not listened to.
 - r554 done: codes|Enigma: radar theme, af_bella, quiz codes-3; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
 - r555 done: chain|Consensus: neon theme, am_michael, quiz chain-7; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: captions repeated titles); audio not listened to.
+- r556 done: ww2|Norden bombsight: parch theme, bm_george, quiz ww2-15; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated a title); audio not listened to.
+- r557 done: emath|Wire voltage drop: graph theme, af_heart, quiz emath-14; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r558 done: hvac|Filters: tin theme, bf_emma, quiz hvac-9; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r559 done: natp|Spiral shells: mosaic theme, bm_george, quiz natp-18; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated a title); audio not listened to.
+- r560 done: nego|Deadlines: book theme, am_michael, quiz nego-9; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card notes repeated titles); audio not listened to.

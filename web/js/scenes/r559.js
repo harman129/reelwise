@@ -1,0 +1,9 @@
+/* ===== r559 · natp — templates only (mosaic) ===== */
+MOTIONS.r559={topic:'natp',quiz:'natp-18',voice:'bm_george',theme:'mosaic',audio:'r559',dur:[5.81, 7.63, 7.06, 7.06, 8.31, 8.11],scenes:[
+{"title": "A spiral that grows", "say": "Many shells, such as the nautilus, coil in a spiral that gets wider as it goes round.", "tpl": "card", "big": "A widening spiral", "body": "Seen in many shells.", "note": "In nature"},
+{"title": "Same shape, bigger", "say": "A shell grows by getting larger without changing its shape. Each turn is a scaled-up copy of the one before.", "tpl": "steps", "steps": [["Small shell", "The first turns"], ["Add more", "Grows at its open edge"], ["Same shape", "Only larger"]], "caption": "Growing"},
+{"title": "Logarithmic spiral", "say": "This kind of curve is called a logarithmic spiral. The gap between turns widens by a constant factor.", "tpl": "card", "big": "Constant growth factor", "body": "Each turn is wider by the same ratio.", "note": "The curve"},
+{"title": "Old material stays", "say": "The animal lives in the newest, widest part. The older, smaller parts stay as they are and are not reshaped.", "tpl": "card", "big": "Build, don't rebuild", "body": "Old turns stay put.", "note": "How it works"},
+{"title": "A common myth", "say": "People often call the nautilus a golden-ratio spiral. Measurements do not support that; it is simply a logarithmic spiral.", "tpl": "table", "cols": ["", "Claim"], "rows": [["Logarithmic spiral", "Yes"], ["Exact golden spiral", "Not supported"]], "caption": "Setting it straight"},
+{"title": "Beyond shells", "say": "The same curve appears elsewhere in nature, in horns and in the arms of spiral galaxies, though each has its own cause.", "tpl": "card", "big": "Spirals everywhere", "body": "Different causes, similar curve.", "note": "Other places"}
+]};

@@ -1,0 +1,9 @@
+/* ===== r557 · emath — templates only (graph) ===== */
+MOTIONS.r557={topic:'emath',quiz:'emath-14',voice:'af_heart',theme:'graph',audio:'r557',dur:[7.56, 5.57, 9.1, 6.58, 8.33, 5.74],scenes:[
+{"title": "Wires have resistance", "say": "Even a copper wire resists current a little. When current flows, some voltage is lost along the wire before it reaches the load.", "tpl": "card", "big": "Some voltage is lost", "body": "Along the wire itself.", "note": "Voltage drop"},
+{"title": "The basic rule", "say": "The drop across a wire follows Ohm's law. Multiply the current by the wire's resistance.", "tpl": "card", "big": "Drop = I × R", "body": "Current times resistance.", "note": "Ohm's law"},
+{"title": "A worked example", "say": "Say 10 amps flow through wires with a total resistance of 0.1 ohms. The drop is 10 times 0.1, which is 1 volt.", "tpl": "number", "value": 1, "from": 0, "dec": 0, "suffix": " V", "label": "10 A × 0.1 Ω", "sub": "lost in the wires", "note": "Example"},
+{"title": "What changes resistance", "say": "A longer wire has more resistance. A thicker wire has less. So long runs of thin wire lose the most.", "tpl": "table", "cols": ["", "Resistance"], "rows": [["Longer wire", "Higher"], ["Thicker wire", "Lower"]], "caption": "Wire choices"},
+{"title": "Why it matters", "say": "On a low-voltage circuit, one volt lost is a big share. A 12 volt supply that loses 1 volt leaves only 11 for the load.", "tpl": "number", "value": 11, "from": 12, "dec": 0, "suffix": " V", "label": "left for the load", "sub": "from a 12 V supply", "note": "12 − 1"},
+{"title": "The fix", "say": "Use a thicker wire, shorten the run, or raise the voltage so the same power needs less current.", "tpl": "steps", "steps": [["Thicker wire", "Lower resistance"], ["Shorter run", "Less wire"], ["Higher voltage", "Less current"]], "caption": "Three remedies"}
+]};
