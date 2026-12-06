@@ -406,3 +406,8 @@ Next: queue line 287 (r286).
 - r378 done: A|drone|Thrust-to-weight: 6 scenes, bf_emma, transit theme, 1 picture (quadcopter, CC0), numbers labelled as examples, added quiz drone-10; check_reel + overlap check passed; audio not reviewed.
 - r379 done: A|punjab|Misls and confederacies: 6 scenes, bm_george, parch theme, 1 picture (c.1780 painting, public domain), misl list labelled partial, added quiz punjab-10; check_reel + overlap check passed; audio not reviewed.
 - r380 done: C|wild|Bananas radioactive: 6 scenes, af_bella, collage theme, 1 picture (bananas, CC0), dose figures labelled rough, added quiz wild-5; check_reel + overlap check passed; audio not reviewed.
+- r381 done: A|dc|Storage arrays: 6 scenes, am_michael, blue theme, 1 picture (disk array, CC BY-SA 3.0), RAID levels as data, added quiz dc-10, check_reel + overlap check passed; audio not listened to.
+- r382 done: R|pattern|Pattern breather 10: 6 scenes, bf_emma, night theme, 2 pictures (CC BY-SA 3.0, CC BY-SA 2.0), added quiz natp-11, check_reel + overlap check passed; audio not listened to.
+- r383 done: C|bio|Proteins: 6 scenes, af_heart, chalk theme, 1 picture (myoglobin model, public domain), added quiz bio-3, check_reel + overlap check passed; audio not listened to.
+- r384 done: A|ww1|U-boats and convoys: 6 scenes, bm_george, radar theme, 2 pictures (public domain), added quiz ww1-10, check_reel + overlap check passed; audio not listened to.
+- r385 done: C|sport|Offside: 6 scenes, af_bella, light theme, 1 picture (CC BY-SA 2.5 es), diagram labelled simplified, added quiz sport-3, check_reel + overlap check passed; audio not listened to.

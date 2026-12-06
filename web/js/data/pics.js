@@ -956,3 +956,18 @@ Object.assign(PICS,{"r380-banana": {"ar": 1.5059, "credit": "Wilfredo Rodríguez
 
 /* photos for r376 */
 Object.assign(PICS,{"r376-exam": {"ar": 1.5006, "credit": "dcJohn from Live in DC, Work in Baltimore · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Final_exam_-_Flickr_-_dcJohn.jpg"}});
+
+/* photos for r381 */
+Object.assign(PICS,{"r381-array": {"ar": 1.1594, "credit": "Redline · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:HP_EVA4400-1.jpg"}});
+
+/* photos for r383 */
+Object.assign(PICS,{"r383-myo": {"ar": 0.9881, "credit": "→AzaToth · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Myoglobin.png"}});
+
+/* photos for r384 */
+Object.assign(PICS,{"r384-u35": {"ar": 1.5842, "credit": "German official photographer · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:The_German_U-boat_U-35_cruising_in_the_Mediterranean,_April_1917.jpg"}, "r384-convoy": {"ar": 1.513, "credit": "Norman Wilkinson · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:A_Convoy_of_Dazzled_Ships_in_the_Channel_Art.IWMART4030.jpg"}});
+
+/* photos for r385 */
+Object.assign(PICS,{"r385-flag": {"ar": 1.398, "credit": "Darz Mol · CC BY-SA 2.5 es · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Assistant_referee_15abr2007.jpg"}});
+
+/* photos for r382 */
+Object.assign(PICS,{"r382-sand": {"ar": 1.3333, "credit": "M J Richardson · CC BY-SA 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Ripples_in_the_sand_(detail)_-_geograph.org.uk_-_4491180.jpg"}, "r382-water": {"ar": 1.4545, "credit": "Roger McLassus · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:2006-01-14_Surface_waves.jpg"}});
