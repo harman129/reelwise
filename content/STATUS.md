@@ -697,3 +697,8 @@ r661 done: punjab|Langar tradition, woodblock theme, af_bella, quiz punjab-5 (lo
 - r669 done: phys|Electromagnetism, night theme, bf_emma, quiz phys-1 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 - r670 done: comp|TCP, radar theme, bm_george, quiz comp-1 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 - r671 done: whist|Black Death, parch theme, af_bella, quiz whist-2 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r672 done: house|Vapor barrier, blue theme, bm_george, quiz house-3 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r673 done: drone|Wiring and soldering, neon theme, am_michael, quiz drone-5 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r674 done: econ|Externalities, chart theme, bf_emma, quiz econ-4 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r675 done: philo|Mind and body, ink theme, bm_george, quiz philo-5 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r676 done: food|Processing levels, collage theme, af_heart, quiz food-5 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
