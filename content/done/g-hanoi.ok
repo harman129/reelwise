@@ -1,0 +1,1 @@
+hanoi: 4 levels (3/4/5/6 discs), engine web/js/games/hanoi.js; shortest solutions found by search and played by touch; touch, layout and feed checks passed after one fix (CSS class clash); not tried on a real iPhone.

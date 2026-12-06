@@ -43,3 +43,13 @@
 .game.won .scell{background:#1f6b45;color:#fff}
 .spad{flex:none;display:grid;grid-template-columns:repeat(6,1fr);gap:6px;width:100%;max-width:350px;margin:0 auto}
 .game .skey{height:50px;padding:0;border-radius:12px;background:#ffffff2e;color:#fff;font-size:22px;font-weight:700;touch-action:none}
+/* hanoi: discs can be dragged, so the feed is swiped from outside the board */
+.hboard{width:100%;max-width:390px;height:100%;max-height:300px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.game .peg{position:relative;min-width:0;padding:0 0 10px;border:0;border-radius:14px;background:#0005;display:flex;flex-direction:column-reverse;justify-content:flex-start;align-items:center;gap:3px;touch-action:none}
+.peg::before{content:'';position:absolute;bottom:10px;left:calc(50% - 4px);width:8px;height:72%;border-radius:4px;background:#e9e6dc80}
+.peg::after{content:'';position:absolute;bottom:3px;left:6%;width:88%;height:7px;border-radius:4px;background:#e9e6dc}
+.game .peg.goal{background:#1f6b4566}
+.peg.goal::before,.peg.goal::after{background:#5ee6a8}
+.disc{position:relative;z-index:1;flex:none;height:26px;border-radius:9px;background:var(--c);box-shadow:inset 0 0 0 2px #ffffffb0;pointer-events:none}
+.peg.sel .disc:last-child{transform:translateY(-22px);box-shadow:0 0 0 3px #fff,0 0 22px var(--c)}
+.disc.drag{z-index:3}

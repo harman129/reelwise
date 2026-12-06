@@ -353,3 +353,7 @@ Next: queue line 287 (r286).
 - sudoku-3 done: M|sudoku|Mini sudoku 6x6: tricky: 14 givens, one solution; touch test to win + layout check passed; not tried on a real iPhone.
 - sudoku-4 done: M|sudoku|Mini sudoku 6x6: harder: 12 givens, one solution; touch test to win + layout check passed; not tried on a real iPhone.
 - sudoku-5 done: M|sudoku|Mini sudoku 6x6: tough: 10 givens, one solution; touch test to win + layout check passed; not tried on a real iPhone.
+- hanoi-1 done: M|hanoi|Tower of Hanoi: 3 discs: solvable in 7 moves; touch test to win + layout check passed; not tried on a real iPhone.
+- hanoi-2 done: M|hanoi|Tower of Hanoi: 4 discs: solvable in 15 moves; touch test to win + layout check passed; not tried on a real iPhone.
+- hanoi-3 done: M|hanoi|Tower of Hanoi: 5 discs: solvable in 31 moves; touch test to win + layout check passed; not tried on a real iPhone.
+- hanoi-4 done: M|hanoi|Tower of Hanoi: 6 discs: solvable in 63 moves; touch test to win + layout check passed; not tried on a real iPhone.
