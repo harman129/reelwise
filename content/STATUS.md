@@ -606,3 +606,8 @@ Next: queue line 287 (r286).
 - r578 done: pelec|Reading schematics: blue theme, af_bella, quiz pelec-4; 6 scenes, 0 pictures (one fix: note repeated title); check_reel + overlap check passed; audio not listened to.
 - r579 done: emath|Kilowatt-hours: gold theme, bm_george, quiz emath-7; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
 - r580 done: chem|Organic carbon: mosaic theme, af_heart, quiz chem-5; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r581 done: eng|Hybrid powertrains: night theme, am_michael, quiz eng-11; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r582 done: pelec|Oscilloscope basics: neon theme, bf_emma, quiz pelec-12; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r583 done: sikh|Bridges of boats over rivers: woodblock theme, bm_george, quiz sikh-12; 6 scenes, 0 pictures (overlap check scaled text to 0.69 but passed); check_reel + overlap check passed; audio not listened to.
+- r584 done: natp|Pattern breather 16 (self-similar shapes): chalk theme, af_bella, quiz natp-16; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r585 done: elecf|Wire gauge: graph theme, af_heart, quiz elecf-11; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.

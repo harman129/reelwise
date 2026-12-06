@@ -1,0 +1,9 @@
+/* ===== r585 · elecf — templates only (graph) ===== */
+MOTIONS.r585={topic:'elecf',quiz:'elecf-11',voice:'af_heart',theme:'graph',audio:'r585',dur:[8.47, 6.43, 8.21, 9.65, 7.3, 6.53],scenes:[
+{"title": "Thickness has a number", "say": "Wire thickness is often given as a gauge number. In the American system, called AWG, a smaller number means a thicker wire.", "tpl": "card", "big": "Smaller is thicker", "body": "12 is thicker than 14.", "note": "AWG"},
+{"title": "Why thickness matters", "say": "Current heats a wire. A thicker wire has less resistance, so it carries more current before it gets too warm.", "tpl": "card", "big": "Thicker, cooler", "body": "Less resistance.", "note": "Heat"},
+{"title": "Common home pairings", "say": "In US homes, a common rule of thumb pairs wire sizes with breaker ratings. Always check your local code, since rules differ.", "tpl": "table", "cols": ["Wire", "Typical breaker"], "rows": [["14 AWG", "15 A"], ["12 AWG", "20 A"], ["10 AWG", "30 A"]], "caption": "Rule of thumb"},
+{"title": "Steps of the scale", "say": "Every three gauge numbers roughly doubles or halves the cross-section of copper. So 10 AWG has about twice the copper of 13 AWG.", "tpl": "card", "big": "Three steps, double", "body": "Roughly.", "note": "Scale"},
+{"title": "Wrong size", "say": "A wire that is too thin for the breaker can overheat before the breaker trips. A correct match lets the breaker protect the wire.", "tpl": "beforeafter", "before": {"label": "Too thin", "lines": ["May overheat", "Breaker may not trip"]}, "after": {"label": "Matched", "lines": ["Breaker protects wire"]}, "caption": "Match wire and breaker"},
+{"title": "Takeaway", "say": "Choose the wire for the current, then protect it with the right breaker. A smaller gauge number means a thicker wire.", "tpl": "card", "big": "Wire matches breaker", "body": "Check local code.", "note": "In short"}
+]};
