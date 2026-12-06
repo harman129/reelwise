@@ -1,0 +1,9 @@
+/* ===== r320 · drone FPV video — templates only (radar) ===== */
+MOTIONS.r320={topic:'drone',quiz:'drone-8',voice:'af_bella',theme:'radar',audio:'r320',dur:[5.33, 5.69, 7.27, 5.79, 7.18, 7.66],scenes:[
+{"title": "A pilot's view", "say": "FPV means first person view. The pilot sees live video from a camera on the drone.", "tpl": "photo", "img": "r320-pilot", "caption": "Flying with FPV goggles"},
+{"title": "The video chain", "say": "The camera feeds a video transmitter. Radio waves carry the picture to a receiver in the goggles.", "tpl": "steps", "steps": [["Camera", "Captures the view"], ["Video transmitter", "Sends by radio"], ["Receiver", "In the goggles"], ["Screen", "Pilot sees it"]]},
+{"title": "Two links", "say": "Stick commands travel to the drone, while video travels back. These are separate jobs, often on separate radios.", "tpl": "diagram", "shapes": [{"box": [4, 34, 30, 30], "label": "Pilot", "fill": true}, {"box": [66, 34, 30, 30], "label": "Drone", "fill": true}, {"arrow": [36, 41, 64, 41], "col": "acc"}, {"arrow": [64, 57, 36, 57], "col": "acc"}, {"text": [50, 28, "control"]}, {"text": [50, 72, "video"]}], "note": "Simplified sketch"},
+{"title": "Delay", "say": "Every step adds a little delay. A fast drone keeps moving during it, so low delay matters.", "tpl": "card", "big": "Latency", "body": "the picture shows the recent past"},
+{"title": "Analog or digital", "say": "Analog video tends to fade into static. Digital looks sharper, but can block up or freeze when the signal is weak.", "tpl": "table", "cols": ["", "Analog", "Digital"], "rows": [["Picture", "Softer", "Sharper"], ["Weak signal", "Static", "Blocks or freeze"]]},
+{"title": "Stay safe", "say": "Walls, trees and distance weaken the signal. In many places, goggle flying also needs a spotter watching the drone.", "tpl": "card", "big": "Check your rules", "body": "a spotter is often required"}
+]};

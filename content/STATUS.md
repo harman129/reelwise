@@ -299,3 +299,8 @@ Next: queue line 287 (r286).
 - r313 done: A|eng|Engine cooling: 6 scenes, bf_emma, tin theme, 1 picture (thermostat, CC BY-SA 4.0), loop labelled simplified sketch, added quiz eng-9; check_reel + overlap check passed; audio not listened to.
 - r314 done: A|hyd|Hydraulic fluid: 6 scenes, bm_george, blue theme, 1 picture (power unit, CC BY-SA 4.0), added quiz hyd-8; check_reel + overlap check passed; audio not listened to.
 - r315 done: B|groc|Supply chain: 6 scenes, af_bella, news theme, no pictures, bullwhip numbers labelled made-up, added quiz groc-5; check_reel + overlap check passed; audio not listened to.
+- r316 done: A|ww1|Mustard gas and gas masks: Mustard gas and gas masks: 6 scenes, am_michael, ink theme, 1 picture (public domain), added quiz ww1-8; check_reel + overlap check passed; audio not listened to.
+- r317 done: A|pelec|Voltage dividers: Voltage dividers: 6 scenes, bf_emma, chalk theme, no pictures, worked example values, added quiz pelec-9; check_reel + overlap check passed; audio not listened to.
+- r318 done: A|emath|Power factor: Power factor: 6 scenes, af_heart, neon theme, no pictures, example values, one fix (column label repeated the title); added quiz emath-7; check_reel + overlap check passed; audio not listened to.
+- r319 done: A|electr|Load calculations: Load calculations: 6 scenes, bm_george, tin theme, 1 picture (CC BY-SA 3.0), added quiz electr-8; check_reel + overlap check passed; audio not listened to.
+- r320 done: A|drone|FPV video: FPV video: 6 scenes, af_bella, radar theme, 1 picture (CC BY-SA 4.0), added quiz drone-8; check_reel + overlap check passed; audio not listened to.

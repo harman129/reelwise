@@ -1,0 +1,9 @@
+/* ===== r319 · electr Load calculations — templates only (tin) ===== */
+MOTIONS.r319={topic:'electr',quiz:'electr-8',voice:'bm_george',theme:'tin',audio:'r319',dur:[6.67, 11.35, 8.47, 6.99, 6.31, 7.8],scenes:[
+{"title": "How much demand?", "say": "A load calculation estimates how much power a building may draw, so the supply can be sized safely.", "tpl": "photo", "img": "r319-panel", "caption": "A breaker panel with its cover off"},
+{"title": "Watts to amps", "say": "For a simple resistive load, current is watts divided by volts. A 1500 watt heater on 120 volts draws 12.5 amps.", "tpl": "card", "big": "1500 W ÷ 120 V = 12.5 A", "body": "amps = watts ÷ volts", "note": "Resistive load"},
+{"title": "Add the circuit", "say": "Loads sharing one circuit add together. Two such heaters would ask for 25 amps, too much for a 15 or 20 amp circuit.", "tpl": "bars", "items": [["One heater", 12.5, "12.5 A"], ["Two heaters", 25, "25 A"], ["Circuit rating", 20, "20 A"]], "caption": "Example on a 20 A circuit"},
+{"title": "Not all at once", "say": "A whole house rarely uses everything together. Codes allow demand factors that reduce some totals.", "tpl": "beforeafter", "before": {"label": "Connected load", "lines": ["Everything added up"]}, "after": {"label": "Calculated demand", "lines": ["Code factors applied"]}},
+{"title": "The steps", "say": "List the loads, apply the code's rules, then convert the total into amps to choose the service size.", "tpl": "steps", "steps": [["List loads", "Lighting, appliances, heating"], ["Apply code rules", "Demand factors"], ["Find amps", "Size the service"]]},
+{"title": "Check the code", "say": "Rules differ by place, and long running loads need extra margin. Have a qualified electrician confirm real work.", "tpl": "card", "big": "Local code first", "body": "and a qualified electrician"}
+]};

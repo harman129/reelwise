@@ -773,3 +773,12 @@ Object.assign(PICS,{"r313-stat": {"ar": 1.0931, "credit": "1-1111 · CC BY-SA 4.
 
 /* photos for r314 */
 Object.assign(PICS,{"r314-pack": {"ar": 1.3, "credit": "Giebel Group · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Hydraulic_power_pack_with_desiccant_breather.png"}});
+
+/* photos for r316 */
+Object.assign(PICS,{"r316-mask": {"ar": 0.6765, "credit": "Unknown authorUnknown author or not provided · Public domain · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Chemical_Warfare_Service_-_Drills_-_Masks_-_National_Army_man_with_his_gas_mask_on_-_NARA_-_26424026.jpg"}});
+
+/* photos for r319 */
+Object.assign(PICS,{"r319-panel": {"ar": 0.7499, "credit": "Kevin Kiefuik · CC BY-SA 3.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Schneider_Electric_1-Phase_100-Amp_Residential_Breaker_Panel.JPG"}});
+
+/* photos for r320 */
+Object.assign(PICS,{"r320-pilot": {"ar": 0.6656, "credit": "Mr.Oizo FPV · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Fpv_Pilot.jpg"}});

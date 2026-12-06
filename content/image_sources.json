@@ -4860,5 +4860,41 @@
   "key": "r314",
   "name": "r314-pack",
   "file": "img/r314-pack.jpg"
+ },
+ {
+  "title": "File:Chemical Warfare Service - Drills - Masks - National Army man with his gas mask on - NARA - 26424026.jpg",
+  "w": 1280,
+  "h": 1892,
+  "mime": "image/jpeg",
+  "lic": "Public domain",
+  "artist": "Unknown authorUnknown author or not provided",
+  "page": "https://commons.wikimedia.org/wiki/File:Chemical_Warfare_Service_-_Drills_-_Masks_-_National_Army_man_with_his_gas_mask_on_-_NARA_-_26424026.jpg",
+  "key": "r316",
+  "name": "r316-mask",
+  "file": "img/r316-mask.jpg"
+ },
+ {
+  "title": "File:Schneider Electric 1-Phase 100-Amp Residential Breaker Panel.JPG",
+  "w": 1280,
+  "h": 1707,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Kevin Kiefuik",
+  "page": "https://commons.wikimedia.org/wiki/File:Schneider_Electric_1-Phase_100-Amp_Residential_Breaker_Panel.JPG",
+  "key": "r319",
+  "name": "r319-panel",
+  "file": "img/r319-panel.jpg"
+ },
+ {
+  "title": "File:Fpv Pilot.jpg",
+  "w": 1280,
+  "h": 1923,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Mr.Oizo FPV",
+  "page": "https://commons.wikimedia.org/wiki/File:Fpv_Pilot.jpg",
+  "key": "r320",
+  "name": "r320-pilot",
+  "file": "img/r320-pilot.jpg"
  }
 ]

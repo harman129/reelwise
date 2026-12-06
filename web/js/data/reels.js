@@ -351,7 +351,12 @@ const RAW=[
 ["psych", "When is deep sleep most common?", "In the early part of the night.", "REM lengthens toward morning.", "Cycles last roughly ninety minutes.", "Which is a stage where vivid dreams are common?", ["REM", "N1", "N3"]],
 ["eng", "What does a closed thermostat do?", "Keeps coolant mostly out of the radiator so the engine warms up.", "Cold: closed. Warm: open.", "Wax expanding opens the valve.", "Why is the cooling system pressurised?", ["To raise the boiling point", "To add power", "To clean the radiator"]],
 ["hyd", "What does viscosity describe?", "A fluid's resistance to flow.", "Warm oil is thinner.", "Use the maker's grade.", "How should you look for a pinhole leak?", ["Never with your hand", "By running fingers along the hose", "By holding your palm close"]],
-["groc", "What is lead time?", "The wait between placing an order and receiving it.", "Safety stock covers surprises.", "Order swings can grow up the chain.", "What is the bullwhip effect?", ["Order swings growing up the chain", "Trucks arriving early", "Prices falling in stores"]]
+["groc", "What is lead time?", "The wait between placing an order and receiving it.", "Safety stock covers surprises.", "Order swings can grow up the chain.", "What is the bullwhip effect?", ["Order swings growing up the chain", "Trucks arriving early", "Prices falling in stores"]],
+["ww1", "What could a gas mask of the time not fully protect?", "The skin.", "Think blisters.", "Mustard gas could linger on the ground.", "What kind of agent is mustard gas?", ["Blistering agent", "Sleeping gas", "Harmless smoke"]],
+["pelec", "What happens to a divider's output when a load is connected?", "It falls.", "The load is in parallel with R2.", "Dividers are for signals, not power.", "12 V, R1 = 2 kΩ, R2 = 1 kΩ, no load. Output?", ["4 V", "8 V", "6 V"]],
+["emath", "What is power factor?", "Real power divided by apparent power.", "PF = P / S.", "Lower PF means more current for the same work.", "8 kW real and 10 kVA apparent gives what power factor?", ["0.8", "1.25", "0.6"]],
+["electr", "How do you find the current of a resistive load?", "Divide watts by volts.", "I = P / V.", "Codes allow demand factors.", "1500 W on 120 V draws about", ["12.5 A", "8 A", "180 A"]],
+["drone", "Why does video delay matter in FPV?", "The drone keeps moving before the pilot sees it.", "The view is slightly old.", "Control and video are separate links.", "How does weak analog video usually look?", ["Static", "A frozen menu", "Sharper"]]
 ];
 const cnt={};
 const REELS=RAW.map(x=>{cnt[x[0]]=(cnt[x[0]]||0)+1;const r={id:x[0]+'-'+cnt[x[0]],t:x[0],h:x[1],b:x[2],k:x[3],d:x[4],q:x[5],o:x[6]};r.exp=Math.max(6,(r.h+' '+r.b+' '+r.k).split(/\s+/).length/3.3);return r});
