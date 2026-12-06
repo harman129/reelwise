@@ -451,3 +451,8 @@ Next: queue line 287 (r286).
 - r423 done: sikh|Chakram design: 6 scenes, bf_emma, parch theme, 0 picture(s), battle use flagged as debated, quiz sikh-11. check_reel + overlap check passed; audio not listened to.
 - r424 done: plumb|Water heaters: 6 scenes, af_bella, tile theme, 0 picture(s), quiz plumb-5. check_reel + overlap check passed; audio not listened to.
 - r425 done: watch|Automatic winding: 6 scenes, af_heart, night theme, 0 picture(s), quiz watch-6. check_reel + overlap check passed; audio not listened to.
+- r426 done: phys|Sound: 6 scenes, am_michael, chalk theme, 0 picture(s), quiz phys-7. check_reel + overlap check passed; audio not listened to.
+- r427 done: chem|Solutions: 6 scenes, af_bella, graph theme, 0 picture(s), quiz chem-11. check_reel + overlap check passed; audio not listened to.
+- r428 done: phone|Carriers: 6 scenes, bf_emma, transit theme, 0 picture(s), quiz phone-7. check_reel + overlap check passed; audio not listened to.
+- r429 done: punjab|Ranjit Singh's kingdom: 6 scenes, af_heart, gold theme, 0 picture(s), quiz punjab-11. check_reel + overlap check passed; audio not listened to.
+- r430 done: ww2|Jet engine race: 6 scenes, bm_george, ink theme, 0 picture(s), quiz ww2-11. check_reel + overlap check passed; audio not listened to.
