@@ -446,3 +446,8 @@ Next: queue line 287 (r286).
 - r418 done: nego|Silence: 5 scenes, af_bella, chalk theme, 0 picture(s), quiz nego-5. check_reel + overlap check passed; audio not listened to.
 - r419 done: electr|Residential service entry: 6 scenes, bf_emma, blue theme, 0 picture(s), quiz electr-10. check_reel + overlap check passed; audio not listened to.
 - r420 done: mgmt|Meetings: 6 scenes, af_heart, light theme, 0 picture(s), quiz mgmt-5. check_reel + overlap check passed; audio not listened to.
+- r421 done: jwood|Sharpening on stones: 6 scenes, bm_george, wood theme, 0 picture(s), quiz jwood-6. check_reel + overlap check passed; audio not listened to.
+- r422 done: elecf|Inductance: 6 scenes, am_michael, neon theme, 0 picture(s), turns/core bars labelled illustration, quiz elecf-10. check_reel + overlap check passed; audio not listened to.
+- r423 done: sikh|Chakram design: 6 scenes, bf_emma, parch theme, 0 picture(s), battle use flagged as debated, quiz sikh-11. check_reel + overlap check passed; audio not listened to.
+- r424 done: plumb|Water heaters: 6 scenes, af_bella, tile theme, 0 picture(s), quiz plumb-5. check_reel + overlap check passed; audio not listened to.
+- r425 done: watch|Automatic winding: 6 scenes, af_heart, night theme, 0 picture(s), quiz watch-6. check_reel + overlap check passed; audio not listened to.
