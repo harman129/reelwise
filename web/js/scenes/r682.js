@@ -1,0 +1,9 @@
+/* ===== r682 · car · Batteries cost — templates only (parch) ===== */
+MOTIONS.r682={topic:'car',quiz:'car-6',voice:'af_bella',theme:'parch',audio:'r682',dur:[7.51, 6.05, 5.95, 6.36, 6.96, 6.79],scenes:[
+{"title": "Why batteries cost", "say": "An electric car's battery is one of its most expensive parts, because it holds a lot of energy and is built from many cells.", "tpl": "card", "big": "Big and costly", "body": "Many cells, lots of energy.", "note": "The big part"},
+{"title": "What is inside", "say": "A battery pack is made of cells, plus wiring, cooling and a control system that watches each cell.", "tpl": "table", "cols": ["Part", "Job"], "rows": [["Cells", "Store energy"], ["Cooling", "Manage heat"], ["Control system", "Monitor cells"]], "caption": "Inside a pack"},
+{"title": "Materials matter", "say": "The cells use materials that must be mined and refined, so their prices affect the price of the pack.", "tpl": "card", "big": "Materials", "body": "Mining and refining add cost.", "note": "Price driver"},
+{"title": "Chemistry choice", "say": "Different cell chemistries trade cost against energy and lifespan, so makers pick one to suit the car.", "tpl": "beforeafter", "before": {"label": "Cheaper cells", "lines": ["Lower cost", "Often less energy"]}, "after": {"label": "Pricier cells", "lines": ["Higher cost", "Often more energy"]}, "caption": "A trade-off"},
+{"title": "Wear over time", "say": "Batteries slowly lose capacity as they age, so a replacement pack can be a real cost late in a car's life.", "tpl": "card", "big": "Ageing", "body": "Capacity fades slowly.", "note": "Long term"},
+{"title": "Remember", "say": "Battery cost comes from the cells, the materials and the systems around them, and it depends on the chemistry chosen.", "tpl": "card", "big": "Cells plus system", "body": "Chemistry shapes the price.", "note": "Takeaway"}
+]};

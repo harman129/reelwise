@@ -1,0 +1,9 @@
+/* ===== r683 · eng · Knock and octane — templates only (neon) ===== */
+MOTIONS.r683={topic:'eng',quiz:'eng-5',voice:'bf_emma',theme:'neon',audio:'r683',dur:[6.99, 6.84, 5.45, 6.99, 6.43, 6.77],scenes:[
+{"title": "What knock is", "say": "In a petrol engine, knock happens when part of the fuel and air mix burns on its own, before the flame from the spark reaches it.", "tpl": "card", "big": "Early burn", "body": "Fuel ignites without the spark.", "note": "Engine knock"},
+{"title": "How it happens", "say": "Pressure and heat rise as the piston compresses the mix. If the leftover mix gets hot enough, it can ignite by itself.", "tpl": "steps", "steps": [["Compress", "Mix heats up"], ["Spark flame spreads", "Squeezes the rest"], ["Leftover ignites", "Knock"]], "caption": "Simplified sequence"},
+{"title": "Why it is bad", "say": "Knock puts sharp pressure shocks on the piston and other parts, and over time it can damage the engine.", "tpl": "card", "big": "Shock loads", "body": "Can harm pistons.", "note": "The risk"},
+{"title": "What octane means", "say": "Octane rating describes how well a petrol resists igniting on its own under compression. A higher number resists it better.", "tpl": "card", "big": "Resistance", "body": "Higher octane resists knock.", "note": "The rating"},
+{"title": "Matching fuel", "say": "Engines that squeeze the mix harder generally need fuel with a higher octane rating. Check what the maker recommends.", "tpl": "table", "cols": ["Engine", "Needs"], "rows": [["Lower compression", "Lower octane can do"], ["Higher compression", "Higher octane"]], "caption": "Follow the manual"},
+{"title": "Remember", "say": "Higher octane does not mean more energy in the fuel. It means more resistance to knock, so use what the engine calls for.", "tpl": "card", "big": "Resists knock", "body": "Not extra power by itself.", "note": "Takeaway"}
+]};

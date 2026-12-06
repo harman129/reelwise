@@ -707,3 +707,8 @@ r661 done: punjab|Langar tradition, woodblock theme, af_bella, quiz punjab-5 (lo
 - r679 done: pol|Courts, news theme, bm_george, quiz pol-2 (loose fit); 6 scenes, 0 pictures; overlap check passed (one title fix on r679); audio not listened to.
 - r680 done: jwood|Tools of the miyadaiku, woodblock theme, af_heart, quiz jwood-2 (loose fit); 6 scenes, 0 pictures; overlap check passed (one title fix on r679); audio not listened to.
 - r681 done: plumb|Leaks, tin theme, am_michael, quiz plumb-2 (loose fit); 6 scenes, 0 pictures; overlap check passed (one title fix on r679); audio not listened to.
+- r682 done: car|Battery cost, parch theme, af_bella, quiz car-6 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r683 done: eng|Knock and octane, neon theme, bf_emma, quiz eng-5 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r684 done: deep|Flow, light theme, bm_george, quiz deep-4 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r685 done: ai|Diffusion image models, night theme, af_heart, quiz ai-6 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r686 done: hvac|Ventilation, graph theme, am_michael, quiz hvac-4 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.

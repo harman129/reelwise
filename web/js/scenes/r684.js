@@ -1,0 +1,9 @@
+/* ===== r684 · deep · Flow — templates only (light) ===== */
+MOTIONS.r684={topic:'deep',quiz:'deep-4',voice:'bm_george',theme:'light',audio:'r684',dur:[6.41, 6.94, 7.73, 3.82, 5.38, 5.26],scenes:[
+{"title": "What flow is", "say": "Flow is a state of deep focus where you are absorbed in a task and time seems to pass quickly.", "tpl": "card", "big": "Deep absorption", "body": "Full focus on one task.", "note": "The idea"},
+{"title": "Common conditions", "say": "People often describe flow when a task has a clear goal, quick feedback, and a challenge that suits their skill.", "tpl": "table", "cols": ["Condition", "Meaning"], "rows": [["Clear goal", "You know the aim"], ["Feedback", "You see how it goes"], ["Right challenge", "Not too easy or hard"]], "caption": "What helps"},
+{"title": "Challenge and skill", "say": "If a task is far too easy you may get bored, and if it is far too hard you may feel anxious. Flow sits between them.", "tpl": "beforeafter", "before": {"label": "Mismatch", "lines": ["Too easy: boredom", "Too hard: anxiety"]}, "after": {"label": "Match", "lines": ["Challenge fits skill", "Flow is likelier"]}, "caption": "Finding the balance"},
+{"title": "Making room for it", "say": "You can set up conditions that make deep focus easier.", "tpl": "steps", "steps": [["Pick one task", "Set a clear aim"], ["Cut distractions", "Silence alerts"], ["Adjust difficulty", "Raise or lower it"]], "caption": "Practical steps"},
+{"title": "Not guaranteed", "say": "Flow cannot be forced. You can only make it more likely by setting up good conditions.", "tpl": "card", "big": "Not on demand", "body": "Set the stage instead.", "note": "A caution"},
+{"title": "Remember", "say": "Flow comes from a clear aim, useful feedback and a task that fits your skill.", "tpl": "card", "big": "Match the task", "body": "Clear aim, fair challenge.", "note": "Takeaway"}
+]};
