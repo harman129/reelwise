@@ -1,0 +1,9 @@
+/* ===== r701 · hyd · Load-sensing systems — templates only (tile) ===== */
+MOTIONS.r701={topic:'hyd',quiz:'hyd-14',voice:'am_michael',theme:'tile',audio:'r701',dur:[7.18, 10.44, 9.89, 9.24, 5.79, 4.44],scenes:[
+{title:"Pump only what is needed",say:"A load-sensing hydraulic system makes the pump deliver only the flow and pressure the work needs at that moment.",tpl:"card",big:"Only what is needed",body:"Pump follows the work.",note:"Big idea"},
+{title:"The wasteful way",say:"A fixed pump makes full flow all the time. Whatever the machine does not use goes back to the tank over a relief valve, and that wasted energy becomes heat.",tpl:"beforeafter",before:{label:"Fixed pump",lines:["Full flow always","Extra becomes heat"]},after:{label:"Load sensing",lines:["Flow follows demand"]},caption:"Two ways to supply oil"},
+{title:"How it senses",say:"The operator moves a lever, which opens a valve. A signal line carries the load pressure back to the pump, and the pump sets its output a little above it.",tpl:"steps",steps:[["Lever","Opens the valve"],["Signal line","Carries load pressure"],["Pump","Sets output just above"]],caption:"The loop"},
+{title:"Three terms",say:"The load pressure is what the actuator needs. The margin is a small extra pressure the pump adds, and the signal line is what reports the load.",tpl:"table",cols:["Term","Meaning"],rows:[["Load pressure","What the work needs"],["Margin","Small extra from pump"],["Signal line","Reports the load"]],caption:"Vocabulary"},
+{title:"Speed from the valve",say:"The valve opening sets how fast the actuator moves, and the pump supplies just that flow.",tpl:"card",big:"Valve sets speed",body:"Pump supplies that flow.",note:"Control"},
+{title:"Remember",say:"Matching the pump to the demand wastes less oil flow and makes less heat.",tpl:"card",big:"Less waste",body:"Less heat from spare flow.",note:"Takeaway"}
+]};

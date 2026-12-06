@@ -1,0 +1,9 @@
+/* ===== r698 · drone · First flight checklist — templates only (radar) ===== */
+MOTIONS.r698={topic:'drone',quiz:'drone-15',voice:'af_bella',theme:'radar',audio:'r698',dur:[5.26, 8.93, 9.63, 7.25, 8.31, 5.21],scenes:[
+{title:"Check, then fly",say:"A few minutes of checks before takeoff can prevent many avoidable problems on a first flight.",tpl:"card",big:"Check first",body:"Minutes of checks help.",note:"Big idea"},
+{title:"The drone",say:"Look over the drone. Propellers should be undamaged and tight. The battery should be charged and not swollen, and the arms and motors should be secure.",tpl:"steps",steps:[["Propellers","Undamaged and tight"],["Battery","Charged, not swollen"],["Arms, motors","Secure"]],caption:"Walk around it"},
+{title:"The controller",say:"Charge the controller, and set the failsafe so the drone knows what to do if the signal is lost. Wait for a good position fix so it records its home point.",tpl:"steps",steps:[["Controller","Charged"],["Failsafe","Set before flying"],["Home point","Recorded"]],caption:"Before arming"},
+{title:"The place",say:"Check your local rules. Pick an open area away from people, trees and wires, and avoid strong wind and rain.",tpl:"table",cols:["Check","Look for"],rows:[["Rules","Check local rules"],["Space","Open, away from people"],["Weather","No strong wind or rain"]],caption:"Choose the site"},
+{title:"First takeoff",say:"Clear the area, start the motors, and lift to a low hover. Check that the drone answers each control gently before going any further.",tpl:"steps",steps:[["Clear area","Nobody close"],["Low hover","Just above ground"],["Test controls","Gentle inputs"]],caption:"Go slowly"},
+{title:"Remember",say:"Keep it low and in sight on a first flight, and land while the battery still has plenty left.",tpl:"card",big:"Low and in sight",body:"Land with charge left.",note:"Takeaway"}
+]};

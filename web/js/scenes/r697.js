@@ -1,0 +1,9 @@
+/* ===== r697 · dc · Data center energy use — templates only (chart) ===== */
+MOTIONS.r697={topic:'dc',quiz:'dc-4',voice:'am_michael',theme:'chart',audio:'r697',dur:[6.43, 10.25, 8.67, 8.35, 8.4, 8.04],scenes:[
+{title:"Power in, heat out",say:"Nearly all the electricity a data center uses ends up as heat, so the building has to get rid of it.",tpl:"card",big:"Electricity becomes heat",body:"The building must remove it.",note:"Big idea"},
+{title:"Where the power goes",say:"Servers and storage do the computing. Cooling removes their heat. Power equipment such as transformers and backup batteries loses a little as heat too.",tpl:"steps",steps:[["Servers","Do the computing"],["Cooling","Removes the heat"],["Power gear","Loses some as heat"]],caption:"Three big users"},
+{title:"What PUE means",say:"Power usage effectiveness, or PUE, is the total power the building uses divided by the power used by the computing equipment.",tpl:"table",cols:["Number","Meaning"],rows:[["PUE","Total power ÷ IT power"],["1.0","All power reaches IT"],["1.5","Half a unit extra per unit"]],caption:"Lower is better"},
+{title:"A worked example",say:"If a site uses twelve hundred units in total and its computing equipment uses a thousand, the PUE is one point two.",tpl:"number",value:1.2,from:0,dec:1,label:"PUE",sub:"1,200 total ÷ 1,000 IT",note:"Overhead is 200 units"},
+{title:"Cutting the overhead",say:"Operators lower overhead by keeping hot and cold air apart, running efficient cooling, and using efficient power equipment.",tpl:"steps",steps:[["Separate air","Hot apart from cold"],["Cool smartly","Efficient cooling"],["Efficient power","Less loss in gear"]],caption:"Ways to lower PUE"},
+{title:"Remember",say:"PUE shows how much overhead surrounds the computers. It does not show how much electricity the computers themselves use.",tpl:"card",big:"Overhead, not total",body:"PUE ignores how much IT uses.",note:"Takeaway"}
+]};

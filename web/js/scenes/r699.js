@@ -1,0 +1,9 @@
+/* ===== r699 · eng · Engine tuning basics — templates only (news) ===== */
+MOTIONS.r699={topic:'eng',quiz:'eng-8',voice:'bm_george',theme:'news',audio:'r699',dur:[8.04, 8.47, 8.71, 6.65, 6.84, 6.94],scenes:[
+{title:"Air, fuel, spark",say:"A petrol engine needs the right amount of air and fuel, and a spark at the right moment. Tuning is adjusting that balance.",tpl:"card",big:"Balance",body:"Right amounts, right time.",note:"Big idea"},
+{title:"Service first",say:"Before any tuning, do the basics. Fit a clean air filter, good spark plugs and fresh oil, so you are not tuning around a worn part.",tpl:"steps",steps:[["Air filter","Clean"],["Spark plugs","In good order"],["Oil","Fresh"]],caption:"Basics before tuning"},
+{title:"Rich and lean",say:"A rich mixture has extra fuel for the air, which wastes fuel. A lean mixture has too little fuel, and it can make the engine run hot.",tpl:"table",cols:["Mixture","Effect"],rows:[["Rich","Wastes fuel"],["Right","Smooth running"],["Lean","Can run hot"]],hi:[[1,0],[1,1]],caption:"Fuel against air"},
+{title:"Spark timing",say:"The spark must fire at the right point in the cycle. Too early can cause knock, and too late loses power.",tpl:"beforeafter",before:{label:"Too early",lines:["Can cause knock"]},after:{label:"Too late",lines:["Loses power"]},caption:"Ignition timing"},
+{title:"One change at a time",say:"Change one thing at a time, and check the result before changing anything else. Then you know which change helped.",tpl:"steps",steps:[["Change one thing","Only one"],["Test","Check the result"],["Keep or undo","Then repeat"]],caption:"Tune in small steps"},
+{title:"Remember",say:"A healthy engine comes first. Tuning then balances air, fuel and spark, one small step at a time.",tpl:"card",big:"Healthy first",body:"Then tune in small steps.",note:"Takeaway"}
+]};

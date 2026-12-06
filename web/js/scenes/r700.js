@@ -1,0 +1,9 @@
+/* ===== r700 · ww2 · Landing craft design — templates only (parch) ===== */
+MOTIONS.r700={topic:'ww2',quiz:'ww2-5',voice:'bf_emma',theme:'parch',audio:'r700',dur:[6.17, 6.84, 6.55, 8.45, 4.78, 5.98],scenes:[
+{title:"Landing without a port",say:"Armies attacking a coast often had no harbour to use, so they needed boats that could unload straight onto a beach.",tpl:"card",big:"Unload on a beach",body:"No harbour needed.",note:"The problem"},
+{title:"Shallow and flat",say:"A landing craft had a flat bottom and sat shallow in the water, so it could run close to the shore, where a deep-hulled ship could not go.",tpl:"beforeafter",before:{label:"Deep hull",lines:["Needs deep water"]},after:{label:"Landing craft",lines:["Flat bottom, shallow draft"]},caption:"Hull shape"},
+{title:"The bow ramp",say:"Many craft had a ramp at the bow. Once the craft touched the beach, the ramp dropped and troops or vehicles went straight ashore.",tpl:"steps",steps:[["Run in","To the beach"],["Ramp down","At the bow"],["Unload","Troops or vehicles"]],caption:"How unloading worked"},
+{title:"Different sizes",say:"Smaller craft carried troops. Larger ones carried tanks and vehicles, and the biggest, the landing ship tank, opened bow doors to drive vehicles out.",tpl:"table",cols:["Craft","Carried"],rows:[["Personnel craft","Troops"],["Landing craft tank","Tanks, vehicles"],["Landing ship tank","Many vehicles"]],caption:"A craft for each job"},
+{title:"The trade-off",say:"The flat hull that let a craft reach the beach also made it ride roughly in choppy water.",tpl:"card",big:"A rough ride",body:"Flat hulls bounce in waves.",note:"The cost"},
+{title:"Remember",say:"The design fitted the job: shallow, flat, with a ramp at the front, to put people and vehicles ashore without a port.",tpl:"card",big:"Built for the beach",body:"Shallow, flat, ramp.",note:"Takeaway"}
+]};
