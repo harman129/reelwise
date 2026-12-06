@@ -687,3 +687,8 @@ r658 done: mech|Governors skipped: duplicate of r654; no reel built.
 r659 done: chain|Smart contracts, cipher theme, am_michael, quiz chain-3 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 r660 done: phone|Assembly in factories, graph theme, bm_george, quiz phone-3 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
 r661 done: punjab|Langar tradition, woodblock theme, af_bella, quiz punjab-5 (loose fit); 6 scenes, 0 pictures; overlap check passed (scale 0.57, text small); audio not listened to.
+- r662 done: agri|Livestock, tile theme, bm_george, quiz agri-3 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r663 done: ww2|Manhattan Project engineering, ink theme, am_michael, quiz ww2-2 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r664 done: pelec|Motor drivers, neon theme, bf_emma, quiz pelec-5 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r665 done: ocirc|Relay coil open, chalk theme, af_heart, quiz ocirc-3 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
+- r666 done: elecf|Frequency, blue theme, bm_george, quiz elecf-4 (loose fit); 6 scenes, 0 pictures; overlap check passed; audio not listened to.
