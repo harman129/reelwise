@@ -36,6 +36,7 @@ New reel: plan in `content/plans/rNNN.md` → pictures with `python3 tools/addpi
 
 ## Mind Games
 One file per game type in `web/js/games/` (levels via `addGames`, engine in `GAME_TYPES`), shared helpers in `common.js` (screen zones, `onTap`, feed pick and signals); add its `<script>` tag before `js/main.js`. Styles in `css/games.css`. A game appears every 8–10 videos.
+Chess positions are picked and verified by `tools/chesspuzzles.py` (needs `venv/bin/pip install chess`), which generates `js/games/chess-data.js`.
 Checks: `node tools/test_<type>.mjs` (touch play to the win state, helpers in `tools/gametest.mjs`), `node tools/test_games_feed.mjs`, `node tools/review.mjs <type>-1 …`.
 
 ## Narration and voices

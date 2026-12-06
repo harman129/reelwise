@@ -1,5 +1,5 @@
 /* ============ MIND GAMES: shared helpers ============
-   Each web/js/games/TYPE.js registers GAME_TYPES[TYPE]=ctx=>({start,stop,preview}) and its levels with addGames().
+   Each web/js/games/TYPE.js registers GAME_TYPES[TYPE]=ctx=>({start,stop,preview,enter?}) and its levels with addGames().
    A game screen uses the reel zones: heading (chip + title), stage, control bar in the safe zone. No scores or stats.
    Signals to the algorithm (topic 'games'): finish = up; quick skip or quitting = down. The next level of a
    type is offered only after the current one is solved. */
@@ -17,7 +17,7 @@ function pickGame(queued){const now=Date.now(),by={};Object.values(GAMES).forEac
   if(!cands.length)return null;const other=cands.filter(g=>g.type!==S.lastGame),P=other.length?other:cands;
   return P[Math.floor(Math.random()*P.length)].id}
 function gameWon(it){const s=rs(gid(it.key));if(!it.scored){it.scored=1;s.seen++}s.solved=(s.solved||0)+1;s.skips=0;s.cool=Date.now()+7*DAY;sig('games',.5,0);save()}
-function enterGame(it){S.lastGame=GAMES[it.key].type;save()}
+function enterGame(it){S.lastGame=GAMES[it.key].type;save();if(it.api.enter)it.api.enter()}
 function leaveGame(it,dwell){it.api.stop();if(it.scored)return;it.scored=1;const s=rs(gid(it.key)),now=Date.now();s.seen++;
   if(!it.engaged&&dwell<3){s.skips++;sig('games',0,1);s.cool=now+(s.skips>=3?30:7)*DAY}else{sig('games',0,.3);s.cool=now+DAY}
   save()}

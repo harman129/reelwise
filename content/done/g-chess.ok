@@ -1,0 +1,1 @@
+chess: 10 Lichess CC0 puzzles verified with python-chess (no Stockfish), engine web/js/games/chess.js; touch, layout and feed checks passed; level 10 is a defending (hold the draw) opposition puzzle; not tried on a real iPhone.

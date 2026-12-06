@@ -20,3 +20,14 @@
 .maze .mdot{fill:var(--acc)}
 .maze .mgoal{stroke:#5ee6a8;stroke-width:.18}
 .game.won .maze .mdot{fill:#5ee6a8}
+/* chess: like the maze, the board takes the drag */
+.chess{width:100%;max-width:390px;max-height:100%;aspect-ratio:1;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;border-radius:6px}
+.chess .lt{fill:#e8d9b5}
+.chess .dk{fill:#a97f5f}
+.chess .mlast{fill:#f2d94e;opacity:.45}
+.chess .msel{fill:#3f9e6a;opacity:.6}
+.chess .mhint{fill:#2f8fe0;opacity:.7}
+.chess .mto{fill:#1f6b45;opacity:.7}
+.chess .mtake{fill:none;stroke:#1f6b45;stroke-width:.09;opacity:.8}
+/* touches always land on the squares, which are never redrawn, so a drag keeps its events */
+.chess .men,.chess .marks{pointer-events:none}

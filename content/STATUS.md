@@ -338,3 +338,13 @@ Next: queue line 287 (r286).
 - maze-3 done: M|maze|Maze: dead-end trap: 11x11, single route verified by code; touch test to win + layout check passed; not tried on a real iPhone.
 - maze-4 done: M|maze|Maze: spiral: 13x13, single route verified by code; touch test to win + layout check passed; not tried on a real iPhone.
 - maze-5 done: M|maze|Maze: big grid: 17x17, single route verified by code; touch test to win + layout check passed; not tried on a real iPhone.
+- chess-1 done: M|chess|Mate in one: back-rank: Lichess 5OBAC (rating 604), forced mate in 1; touch test to win + layout check passed; not tried on a real iPhone.
+- chess-2 done: M|chess|Mate in two: smothered hint: Lichess 5WR5G (rating 920), forced mate in 2; touch test to win + layout check passed; not tried on a real iPhone.
+- chess-3 done: M|chess|Fork the king and queen: Lichess 3zZro (rating 1050), wins 7 points, no other move does as well; touch test to win + layout check passed; not tried on a real iPhone.
+- chess-4 done: M|chess|Pin and win the piece: Lichess 0BTSu (rating 1150), wins 3 points, no other move does as well; touch test to win + layout check passed; not tried on a real iPhone.
+- chess-5 done: M|chess|Skewer the rook: Lichess 38VxR (rating 1248), wins 5 points, no other move does as well; touch test to win + layout check passed; not tried on a real iPhone.
+- chess-6 done: M|chess|Discovered attack: Lichess 0xuF6 (rating 1350), wins 7 points, no other move does as well; touch test to win + layout check passed; not tried on a real iPhone.
+- chess-7 done: M|chess|Deflect the defender: Lichess 0pusF (rating 1500), wins 8 points, no other move does as well; touch test to win + layout check passed; not tried on a real iPhone.
+- chess-8 done: M|chess|Mate in two: queen sacrifice: Lichess 1oTA3 (rating 1600), forced mate in 2; touch test to win + layout check passed; not tried on a real iPhone.
+- chess-9 done: M|chess|Remove the guard: Lichess 2Mw7b (rating 1700), wins 3 points, no other move does as well; touch test to win + layout check passed; not tried on a real iPhone.
+- chess-10 done: M|chess|Endgame: opposition: Lichess 3iHng (rating 1752), every answer is the only drawing move (K+P v K solved completely); touch test to win + layout check passed; not tried on a real iPhone.
