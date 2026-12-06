@@ -1,0 +1,9 @@
+/* ===== r431 · hyd — templates only (blue) ===== */
+MOTIONS.r431={topic:'hyd',quiz:'hyd-11',voice:'am_michael',theme:'blue',audio:'r431',dur:[6.55, 9.31, 9.05, 8.47, 6.7, 8.14],scenes:[
+{"title":"Muscle from oil","say":"A loader bucket is moved by hydraulic cylinders. A pump pushes oil, and the oil pushes a piston.","tpl":"card","big":"Hydraulics","body":"Pressurised oil moves the boom and bucket.","note":"Cylinders do the pushing"},
+{"title":"From engine to bucket","say":"The engine drives a pump. The pump sends oil to a control valve. The valve directs the oil to the cylinder, and the cylinder moves the bucket.","tpl":"steps","steps":[["Pump","Engine-driven, pushes oil"],["Valve","Chooses where oil goes"],["Cylinder","Piston is pushed"],["Bucket","Lifts or tilts"]],"caption":"The oil path"},
+{"title":"Out and back","say":"Oil sent to one end of the cylinder pushes the piston out. Oil sent to the other end pushes it back. The valve picks which end gets the oil.","tpl":"table","cols":["","Oil goes to","Piston"],"rows":[["Raise","Cap end","Extends"],["Lower","Rod end","Retracts"]],"caption":"Simplified"},
+{"title":"Force from pressure","say":"The force a cylinder gives equals the oil pressure times the piston area. A bigger piston, or more pressure, means more push.","tpl":"card","big":"F = P × A","body":"Force equals pressure times piston area.","note":"Bigger piston, more force"},
+{"title":"Why it holds","say":"Oil barely compresses. So when the valve closes, the oil stays trapped and the bucket stays where you left it.","tpl":"card","big":"Stiff","body":"Trapped oil holds the load.","note":"Air would squash like a spring"},
+{"title":"In one picture","say":"A pump makes pressure, a valve steers it, a cylinder turns it into force. That is how a small engine moves a heavy bucket.","tpl":"steps","steps":[["Pressure","Pump pushes oil"],["Steering","Valve picks the path"],["Force","Cylinder pushes"]],"caption":"Oil in, motion out"}
+]};

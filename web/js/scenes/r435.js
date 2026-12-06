@@ -1,0 +1,9 @@
+/* ===== r435 · car — templates only (news) ===== */
+MOTIONS.r435={topic:'car',quiz:'car-8',voice:'af_bella',theme:'news',audio:'r435',dur:[6.84, 8.07, 5.59, 7.68, 8.38, 5.55],scenes:[
+{"title":"What a recall is","say":"A recall happens when a vehicle or part has a safety problem or breaks a safety rule. The maker must fix it.","tpl":"card","big":"Recall","body":"A safety defect the maker must fix.","note":"Safety first"},
+{"title":"How it happens","say":"A problem shows up. It is investigated. The maker or regulator decides a recall is needed. Owners are then notified.","tpl":"steps","steps":[["Problem","Failures or complaints"],["Investigate","Cause is found"],["Recall","Fix is announced"],["Notify","Owners are told"]],"caption":"The usual path"},
+{"title":"What you do","say":"Take the car to a dealer. For a safety recall, the repair is free to you. Keep the paperwork.","tpl":"card","big":"Free fix","body":"Safety recall repairs cost the owner nothing.","note":"Book with a dealer"},
+{"title":"Check your car","say":"Every vehicle has a vehicle identification number, the VIN. Enter it on a regulator's recall lookup to see open recalls.","tpl":"steps","steps":[["Find the VIN","On the dash or door frame"],["Look it up","Regulator's recall site"],["Book the repair","Dealer does the work"]],"caption":"Check for recalls"},
+{"title":"Do not ignore them","say":"A recall letter is not junk mail. Open recalls should be fixed, and checking occasionally is wise, especially on a used car.","tpl":"card","big":"Act","body":"Fix open recalls promptly.","note":"Check used cars before buying"},
+{"title":"In one picture","say":"Defect found, owners told, fix done free. Your part is to check and book the repair.","tpl":"steps","steps":[["Found","A safety defect"],["Told","Owners notified"],["Fixed","Free repair"]],"caption":"Recalls in short"}
+]};

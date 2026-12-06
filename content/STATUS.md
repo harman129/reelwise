@@ -456,3 +456,8 @@ Next: queue line 287 (r286).
 - r428 done: phone|Carriers: 6 scenes, bf_emma, transit theme, 0 picture(s), quiz phone-7. check_reel + overlap check passed; audio not listened to.
 - r429 done: punjab|Ranjit Singh's kingdom: 6 scenes, af_heart, gold theme, 0 picture(s), quiz punjab-11. check_reel + overlap check passed; audio not listened to.
 - r430 done: ww2|Jet engine race: 6 scenes, bm_george, ink theme, 0 picture(s), quiz ww2-11. check_reel + overlap check passed; audio not listened to.
+- r431 done: hyd|Loader bucket: 6 scenes, am_michael, blue theme, 0 picture(s), quiz hyd-11. check_reel + overlap check passed; audio not listened to.
+- r432 done: ai|Bias in data: 6 scenes, bf_emma, collage theme, 0 picture(s), table numbers labelled made-up, quiz ai-12. check_reel + overlap check passed; audio not listened to.
+- r433 done: house|Roof trusses: 6 scenes, bm_george, wood theme, 0 picture(s), quiz house-7. check_reel + overlap check passed; audio not listened to.
+- r434 done: pinv|Sikh turban helmet research: 6 scenes, af_heart, night theme, 0 picture(s), no research results claimed (stated on screen), quiz pinv-11. check_reel + overlap check passed; audio not listened to.
+- r435 done: car|Recalls: 6 scenes, af_bella, news theme, 0 picture(s), quiz car-8. check_reel + overlap check passed; audio not listened to.
