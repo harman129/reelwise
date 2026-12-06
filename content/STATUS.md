@@ -466,3 +466,8 @@ Next: queue line 287 (r286).
 - r438 done: ocirc|Corroded terminals: 6 scenes, am_michael, graph theme, 0 picture(s), quiz ocirc-10. check_reel + overlap check passed; audio not listened to.
 - r439 done: eng|Engine balance and firing order: 6 scenes, bf_emma, radar theme, 0 picture(s), quiz eng-10. check_reel + overlap check passed; audio not listened to.
 - r440 done: punjab|Anglo-Sikh wars: 6 scenes, bm_george, parch theme, 0 picture(s), quiz punjab-11. check_reel + overlap check passed; audio not listened to.
+- r441 done: drone|GPS return home: 6 scenes, af_bella, blue theme, 0 picture(s), quiz drone-10. check_reel + overlap check passed (one title-duplicate fix on r442/r443); audio not listened to.
+- r442 done: ww1|Railway guns: 6 scenes, am_michael, news theme, 0 picture(s), quiz ww1-10. check_reel + overlap check passed (one title-duplicate fix on r442/r443); audio not listened to.
+- r443 done: sikh|Armour and Sikh warriors: 6 scenes, bf_emma, collage theme, 0 picture(s), quiz sikh-12. check_reel + overlap check passed (one title-duplicate fix on r442/r443); audio not listened to.
+- r444 done: eng|Flywheel and clutch: 6 scenes, af_heart, ink theme, 0 picture(s), quiz eng-11. check_reel + overlap check passed (one title-duplicate fix on r442/r443); audio not listened to.
+- r445 done: pelec|Power supplies: 6 scenes, bm_george, night theme, 0 picture(s), quiz pelec-12. check_reel + overlap check passed (one title-duplicate fix on r442/r443); audio not listened to.

@@ -1,0 +1,9 @@
+/* ===== r445 · pelec — templates only (night) ===== */
+MOTIONS.r445={topic:'pelec',quiz:'pelec-12',voice:'bm_george',theme:'night',audio:'r445',dur:[9.24, 5.09, 9.15, 6.05, 8.76, 5.26],scenes:[
+{"title": "Mains to device", "say": "Wall power is alternating current at a high voltage. Most electronics need low-voltage direct current, so a power supply converts it.", "tpl": "card", "big": "AC to DC", "body": "Mains power becomes steady low voltage.", "note": "Done by a power supply"},
+{"title": "A simple linear supply", "say": "A simple supply passes the mains through four stages, one after another.", "tpl": "steps", "steps": [["Transformer", "Steps the voltage down"], ["Rectifier", "Turns AC into DC"], ["Capacitor", "Smooths the ripple"], ["Regulator", "Holds the voltage steady"]], "caption": "Four stages"},
+{"title": "The rectifier", "say": "A rectifier uses diodes, which let current flow one way only. That turns alternating current into direct current, though still bumpy.", "tpl": "card", "big": "Rectifier", "body": "Diodes allow one direction only.", "note": "Output is DC, but bumpy"},
+{"title": "The capacitor", "say": "A capacitor stores charge. It fills in the dips between the bumps, so the voltage is smoother.", "tpl": "card", "big": "Capacitor", "body": "Fills in the dips.", "note": "Reduces ripple"},
+{"title": "Linear and switching", "say": "Many modern chargers are switching supplies. They switch the current on and off very quickly, which usually makes them smaller and more efficient.", "tpl": "table", "cols": ["", "Linear", "Switching"], "rows": [["Size", "Larger", "Smaller"], ["Waste heat", "More", "Less"]], "caption": "Two designs"},
+{"title": "Take care", "say": "Power supplies deal with mains voltage, so never open one that is plugged in.", "tpl": "card", "big": "Safety", "body": "Never open a plugged-in supply.", "note": "Mains voltage is dangerous"}
+]};

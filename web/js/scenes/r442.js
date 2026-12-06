@@ -1,0 +1,9 @@
+/* ===== r442 · ww1 — templates only (news) ===== */
+MOTIONS.r442={topic:'ww1',quiz:'ww1-10',voice:'am_michael',theme:'news',audio:'r442',dur:[9.1, 6.53, 5.69, 10.68, 3.77, 3.43],scenes:[
+{"title": "Guns on rails", "say": "Railway guns were very large artillery pieces mounted on rail wagons. They were used in the First World War, and again in the Second.", "tpl": "card", "big": "On rails", "body": "Heavy artillery on rail wagons.", "note": "Used in both world wars"},
+{"title": "Why use rails", "say": "A big gun is far too heavy to haul over rough ground. A locomotive could pull it along track instead.", "tpl": "steps", "steps": [["Heavy gun", "Built on a wagon"], ["Locomotive", "Pulls it along the track"], ["Firing position", "Prepared on the line"]], "caption": "Rail does the moving"},
+{"title": "Strength and limit", "say": "Rails let a huge gun travel a long way. But it could only go where track had been laid.", "tpl": "table", "cols": ["", "Advantage", "Limit"], "rows": [["Railway gun", "Moves heavy weight", "Needs track"]], "caption": "Tied to the railway"},
+{"title": "The Paris Gun", "say": "In 1918 Germany used the Paris Gun to shell Paris from roughly 120 kilometres away. It was famous for its extreme range.", "tpl": "card", "big": "~120 km", "body": "Paris Gun, 1918.", "note": "Range was its claim to fame"},
+{"title": "Why it faded", "say": "Aircraft and mobile guns later took over much of the work.", "tpl": "card", "big": "Replaced", "body": "Other weapons took over.", "note": "Rail guns were mostly a past era"},
+{"title": "In short", "say": "A railway gun trades flexibility for firepower.", "tpl": "steps", "steps": [["Mounted on rails", "Moves heavy guns"], ["Needs track", "Limits where it goes"], ["Great range", "Some, like the Paris Gun"]], "caption": "Power, tied to the track"}
+]};
