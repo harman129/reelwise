@@ -1,0 +1,9 @@
+/* ===== r341 · mgmt Hiring — templates only (book) ===== */
+MOTIONS.r341={topic:'mgmt',quiz:'mgmt-5',voice:'bm_george',theme:'book',audio:'r341',dur:[7.42, 6.77, 10.01, 5.64, 6.67, 7.71],scenes:[
+{"title": "Start with the job", "say": "Hiring starts before the first applicant. Write down what the person will actually do, and what doing it well looks like.", "tpl": "photo", "img": "r341-interview", "caption": "A job interview"},
+{"title": "Pick what matters", "say": "Choose a few skills the work truly needs. Separate what someone must bring from what they can learn on the job.", "tpl": "table", "cols": ["Must bring", "Can learn"], "rows": [["Core skill", "Internal tools"], ["Safe habits", "Team routines"]], "caption": "An example split"},
+{"title": "Same questions", "say": "In a structured interview, each candidate gets the same job related questions. Research finds this predicts performance better than a free flowing chat.", "tpl": "beforeafter", "before": {"label": "Unstructured", "lines": ["Questions drift", "Gut feeling decides"]}, "after": {"label": "Structured", "lines": ["One shared list", "Agreed scoring"]}},
+{"title": "Ask for evidence", "say": "Ask about real situations. What happened, what did you do, and how did it turn out?", "tpl": "steps", "steps": [["Situation", "What happened?"], ["Action", "What did you do?"], ["Result", "How did it turn out?"]]},
+{"title": "Try the work", "say": "A short work sample, close to the real task, lets people show the skill instead of only describing it.", "tpl": "card", "big": "Show, not tell", "body": "Keep the task short, fair and relevant to the job"},
+{"title": "Score alone first", "say": "Each interviewer should score before the group talks. Otherwise the first or loudest opinion can pull everyone else along.", "tpl": "steps", "steps": [["Score", "Each person, alone"], ["Compare", "Look at the differences"], ["Decide", "Against the job's needs"]]}
+]};

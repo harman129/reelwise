@@ -5124,5 +5124,65 @@
   "key": "r340",
   "name": "r340-pylon",
   "file": "img/r340-pylon.jpg"
+ },
+ {
+  "title": "File:Job interview 0001.jpg",
+  "w": 640,
+  "h": 427,
+  "mime": "image/jpeg",
+  "lic": "CC BY 2.0",
+  "artist": "bpsusf",
+  "page": "https://commons.wikimedia.org/wiki/File:Job_interview_0001.jpg",
+  "key": "r341",
+  "name": "r341-interview",
+  "file": "img/r341-interview.jpg"
+ },
+ {
+  "title": "File:Very rusty chain in rain 4.jpg",
+  "w": 1280,
+  "h": 854,
+  "mime": "image/jpeg",
+  "lic": "CC0",
+  "artist": "W.carter",
+  "page": "https://commons.wikimedia.org/wiki/File:Very_rusty_chain_in_rain_4.jpg",
+  "key": "r342",
+  "name": "r342-chain",
+  "file": "img/r342-chain.jpg"
+ },
+ {
+  "title": "File:NOIRLab HQ Server Racks (6V6A0395-CC).jpg",
+  "w": 1280,
+  "h": 853,
+  "mime": "image/jpeg",
+  "lic": "CC BY 4.0",
+  "artist": "NOIRLab/NSF/AURA/T. Slovinský",
+  "page": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg",
+  "key": "r345",
+  "name": "r345-rack",
+  "file": "img/r345-rack.jpg"
+ },
+ {
+  "title": "File:Afro-Naze32-6DOF-Flight-Controller-Board-For-QAV250-ZMR250-Quadcopter(1).jpg",
+  "w": 344,
+  "h": 339,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Unknownlfcg",
+  "page": "https://commons.wikimedia.org/wiki/File:Afro-Naze32-6DOF-Flight-Controller-Board-For-QAV250-ZMR250-Quadcopter(1).jpg",
+  "key": "r343",
+  "name": "r343-board",
+  "file": "img/r343-board.jpg"
+ },
+ {
+  "title": "File:Real snowflake macro photo 2021-02-11 1.jpg",
+  "w": 1280,
+  "h": 960,
+  "mime": "image/jpeg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Alexey Kljatov",
+  "page": "https://commons.wikimedia.org/wiki/File:Real_snowflake_macro_photo_2021-02-11_1.jpg",
+  "key": "r344",
+  "name": "r344-snow",
+  "file": "img/r344-snow.jpg"
  }
 ]

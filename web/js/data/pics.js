@@ -839,3 +839,18 @@ Object.assign(PICS,{"r339-bean": {"ar": 1.4004, "credit": "B. Domangue · CC BY-
 
 /* photos for r340 */
 Object.assign(PICS,{"r340-pylon": {"ar": 1.5366, "credit": "Jacek Rużyczka · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:H-shaped_transmission_tower_in_Groningen.JPG"}});
+
+/* photos for r341 */
+Object.assign(PICS,{"r341-interview": {"ar": 1.4988, "credit": "bpsusf · CC BY 2.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Job_interview_0001.jpg"}});
+
+/* photos for r342 */
+Object.assign(PICS,{"r342-chain": {"ar": 1.4988, "credit": "W.carter · CC0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Very_rusty_chain_in_rain_4.jpg"}});
+
+/* photos for r345 */
+Object.assign(PICS,{"r345-rack": {"ar": 1.5006, "credit": "NOIRLab/NSF/AURA/T. Slovinský · CC BY 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg"}});
+
+/* photos for r343 */
+Object.assign(PICS,{"r343-board": {"ar": 1.0147, "credit": "Unknownlfcg · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Afro-Naze32-6DOF-Flight-Controller-Board-For-QAV250-ZMR250-Quadcopter(1).jpg"}});
+
+/* photos for r344 */
+Object.assign(PICS,{"r344-snow": {"ar": 1.3333, "credit": "Alexey Kljatov · CC BY-SA 4.0 · Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Real_snowflake_macro_photo_2021-02-11_1.jpg"}});

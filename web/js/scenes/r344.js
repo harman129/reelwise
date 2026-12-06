@@ -1,0 +1,9 @@
+/* ===== r344 · pattern Pattern breather 9 — templates only (ink) ===== */
+MOTIONS.r344={topic:'natp',quiz:'natp-10',voice:'bf_emma',theme:'ink',audio:'r344',dur:[4.8, 6.55, 6.41, 4.25, 5.88, 5.38],scenes:[
+{"title": "A quiet minute", "say": "Take a quiet minute. Look at this snow crystal, and let your eyes travel along one arm.", "tpl": "photo", "img": "r344-snow", "caption": "A snow crystal, close up"},
+{"title": "Six directions", "say": "Many snow crystals have six arms. This echoes the hexagonal way water molecules arrange themselves in ice.", "tpl": "diagram", "shapes": [{"line": [50, 45, 50, 14]}, {"line": [50, 45, 50, 76]}, {"line": [50, 45, 84, 29.5]}, {"line": [50, 45, 16, 60.5]}, {"line": [50, 45, 84, 60.5]}, {"line": [50, 45, 16, 29.5]}, {"circle": [50, 45, 4], "fill": "acc"}], "caption": "Six-fold symmetry, sketched"},
+{"title": "Matching arms", "say": "The arms grow together through almost the same air, so they often look alike. Real crystals are usually a little uneven.", "tpl": "card", "big": "Alike, not identical", "body": "Temperature and moisture shape how each crystal grows"},
+{"title": "Now, foam", "say": "Now picture soap foam. Where thin films meet, they settle three at a time.", "tpl": "diagram", "shapes": [{"line": [50, 45, 50, 14], "col": "acc"}, {"line": [50, 45, 80, 62], "col": "acc"}, {"line": [50, 45, 20, 62], "col": "acc"}, {"text": [68, 32, "120°"]}, {"text": [32, 32, "120°"]}, {"text": [50, 66, "120°"]}], "caption": "An ideal junction in a dry foam"},
+{"title": "Equal angles", "say": "In an ideal dry foam, those three films meet at equal angles, one hundred and twenty degrees each.", "tpl": "number", "value": 120, "suffix": "°", "label": "between films", "sub": "Three equal angles make a full turn"},
+{"title": "Your turn", "say": "Next time you see frost or washing up bubbles, pause. Count the arms, or find where three walls meet.", "tpl": "card", "big": "Look closer", "body": "Six arms. Three walls."}
+]};
