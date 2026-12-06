@@ -1,0 +1,9 @@
+/* ===== r671 · whist · Black Death — templates only (parch) ===== */
+MOTIONS.r671={topic:'whist',quiz:'whist-2',voice:'af_bella',theme:'parch',audio:'r671',dur:[8.95, 8.67, 6.34, 8.55, 9.72, 6.75],scenes:[
+{"title":"What it was","say":"The Black Death was a plague pandemic that swept across Eurasia and North Africa in the fourteenth century. It reached Europe in the late thirteen forties.","tpl":"card","big":"Plague pandemic","body":"Reached Europe in the late 1340s.","note":"Overview"},
+{"title":"The cause","say":"It was caused by the bacterium Yersinia pestis, which is usually carried by fleas living on rodents. People at the time did not know this.","tpl":"steps","steps":[["Bacterium","Yersinia pestis"],["Fleas on rodents","Carriers"],["People bitten","Infected"]],"caption":"Cause"},
+{"title":"Spread","say":"The disease travelled along trade routes, by land and by sea. Ports and crowded towns were hit hard.","tpl":"card","big":"Along trade routes","body":"Ports and towns hit hard.","note":"Diffusion"},
+{"title":"Deaths","say":"Estimates of the death toll vary, but historians commonly say that a very large share of Europe died, often put at around a third or more.","tpl":"card","big":"A third or more","body":"Common estimate for Europe. Figures vary.","note":"Estimates vary"},
+{"title":"Aftermath","say":"With so many workers gone, labour became scarce. In England, the government responded with a law in thirteen fifty one that tried to hold wages down.","tpl":"table","cols":["Effect","Example"],"rows":[["Fewer workers","Labour scarce"],["Wage pressure","Law of 1351 in England"]],"caption":"Effects"},
+{"title":"Remember","say":"The Black Death was caused by bacteria spread by fleas, moved along trade routes, and reshaped the labour market.","tpl":"card","big":"Bacteria, fleas, trade routes","body":"It reshaped society.","note":"Takeaway"}
+]};
