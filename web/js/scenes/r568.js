@@ -1,0 +1,9 @@
+/* ===== r568 · ocirc — templates only (transit) ===== */
+MOTIONS.r568={topic:'ocirc',quiz:'ocirc-10',voice:'bm_george',theme:'transit',audio:'r568',dur:[5.71, 5.79, 4.47, 7.71, 8.95, 5.98],scenes:[
+{"title":"The return path","say":"In a mains circuit, current goes out on the live wire and comes back on the neutral wire.","tpl":"card","big":"Out and back","body":"Live out, neutral back.","note":"Circuit"},
+{"title":"A normal circuit","say":"The current leaves on the live wire, passes through the appliance, and returns on the neutral.","tpl":"steps","steps":[["Live wire","Current goes out"],["Appliance","Uses the energy"],["Neutral wire","Current returns"]],"caption":"The full loop"},
+{"title":"When neutral opens","say":"If the neutral breaks, the loop is broken and the appliance stops working.","tpl":"beforeafter","before":{"label":"Neutral intact","lines":["Loop complete","Appliance works"]},"after":{"label":"Neutral open","lines":["Loop broken","Appliance stops"]},"caption":"A break stops the current"},
+{"title":"The danger","say":"Even though it has stopped, the neutral side of the appliance can still be connected to the live wire through it. So it can be live.","tpl":"card","big":"Still can be live","body":"A silent appliance is not proof.","note":"Danger"},
+{"title":"Safe habits","say":"Treat every wire as live until proven otherwise. Switch off at the breaker, test with a proper tester, and call a licensed electrician.","tpl":"steps","steps":[["Assume live","Until proven otherwise"],["Breaker off","And test"],["Call a pro","A licensed electrician"]],"caption":"Stay safe"},
+{"title":"Takeaway","say":"An open neutral can leave a wire live even when nothing is running. Always test first.","tpl":"card","big":"Test before touching","body":"Never trust a wire by its colour alone.","note":"In short"}
+]};

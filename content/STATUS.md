@@ -591,3 +591,8 @@ Next: queue line 287 (r286).
 - r563 done: hyd|Heat in hydraulics: blue theme, am_michael, quiz hyd-14; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
 - r564 done: dc|Location choices: cipher theme, bm_george, quiz dc-14; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated a title); audio not listened to.
 - r565 done: mech|Hooke's joint: chart theme, af_heart, quiz mech-14; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r566 done: drone|Camera gimbals: tile theme, am_michael, quiz drone-9; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r567 done: jwood|Shou sugi ban: ink theme, bf_emma, quiz jwood-4; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r568 done: ocirc|Neutral open dangers: transit theme, bm_george, quiz ocirc-10; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
+- r569 done: comp|Wi-Fi: collage theme, af_bella, quiz comp-8; 6 scenes, 0 pictures; check_reel + overlap check passed (one fix: card note repeated the title); audio not listened to.
+- r570 done: space|Stars life: night theme, am_michael, quiz space-8; 6 scenes, 0 pictures; check_reel + overlap check passed; audio not listened to.
